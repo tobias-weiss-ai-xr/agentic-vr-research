@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it."
+title: "A Living Survey of Agentic AI in Virtual Reality and 3D Environments"
+authors:
+  - family-names: Weiss
+    given-names: Tobias
+repository-code: "https://github.com/tobias-weiss-ai-xr/agentic-vr-research"
+license: MIT

@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agentic VR Research - Graph Analysis</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.2.0/dist/chartjs-plugin-datalabels.min.js"></script>
+<script src="https://d3js.org/d3.v7.min.js"></script>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: #0f1117; color: #e1e4e8; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; padding: 24px; }
+h1 { font-size: 1.8rem; margin-bottom: 8px; color: #f0f6fc; }
+h2 { font-size: 1.2rem; margin: 24px 0 12px; color: #79c0ff; }
+h3 { font-size: 1rem; margin: 16px 0 8px; color: #79c0ff; }
+p { color: #8b949e; margin-bottom: 16px; }
+.stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin-bottom: 24px; }
+.stat-card { background: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 16px; }
+.stat-card .num { font-size: 1.6rem; font-weight: 700; color: #58a6ff; }
+.stat-card .label { font-size: 0.85rem; color: #8b949e; margin-top: 4px; }
+.metrics-row { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 24px; }
+.metric-card { background: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 12px 16px; flex: 1; min-width: 140px; }
+.metric-card .num { font-size: 1.4rem; font-weight: 700; color: #58a6ff; }
+.metric-card .label { font-size: 0.78rem; color: #8b949e; margin-top: 2px; }
+.chart-row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 20px; }
+.chart-row-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; margin-bottom: 20px; }
+.chart-row-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-bottom: 20px; }
+.chart-box { background: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 16px; overflow: hidden; }
+.chart-box.full { grid-column: 1 / -1; }
+canvas { max-height: 400px; }
+table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+th { text-align: left; padding: 8px 10px; border-bottom: 2px solid #30363d; color: #79c0ff; font-weight: 600; }
+td { padding: 7px 10px; border-bottom: 1px solid #21262d; }
+tr:hover td { background: #1c2128; }
+a { color: #58a6ff; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.legend { display: flex; gap: 16px; flex-wrap: wrap; margin: 8px 0; font-size: 0.8rem; }
+.legend-item { display: flex; align-items: center; gap: 6px; }
+.legend-dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+#forceGraph { width: 100%; height: 550px; background: #0d1117; border-radius: 6px; cursor: grab; }
+#forceGraph:active { cursor: grabbing; }
+.tooltip { position: absolute; background: #1c2128; border: 1px solid #30363d; border-radius: 6px; padding: 8px 12px; font-size: 0.8rem; pointer-events: none; color: #e1e4e8; max-width: 300px; z-index: 100; }
+.filter-bar { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; padding: 12px 16px; background: #161b22; border: 1px solid #30363d; border-radius: 8px; }
+.filter-bar label { color: #8b949e; font-size: 0.85rem; }
+.filter-bar select { background: #0d1117; color: #e1e4e8; border: 1px solid #30363d; border-radius: 4px; padding: 4px 8px; font-size: 0.85rem; }
+@media (max-width: 768px) { .chart-row, .chart-row-3, .chart-row-4 { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+
+<h1>Agentic VR Research Papers</h1>
+<p>Interactive analysis of 49 papers on agentic AI in virtual reality, game engines, and 3D environments</p>
+
+<div class="filter-bar">
+  <label>Agent Type:
+    <select id="filterAt"><option value="all">All</option>
+      <option value="npc-character">npc-character</option><option value="embodied-agent">embodied-agent</option><option value="planning-agent">planning-agent</option><option value="multi-agent">multi-agent</option>
+    </select>
+  </label>
+  <label>Environment:
+    <select id="filterEnv"><option value="all">All</option>
+      <option value="vr-xr">vr-xr</option><option value="game-engine">game-engine</option><option value="simulated">simulated</option><option value="mixed-reality">mixed-reality</option>
+    </select>
+  </label>
+  <label>Capability:
+    <select id="filterCap"><option value="all">All</option>
+      <option value="perception">perception</option><option value="navigation">navigation</option><option value="dialogue">dialogue</option><option value="social">social</option><option value="generative">generative</option><option value="planning">planning</option>
+    </select>
+  </label>
+  <button onclick="applyFilter()" style="background:#58a6ff;color:#0d1117;border:none;border-radius:4px;padding:4px 12px;cursor:pointer;font-size:0.85rem;">Filter</button>
+  <button onclick="resetFilter()" style="background:#30363d;color:#e1e4e8;border:none;border-radius:4px;padding:4px 12px;cursor:pointer;font-size:0.85rem;">Reset</button>
+  <span id="filterStatus" style="color:#8b949e;font-size:0.8rem;align-self:center;"></span>
+</div>
+
+<h2>Overview</h2>
+<div class="stats-grid">
+  <div class="stat-card"><div class="num">49</div><div class="label">Total Papers</div></div>
+  <div class="stat-card"><div class="num">17</div><div class="label">npc-character</div></div><div class="stat-card"><div class="num">18</div><div class="label">embodied-agent</div></div><div class="stat-card"><div class="num">7</div><div class="label">planning-agent</div></div><div class="stat-card"><div class="num">7</div><div class="label">multi-agent</div></div>
+</div>
+
+<div class="stats-grid">
+  <div class="stat-card"><div class="num">3</div><div class="label">vr-xr</div></div><div class="stat-card"><div class="num">15</div><div class="label">game-engine</div></div><div class="stat-card"><div class="num">30</div><div class="label">simulated</div></div><div class="stat-card"><div class="num">1</div><div class="label">mixed-reality</div></div>
+</div>
+
+<div class="stats-grid">
+  <div class="stat-card"><div class="num">5</div><div class="label">perception</div></div><div class="stat-card"><div class="num">2</div><div class="label">navigation</div></div><div class="stat-card"><div class="num">7</div><div class="label">dialogue</div></div><div class="stat-card"><div class="num">9</div><div class="label">social</div></div><div class="stat-card"><div class="num">8</div><div class="label">generative</div></div><div class="stat-card"><div class="num">18</div><div class="label">planning</div></div>
+</div>
+
+<h2>Graph Network Metrics</h2>
+<div class="metrics-row">
+  <div class="metric-card"><div class="num">49</div><div class="label">Graph Nodes</div></div>
+  <div class="metric-card"><div class="num">160</div><div class="label">Graph Edges</div></div>
+  <div class="metric-card"><div class="num">0.136054</div><div class="label">Graph Density</div></div>
+  <div class="metric-card"><div class="num">6.5</div><div class="label">Avg Degree</div></div>
+</div>
+
+<h2>Paper Relationship Graph</h2>
+<div class="chart-box full">
+<div class="legend">
+  <span class="legend-item"><span class="legend-dot" style="background:#58a6ff"></span> npc-character</span><span class="legend-item"><span class="legend-dot" style="background:#3fb950"></span> embodied-agent</span><span class="legend-item"><span class="legend-dot" style="background:#d29922"></span> planning-agent</span><span class="legend-item"><span class="legend-dot" style="background:#f0883e"></span> multi-agent</span>
+  <span style="color:#8b949e; margin-left: 12px;">Node size = degree centrality | Click node for paper</span>
+</div>
+<svg id="forceGraph"></svg>
+<div id="tooltip" class="tooltip" style="display:none"></div>
+</div>
+
+<h2>Agent Type x Environment Heatmap</h2>
+<div class="chart-box full" style="max-width: 600px;">
+<canvas id="heatmapAEChart"></canvas>
+</div>
+
+<h2>Agent Type x Capability Heatmap</h2>
+<div class="chart-box full" style="max-width: 700px;">
+<canvas id="heatmapACChart"></canvas>
+</div>
+
+<div class="chart-row">
+  <div class="chart-box"><canvas id="atChart"></canvas></div>
+  <div class="chart-box"><canvas id="envChart"></canvas></div>
+</div>
+<div class="chart-row">
+  <div class="chart-box"><canvas id="capChart"></canvas></div>
+  <div class="chart-box"><canvas id="yearChart"></canvas></div>
+</div>
+
+<h2>Publication Timeline</h2>
+<div class="chart-box full"><canvas id="timelineChart"></canvas></div>
+
+<h2>Cumulative Publications by Agent Type</h2>
+<div class="chart-box full"><canvas id="cumulativeChart"></canvas></div>
+
+<h2>Agent Type Mix by Year</h2>
+<div class="chart-box full"><div id="yearMixGrid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;"></div></div>
+
+<h2>Date Ranges by Agent Type</h2>
+<div class="stats-grid"><div class="stat-card"><div class="num">2023-03 – 2024-05</div><div class="label">npc-character (17 papers)</div></div>
+<div class="stat-card"><div class="num">2017-12 – 2024-06</div><div class="label">embodied-agent (18 papers)</div></div>
+<div class="stat-card"><div class="num">2023-01 – 2024-12</div><div class="label">planning-agent (7 papers)</div></div>
+<div class="stat-card"><div class="num">2023-07 – 2024-05</div><div class="label">multi-agent (7 papers)</div></div></div>
+
+<h2>Date Ranges by Environment</h2>
+<div class="stats-grid"><div class="stat-card"><div class="num">2024-03 – 2024-06</div><div class="label">vr-xr (3 papers)</div></div>
+<div class="stat-card"><div class="num">2023-01 – 2024-12</div><div class="label">game-engine (15 papers)</div></div>
+<div class="stat-card"><div class="num">2017-12 – 2024-06</div><div class="label">simulated (30 papers)</div></div>
+<div class="stat-card"><div class="num">2024-05 – 2024-05</div><div class="label">mixed-reality (1 papers)</div></div></div>
+
+<h2>15 Most Recent Papers</h2>
+<table>
+<thead><tr><th>Date</th><th>Title</th><th>Agent Type</th><th>Environment</th><th>Capability</th></tr></thead>
+<tbody><tr><td>2024-12</td><td><a href="https://arxiv.org/abs/2412.17790" target="_blank">Oasis: The First Open-World AI Video Game</a></td><td>planning-agent</td><td>game-engine</td><td>generative</td></tr>
+<tr><td>2024-06</td><td><a href="https://arxiv.org/abs/2406.02523" target="_blank">RoboCasa: Large-Scale Simulation of Everyday Tasks for Generalist Robots</a></td><td>embodied-agent</td><td>simulated</td><td>planning</td></tr>
+<tr><td>2024-06</td><td><a href="https://arxiv.org/abs/2406.05102" target="_blank">Human-AI Collaboration in VR: Shared Autonomy for Teleoperation</a></td><td>embodied-agent</td><td>vr-xr</td><td>planning</td></tr>
+<tr><td>2024-05</td><td><a href="https://arxiv.org/abs/2405.12088" target="_blank">MindCraft: Collaborative Agents in Minecraft with Human-in-the-Loop</a></td><td>npc-character</td><td>game-engine</td><td>planning</td></tr>
+<tr><td>2024-05</td><td><a href="https://arxiv.org/abs/2405.12399" target="_blank">DIAMOND: Diffusion World Model for Reinforcement Learning</a></td><td>planning-agent</td><td>game-engine</td><td>generative</td></tr>
+<tr><td>2024-05</td><td><a href="https://arxiv.org/abs/2405.07133" target="_blank">Embodied AI in Mixed Reality: Spatial Understanding with Vision-Language Models</a></td><td>embodied-agent</td><td>mixed-reality</td><td>perception</td></tr>
+<tr><td>2024-05</td><td><a href="https://arxiv.org/abs/2405.03204" target="_blank">World Models for Embodied Agents: A Survey</a></td><td>planning-agent</td><td>simulated</td><td>generative</td></tr>
+<tr><td>2024-05</td><td><a href="https://arxiv.org/abs/2405.09981" target="_blank">Co-LLM-Agents: Collaborative LLM Agents for Game Research</a></td><td>multi-agent</td><td>simulated</td><td>planning</td></tr>
+<tr><td>2024-04</td><td><a href="https://arxiv.org/abs/2404.02833" target="_blank">LLM+Unity: Integration of Large Language Models into Unity Game Engine for NPC Dialogue</a></td><td>npc-character</td><td>game-engine</td><td>dialogue</td></tr>
+<tr><td>2024-04</td><td><a href="https://arxiv.org/abs/2404.01977" target="_blank">IRIS: Autonomous 3D-Agent Interactions in Minecraft</a></td><td>planning-agent</td><td>game-engine</td><td>planning</td></tr>
+<tr><td>2024-04</td><td><a href="https://arxiv.org/abs/2404.05811" target="_blank">Spatial Intelligence for VR Agents: Scene Graph Generation and Reasoning</a></td><td>embodied-agent</td><td>vr-xr</td><td>perception</td></tr>
+<tr><td>2024-04</td><td><a href="https://arxiv.org/abs/2404.07247" target="_blank">Large Language Models for Robotics: A Survey</a></td><td>embodied-agent</td><td>simulated</td><td>planning</td></tr>
+<tr><td>2024-04</td><td><a href="https://arxiv.org/abs/2404.02723" target="_blank">RoboAgent: Generalization-Capable Robotic Agents with Large Language Models</a></td><td>embodied-agent</td><td>simulated</td><td>planning</td></tr>
+<tr><td>2024-03</td><td><a href="https://arxiv.org/abs/2403.01205" target="_blank">Social Simulation: Large Language Models as NPCs in Social Dilemmas</a></td><td>npc-character</td><td>simulated</td><td>social</td></tr>
+<tr><td>2024-03</td><td><a href="https://arxiv.org/abs/2403.01411" target="_blank">AI Town: An Open-Source Sandbox for Building LLM-Powered Virtual Towns</a></td><td>npc-character</td><td>simulated</td><td>social</td></tr>
+</tbody>
+</table>
+
+<script>
+// ── Data ──────────────────────────────────────────────────────────
+const agentTypeOrder = ["npc-character", "embodied-agent", "planning-agent", "multi-agent"];
+const environmentOrder = ["vr-xr", "game-engine", "simulated", "mixed-reality"];
+const capabilityOrder = ["perception", "navigation", "dialogue", "social", "generative", "planning"];
+const agentTypeColors = {"npc-character": "#58a6ff", "embodied-agent": "#3fb950", "planning-agent": "#d29922", "multi-agent": "#f0883e"};
+const environmentColors = {"vr-xr": "#a5d6ff", "game-engine": "#7ee787", "simulated": "#d29922", "mixed-reality": "#db6d8a"};
+const capabilityColors = {"perception": "#58a6ff", "navigation": "#3fb950", "dialogue": "#d29922", "social": "#f0883e", "generative": "#db6d8a", "planning": "#7ee787"};
+
+const atValues = [17, 18, 7, 7];
+const envValues = [3, 15, 30, 1];
+const capValues = [5, 2, 7, 9, 8, 18];
+const atColorList = ["#58a6ff", "#3fb950", "#d29922", "#f0883e"];
+const envColorList = ["#a5d6ff", "#7ee787", "#d29922", "#db6d8a"];
+const capColorList = ["#58a6ff", "#3fb950", "#d29922", "#f0883e", "#db6d8a", "#7ee787"];
+
+const tlLabels = ["2017-12", "2018-06", "2021-06", "2022-04", "2022-06", "2023-01", "2023-02", "2023-03", "2023-04", "2023-05", "2023-06", "2023-07", "2023-08", "2023-10", "2023-11", "2024-01", "2024-02", "2024-03", "2024-04", "2024-05", "2024-06", "2024-12"];
+const atSeries = {"npc-character": [0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 1, 2, 2, 2, 4, 1, 1, 0, 0], "embodied-agent": [1, 1, 1, 1, 1, 0, 1, 0, 0, 0, 0, 1, 0, 2, 0, 1, 0, 2, 3, 1, 2, 0], "planning-agent": [0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 1, 2, 0, 1], "multi-agent": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 4, 0, 0, 0, 0, 1, 0, 1, 0, 0]};
+const envSeries = {"vr-xr": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 0], "game-engine": [0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 0, 0, 2, 2, 2, 1, 2, 2, 0, 1], "simulated": [1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 0, 2, 4, 3, 1, 1, 1, 5, 2, 2, 1, 0], "mixed-reality": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0]};
+const capSeries = {"perception": [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0], "navigation": [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0], "dialogue": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 2, 1, 1, 1, 0, 0, 0], "social": [0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 3, 0, 0, 0, 0, 4, 0, 0, 0, 0], "generative": [0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0, 0, 2, 0, 1], "planning": [0, 1, 0, 1, 0, 0, 1, 0, 0, 1, 0, 1, 1, 1, 1, 1, 0, 2, 3, 2, 2, 0]};
+const tlTotal = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 4, 3, 3, 3, 3, 7, 5, 5, 2, 1];
+const cumTotal = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 17, 20, 23, 26, 29, 36, 41, 46, 48, 49];
+const cumAt = {"npc-character": [0, 0, 0, 0, 0, 0, 0, 1, 2, 3, 4, 4, 4, 5, 7, 9, 11, 15, 16, 17, 17, 17], "embodied-agent": [1, 2, 3, 4, 5, 5, 6, 6, 6, 6, 6, 7, 7, 9, 9, 10, 10, 12, 15, 16, 18, 18], "planning-agent": [0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 3, 3, 4, 6, 6, 7], "multi-agent": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 5, 5, 5, 5, 5, 6, 6, 7, 7, 7]};
+
+const atEnvHeat = [[1, 9, 7, 0], [2, 0, 15, 1], [0, 6, 1, 0], [0, 0, 7, 0]];
+const atCapHeat = [[0, 1, 7, 4, 1, 4], [5, 1, 0, 1, 1, 10], [0, 0, 0, 0, 6, 1], [0, 0, 0, 4, 0, 3]];
+
+const yearLabels = ["2017", "2018", "2021", "2022", "2023", "2024"];
+const yearValues = [1, 1, 1, 2, 18, 26];
+const yearDonutData = [[0, 1, 0, 0], [0, 1, 0, 0], [0, 1, 0, 0], [0, 2, 0, 0], [7, 4, 2, 5], [10, 9, 5, 2]];
+
+const graphNodes = [{"id": 0, "title": "Generative Agents: Interactive Simulacra of Human Behavior", "at": "npc-character", "env": "simulated", "cap": "social", "year": "2023", "url": "https://arxiv.org/abs/2304.03442", "degree": 3, "normDegree": 0.2}, {"id": 1, "title": "CAMEL: Communicative Agents for Mind Exploration of Large Language Model Society", "at": "npc-character", "env": "simulated", "cap": "social", "year": "2023", "url": "https://arxiv.org/abs/2303.17760", "degree": 6, "normDegree": 0.4}, {"id": 2, "title": "Conviction: A Dataset of Character Beliefs for Believable Dialogue", "at": "npc-character", "env": "simulated", "cap": "dialogue", "year": "2023", "url": "https://arxiv.org/abs/2310.00103", "degree": 6, "normDegree": 0.4}, {"id": 3, "title": "MindCraft: Collaborative Agents in Minecraft with Human-in-the-Loop", "at": "npc-character", "env": "game-engine", "cap": "planning", "year": "2024", "url": "https://arxiv.org/abs/2405.12088", "degree": 3, "normDegree": 0.2}, {"id": 4, "title": "Voyager: An Open-Ended Embodied Agent with Large Language Models", "at": "npc-character", "env": "game-engine", "cap": "planning", "year": "2023", "url": "https://arxiv.org/abs/2305.16291", "degree": 7, "normDegree": 0.467}, {"id": 5, "title": "JARVIS-1: Open-World Multi-task Agents with Memory-Augmented Multimodal Language Models", "at": "npc-character", "env": "game-engine", "cap": "planning", "year": "2023", "url": "https://arxiv.org/abs/2311.05997", "degree": 6, "normDegree": 0.4}, {"id": 6, "title": "STEVE-1: A Generative Model for Text-to-Behavior in Minecraft", "at": "npc-character", "env": "game-engine", "cap": "generative", "year": "2023", "url": "https://arxiv.org/abs/2306.00937", "degree": 6, "normDegree": 0.4}, {"id": 7, "title": "Role-Playing Agents: Learning from the Social Mind", "at": "npc-character", "env": "simulated", "cap": "dialogue", "year": "2023", "url": "https://arxiv.org/abs/2311.01081", "degree": 4, "normDegree": 0.267}, {"id": 8, "title": "Humanoid Agent: Exploring Finite State Machine and Large Language Model for NPCs", "at": "npc-character", "env": "game-engine", "cap": "dialogue", "year": "2024", "url": "https://arxiv.org/abs/2401.03250", "degree": 6, "normDegree": 0.4}, {"id": 9, "title": "ChatGPT for Games: Leveraging Large Language Models for Game Design and NPC Interaction", "at": "npc-character", "env": "game-engine", "cap": "dialogue", "year": "2024", "url": "https://arxiv.org/abs/2401.01844", "degree": 7, "normDegree": 0.467}, {"id": 10, "title": "LLM-based NPCs: Language Models for Non-Player Characters in Games", "at": "npc-character", "env": "game-engine", "cap": "dialogue", "year": "2024", "url": "https://arxiv.org/abs/2402.00865", "degree": 8, "normDegree": 0.533}, {"id": 11, "title": "AgentTrek: Navigating Complex Websites with Large Language Model Agents", "at": "npc-character", "env": "simulated", "cap": "navigation", "year": "2024", "url": "https://arxiv.org/abs/2402.03029", "degree": 8, "normDegree": 0.533}, {"id": 12, "title": "Social Simulation: Large Language Models as NPCs in Social Dilemmas", "at": "npc-character", "env": "simulated", "cap": "social", "year": "2024", "url": "https://arxiv.org/abs/2403.01205", "degree": 10, "normDegree": 0.667}, {"id": 13, "title": "AI Town: An Open-Source Sandbox for Building LLM-Powered Virtual Towns", "at": "npc-character", "env": "simulated", "cap": "social", "year": "2024", "url": "https://arxiv.org/abs/2403.01411", "degree": 12, "normDegree": 0.8}, {"id": 14, "title": "LLM+Unity: Integration of Large Language Models into Unity Game Engine for NPC Dialogue", "at": "npc-character", "env": "game-engine", "cap": "dialogue", "year": "2024", "url": "https://arxiv.org/abs/2404.02833", "degree": 12, "normDegree": 0.8}, {"id": 15, "title": "Habitat 2.0: Training Home Assistants to Rearrange their Habitat", "at": "embodied-agent", "env": "simulated", "cap": "navigation", "year": "2021", "url": "https://arxiv.org/abs/2106.14405", "degree": 0, "normDegree": 0.0}, {"id": 16, "title": "AI2-THOR: An Interactive 3D Environment for Visual AI", "at": "embodied-agent", "env": "simulated", "cap": "perception", "year": "2017", "url": "https://arxiv.org/abs/1712.05474", "degree": 0, "normDegree": 0.0}, {"id": 17, "title": "ProcTHOR: Large-Scale Embodied AI Using Procedural Generation", "at": "embodied-agent", "env": "simulated", "cap": "generative", "year": "2022", "url": "https://arxiv.org/abs/2206.06994", "degree": 1, "normDegree": 0.067}, {"id": 18, "title": "ManiSkill2: A Unified Benchmark for Generalizable Manipulation Skills", "at": "embodied-agent", "env": "simulated", "cap": "planning", "year": "2023", "url": "https://arxiv.org/abs/2302.04659", "degree": 3, "normDegree": 0.2}, {"id": 19, "title": "RoboCasa: Large-Scale Simulation of Everyday Tasks for Generalist Robots", "at": "embodied-agent", "env": "simulated", "cap": "planning", "year": "2024", "url": "https://arxiv.org/abs/2406.02523", "degree": 4, "normDegree": 0.267}, {"id": 20, "title": "VirtualHome: Simulating Household Activities via Programs", "at": "embodied-agent", "env": "simulated", "cap": "planning", "year": "2018", "url": "https://arxiv.org/abs/1806.07011", "degree": 0, "normDegree": 0.0}, {"id": 21, "title": "Habitat 3.0: A Co-Habitat for Humans, Avatars and Robots", "at": "embodied-agent", "env": "simulated", "cap": "social", "year": "2024", "url": "https://arxiv.org/abs/2403.17904", "degree": 5, "normDegree": 0.333}, {"id": 22, "title": "OpenSim: A Unified Framework for Sim-to-Real Robotic Manipulation", "at": "embodied-agent", "env": "simulated", "cap": "planning", "year": "2024", "url": "https://arxiv.org/abs/2401.02791", "degree": 15, "normDegree": 1.0}, {"id": 23, "title": "BEHAVIOR-1K: A Human-Centered Embodied AI Benchmark with 1,000 Everyday Activities", "at": "embodied-agent", "env": "simulated", "cap": "planning", "year": "2024", "url": "https://arxiv.org/abs/2403.09227", "degree": 6, "normDegree": 0.4}, {"id": 24, "title": "Genie: Generative Interactive Environments", "at": "planning-agent", "env": "game-engine", "cap": "generative", "year": "2024", "url": "https://arxiv.org/abs/2402.15391", "degree": 11, "normDegree": 0.733}, {"id": 25, "title": "Oasis: The First Open-World AI Video Game", "at": "planning-agent", "env": "game-engine", "cap": "generative", "year": "2024", "url": "https://arxiv.org/abs/2412.17790", "degree": 12, "normDegree": 0.8}, {"id": 26, "title": "Genie 2: A Large-Scale Foundation Model for Interactive Environments", "at": "planning-agent", "env": "game-engine", "cap": "generative", "year": "2023", "url": "https://arxiv.org/abs/2312.14148", "degree": 4, "normDegree": 0.267}, {"id": 27, "title": "DreamerV3: Mastering Diverse Domains through World Models", "at": "planning-agent", "env": "game-engine", "cap": "generative", "year": "2023", "url": "https://arxiv.org/abs/2301.04104", "degree": 4, "normDegree": 0.267}, {"id": 28, "title": "DIAMOND: Diffusion World Model for Reinforcement Learning", "at": "planning-agent", "env": "game-engine", "cap": "generative", "year": "2024", "url": "https://arxiv.org/abs/2405.12399", "degree": 4, "normDegree": 0.267}, {"id": 29, "title": "IRIS: Autonomous 3D-Agent Interactions in Minecraft", "at": "planning-agent", "env": "game-engine", "cap": "planning", "year": "2024", "url": "https://arxiv.org/abs/2404.01977", "degree": 12, "normDegree": 0.8}, {"id": 30, "title": "AgentVerse: Facilitating Multi-Agent Collaboration and Exploring Emergent Behaviors", "at": "multi-agent", "env": "simulated", "cap": "social", "year": "2023", "url": "https://arxiv.org/abs/2308.10848", "degree": 5, "normDegree": 0.333}, {"id": 31, "title": "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation", "at": "multi-agent", "env": "simulated", "cap": "social", "year": "2023", "url": "https://arxiv.org/abs/2308.08155", "degree": 6, "normDegree": 0.4}, {"id": 32, "title": "ChatDev: Communicative Agents for Software Development", "at": "multi-agent", "env": "simulated", "cap": "planning", "year": "2023", "url": "https://arxiv.org/abs/2307.07924", "degree": 4, "normDegree": 0.267}, {"id": 33, "title": "MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework", "at": "multi-agent", "env": "simulated", "cap": "planning", "year": "2023", "url": "https://arxiv.org/abs/2308.00352", "degree": 5, "normDegree": 0.333}, {"id": 34, "title": "Causal Agents: Causal Reasoning in Multi-Agent LLM Systems", "at": "multi-agent", "env": "simulated", "cap": "social", "year": "2024", "url": "https://arxiv.org/abs/2403.06163", "degree": 11, "normDegree": 0.733}, {"id": 35, "title": "LLM-Powered Virtual Reality NPCs: A Study on Real-Time Conversational Agents in Immersive Environments", "at": "npc-character", "env": "vr-xr", "cap": "dialogue", "year": "2024", "url": "https://arxiv.org/abs/2403.08540", "degree": 13, "normDegree": 0.867}, {"id": 36, "title": "Human-AI Collaboration in VR: Shared Autonomy for Teleoperation", "at": "embodied-agent", "env": "vr-xr", "cap": "planning", "year": "2024", "url": "https://arxiv.org/abs/2406.05102", "degree": 13, "normDegree": 0.867}, {"id": 37, "title": "Embodied AI in Mixed Reality: Spatial Understanding with Vision-Language Models", "at": "embodied-agent", "env": "mixed-reality", "cap": "perception", "year": "2024", "url": "https://arxiv.org/abs/2405.07133", "degree": 13, "normDegree": 0.867}, {"id": 38, "title": "Spatial Intelligence for VR Agents: Scene Graph Generation and Reasoning", "at": "embodied-agent", "env": "vr-xr", "cap": "perception", "year": "2024", "url": "https://arxiv.org/abs/2404.05811", "degree": 11, "normDegree": 0.733}, {"id": 39, "title": "A Survey on Large Language Model based Autonomous Agents", "at": "multi-agent", "env": "simulated", "cap": "social", "year": "2023", "url": "https://arxiv.org/abs/2308.11432", "degree": 3, "normDegree": 0.2}, {"id": 40, "title": "A Survey on LLM-based Agents for Games", "at": "npc-character", "env": "game-engine", "cap": "planning", "year": "2024", "url": "https://arxiv.org/abs/2403.04421", "degree": 10, "normDegree": 0.667}, {"id": 41, "title": "Embodied AI: A Survey on Learning, Reasoning and Planning for embodied agents", "at": "embodied-agent", "env": "simulated", "cap": "perception", "year": "2023", "url": "https://arxiv.org/abs/2310.02531", "degree": 6, "normDegree": 0.4}, {"id": 42, "title": "Large Language Models for Robotics: A Survey", "at": "embodied-agent", "env": "simulated", "cap": "planning", "year": "2024", "url": "https://arxiv.org/abs/2404.07247", "degree": 8, "normDegree": 0.533}, {"id": 43, "title": "World Models for Embodied Agents: A Survey", "at": "planning-agent", "env": "simulated", "cap": "generative", "year": "2024", "url": "https://arxiv.org/abs/2405.03204", "degree": 9, "normDegree": 0.6}, {"id": 44, "title": "SayCan: Grounding Language in Robotic Affordances", "at": "embodied-agent", "env": "simulated", "cap": "planning", "year": "2022", "url": "https://arxiv.org/abs/2204.01691", "degree": 1, "normDegree": 0.067}, {"id": 45, "title": "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control", "at": "embodied-agent", "env": "simulated", "cap": "perception", "year": "2023", "url": "https://arxiv.org/abs/2307.15818", "degree": 3, "normDegree": 0.2}, {"id": 46, "title": "Octo: An Open-Source Generalist Robot Policy", "at": "embodied-agent", "env": "simulated", "cap": "planning", "year": "2023", "url": "https://arxiv.org/abs/2305.08919", "degree": 5, "normDegree": 0.333}, {"id": 47, "title": "RoboAgent: Generalization-Capable Robotic Agents with Large Language Models", "at": "embodied-agent", "env": "simulated", "cap": "planning", "year": "2024", "url": "https://arxiv.org/abs/2404.02723", "degree": 3, "normDegree": 0.2}, {"id": 48, "title": "Co-LLM-Agents: Collaborative LLM Agents for Game Research", "at": "multi-agent", "env": "simulated", "cap": "planning", "year": "2024", "url": "https://arxiv.org/abs/2405.09981", "degree": 6, "normDegree": 0.4}];
+const graphEdges = [{"source": 1, "target": 4, "strength": 0.5}, {"source": 1, "target": 6, "strength": 0.5}, {"source": 1, "target": 27, "strength": 0.5}, {"source": 4, "target": 6, "strength": 0.5}, {"source": 4, "target": 27, "strength": 0.5}, {"source": 6, "target": 27, "strength": 0.5}, {"source": 2, "target": 7, "strength": 0.5}, {"source": 5, "target": 33, "strength": 0.5}, {"source": 8, "target": 9, "strength": 0.5}, {"source": 8, "target": 10, "strength": 0.5}, {"source": 8, "target": 11, "strength": 0.5}, {"source": 8, "target": 12, "strength": 0.5}, {"source": 8, "target": 13, "strength": 0.5}, {"source": 9, "target": 10, "strength": 0.5}, {"source": 9, "target": 11, "strength": 0.5}, {"source": 9, "target": 12, "strength": 0.5}, {"source": 9, "target": 13, "strength": 0.5}, {"source": 9, "target": 14, "strength": 0.5}, {"source": 10, "target": 11, "strength": 0.5}, {"source": 10, "target": 12, "strength": 0.5}, {"source": 10, "target": 13, "strength": 0.5}, {"source": 10, "target": 14, "strength": 0.5}, {"source": 10, "target": 22, "strength": 0.5}, {"source": 11, "target": 12, "strength": 0.5}, {"source": 11, "target": 13, "strength": 0.5}, {"source": 11, "target": 14, "strength": 0.5}, {"source": 11, "target": 22, "strength": 0.5}, {"source": 11, "target": 24, "strength": 0.5}, {"source": 12, "target": 13, "strength": 0.5}, {"source": 12, "target": 14, "strength": 0.5}, {"source": 12, "target": 22, "strength": 0.5}, {"source": 12, "target": 24, "strength": 0.5}, {"source": 12, "target": 25, "strength": 0.5}, {"source": 13, "target": 14, "strength": 0.5}, {"source": 13, "target": 22, "strength": 0.5}, {"source": 13, "target": 24, "strength": 0.5}, {"source": 13, "target": 25, "strength": 0.5}, {"source": 13, "target": 29, "strength": 0.5}, {"source": 14, "target": 22, "strength": 0.5}, {"source": 14, "target": 24, "strength": 0.5}, {"source": 14, "target": 25, "strength": 0.5}, {"source": 14, "target": 29, "strength": 0.5}, {"source": 14, "target": 34, "strength": 0.5}, {"source": 22, "target": 24, "strength": 0.5}, {"source": 22, "target": 25, "strength": 0.5}, {"source": 22, "target": 29, "strength": 0.5}, {"source": 22, "target": 34, "strength": 0.5}, {"source": 22, "target": 35, "strength": 0.5}, {"source": 24, "target": 25, "strength": 0.5}, {"source": 24, "target": 29, "strength": 0.5}, {"source": 24, "target": 34, "strength": 0.5}, {"source": 24, "target": 35, "strength": 0.5}, {"source": 24, "target": 36, "strength": 0.5}, {"source": 25, "target": 29, "strength": 0.5}, {"source": 25, "target": 34, "strength": 0.5}, {"source": 25, "target": 35, "strength": 0.5}, {"source": 25, "target": 36, "strength": 0.5}, {"source": 25, "target": 37, "strength": 0.5}, {"source": 29, "target": 34, "strength": 0.5}, {"source": 29, "target": 35, "strength": 0.5}, {"source": 29, "target": 36, "strength": 0.5}, {"source": 29, "target": 37, "strength": 0.5}, {"source": 29, "target": 38, "strength": 0.5}, {"source": 34, "target": 35, "strength": 0.5}, {"source": 34, "target": 36, "strength": 0.5}, {"source": 34, "target": 37, "strength": 0.5}, {"source": 34, "target": 38, "strength": 0.5}, {"source": 34, "target": 40, "strength": 0.5}, {"source": 35, "target": 36, "strength": 0.5}, {"source": 35, "target": 37, "strength": 0.5}, {"source": 35, "target": 38, "strength": 0.5}, {"source": 35, "target": 40, "strength": 0.5}, {"source": 35, "target": 42, "strength": 0.5}, {"source": 36, "target": 37, "strength": 0.5}, {"source": 36, "target": 38, "strength": 0.5}, {"source": 36, "target": 40, "strength": 0.5}, {"source": 36, "target": 42, "strength": 0.5}, {"source": 36, "target": 43, "strength": 0.5}, {"source": 37, "target": 38, "strength": 0.5}, {"source": 37, "target": 40, "strength": 0.5}, {"source": 37, "target": 42, "strength": 0.5}, {"source": 37, "target": 43, "strength": 0.5}, {"source": 37, "target": 48, "strength": 0.5}, {"source": 38, "target": 40, "strength": 0.5}, {"source": 38, "target": 42, "strength": 0.5}, {"source": 38, "target": 43, "strength": 0.5}, {"source": 38, "target": 48, "strength": 0.5}, {"source": 40, "target": 42, "strength": 0.5}, {"source": 40, "target": 43, "strength": 0.5}, {"source": 40, "target": 48, "strength": 0.5}, {"source": 42, "target": 43, "strength": 0.5}, {"source": 42, "target": 48, "strength": 0.5}, {"source": 43, "target": 48, "strength": 0.5}, {"source": 19, "target": 21, "strength": 0.5}, {"source": 19, "target": 46, "strength": 0.5}, {"source": 21, "target": 46, "strength": 0.5}, {"source": 26, "target": 30, "strength": 0.5}, {"source": 26, "target": 31, "strength": 0.5}, {"source": 26, "target": 41, "strength": 0.5}, {"source": 30, "target": 31, "strength": 0.5}, {"source": 30, "target": 41, "strength": 0.5}, {"source": 31, "target": 41, "strength": 0.5}, {"source": 0, "target": 1, "strength": 0.2}, {"source": 0, "target": 2, "strength": 0.2}, {"source": 0, "target": 4, "strength": 0.2}, {"source": 1, "target": 2, "strength": 0.2}, {"source": 1, "target": 5, "strength": 0.2}, {"source": 2, "target": 4, "strength": 0.2}, {"source": 2, "target": 5, "strength": 0.2}, {"source": 2, "target": 6, "strength": 0.2}, {"source": 4, "target": 5, "strength": 0.2}, {"source": 4, "target": 7, "strength": 0.2}, {"source": 5, "target": 6, "strength": 0.2}, {"source": 5, "target": 7, "strength": 0.2}, {"source": 6, "target": 7, "strength": 0.2}, {"source": 3, "target": 8, "strength": 0.2}, {"source": 3, "target": 9, "strength": 0.2}, {"source": 3, "target": 10, "strength": 0.2}, {"source": 12, "target": 35, "strength": 0.2}, {"source": 13, "target": 35, "strength": 0.2}, {"source": 13, "target": 40, "strength": 0.2}, {"source": 14, "target": 35, "strength": 0.2}, {"source": 14, "target": 40, "strength": 0.2}, {"source": 17, "target": 44, "strength": 0.2}, {"source": 18, "target": 41, "strength": 0.2}, {"source": 18, "target": 45, "strength": 0.2}, {"source": 18, "target": 46, "strength": 0.2}, {"source": 41, "target": 45, "strength": 0.2}, {"source": 41, "target": 46, "strength": 0.2}, {"source": 45, "target": 46, "strength": 0.2}, {"source": 19, "target": 22, "strength": 0.2}, {"source": 19, "target": 23, "strength": 0.2}, {"source": 21, "target": 22, "strength": 0.2}, {"source": 21, "target": 23, "strength": 0.2}, {"source": 21, "target": 36, "strength": 0.2}, {"source": 22, "target": 23, "strength": 0.2}, {"source": 22, "target": 36, "strength": 0.2}, {"source": 22, "target": 37, "strength": 0.2}, {"source": 23, "target": 36, "strength": 0.2}, {"source": 23, "target": 37, "strength": 0.2}, {"source": 23, "target": 38, "strength": 0.2}, {"source": 37, "target": 47, "strength": 0.2}, {"source": 38, "target": 47, "strength": 0.2}, {"source": 42, "target": 47, "strength": 0.2}, {"source": 24, "target": 28, "strength": 0.2}, {"source": 25, "target": 28, "strength": 0.2}, {"source": 25, "target": 43, "strength": 0.2}, {"source": 28, "target": 29, "strength": 0.2}, {"source": 28, "target": 43, "strength": 0.2}, {"source": 29, "target": 43, "strength": 0.2}, {"source": 26, "target": 27, "strength": 0.2}, {"source": 30, "target": 32, "strength": 0.2}, {"source": 30, "target": 33, "strength": 0.2}, {"source": 31, "target": 32, "strength": 0.2}, {"source": 31, "target": 33, "strength": 0.2}, {"source": 31, "target": 39, "strength": 0.2}, {"source": 32, "target": 33, "strength": 0.2}, {"source": 32, "target": 39, "strength": 0.2}, {"source": 33, "target": 39, "strength": 0.2}, {"source": 34, "target": 48, "strength": 0.2}];
+
+const allPapers = [{"title": "Generative Agents: Interactive Simulacra of Human Behavior", "at": "npc-character", "env": "simulated", "cap": "social", "date": "2023-04", "url": "https://arxiv.org/abs/2304.03442"}, {"title": "CAMEL: Communicative Agents for Mind Exploration of Large Language Model Society", "at": "npc-character", "env": "simulated", "cap": "social", "date": "2023-03", "url": "https://arxiv.org/abs/2303.17760"}, {"title": "Conviction: A Dataset of Character Beliefs for Believable Dialogue", "at": "npc-character", "env": "simulated", "cap": "dialogue", "date": "2023-10", "url": "https://arxiv.org/abs/2310.00103"}, {"title": "MindCraft: Collaborative Agents in Minecraft with Human-in-the-Loop", "at": "npc-character", "env": "game-engine", "cap": "planning", "date": "2024-05", "url": "https://arxiv.org/abs/2405.12088"}, {"title": "Voyager: An Open-Ended Embodied Agent with Large Language Models", "at": "npc-character", "env": "game-engine", "cap": "planning", "date": "2023-05", "url": "https://arxiv.org/abs/2305.16291"}, {"title": "JARVIS-1: Open-World Multi-task Agents with Memory-Augmented Multimodal Language Models", "at": "npc-character", "env": "game-engine", "cap": "planning", "date": "2023-11", "url": "https://arxiv.org/abs/2311.05997"}, {"title": "STEVE-1: A Generative Model for Text-to-Behavior in Minecraft", "at": "npc-character", "env": "game-engine", "cap": "generative", "date": "2023-06", "url": "https://arxiv.org/abs/2306.00937"}, {"title": "Role-Playing Agents: Learning from the Social Mind", "at": "npc-character", "env": "simulated", "cap": "dialogue", "date": "2023-11", "url": "https://arxiv.org/abs/2311.01081"}, {"title": "Humanoid Agent: Exploring Finite State Machine and Large Language Model for NPCs", "at": "npc-character", "env": "game-engine", "cap": "dialogue", "date": "2024-01", "url": "https://arxiv.org/abs/2401.03250"}, {"title": "ChatGPT for Games: Leveraging Large Language Models for Game Design and NPC Interaction", "at": "npc-character", "env": "game-engine", "cap": "dialogue", "date": "2024-01", "url": "https://arxiv.org/abs/2401.01844"}, {"title": "LLM-based NPCs: Language Models for Non-Player Characters in Games", "at": "npc-character", "env": "game-engine", "cap": "dialogue", "date": "2024-02", "url": "https://arxiv.org/abs/2402.00865"}, {"title": "AgentTrek: Navigating Complex Websites with Large Language Model Agents", "at": "npc-character", "env": "simulated", "cap": "navigation", "date": "2024-02", "url": "https://arxiv.org/abs/2402.03029"}, {"title": "Social Simulation: Large Language Models as NPCs in Social Dilemmas", "at": "npc-character", "env": "simulated", "cap": "social", "date": "2024-03", "url": "https://arxiv.org/abs/2403.01205"}, {"title": "AI Town: An Open-Source Sandbox for Building LLM-Powered Virtual Towns", "at": "npc-character", "env": "simulated", "cap": "social", "date": "2024-03", "url": "https://arxiv.org/abs/2403.01411"}, {"title": "LLM+Unity: Integration of Large Language Models into Unity Game Engine for NPC Dialogue", "at": "npc-character", "env": "game-engine", "cap": "dialogue", "date": "2024-04", "url": "https://arxiv.org/abs/2404.02833"}, {"title": "Habitat 2.0: Training Home Assistants to Rearrange their Habitat", "at": "embodied-agent", "env": "simulated", "cap": "navigation", "date": "2021-06", "url": "https://arxiv.org/abs/2106.14405"}, {"title": "AI2-THOR: An Interactive 3D Environment for Visual AI", "at": "embodied-agent", "env": "simulated", "cap": "perception", "date": "2017-12", "url": "https://arxiv.org/abs/1712.05474"}, {"title": "ProcTHOR: Large-Scale Embodied AI Using Procedural Generation", "at": "embodied-agent", "env": "simulated", "cap": "generative", "date": "2022-06", "url": "https://arxiv.org/abs/2206.06994"}, {"title": "ManiSkill2: A Unified Benchmark for Generalizable Manipulation Skills", "at": "embodied-agent", "env": "simulated", "cap": "planning", "date": "2023-02", "url": "https://arxiv.org/abs/2302.04659"}, {"title": "RoboCasa: Large-Scale Simulation of Everyday Tasks for Generalist Robots", "at": "embodied-agent", "env": "simulated", "cap": "planning", "date": "2024-06", "url": "https://arxiv.org/abs/2406.02523"}, {"title": "VirtualHome: Simulating Household Activities via Programs", "at": "embodied-agent", "env": "simulated", "cap": "planning", "date": "2018-06", "url": "https://arxiv.org/abs/1806.07011"}, {"title": "Habitat 3.0: A Co-Habitat for Humans, Avatars and Robots", "at": "embodied-agent", "env": "simulated", "cap": "social", "date": "2024-03", "url": "https://arxiv.org/abs/2403.17904"}, {"title": "OpenSim: A Unified Framework for Sim-to-Real Robotic Manipulation", "at": "embodied-agent", "env": "simulated", "cap": "planning", "date": "2024-01", "url": "https://arxiv.org/abs/2401.02791"}, {"title": "BEHAVIOR-1K: A Human-Centered Embodied AI Benchmark with 1,000 Everyday Activities", "at": "embodied-agent", "env": "simulated", "cap": "planning", "date": "2024-03", "url": "https://arxiv.org/abs/2403.09227"}, {"title": "Genie: Generative Interactive Environments", "at": "planning-agent", "env": "game-engine", "cap": "generative", "date": "2024-02", "url": "https://arxiv.org/abs/2402.15391"}, {"title": "Oasis: The First Open-World AI Video Game", "at": "planning-agent", "env": "game-engine", "cap": "generative", "date": "2024-12", "url": "https://arxiv.org/abs/2412.17790"}, {"title": "Genie 2: A Large-Scale Foundation Model for Interactive Environments", "at": "planning-agent", "env": "game-engine", "cap": "generative", "date": "2023-11", "url": "https://arxiv.org/abs/2312.14148"}, {"title": "DreamerV3: Mastering Diverse Domains through World Models", "at": "planning-agent", "env": "game-engine", "cap": "generative", "date": "2023-01", "url": "https://arxiv.org/abs/2301.04104"}, {"title": "DIAMOND: Diffusion World Model for Reinforcement Learning", "at": "planning-agent", "env": "game-engine", "cap": "generative", "date": "2024-05", "url": "https://arxiv.org/abs/2405.12399"}, {"title": "IRIS: Autonomous 3D-Agent Interactions in Minecraft", "at": "planning-agent", "env": "game-engine", "cap": "planning", "date": "2024-04", "url": "https://arxiv.org/abs/2404.01977"}, {"title": "AgentVerse: Facilitating Multi-Agent Collaboration and Exploring Emergent Behaviors", "at": "multi-agent", "env": "simulated", "cap": "social", "date": "2023-08", "url": "https://arxiv.org/abs/2308.10848"}, {"title": "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation", "at": "multi-agent", "env": "simulated", "cap": "social", "date": "2023-08", "url": "https://arxiv.org/abs/2308.08155"}, {"title": "ChatDev: Communicative Agents for Software Development", "at": "multi-agent", "env": "simulated", "cap": "planning", "date": "2023-07", "url": "https://arxiv.org/abs/2307.07924"}, {"title": "MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework", "at": "multi-agent", "env": "simulated", "cap": "planning", "date": "2023-08", "url": "https://arxiv.org/abs/2308.00352"}, {"title": "Causal Agents: Causal Reasoning in Multi-Agent LLM Systems", "at": "multi-agent", "env": "simulated", "cap": "social", "date": "2024-03", "url": "https://arxiv.org/abs/2403.06163"}, {"title": "LLM-Powered Virtual Reality NPCs: A Study on Real-Time Conversational Agents in Immersive Environments", "at": "npc-character", "env": "vr-xr", "cap": "dialogue", "date": "2024-03", "url": "https://arxiv.org/abs/2403.08540"}, {"title": "Human-AI Collaboration in VR: Shared Autonomy for Teleoperation", "at": "embodied-agent", "env": "vr-xr", "cap": "planning", "date": "2024-06", "url": "https://arxiv.org/abs/2406.05102"}, {"title": "Embodied AI in Mixed Reality: Spatial Understanding with Vision-Language Models", "at": "embodied-agent", "env": "mixed-reality", "cap": "perception", "date": "2024-05", "url": "https://arxiv.org/abs/2405.07133"}, {"title": "Spatial Intelligence for VR Agents: Scene Graph Generation and Reasoning", "at": "embodied-agent", "env": "vr-xr", "cap": "perception", "date": "2024-04", "url": "https://arxiv.org/abs/2404.05811"}, {"title": "A Survey on Large Language Model based Autonomous Agents", "at": "multi-agent", "env": "simulated", "cap": "social", "date": "2023-08", "url": "https://arxiv.org/abs/2308.11432"}, {"title": "A Survey on LLM-based Agents for Games", "at": "npc-character", "env": "game-engine", "cap": "planning", "date": "2024-03", "url": "https://arxiv.org/abs/2403.04421"}, {"title": "Embodied AI: A Survey on Learning, Reasoning and Planning for embodied agents", "at": "embodied-agent", "env": "simulated", "cap": "perception", "date": "2023-10", "url": "https://arxiv.org/abs/2310.02531"}, {"title": "Large Language Models for Robotics: A Survey", "at": "embodied-agent", "env": "simulated", "cap": "planning", "date": "2024-04", "url": "https://arxiv.org/abs/2404.07247"}, {"title": "World Models for Embodied Agents: A Survey", "at": "planning-agent", "env": "simulated", "cap": "generative", "date": "2024-05", "url": "https://arxiv.org/abs/2405.03204"}, {"title": "SayCan: Grounding Language in Robotic Affordances", "at": "embodied-agent", "env": "simulated", "cap": "planning", "date": "2022-04", "url": "https://arxiv.org/abs/2204.01691"}, {"title": "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control", "at": "embodied-agent", "env": "simulated", "cap": "perception", "date": "2023-07", "url": "https://arxiv.org/abs/2307.15818"}, {"title": "Octo: An Open-Source Generalist Robot Policy", "at": "embodied-agent", "env": "simulated", "cap": "planning", "date": "2023-10", "url": "https://arxiv.org/abs/2305.08919"}, {"title": "RoboAgent: Generalization-Capable Robotic Agents with Large Language Models", "at": "embodied-agent", "env": "simulated", "cap": "planning", "date": "2024-04", "url": "https://arxiv.org/abs/2404.02723"}, {"title": "Co-LLM-Agents: Collaborative LLM Agents for Game Research", "at": "multi-agent", "env": "simulated", "cap": "planning", "date": "2024-05", "url": "https://arxiv.org/abs/2405.09981"}];
+
+// ── Filtering ─────────────────────────────────────────────────────
+function applyFilter() {
+  const at = document.getElementById('filterAt').value;
+  const env = document.getElementById('filterEnv').value;
+  const cap = document.getElementById('filterCap').value;
+  let filtered = allPapers.filter(p =>
+    (at === 'all' || p.at === at) &&
+    (env === 'all' || p.env === env) &&
+    (cap === 'all' || p.cap === cap)
+  );
+  document.getElementById('filterStatus').textContent = filtered.length + '/' + allPapers.length + ' papers shown';
+
+  // Update graph visibility
+  const visibleIds = new Set();
+  const allTitles = allPapers.map(p => p.title);
+  filtered.forEach(p => {
+    const idx = allTitles.indexOf(p.title);
+    if (idx >= 0) visibleIds.add(idx);
+  });
+  d3.selectAll('#forceGraph circle').attr('opacity', d => visibleIds.has(d.id) ? 0.8 : 0.08);
+  d3.selectAll('#forceGraph line').attr('opacity', d => (visibleIds.has(d.source.id || d.source) && visibleIds.has(d.target.id || d.target)) ? 0.2 : 0.02);
+}
+
+function resetFilter() {
+  document.getElementById('filterAt').value = 'all';
+  document.getElementById('filterEnv').value = 'all';
+  document.getElementById('filterCap').value = 'all';
+  document.getElementById('filterStatus').textContent = '';
+  d3.selectAll('#forceGraph circle').attr('opacity', 0.8);
+  d3.selectAll('#forceGraph line').attr('opacity', d => 0.15 + (d.strength || 0.3) * 0.5);
+}
+
+// ── Force-directed graph ──────────────────────────────────────────
+const width = document.getElementById('forceGraph').clientWidth;
+const height = 550;
+const svg = d3.select('#forceGraph').attr('viewBox', [0, 0, width, height]);
+const g = svg.append('g');
+svg.call(d3.zoom().scaleExtent([0.3, 4]).on('zoom', (event) => g.attr('transform', event.transform)));
+const tooltip = d3.select('#tooltip');
+
+const sim = d3.forceSimulation(graphNodes)
+  .force('link', d3.forceLink(graphEdges).id(d => d.id).distance(60).strength(d => d.strength || 0.3))
+  .force('charge', d3.forceManyBody().strength(-25))
+  .force('center', d3.forceCenter(width/2, height/2))
+  .force('collision', d3.forceCollide().radius(d => 3 + (d.normDegree || 0) * 10));
+
+const link = g.append('g').selectAll('line').data(graphEdges).join('line')
+  .attr('stroke', '#30363d').attr('stroke-width', d => 0.3 + (d.strength || 0.3) * 0.8)
+  .attr('stroke-opacity', d => 0.15 + (d.strength || 0.3) * 0.5);
+
+const node = g.append('g').selectAll('circle').data(graphNodes).join('circle')
+  .attr('r', d => 3 + (d.normDegree || 0) * 10)
+  .attr('fill', d => agentTypeColors[d.at] || '#8b949e')
+  .attr('stroke', '#0d1117').attr('stroke-width', 1).attr('opacity', 0.8)
+  .call(d3.drag()
+    .on('start', (event, d) => { if (!event.active) sim.alphaTarget(0.3).restart(); d.fx = d.x; d.fy = d.y; })
+    .on('drag', (event, d) => { d.fx = event.x; d.fy = event.y; })
+    .on('end', (event, d) => { if (!event.active) sim.alphaTarget(0); d.fx = null; d.fy = null; }))
+  .on('mouseover', (event, d) => {
+    tooltip.style('display', 'block')
+      .html('<strong>' + d.title + '</strong><br>Agent: ' + d.at + ' | Env: ' + d.env + ' | Cap: ' + d.cap + '<br>Year: ' + d.year + ' | Degree: ' + d.degree)
+      .style('left', (event.pageX + 12) + 'px').style('top', (event.pageY - 10) + 'px');
+  })
+  .on('mouseout', () => tooltip.style('display', 'none'))
+  .on('click', (event, d) => { if (d.url) window.open(d.url, '_blank'); });
+
+sim.on('tick', () => {
+  link.attr('x1', d => d.source.x).attr('y1', d => d.source.y).attr('x2', d => d.target.x).attr('y2', d => d.target.y);
+  node.attr('cx', d => d.x).attr('cy', d => d.y);
+});
+
+// ── Heatmaps ───────────────────────────────────────────────────────
+function drawHeatmap(canvasId, rowLabels, colLabels, data, rowColors) {
+  const ctx = document.getElementById(canvasId).getContext('2d');
+  const cellW = 90, cellH = 45, pad = 2;
+  const rows = rowLabels.length, cols = colLabels.length;
+  const w = cellW * cols + 130, h = cellH * rows + 60;
+  ctx.canvas.width = w; ctx.canvas.height = h;
+  const maxVal = Math.max(...data.flat(), 1);
+  ctx.fillStyle = '#8b949e'; ctx.font = '12px sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  for (let j = 0; j < cols; j++) ctx.fillText(colLabels[j], 130 + j * cellW + cellW/2, 20);
+  ctx.textAlign = 'right';
+  for (let i = 0; i < rows; i++) {
+    ctx.fillStyle = rowColors[i];
+    ctx.fillRect(2, 50 + i * cellH + 5, 8, cellH - 10);
+    ctx.fillStyle = '#e1e4e8'; ctx.font = '12px sans-serif';
+    ctx.fillText(rowLabels[i], 120, 50 + i * cellH + cellH/2);
+  }
+  for (let i = 0; i < rows; i++) {
+    for (let j = 0; j < cols; j++) {
+      const v = data[i][j];
+      const frac = maxVal > 0 ? v / maxVal : 0;
+      const r = Math.round(15 + frac * 50);
+      const g = Math.round(70 + frac * 120);
+      const b = Math.round(140 + frac * 115);
+      ctx.fillStyle = 'rgb('+r+','+g+','+b+')';
+      ctx.fillRect(130 + j * cellW + pad, 45 + i * cellH + pad, cellW - pad*2, cellH - pad*2);
+      ctx.fillStyle = '#e1e4e8'; ctx.font = 'bold 15px sans-serif'; ctx.textAlign = 'center';
+      ctx.fillText(v, 130 + j * cellW + cellW/2, 45 + i * cellH + cellH/2);
+    }
+  }
+}
+drawHeatmap('heatmapAEChart', agentTypeOrder, environmentOrder, atEnvHeat, atColorList);
+drawHeatmap('heatmapACChart', agentTypeOrder, capabilityOrder, atCapHeat, atColorList);
+
+// ── Bar Charts ─────────────────────────────────────────────────────
+const defaultBarOpts = { responsive: true, plugins: { legend: { display: false } },
+  scales: { x: { ticks: { color: '#8b949e' }, grid: { color: '#21262d' } },
+             y: { beginAtZero: true, ticks: { stepSize: 1, color: '#8b949e' }, grid: { color: '#21262d' } } } };
+
+new Chart(document.getElementById('atChart'), {
+  type: 'bar', data: { labels: agentTypeOrder, datasets: [{ label: 'Papers', data: atValues, backgroundColor: atColorList, borderRadius: 4 }] },
+  options: defaultBarOpts
+});
+new Chart(document.getElementById('envChart'), {
+  type: 'bar', data: { labels: environmentOrder, datasets: [{ label: 'Papers', data: envValues, backgroundColor: envColorList, borderRadius: 4 }] },
+  options: defaultBarOpts
+});
+new Chart(document.getElementById('capChart'), {
+  type: 'bar', data: { labels: capabilityOrder, datasets: [{ label: 'Papers', data: capValues, backgroundColor: capColorList, borderRadius: 4 }] },
+  options: defaultBarOpts
+});
+new Chart(document.getElementById('yearChart'), {
+  type: 'bar', data: { labels: yearLabels, datasets: [{ label: 'Papers', data: yearValues, backgroundColor: '#58a6ff', borderRadius: 4 }] },
+  options: defaultBarOpts
+});
+
+// ── Timeline ──────────────────────────────────────────────────────
+const tlDatasets = agentTypeOrder.map((at, i) => ({
+  label: at, data: atSeries[at],
+  borderColor: atColorList[i], backgroundColor: atColorList[i].replace(')', ',0.1)').replace('rgb', 'rgba'),
+  fill: true, tension: 0.3, pointRadius: 2
+}));
+tlDatasets.push({ label: 'Total', data: tlTotal, borderColor: '#7ee787', borderDash: [6,3], borderWidth: 2, pointRadius: 0, fill: false });
+
+new Chart(document.getElementById('timelineChart'), {
+  type: 'line', data: { labels: tlLabels, datasets: tlDatasets },
+  options: { responsive: true, interaction: { mode: 'index', intersect: false },
+    plugins: { legend: { labels: { color: '#8b949e' } } },
+    scales: { x: { ticks: { color: '#8b949e', maxTicksLimit: 25 }, grid: { color: '#21262d' } },
+               y: { beginAtZero: true, ticks: { stepSize: 1, color: '#8b949e' }, grid: { color: '#21262d' } } } }
+});
+
+// ── Cumulative ─────────────────────────────────────────────────────
+const cumDatasets = agentTypeOrder.map((at, i) => ({
+  label: at, data: cumAt[at],
+  borderColor: atColorList[i], backgroundColor: atColorList[i].replace(')', ',0.05)').replace('rgb', 'rgba'),
+  fill: true, tension: 0.3, pointRadius: 1
+}));
+cumDatasets.push({ label: 'Total', data: cumTotal, borderColor: '#7ee787', backgroundColor: 'rgba(126,231,135,0.05)', fill: true, tension: 0.3, pointRadius: 1, borderWidth: 2 });
+
+new Chart(document.getElementById('cumulativeChart'), {
+  type: 'line', data: { labels: tlLabels, datasets: cumDatasets },
+  options: { responsive: true, interaction: { mode: 'index', intersect: false },
+    plugins: { legend: { labels: { color: '#8b949e' } } },
+    scales: { x: { ticks: { color: '#8b949e', maxTicksLimit: 25 }, grid: { color: '#21262d' } },
+               y: { beginAtZero: true, ticks: { stepSize: 5, color: '#8b949e' }, grid: { color: '#21262d' } } } }
+});
+
+// ── Year Mix Donuts ────────────────────────────────────────────────
+const yearMixGrid = document.getElementById('yearMixGrid');
+yearLabels.forEach((year, yi) => {
+  const box = document.createElement('div');
+  box.style.cssText = 'background:#161b22; border:1px solid #30363d; border-radius:8px; padding:8px; text-align:center;';
+  const canvas = document.createElement('canvas');
+  canvas.id = 'donut-' + year;
+  canvas.style.cssText = 'max-height:160px;';
+  box.appendChild(canvas);
+  const label = document.createElement('div');
+  label.style.cssText = 'color:#8b949e; font-size:0.8rem; margin-top:4px;';
+  label.textContent = year + ' (' + yearDonutData[yi].reduce((a,b) => a+b, 0) + ')';
+  box.appendChild(label);
+  yearMixGrid.appendChild(box);
+
+  new Chart(canvas, {
+    type: 'doughnut',
+    data: { labels: agentTypeOrder, datasets: [{ data: yearDonutData[yi], backgroundColor: atColorList, borderWidth: 1, borderColor: '#0f1117' }] },
+    options: { responsive: true, cutout: '55%', plugins: { legend: { display: false }, tooltip: { callbacks: { label: ctx => ctx.label + ': ' + ctx.raw } } } }
+  });
+});
+</script>
+</body>
+</html>

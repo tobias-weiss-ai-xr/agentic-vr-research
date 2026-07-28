@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.ruff_cache/
+.search_cache/
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
