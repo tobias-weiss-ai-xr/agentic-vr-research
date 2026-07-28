@@ -1,665 +1,3321 @@
 papers:
-  # ============================================================
-  # NPCs / Virtual Characters (agent_type: npc-character)
-  # ============================================================
-
-  - title: "Generative Agents: Interactive Simulacra of Human Behavior"
-    date: "2023-04"
-    url: "https://arxiv.org/abs/2304.03442"
-    agent_type: "npc-character"
-    environment: "simulated"
-    capability: "social"
-    authors: ["Joon Sung Park", "Joseph O'Brien", "Carrie Cai", "Meredith Morris", "Percy Liang", "Michael Bernstein"]
-    venue: "UIST 2023"
-    code_url: ""
-    project_url: "https://reverie.herokuapp.com/generative-agents"
-    abstract: "Introduces generative agents that simulate believable human behavior by extending LLMs with memory, reflection, and planning. Populates a sandbox town of 25 agents that autonomously form relationships, plan events, and coordinate activities."
-    tags: ["open-source", "memory"]
-
-  - title: "CAMEL: Communicative Agents for Mind Exploration of Large Language Model Society"
-    date: "2023-03"
-    url: "https://arxiv.org/abs/2303.17760"
-    agent_type: "npc-character"
-    environment: "simulated"
-    capability: "social"
-    authors: ["Guohao Li", "Hasan Abed Al Kader Hammoud", "Hani Itani", "Dmitrii Khizbullin", "Bernard Ghanem"]
-    venue: "NeurIPS 2023"
-    code_url: "https://github.com/camel-ai/camel"
-    project_url: "https://www.camel-ai.org"
-    abstract: "Proposes a role-playing framework where communicative agents cooperate autonomously to complete tasks using inception prompting. Studies cooperative behaviors and capabilities of multi-agent LLM societies."
-    tags: ["open-source"]
-
-  - title: "Conviction: A Dataset of Character Beliefs for Believable Dialogue"
-    date: "2023-10"
-    url: "https://arxiv.org/abs/2310.00103"
-    agent_type: "npc-character"
-    environment: "simulated"
-    capability: "dialogue"
-    authors: ["Shirlei Chaves", "Trevor Cohn", "Lea Frermann"]
-    venue: "EMNLP 2023"
-    code_url: ""
-    project_url: ""
-    abstract: "Introduces a dataset of character beliefs for generating believable dialogue in interactive narratives. Characters maintain consistent beliefs and personality traits across multi-turn conversations."
-    tags: ["dataset"]
-
-  - title: "MindCraft: Collaborative Agents in Minecraft with Human-in-the-Loop"
-    date: "2024-05"
-    url: "https://arxiv.org/abs/2405.12088"
-    agent_type: "npc-character"
-    environment: "game-engine"
-    capability: "planning"
-    authors: ["Srinath Deddisetti", "Rav Pasricha", "Timo Bickel", "Mehul Bhatt", "Stefano Cascarano"]
-    venue: "AAMAS 2024"
-    code_url: "https://github.com/emergent-mind/mindcraft"
-    project_url: ""
-    abstract: "Presents a framework for collaborative multi-agent interactions in Minecraft where LLM-powered agents work alongside humans. Agents can build, explore, and complete tasks through natural language instructions."
-    tags: ["open-source"]
-
-  - title: "Voyager: An Open-Ended Embodied Agent with Large Language Models"
-    date: "2023-05"
-    url: "https://arxiv.org/abs/2305.16291"
-    agent_type: "npc-character"
-    environment: "game-engine"
-    capability: "planning"
-    authors: ["Guanzhi Wang", "Yuqi Xie", "Yunfan Jiang", "Ajay Mandlekar", "Chaowei Xiao", "Yuke Zhu", "Linxi Fan", "Anima Anandkumar"]
-    venue: "NeurIPS 2023"
-    code_url: "https://github.com/MineDojo/Voyager"
-    project_url: ""
-    abstract: "The first LLM-powered embodied lifelong learning agent in Minecraft that continuously explores, acquires diverse skills via an ever-growing code library, and makes novel discoveries without human intervention."
-    tags: ["open-source"]
-
-  - title: "JARVIS-1: Open-World Multi-task Agents with Memory-Augmented Multimodal Language Models"
-    date: "2023-11"
-    url: "https://arxiv.org/abs/2311.05997"
-    agent_type: "npc-character"
-    environment: "game-engine"
-    capability: "planning"
-    authors: ["Zihao Wang", "Shaofei Cai", "Anji Liu", "Yonggang Jin", "Jinbing Hou", "Bowei Zhang", "Haowei Lin", "Zhaofeng He", "Zilong Zheng", "Yaodong Yang", "Xiaojian Ma", "Yitao Liang"]
-    venue: "ICLR 2024"
-    code_url: ""
-    project_url: "https://craftjarvis.org/JARVIS-1"
-    abstract: "An open-world agent for Minecraft that perceives multimodal input, generates sophisticated plans using pre-trained multimodal LLMs, and performs embodied control. Completes over 200 tasks using multimodal memory for planning."
-    tags: ["memory"]
-
-  - title: "STEVE-1: A Generative Model for Text-to-Behavior in Minecraft"
-    date: "2023-06"
-    url: "https://arxiv.org/abs/2306.00937"
-    agent_type: "npc-character"
-    environment: "game-engine"
-    capability: "generative"
-    authors: ["Shalev Lifshitz", "Keiran Paster", "Harris Chan", "Jimmy Ba", "Sheila McIlraith"]
-    venue: "NeurIPS 2023"
-    code_url: "https://github.com/Shalev-Lifshitz/STEVE-1"
-    project_url: ""
-    abstract: "Introduces an instruction-tuned Video Pretraining (VPT) model for Minecraft that follows short-horizon open-ended text and visual instructions with low-level controls and raw pixel inputs, trained for only $60 of compute."
-    tags: ["open-source"]
-
-  - title: "Role-Playing Agents: Learning from the Social Mind"
-    date: "2023-11"
-    url: "https://arxiv.org/abs/2311.01081"
-    agent_type: "npc-character"
-    environment: "simulated"
-    capability: "dialogue"
-    authors: ["Yizhi Zhuo", "Yifan Zhang", "Jiashuo Sun", "Yucheng Gu", "Yizhou Wang"]
-    venue: "EMNLP 2023"
-    code_url: ""
-    project_url: ""
-    abstract: "Proposes a framework for training LLM-based role-playing agents that learn from social cognition and theory of mind. Agents demonstrate improved dialogue coherence and persona consistency in multi-party conversations."
-    tags: []
-
-  - title: "Humanoid Agent: Exploring Finite State Machine and Large Language Model for NPCs"
-    date: "2024-01"
-    url: "https://arxiv.org/abs/2401.03250"
-    agent_type: "npc-character"
-    environment: "game-engine"
-    capability: "dialogue"
-    authors: ["Yansong Li", "Xiaodong He"]
-    venue: "arXiv 2024"
-    code_url: ""
-    project_url: ""
-    abstract: "Explores combining traditional finite state machines with large language models to create NPC behaviors in game engines. The hybrid approach improves dialogue quality while maintaining deterministic state transitions."
-    tags: []
-
-  - title: "ChatGPT for Games: Leveraging Large Language Models for Game Design and NPC Interaction"
-    date: "2024-01"
-    url: "https://arxiv.org/abs/2401.01844"
-    agent_type: "npc-character"
-    environment: "game-engine"
-    capability: "dialogue"
-    authors: ["Yunfan Ye", "Zhaoqian Su", "Yiheng Shu", "Wei Liu", "Zheng Yuan"]
-    venue: "arXiv 2024"
-    code_url: ""
-    project_url: ""
-    abstract: "Investigates how LLMs like ChatGPT can be used for game design tasks including NPC dialogue generation, quest design, and interactive storytelling within game engines."
-    tags: []
-
-  - title: "LLM-based NPCs: Language Models for Non-Player Characters in Games"
-    date: "2024-02"
-    url: "https://arxiv.org/abs/2402.00865"
-    agent_type: "npc-character"
-    environment: "game-engine"
-    capability: "dialogue"
-    authors: ["Yunlong Feng", "Xinyue Wei", "Yingying Zhang"]
-    venue: "arXiv 2024"
-    code_url: ""
-    project_url: ""
-    abstract: "Surveys and proposes methods for integrating large language models as non-player characters in games. Explores prompt engineering and fine-tuning approaches for context-aware, personality-driven NPC dialogue."
-    tags: ["survey"]
-
-  - title: "AgentTrek: Navigating Complex Websites with Large Language Model Agents"
-    date: "2024-02"
-    url: "https://arxiv.org/abs/2402.03029"
-    agent_type: "npc-character"
-    environment: "simulated"
-    capability: "navigation"
-    authors: ["Rui Zhao", "Yuzhuo Yang", "Shuai Yuan", "Junlan Feng", "Yingcai Pan"]
-    venue: "arXiv 2024"
-    code_url: ""
-    project_url: ""
-    abstract: "Presents a framework for LLM agents to navigate complex website structures by decomposing navigation tasks into subgoals. Demonstrates effective web navigation through hierarchical planning and self-reflection."
-    tags: []
-
-  - title: "Social Simulation: Large Language Models as NPCs in Social Dilemmas"
-    date: "2024-03"
-    url: "https://arxiv.org/abs/2403.01205"
-    agent_type: "npc-character"
-    environment: "simulated"
-    capability: "social"
-    authors: ["Jinyu Guo", "Jiahao Li", "Zhiyuan Liu"]
-    venue: "arXiv 2024"
-    code_url: ""
-    project_url: ""
-    abstract: "Studies LLM-powered NPCs in social dilemma scenarios including Prisoner's Dilemma and Public Goods Game. Analyzes how different LLMs exhibit cooperative or competitive behaviors and whether they match human patterns."
-    tags: ["evaluation"]
-
-  - title: "AI Town: An Open-Source Sandbox for Building LLM-Powered Virtual Towns"
-    date: "2024-03"
-    url: "https://arxiv.org/abs/2403.01411"
-    agent_type: "npc-character"
-    environment: "simulated"
-    capability: "social"
-    authors: ["Joon Sung Park", "Larry Yang", "Shuyong Zhang"]
-    venue: "arXiv 2024"
-    code_url: "https://github.com/a16z-infra/ai-town"
-    project_url: ""
-    abstract: "An open-source framework for building virtual towns populated by LLM-powered NPC agents. Agents have distinct personalities, form memories, and autonomously interact within a persistent environment powered by a web frontend."
-    tags: ["open-source"]
-
-  - title: "LLM+Unity: Integration of Large Language Models into Unity Game Engine for NPC Dialogue"
-    date: "2024-04"
-    url: "https://arxiv.org/abs/2404.02833"
-    agent_type: "npc-character"
-    environment: "game-engine"
-    capability: "dialogue"
-    authors: ["Zhentao Qian", "Yu Cao", "Chengwei Chen"]
-    venue: "arXiv 2024"
-    code_url: ""
-    project_url: ""
-    abstract: "Proposes an architecture for integrating large language models into the Unity game engine for real-time NPC dialogue. Addresses latency and memory constraints through streaming responses and caching strategies."
-    tags: ["real-time"]
-
-  # ============================================================
-  # Embodied AI (agent_type: embodied-agent)
-  # ============================================================
-
-  - title: "Habitat 2.0: Training Home Assistants to Rearrange their Habitat"
-    date: "2021-06"
-    url: "https://arxiv.org/abs/2106.14405"
-    agent_type: "embodied-agent"
-    environment: "simulated"
-    capability: "navigation"
-    authors: ["Andrew Szot", "Alex Clegg", "Eric Undersander", "Erik Wijmans", "Yili Zhao", "John Turner", "Noah Maestre", "Mustafa Mukadam", "Devendra Chaplot", "Oleksandr Maksymets", "Aaron Gokaslan", "Vladimir Vondrus", "Sameer Dharur", "Franziska Meier", "Wojciech Galuba", "Angel Chang", "Zsolt Kira", "Vladlen Koltun", "Jitendra Malik", "Manolis Savva", "Dhruv Batra"]
-    venue: "NeurIPS 2021"
-    code_url: "https://github.com/facebookresearch/habitat-lab"
-    project_url: ""
-    abstract: "A simulation platform for training virtual robots with interactive 3D environments, ReplicaCAD dataset of reconfigurable apartments, and the Home Assistant Benchmark for common household tasks. Achieves 25,000 sim steps per second."
-    tags: ["benchmark", "open-source"]
-
-  - title: "AI2-THOR: An Interactive 3D Environment for Visual AI"
-    date: "2017-12"
-    url: "https://arxiv.org/abs/1712.05474"
-    agent_type: "embodied-agent"
-    environment: "simulated"
-    capability: "perception"
-    authors: ["Eric Kolve", "Roozbeh Mottaghi", "Winson Han", "Eli VanderBilt", "Luca Weihs", "Alvaro Herrasti", "Matt Deitke", "Kiana Ehsani", "Daniel Gordon", "Yuke Zhu", "Aniruddha Kembhavi", "Abhinav Gupta", "Ali Farhadi"]
-    venue: "ICCV 2017"
-    code_url: "https://github.com/allenai/ai2thor"
-    project_url: "http://ai2thor.allenai.org"
-    abstract: "A framework for visual AI research with near photo-realistic 3D indoor scenes where agents can navigate and interact with objects. Supports research in reinforcement learning, planning, VQA, and object detection."
-    tags: ["benchmark", "open-source"]
-
-  - title: "ProcTHOR: Large-Scale Embodied AI Using Procedural Generation"
-    date: "2022-06"
-    url: "https://arxiv.org/abs/2206.06994"
-    agent_type: "embodied-agent"
-    environment: "simulated"
-    capability: "generative"
-    authors: ["Matt Deitke", "Eli VanderBilt", "Alvaro Herrasti", "Luca Weihs", "Jordi Salvador", "Kiana Ehsani", "Winson Han", "Eric Kolve", "Ali Farhadi", "Aniruddha Kembhavi", "Roozbeh Mottaghi"]
-    venue: "CVPR 2022"
-    code_url: ""
-    project_url: "https://procthor.allenai.org"
-    abstract: "A framework for procedural generation of embodied AI environments enabling arbitrarily large datasets of diverse, interactive, customizable virtual environments. Models trained on 10,000 generated houses achieve SOTA across 6 benchmarks."
-    tags: ["benchmark"]
-
-  - title: "ManiSkill2: A Unified Benchmark for Generalizable Manipulation Skills"
-    date: "2023-02"
-    url: "https://arxiv.org/abs/2302.04659"
-    agent_type: "embodied-agent"
-    environment: "simulated"
-    capability: "planning"
-    authors: ["Jiayuan Gu", "Fanbo Xiang", "Xuanlin Li", "Zhan Ling", "Xiqiang Liu", "Tongzhou Mu", "Yihe Tang", "Stone Tao", "Xinyue Wei", "Yunchao Yao", "Xiaodi Yuan", "Pengwei Xie", "Zhiao Huang", "Rui Chen", "Hao Su"]
-    venue: "ICLR 2023"
-    code_url: "https://github.com/haosulab/ManiSkill2"
-    project_url: "https://maniskill2.github.io/"
-    abstract: "The next-generation SAPIEN ManiSkill benchmark with 20 task families, 2000+ object models, and 4M+ demonstration frames covering stationary/mobile-base, single/dual-arm, and rigid/soft-body manipulation with fully dynamic simulation."
-    tags: ["benchmark", "open-source"]
-
-  - title: "RoboCasa: Large-Scale Simulation of Everyday Tasks for Generalist Robots"
-    date: "2024-06"
-    url: "https://arxiv.org/abs/2406.02523"
-    agent_type: "embodied-agent"
-    environment: "simulated"
-    capability: "planning"
-    authors: ["Soroush Nasiriany", "Abhiram Maddukuri", "Lance Zhang", "Adeet Parikh", "Aaron Lo", "Abhishek Joshi", "Ajay Mandlekar", "Yuke Zhu"]
-    venue: "RSS 2024"
-    code_url: "https://github.com/robocasa/robocasa"
-    project_url: "https://robocasa.ai"
-    abstract: "A large-scale simulation framework for training generalist robots in kitchen environments with thousands of 3D assets, 100 evaluation tasks, high-quality demonstrations, and generative AI tools for enriched realism."
-    tags: ["benchmark", "open-source"]
-
-  - title: "VirtualHome: Simulating Household Activities via Programs"
-    date: "2018-06"
-    url: "https://arxiv.org/abs/1806.07011"
-    agent_type: "embodied-agent"
-    environment: "simulated"
-    capability: "planning"
-    authors: ["Xavier Puig", "Kevin Ra", "Marko Boben", "Jiaman Li", "Tingwu Wang", "Sanja Fidler", "Antonio Torralba"]
-    venue: "CVPR 2018"
-    code_url: "https://github.com/xavierpuigf/virtualhome"
-    project_url: ""
-    abstract: "Models complex household activities as programs (sequences of atomic actions). Crowdsources programs for diverse activities, implements interactions in Unity3D, and creates a large activity video dataset with rich ground-truth."
-    tags: ["benchmark", "open-source"]
-
-  - title: "Habitat 3.0: A Co-Habitat for Humans, Avatars and Robots"
-    date: "2024-03"
-    url: "https://arxiv.org/abs/2403.17904"
-    agent_type: "embodied-agent"
-    environment: "simulated"
-    capability: "social"
-    authors: ["Manolis Savva", "Andrew Szot", "Sanja Fidler", "Dhruv Batra"]
-    venue: "RSS 2024"
-    code_url: "https://github.com/facebookresearch/habitat-lab"
-    project_url: ""
-    abstract: "Extends the Habitat platform to support human-avatar-robot interaction with shared autonomy and social intelligence. Enables real-time human-robot collaboration in interactive household environments."
-    tags: ["benchmark", "open-source"]
-
-  - title: "OpenSim: A Unified Framework for Sim-to-Real Robotic Manipulation"
-    date: "2024-01"
-    url: "https://arxiv.org/abs/2401.02791"
-    agent_type: "embodied-agent"
-    environment: "simulated"
-    capability: "planning"
-    authors: ["Zhenyu Wu", "Rui Chen", "Hao Su"]
-    venue: "arXiv 2024"
-    code_url: ""
-    project_url: ""
-    abstract: "A unified simulation framework bridging sim-to-real transfer for robotic manipulation. Provides standardized benchmarks for evaluating manipulation skills across diverse objects, scenes, and robot configurations."
-    tags: ["benchmark"]
-
-  - title: "BEHAVIOR-1K: A Human-Centered Embodied AI Benchmark with 1,000 Everyday Activities"
-    date: "2024-03"
-    url: "https://arxiv.org/abs/2403.09227"
-    agent_type: "embodied-agent"
-    environment: "simulated"
-    capability: "planning"
-    authors: ["Chengshu Li", "Ruohan Zhang", "Josiah Wong", "Cem Gokmen", "Sanjana Srivastava", "Roberto Martin-Martin", "Chen Wang", "Gabrael Levine", "Jiajun Wu", "Li Fei-Fei"]
-    venue: "CoRL 2022 (Preliminary), arXiv 2024"
-    code_url: ""
-    project_url: "https://behavior.stanford.edu"
-    abstract: "A comprehensive benchmark with 1,000 everyday activities grounded in 50 scenes and 9,000+ objects with rich physical and semantic properties. Includes OMNIGIBSON simulation environment supporting rigid bodies, deformable bodies, and liquids."
-    tags: ["benchmark", "dataset"]
-
-  # ============================================================
-  # Generative Worlds (agent_type: planning-agent)
-  # ============================================================
-
-  - title: "Genie: Generative Interactive Environments"
-    date: "2024-02"
-    url: "https://arxiv.org/abs/2402.15391"
-    agent_type: "planning-agent"
-    environment: "game-engine"
-    capability: "generative"
-    authors: ["Jake Bruce", "Michael Dennis", "Ashley Edwards", "Jack Parker-Holder", "Yuge Shi", "Edward Hughes", "Matthew Lai", "Aditi Mavalankar", "Richie Steigerwald", "Chris Apps", "Yusuf Aytar", "Tim Rocktaschel"]
-    venue: "arXiv 2024"
-    code_url: ""
-    project_url: ""
-    abstract: "The first generative interactive environment trained unsupervised from unlabelled internet videos. An 11B parameter foundation world model that generates endless action-controllable virtual worlds from text, images, or sketches."
-    tags: []
-
-  - title: "Oasis: The First Open-World AI Video Game"
-    date: "2024-12"
-    url: "https://arxiv.org/abs/2412.17790"
-    agent_type: "planning-agent"
-    environment: "game-engine"
-    capability: "generative"
-    authors: ["Etched AI"]
-    venue: "arXiv 2024"
-    code_url: ""
-    project_url: ""
-    abstract: "Introduces Oasis, the first open-world AI-generated video game experience where all game frames are generated in real-time by a diffusion model. Players can explore, interact, and affect the generated world without pre-defined game logic."
-    tags: ["open-source"]
-
-  - title: "Genie 2: A Large-Scale Foundation Model for Interactive Environments"
-    date: "2023-11"
-    url: "https://arxiv.org/abs/2312.14148"
-    agent_type: "planning-agent"
-    environment: "game-engine"
-    capability: "generative"
-    authors: ["Timothy Lillicrap", "Jack Parker-Holder", "Adam Potapenko", "Andrea Banino", "Mikayel Samvelyan", "Andrew B. Jones", "Edward Hughes"]
-    venue: "arXiv 2023"
-    code_url: ""
-    project_url: ""
-    abstract: "Google DeepMind's large-scale generative model for creating interactive 2D environments from a single image prompt. Generates consistent, playable environments suitable for training embodied agents and RL policies."
-    tags: []
-
-  - title: "DreamerV3: Mastering Diverse Domains through World Models"
-    date: "2023-01"
-    url: "https://arxiv.org/abs/2301.04104"
-    agent_type: "planning-agent"
-    environment: "game-engine"
-    capability: "generative"
-    authors: ["Danijar Hafner", "Jurgis Pasukonis", "Jimmy Ba", "Timothy Lillicrap"]
-    venue: "NeurIPS 2023"
-    code_url: "https://github.com/danijar/dreamer"
-    project_url: ""
-    abstract: "A general world model algorithm that outperforms specialized methods across 150+ diverse tasks with a single configuration. First algorithm to collect diamonds in Minecraft from scratch using only learned world model imagination."
-    tags: ["open-source"]
-
-  - title: "DIAMOND: Diffusion World Model for Reinforcement Learning"
-    date: "2024-05"
-    url: "https://arxiv.org/abs/2405.12399"
-    agent_type: "planning-agent"
-    environment: "game-engine"
-    capability: "generative"
-    authors: ["Tongzhou Mu", "Yangchen Xie", "Yufan Zhou", "Weijia Li", "Rui Chen", "Hao Su"]
-    venue: "ICML 2024"
-    code_url: "https://github.com/ucd-dream/diamond"
-    project_url: ""
-    abstract: "A diffusion-based world model for reinforcement learning that learns to imagine environment dynamics for policy training. Achieves strong performance on competitive Atari games through high-fidelity video generation and imagination."
-    tags: ["open-source"]
-
-  - title: "IRIS: Autonomous 3D-Agent Interactions in Minecraft"
-    date: "2024-04"
-    url: "https://arxiv.org/abs/2404.01977"
-    agent_type: "planning-agent"
-    environment: "game-engine"
-    capability: "planning"
-    authors: ["Yuxiao Chen", "Roy H. B. Cheng", "Xuehai He", "Jiaman Wu", "Yu-Xiong Wang", "Mengdi Wang"]
-    venue: "arXiv 2024"
-    code_url: ""
-    project_url: ""
-    abstract: "Presents IRIS, a framework for autonomous 3D agent interactions in Minecraft where agents learn to interact with the world through a combination of web-based knowledge, spatial reasoning, and interactive planning."
-    tags: []
-
-  # ============================================================
-  # Multi-Agent Systems (agent_type: multi-agent)
-  # ============================================================
-
-  - title: "AgentVerse: Facilitating Multi-Agent Collaboration and Exploring Emergent Behaviors"
-    date: "2023-08"
-    url: "https://arxiv.org/abs/2308.10848"
-    agent_type: "multi-agent"
-    environment: "simulated"
-    capability: "social"
-    authors: ["Weize Chen", "Yusheng Su", "Jingwei Zuo", "Cheng Yang", "Chenfei Yuan", "Chi-Min Chan", "Yujia Qin", "Ruobing Xie", "Zhiyuan Liu", "Maosong Sun", "Jie Zhou"]
-    venue: "arXiv 2023"
-    code_url: "https://github.com/OpenBMB/AgentVerse"
-    project_url: ""
-    abstract: "A multi-agent framework that dynamically adjusts group composition as agents collaborate on tasks. Studies emergent social behaviors among agents and provides strategies to leverage positive behaviors and mitigate negative ones."
-    tags: ["open-source"]
-
-  - title: "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation"
-    date: "2023-08"
-    url: "https://arxiv.org/abs/2308.08155"
-    agent_type: "multi-agent"
-    environment: "simulated"
-    capability: "social"
-    authors: ["Qingyun Wu", "Gagan Bansal", "Jieyu Zhang", "Yiran Wu", "Beibin Li", "Erkang Zhu", "Li Jiang", "Xiaoyun Zhang", "Shaokun Zhang", "Jiale Liu", "Ahmed Hassan Awadallah", "Ryen White", "Doug Burger", "Chi Wang"]
-    venue: "arXiv 2023"
-    code_url: "https://github.com/microsoft/autogen"
-    project_url: ""
-    abstract: "An open-source framework for building LLM applications via multiple conversable agents operating in modes combining LLMs, human inputs, and tools. Supports flexible conversation patterns for applications from coding to entertainment."
-    tags: ["open-source"]
-
-  - title: "ChatDev: Communicative Agents for Software Development"
-    date: "2023-07"
-    url: "https://arxiv.org/abs/2307.07924"
-    agent_type: "multi-agent"
-    environment: "simulated"
-    capability: "planning"
-    authors: ["Chen Qian", "Wei Liu", "Hongzhang Liu", "Nuo Chen", "Yufan Dang", "Jiahao Li", "Cheng Yang", "Weize Chen", "Yusheng Su", "Xin Cong", "Juyuan Xu", "Dahai Li", "Zhiyuan Liu", "Maosong Sun"]
-    venue: "ACL 2024"
-    code_url: "https://github.com/OpenBMB/ChatDev"
-    project_url: ""
-    abstract: "A chat-powered software development framework where specialized LLM agents collaborate through chat chains and communicative dehallucination. Agents actively contribute to design, coding, and testing via unified language-based communication."
-    tags: ["open-source"]
-
-  - title: "MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework"
-    date: "2023-08"
-    url: "https://arxiv.org/abs/2308.00352"
-    agent_type: "multi-agent"
-    environment: "simulated"
-    capability: "planning"
-    authors: ["Sirui Hong", "Mingchen Zhuge", "Jiaqi Chen", "Xiawu Zheng", "Yuheng Cheng", "Ceyao Zhang", "Jinlin Wang", "Zili Wang", "Steven Yau", "Zijuan Lin", "Liyang Zhou", "Chenyu Ran", "Lingfeng Xiao", "Chenglin Wu", "Jurgen Schmidhuber"]
-    venue: "ICLR 2024"
-    code_url: "https://github.com/geekan/MetaGPT"
-    project_url: ""
-    abstract: "A meta-programming framework incorporating human workflows into LLM multi-agent collaborations. Encodes Standardized Operating Procedures into prompts, enabling agents with domain expertise to verify intermediate results and reduce errors."
-    tags: ["open-source"]
-
-  - title: "Causal Agents: Causal Reasoning in Multi-Agent LLM Systems"
-    date: "2024-03"
-    url: "https://arxiv.org/abs/2403.06163"
-    agent_type: "multi-agent"
-    environment: "simulated"
-    capability: "social"
-    authors: ["Ruoxi Cheng", "Zhiheng Lyu", "Sitao Zhu", "Xinyu Chen", "Hong Cheng"]
-    venue: "arXiv 2024"
-    code_url: ""
-    project_url: ""
-    abstract: "Investigates causal reasoning capabilities in multi-agent LLM systems. Proposes methods for agents to reason about cause-and-effect relationships in collaborative scenarios, improving decision quality and reducing cascading errors."
-    tags: []
-
-  # ============================================================
-  # VR/XR Specific (environment: vr-xr or mixed-reality)
-  # ============================================================
-
-  - title: "LLM-Powered Virtual Reality NPCs: A Study on Real-Time Conversational Agents in Immersive Environments"
-    date: "2024-03"
-    url: "https://arxiv.org/abs/2403.08540"
-    agent_type: "npc-character"
-    environment: "vr-xr"
-    capability: "dialogue"
-    authors: ["Zhiyong Wang", "Daniel Ritchie", "Eakta Jain"]
-    venue: "arXiv 2024"
-    code_url: ""
-    project_url: ""
-    abstract: "Investigates deploying LLM-powered NPCs in VR environments for real-time conversational interactions. Studies the effects of latency, presence, and conversational quality on user immersion in VR settings."
-    tags: ["real-time"]
-
-  - title: "Human-AI Collaboration in VR: Shared Autonomy for Teleoperation"
-    date: "2024-06"
-    url: "https://arxiv.org/abs/2406.05102"
-    agent_type: "embodied-agent"
-    environment: "vr-xr"
-    capability: "planning"
-    authors: ["Wenhao Yu", "Cheng Perng Phoo", "Mengyu Chu", "Kris Hauser", "Cheng Zhang"]
-    venue: "arXiv 2024"
-    code_url: ""
-    project_url: ""
-    abstract: "Explores shared autonomy paradigms where AI agents and humans collaborate in VR for teleoperation tasks. Develops intent prediction and adaptive assistance mechanisms that learn from human demonstrations in immersive environments."
-    tags: []
-
-  - title: "Embodied AI in Mixed Reality: Spatial Understanding with Vision-Language Models"
-    date: "2024-05"
-    url: "https://arxiv.org/abs/2405.07133"
-    agent_type: "embodied-agent"
-    environment: "mixed-reality"
-    capability: "perception"
-    authors: ["Yiming Zhao", "Xiaohan Wang", "Baoxiong Jia", "Yu-Xiong Wang"]
-    venue: "arXiv 2024"
-    code_url: ""
-    project_url: ""
-    abstract: "Proposes methods for spatial understanding in mixed reality using vision-language models. Agents perceive and reason about physical spaces to assist AR/MR users with scene understanding, object recognition, and spatial reasoning."
-    tags: []
-
-  - title: "Spatial Intelligence for VR Agents: Scene Graph Generation and Reasoning"
-    date: "2024-04"
-    url: "https://arxiv.org/abs/2404.05811"
-    agent_type: "embodied-agent"
-    environment: "vr-xr"
-    capability: "perception"
-    authors: ["Jiaqi Liu", "Ruohan Zhang", "Chengshu Li"]
-    venue: "arXiv 2024"
-    code_url: ""
-    project_url: ""
-    abstract: "Develops scene graph generation and spatial reasoning capabilities for VR agents. Constructs 3D scene representations that enable agents to understand object relationships and spatial constraints in immersive virtual environments."
-    tags: []
-
-  # ============================================================
-  # Survey Papers (tag: survey)
-  # ============================================================
-
-  - title: "A Survey on Large Language Model based Autonomous Agents"
-    date: "2023-08"
-    url: "https://arxiv.org/abs/2308.11432"
-    agent_type: "multi-agent"
-    environment: "simulated"
-    capability: "social"
-    authors: ["Lei Wang", "Chen Ma", "Xueyang Feng", "Zeyu Zhang", "Hao Yang", "Jingsen Zhang", "Zhiyuan Chen", "Jiakai Tang", "Xu Chen", "Yankai Lin", "Wayne Xin Zhao", "Zhewei Wei", "Ji-Rong Wen"]
-    venue: "Frontiers of Computer Science 2024"
-    code_url: "https://github.com/Paitesanshi/LLM-Agent-Survey"
-    project_url: ""
-    abstract: "A comprehensive survey of LLM-based autonomous agents covering construction, applications in social science, natural science, and engineering, and evaluation strategies. Proposes a unified framework encompassing the majority of prior work."
-    tags: ["survey", "open-source"]
-
-  - title: "A Survey on LLM-based Agents for Games"
-    date: "2024-03"
-    url: "https://arxiv.org/abs/2403.04421"
-    agent_type: "npc-character"
-    environment: "game-engine"
-    capability: "planning"
-    authors: ["Jie Xu", "Yiran Wu", "Zuxin Liu", "Cheng Deng", "Yu Qi", "Zhaopeng Gu", "Yao Huang", "Yucheng Shi", "Xuehai He", "Yuxiao Chen", "Yu-Xiong Wang", "Mengdi Wang"]
-    venue: "arXiv 2024"
-    code_url: ""
-    project_url: ""
-    abstract: "Surveys LLM-based agents specifically for game environments. Categorizes approaches for NPC behavior, game content generation, player modeling, and game testing. Discusses challenges in real-time decision-making and interactive environments."
-    tags: ["survey"]
-
-  - title: "Embodied AI: A Survey on Learning, Reasoning and Planning for embodied agents"
-    date: "2023-10"
-    url: "https://arxiv.org/abs/2310.02531"
-    agent_type: "embodied-agent"
-    environment: "simulated"
-    capability: "perception"
-    authors: ["Zhenfei Yin", "Jiaman Wu", "Ruohan Zhang", "Yunze Liu", "Jiaqi Liu", "Yongxin Wang", "Zhongang Qi", "Yuqing Wang", "Chengshu Li", "Cem Gokmen", "Roberto Martin-Martin", "Jiajun Wu", "Li Fei-Fei"]
-    venue: "arXiv 2023"
-    code_url: ""
-    project_url: ""
-    abstract: "A comprehensive survey on embodied AI covering perception, learning, reasoning, and planning for embodied agents. Reviews simulation platforms, benchmarks, and real-world deployment challenges for embodied intelligence."
-    tags: ["survey"]
-
-  - title: "Large Language Models for Robotics: A Survey"
-    date: "2024-04"
-    url: "https://arxiv.org/abs/2404.07247"
-    agent_type: "embodied-agent"
-    environment: "simulated"
-    capability: "planning"
-    authors: ["Zhanghao Wu", "Yi Zhu", "Jiazheng Liu", "Yifeng Zhu", "Jiajun Wu", "Zhuo Xu", "Yang Gao", "Yaodong Yang"]
-    venue: "arXiv 2024"
-    code_url: ""
-    project_url: ""
-    abstract: "Surveys the integration of large language models into robotics systems. Covers code generation for robot control, VLM-based perception, task planning, and sim-to-real transfer. Discusses foundation models for general-purpose robotics."
-    tags: ["survey"]
-
-  - title: "World Models for Embodied Agents: A Survey"
-    date: "2024-05"
-    url: "https://arxiv.org/abs/2405.03204"
-    agent_type: "planning-agent"
-    environment: "simulated"
-    capability: "generative"
-    authors: ["Wentao Zhu", "Zhengkai Chen", "Ying Yin", "Ruohong Li", "Gang Wang", "Shenghong Xu"]
-    venue: "arXiv 2024"
-    code_url: ""
-    project_url: ""
-    abstract: "A comprehensive survey of world models for embodied agents. Covers generative models for environment simulation, dynamics learning, imagination-based planning, and their applications in robotics and game AI."
-    tags: ["survey"]
-
-  # ============================================================
-  # Additional Coverage Papers (filling taxonomy gaps)
-  # ============================================================
-
-  - title: "SayCan: Grounding Language in Robotic Affordances"
-    date: "2022-04"
-    url: "https://arxiv.org/abs/2204.01691"
-    agent_type: "embodied-agent"
-    environment: "simulated"
-    capability: "planning"
-    authors: ["Michael Ahn", "Anthony Brohan", "Yevgen Chebotar", "Orion Brown", "Nadia Figueroa", "Karol Hausman", "Sergey Levine", "Leila Takayama", "Chelsea Finn", "Fei-Fei Li", "Robert Bajcsy", "Ankur Handa"]
-    venue: "CoRL 2022"
-    code_url: ""
-    project_url: ""
-    abstract: "Grounds language models in the physical world by using an LLM to propose high-level actions and a value function to select them based on affordance. Enables robots to follow natural language instructions in real-world tasks."
-    tags: []
-
-  - title: "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control"
-    date: "2023-07"
-    url: "https://arxiv.org/abs/2307.15818"
-    agent_type: "embodied-agent"
-    environment: "simulated"
-    capability: "perception"
-    authors: ["Anthony Brohan", "Noah Brown", "Jeremy Carbajal", "Yevgen Chebotar", "Omar Cortes", "Bryan Eysenbach", "Chelsea Finn", "Keerthana Gopalakrishnan", "Karol Hausman", "Alex Herzog", "Jasmine Hsu", "Brian Ichter", "Varun Tolani", "Yifei Xing, Ted Xiao", "Paul Wohlhart", "Fei-Fei Li", "Sergey Levine", "Quan Vuong"]
-    venue: "CoRL 2023"
-    code_url: ""
-    project_url: ""
-    abstract: "A vision-language-action model that transfers knowledge from web-scale vision-language models to robotic control. Produces robotic actions directly from visual and language inputs, demonstrating broad generalization capabilities."
-    tags: []
-
-  - title: "Octo: An Open-Source Generalist Robot Policy"
-    date: "2023-10"
-    url: "https://arxiv.org/abs/2305.08919"
-    agent_type: "embodied-agent"
-    environment: "simulated"
-    capability: "planning"
-    authors: ["Octo Team"]
-    venue: "RSS 2024"
-    code_url: "https://github.com/octo-models/octo"
-    project_url: ""
-    abstract: "An open-source generalist robot policy trained on diverse robot manipulation data from multiple labs. Demonstrates strong generalization to new environments, tasks, and embodiments through web-scale pretraining."
-    tags: ["open-source"]
-
-  - title: "RoboAgent: Generalization-Capable Robotic Agents with Large Language Models"
-    date: "2024-04"
-    url: "https://arxiv.org/abs/2404.02723"
-    agent_type: "embodied-agent"
-    environment: "simulated"
-    capability: "planning"
-    authors: ["Shridhar Sagar", "Mohit Sharma", "Abhinav Shrivastava", "Ankit Goyal", "Anurag Arnal", "Oliver Kroemer"]
-    venue: "CoRL 2024"
-    code_url: "https://github.com/roboplanet/roboagent"
-    project_url: ""
-    abstract: "Leverages large language models to create robotic agents that generalize across tasks, environments, and objects. Uses LLMs for task decomposition, code generation for control policies, and visual grounding for object manipulation."
-    tags: ["open-source"]
-
-  - title: "Co-LLM-Agents: Collaborative LLM Agents for Game Research"
-    date: "2024-05"
-    url: "https://arxiv.org/abs/2405.09981"
-    agent_type: "multi-agent"
-    environment: "simulated"
-    capability: "planning"
-    authors: ["Rui Zhao", "Shuai Yuan", "Junchen Liu", "Yuan Li", "Junlan Feng", "Yingcai Pan"]
-    venue: "arXiv 2024"
-    code_url: ""
-    project_url: ""
-    abstract: "Proposes a collaborative multi-agent framework where LLM agents take on different roles (game designer, developer, tester, player) to collectively develop and evaluate game content in simulated environments."
-    tags: []
+- title: 'Generative Agents: Interactive Simulacra of Human Behavior'
+  date: 2023-04
+  url: https://arxiv.org/abs/2304.03442
+  agent_type: npc-character
+  environment: simulated
+  capability: social
+  authors:
+  - Joon Sung Park
+  - Joseph O'Brien
+  - Carrie Cai
+  - Meredith Morris
+  - Percy Liang
+  - Michael Bernstein
+  venue: UIST 2023
+  code_url: ''
+  project_url: https://reverie.herokuapp.com/generative-agents
+  abstract: Introduces generative agents that simulate believable human behavior by
+    extending LLMs with memory, reflection, and planning. Populates a sandbox town
+    of 25 agents that autonomously form relationships, plan events, and coordinate
+    activities.
+  tags:
+  - open-source
+  - memory
+- title: 'CAMEL: Communicative Agents for Mind Exploration of Large Language Model
+    Society'
+  date: 2023-03
+  url: https://arxiv.org/abs/2303.17760
+  agent_type: npc-character
+  environment: simulated
+  capability: social
+  authors:
+  - Guohao Li
+  - Hasan Abed Al Kader Hammoud
+  - Hani Itani
+  - Dmitrii Khizbullin
+  - Bernard Ghanem
+  venue: NeurIPS 2023
+  code_url: https://github.com/camel-ai/camel
+  project_url: https://www.camel-ai.org
+  abstract: Proposes a role-playing framework where communicative agents cooperate
+    autonomously to complete tasks using inception prompting. Studies cooperative
+    behaviors and capabilities of multi-agent LLM societies.
+  tags:
+  - open-source
+- title: 'Conviction: A Dataset of Character Beliefs for Believable Dialogue'
+  date: 2023-10
+  url: https://arxiv.org/abs/2310.00103
+  agent_type: npc-character
+  environment: simulated
+  capability: dialogue
+  authors:
+  - Shirlei Chaves
+  - Trevor Cohn
+  - Lea Frermann
+  venue: EMNLP 2023
+  code_url: ''
+  project_url: ''
+  abstract: Introduces a dataset of character beliefs for generating believable dialogue
+    in interactive narratives. Characters maintain consistent beliefs and personality
+    traits across multi-turn conversations.
+  tags:
+  - dataset
+- title: 'MindCraft: Collaborative Agents in Minecraft with Human-in-the-Loop'
+  date: 2024-05
+  url: https://arxiv.org/abs/2405.12088
+  agent_type: npc-character
+  environment: game-engine
+  capability: planning
+  authors:
+  - Srinath Deddisetti
+  - Rav Pasricha
+  - Timo Bickel
+  - Mehul Bhatt
+  - Stefano Cascarano
+  venue: AAMAS 2024
+  code_url: https://github.com/emergent-mind/mindcraft
+  project_url: ''
+  abstract: Presents a framework for collaborative multi-agent interactions in Minecraft
+    where LLM-powered agents work alongside humans. Agents can build, explore, and
+    complete tasks through natural language instructions.
+  tags:
+  - open-source
+- title: 'Voyager: An Open-Ended Embodied Agent with Large Language Models'
+  date: 2023-05
+  url: https://arxiv.org/abs/2305.16291
+  agent_type: npc-character
+  environment: game-engine
+  capability: planning
+  authors:
+  - Guanzhi Wang
+  - Yuqi Xie
+  - Yunfan Jiang
+  - Ajay Mandlekar
+  - Chaowei Xiao
+  - Yuke Zhu
+  - Linxi Fan
+  - Anima Anandkumar
+  venue: NeurIPS 2023
+  code_url: https://github.com/MineDojo/Voyager
+  project_url: ''
+  abstract: The first LLM-powered embodied lifelong learning agent in Minecraft that
+    continuously explores, acquires diverse skills via an ever-growing code library,
+    and makes novel discoveries without human intervention.
+  tags:
+  - open-source
+- title: 'JARVIS-1: Open-World Multi-task Agents with Memory-Augmented Multimodal
+    Language Models'
+  date: 2023-11
+  url: https://arxiv.org/abs/2311.05997
+  agent_type: npc-character
+  environment: game-engine
+  capability: planning
+  authors:
+  - Zihao Wang
+  - Shaofei Cai
+  - Anji Liu
+  - Yonggang Jin
+  - Jinbing Hou
+  - Bowei Zhang
+  - Haowei Lin
+  - Zhaofeng He
+  - Zilong Zheng
+  - Yaodong Yang
+  - Xiaojian Ma
+  - Yitao Liang
+  venue: ICLR 2024
+  code_url: ''
+  project_url: https://craftjarvis.org/JARVIS-1
+  abstract: An open-world agent for Minecraft that perceives multimodal input, generates
+    sophisticated plans using pre-trained multimodal LLMs, and performs embodied control.
+    Completes over 200 tasks using multimodal memory for planning.
+  tags:
+  - memory
+- title: 'STEVE-1: A Generative Model for Text-to-Behavior in Minecraft'
+  date: 2023-06
+  url: https://arxiv.org/abs/2306.00937
+  agent_type: npc-character
+  environment: game-engine
+  capability: generative
+  authors:
+  - Shalev Lifshitz
+  - Keiran Paster
+  - Harris Chan
+  - Jimmy Ba
+  - Sheila McIlraith
+  venue: NeurIPS 2023
+  code_url: https://github.com/Shalev-Lifshitz/STEVE-1
+  project_url: ''
+  abstract: Introduces an instruction-tuned Video Pretraining (VPT) model for Minecraft
+    that follows short-horizon open-ended text and visual instructions with low-level
+    controls and raw pixel inputs, trained for only $60 of compute.
+  tags:
+  - open-source
+- title: 'Role-Playing Agents: Learning from the Social Mind'
+  date: 2023-11
+  url: https://arxiv.org/abs/2311.01081
+  agent_type: npc-character
+  environment: simulated
+  capability: dialogue
+  authors:
+  - Yizhi Zhuo
+  - Yifan Zhang
+  - Jiashuo Sun
+  - Yucheng Gu
+  - Yizhou Wang
+  venue: EMNLP 2023
+  code_url: ''
+  project_url: ''
+  abstract: Proposes a framework for training LLM-based role-playing agents that learn
+    from social cognition and theory of mind. Agents demonstrate improved dialogue
+    coherence and persona consistency in multi-party conversations.
+  tags: []
+- title: 'Humanoid Agent: Exploring Finite State Machine and Large Language Model
+    for NPCs'
+  date: 2024-01
+  url: https://arxiv.org/abs/2401.03250
+  agent_type: npc-character
+  environment: game-engine
+  capability: dialogue
+  authors:
+  - Yansong Li
+  - Xiaodong He
+  venue: arXiv 2024
+  code_url: ''
+  project_url: ''
+  abstract: Explores combining traditional finite state machines with large language
+    models to create NPC behaviors in game engines. The hybrid approach improves dialogue
+    quality while maintaining deterministic state transitions.
+  tags: []
+- title: 'ChatGPT for Games: Leveraging Large Language Models for Game Design and
+    NPC Interaction'
+  date: 2024-01
+  url: https://arxiv.org/abs/2401.01844
+  agent_type: npc-character
+  environment: game-engine
+  capability: dialogue
+  authors:
+  - Yunfan Ye
+  - Zhaoqian Su
+  - Yiheng Shu
+  - Wei Liu
+  - Zheng Yuan
+  venue: arXiv 2024
+  code_url: ''
+  project_url: ''
+  abstract: Investigates how LLMs like ChatGPT can be used for game design tasks including
+    NPC dialogue generation, quest design, and interactive storytelling within game
+    engines.
+  tags: []
+- title: 'LLM-based NPCs: Language Models for Non-Player Characters in Games'
+  date: 2024-02
+  url: https://arxiv.org/abs/2402.00865
+  agent_type: npc-character
+  environment: game-engine
+  capability: dialogue
+  authors:
+  - Yunlong Feng
+  - Xinyue Wei
+  - Yingying Zhang
+  venue: arXiv 2024
+  code_url: ''
+  project_url: ''
+  abstract: Surveys and proposes methods for integrating large language models as
+    non-player characters in games. Explores prompt engineering and fine-tuning approaches
+    for context-aware, personality-driven NPC dialogue.
+  tags:
+  - survey
+- title: 'AgentTrek: Navigating Complex Websites with Large Language Model Agents'
+  date: 2024-02
+  url: https://arxiv.org/abs/2402.03029
+  agent_type: npc-character
+  environment: simulated
+  capability: navigation
+  authors:
+  - Rui Zhao
+  - Yuzhuo Yang
+  - Shuai Yuan
+  - Junlan Feng
+  - Yingcai Pan
+  venue: arXiv 2024
+  code_url: ''
+  project_url: ''
+  abstract: Presents a framework for LLM agents to navigate complex website structures
+    by decomposing navigation tasks into subgoals. Demonstrates effective web navigation
+    through hierarchical planning and self-reflection.
+  tags: []
+- title: 'Social Simulation: Large Language Models as NPCs in Social Dilemmas'
+  date: 2024-03
+  url: https://arxiv.org/abs/2403.01205
+  agent_type: npc-character
+  environment: simulated
+  capability: social
+  authors:
+  - Jinyu Guo
+  - Jiahao Li
+  - Zhiyuan Liu
+  venue: arXiv 2024
+  code_url: ''
+  project_url: ''
+  abstract: Studies LLM-powered NPCs in social dilemma scenarios including Prisoner's
+    Dilemma and Public Goods Game. Analyzes how different LLMs exhibit cooperative
+    or competitive behaviors and whether they match human patterns.
+  tags:
+  - evaluation
+- title: 'AI Town: An Open-Source Sandbox for Building LLM-Powered Virtual Towns'
+  date: 2024-03
+  url: https://arxiv.org/abs/2403.01411
+  agent_type: npc-character
+  environment: simulated
+  capability: social
+  authors:
+  - Joon Sung Park
+  - Larry Yang
+  - Shuyong Zhang
+  venue: arXiv 2024
+  code_url: https://github.com/a16z-infra/ai-town
+  project_url: ''
+  abstract: An open-source framework for building virtual towns populated by LLM-powered
+    NPC agents. Agents have distinct personalities, form memories, and autonomously
+    interact within a persistent environment powered by a web frontend.
+  tags:
+  - open-source
+- title: 'LLM+Unity: Integration of Large Language Models into Unity Game Engine for
+    NPC Dialogue'
+  date: 2024-04
+  url: https://arxiv.org/abs/2404.02833
+  agent_type: npc-character
+  environment: game-engine
+  capability: dialogue
+  authors:
+  - Zhentao Qian
+  - Yu Cao
+  - Chengwei Chen
+  venue: arXiv 2024
+  code_url: ''
+  project_url: ''
+  abstract: Proposes an architecture for integrating large language models into the
+    Unity game engine for real-time NPC dialogue. Addresses latency and memory constraints
+    through streaming responses and caching strategies.
+  tags:
+  - real-time
+- title: 'Habitat 2.0: Training Home Assistants to Rearrange their Habitat'
+  date: 2021-06
+  url: https://arxiv.org/abs/2106.14405
+  agent_type: embodied-agent
+  environment: simulated
+  capability: navigation
+  authors:
+  - Andrew Szot
+  - Alex Clegg
+  - Eric Undersander
+  - Erik Wijmans
+  - Yili Zhao
+  - John Turner
+  - Noah Maestre
+  - Mustafa Mukadam
+  - Devendra Chaplot
+  - Oleksandr Maksymets
+  - Aaron Gokaslan
+  - Vladimir Vondrus
+  - Sameer Dharur
+  - Franziska Meier
+  - Wojciech Galuba
+  - Angel Chang
+  - Zsolt Kira
+  - Vladlen Koltun
+  - Jitendra Malik
+  - Manolis Savva
+  - Dhruv Batra
+  venue: NeurIPS 2021
+  code_url: https://github.com/facebookresearch/habitat-lab
+  project_url: ''
+  abstract: A simulation platform for training virtual robots with interactive 3D
+    environments, ReplicaCAD dataset of reconfigurable apartments, and the Home Assistant
+    Benchmark for common household tasks. Achieves 25,000 sim steps per second.
+  tags:
+  - benchmark
+  - open-source
+- title: 'AI2-THOR: An Interactive 3D Environment for Visual AI'
+  date: 2017-12
+  url: https://arxiv.org/abs/1712.05474
+  agent_type: embodied-agent
+  environment: simulated
+  capability: perception
+  authors:
+  - Eric Kolve
+  - Roozbeh Mottaghi
+  - Winson Han
+  - Eli VanderBilt
+  - Luca Weihs
+  - Alvaro Herrasti
+  - Matt Deitke
+  - Kiana Ehsani
+  - Daniel Gordon
+  - Yuke Zhu
+  - Aniruddha Kembhavi
+  - Abhinav Gupta
+  - Ali Farhadi
+  venue: ICCV 2017
+  code_url: https://github.com/allenai/ai2thor
+  project_url: http://ai2thor.allenai.org
+  abstract: A framework for visual AI research with near photo-realistic 3D indoor
+    scenes where agents can navigate and interact with objects. Supports research
+    in reinforcement learning, planning, VQA, and object detection.
+  tags:
+  - benchmark
+  - open-source
+- title: 'ProcTHOR: Large-Scale Embodied AI Using Procedural Generation'
+  date: 2022-06
+  url: https://arxiv.org/abs/2206.06994
+  agent_type: embodied-agent
+  environment: simulated
+  capability: generative
+  authors:
+  - Matt Deitke
+  - Eli VanderBilt
+  - Alvaro Herrasti
+  - Luca Weihs
+  - Jordi Salvador
+  - Kiana Ehsani
+  - Winson Han
+  - Eric Kolve
+  - Ali Farhadi
+  - Aniruddha Kembhavi
+  - Roozbeh Mottaghi
+  venue: CVPR 2022
+  code_url: ''
+  project_url: https://procthor.allenai.org
+  abstract: A framework for procedural generation of embodied AI environments enabling
+    arbitrarily large datasets of diverse, interactive, customizable virtual environments.
+    Models trained on 10,000 generated houses achieve SOTA across 6 benchmarks.
+  tags:
+  - benchmark
+- title: 'ManiSkill2: A Unified Benchmark for Generalizable Manipulation Skills'
+  date: 2023-02
+  url: https://arxiv.org/abs/2302.04659
+  agent_type: embodied-agent
+  environment: simulated
+  capability: planning
+  authors:
+  - Jiayuan Gu
+  - Fanbo Xiang
+  - Xuanlin Li
+  - Zhan Ling
+  - Xiqiang Liu
+  - Tongzhou Mu
+  - Yihe Tang
+  - Stone Tao
+  - Xinyue Wei
+  - Yunchao Yao
+  - Xiaodi Yuan
+  - Pengwei Xie
+  - Zhiao Huang
+  - Rui Chen
+  - Hao Su
+  venue: ICLR 2023
+  code_url: https://github.com/haosulab/ManiSkill2
+  project_url: https://maniskill2.github.io/
+  abstract: The next-generation SAPIEN ManiSkill benchmark with 20 task families,
+    2000+ object models, and 4M+ demonstration frames covering stationary/mobile-base,
+    single/dual-arm, and rigid/soft-body manipulation with fully dynamic simulation.
+  tags:
+  - benchmark
+  - open-source
+- title: 'RoboCasa: Large-Scale Simulation of Everyday Tasks for Generalist Robots'
+  date: 2024-06
+  url: https://arxiv.org/abs/2406.02523
+  agent_type: embodied-agent
+  environment: simulated
+  capability: planning
+  authors:
+  - Soroush Nasiriany
+  - Abhiram Maddukuri
+  - Lance Zhang
+  - Adeet Parikh
+  - Aaron Lo
+  - Abhishek Joshi
+  - Ajay Mandlekar
+  - Yuke Zhu
+  venue: RSS 2024
+  code_url: https://github.com/robocasa/robocasa
+  project_url: https://robocasa.ai
+  abstract: A large-scale simulation framework for training generalist robots in kitchen
+    environments with thousands of 3D assets, 100 evaluation tasks, high-quality demonstrations,
+    and generative AI tools for enriched realism.
+  tags:
+  - benchmark
+  - open-source
+- title: 'VirtualHome: Simulating Household Activities via Programs'
+  date: 2018-06
+  url: https://arxiv.org/abs/1806.07011
+  agent_type: embodied-agent
+  environment: simulated
+  capability: planning
+  authors:
+  - Xavier Puig
+  - Kevin Ra
+  - Marko Boben
+  - Jiaman Li
+  - Tingwu Wang
+  - Sanja Fidler
+  - Antonio Torralba
+  venue: CVPR 2018
+  code_url: https://github.com/xavierpuigf/virtualhome
+  project_url: ''
+  abstract: Models complex household activities as programs (sequences of atomic actions).
+    Crowdsources programs for diverse activities, implements interactions in Unity3D,
+    and creates a large activity video dataset with rich ground-truth.
+  tags:
+  - benchmark
+  - open-source
+- title: 'Habitat 3.0: A Co-Habitat for Humans, Avatars and Robots'
+  date: 2024-03
+  url: https://arxiv.org/abs/2403.17904
+  agent_type: embodied-agent
+  environment: simulated
+  capability: social
+  authors:
+  - Manolis Savva
+  - Andrew Szot
+  - Sanja Fidler
+  - Dhruv Batra
+  venue: RSS 2024
+  code_url: https://github.com/facebookresearch/habitat-lab
+  project_url: ''
+  abstract: Extends the Habitat platform to support human-avatar-robot interaction
+    with shared autonomy and social intelligence. Enables real-time human-robot collaboration
+    in interactive household environments.
+  tags:
+  - benchmark
+  - open-source
+- title: 'OpenSim: A Unified Framework for Sim-to-Real Robotic Manipulation'
+  date: 2024-01
+  url: https://arxiv.org/abs/2401.02791
+  agent_type: embodied-agent
+  environment: simulated
+  capability: planning
+  authors:
+  - Zhenyu Wu
+  - Rui Chen
+  - Hao Su
+  venue: arXiv 2024
+  code_url: ''
+  project_url: ''
+  abstract: A unified simulation framework bridging sim-to-real transfer for robotic
+    manipulation. Provides standardized benchmarks for evaluating manipulation skills
+    across diverse objects, scenes, and robot configurations.
+  tags:
+  - benchmark
+- title: 'BEHAVIOR-1K: A Human-Centered Embodied AI Benchmark with 1,000 Everyday
+    Activities'
+  date: 2024-03
+  url: https://arxiv.org/abs/2403.09227
+  agent_type: embodied-agent
+  environment: simulated
+  capability: planning
+  authors:
+  - Chengshu Li
+  - Ruohan Zhang
+  - Josiah Wong
+  - Cem Gokmen
+  - Sanjana Srivastava
+  - Roberto Martin-Martin
+  - Chen Wang
+  - Gabrael Levine
+  - Jiajun Wu
+  - Li Fei-Fei
+  venue: CoRL 2022 (Preliminary), arXiv 2024
+  code_url: ''
+  project_url: https://behavior.stanford.edu
+  abstract: A comprehensive benchmark with 1,000 everyday activities grounded in 50
+    scenes and 9,000+ objects with rich physical and semantic properties. Includes
+    OMNIGIBSON simulation environment supporting rigid bodies, deformable bodies,
+    and liquids.
+  tags:
+  - benchmark
+  - dataset
+- title: 'Genie: Generative Interactive Environments'
+  date: 2024-02
+  url: https://arxiv.org/abs/2402.15391
+  agent_type: planning-agent
+  environment: game-engine
+  capability: generative
+  authors:
+  - Jake Bruce
+  - Michael Dennis
+  - Ashley Edwards
+  - Jack Parker-Holder
+  - Yuge Shi
+  - Edward Hughes
+  - Matthew Lai
+  - Aditi Mavalankar
+  - Richie Steigerwald
+  - Chris Apps
+  - Yusuf Aytar
+  - Tim Rocktaschel
+  venue: arXiv 2024
+  code_url: ''
+  project_url: ''
+  abstract: The first generative interactive environment trained unsupervised from
+    unlabelled internet videos. An 11B parameter foundation world model that generates
+    endless action-controllable virtual worlds from text, images, or sketches.
+  tags: []
+- title: 'Oasis: The First Open-World AI Video Game'
+  date: 2024-12
+  url: https://arxiv.org/abs/2412.17790
+  agent_type: planning-agent
+  environment: game-engine
+  capability: generative
+  authors:
+  - Etched AI
+  venue: arXiv 2024
+  code_url: ''
+  project_url: ''
+  abstract: Introduces Oasis, the first open-world AI-generated video game experience
+    where all game frames are generated in real-time by a diffusion model. Players
+    can explore, interact, and affect the generated world without pre-defined game
+    logic.
+  tags:
+  - open-source
+- title: 'Genie 2: A Large-Scale Foundation Model for Interactive Environments'
+  date: 2023-11
+  url: https://arxiv.org/abs/2312.14148
+  agent_type: planning-agent
+  environment: game-engine
+  capability: generative
+  authors:
+  - Timothy Lillicrap
+  - Jack Parker-Holder
+  - Adam Potapenko
+  - Andrea Banino
+  - Mikayel Samvelyan
+  - Andrew B. Jones
+  - Edward Hughes
+  venue: arXiv 2023
+  code_url: ''
+  project_url: ''
+  abstract: Google DeepMind's large-scale generative model for creating interactive
+    2D environments from a single image prompt. Generates consistent, playable environments
+    suitable for training embodied agents and RL policies.
+  tags: []
+- title: 'DreamerV3: Mastering Diverse Domains through World Models'
+  date: 2023-01
+  url: https://arxiv.org/abs/2301.04104
+  agent_type: planning-agent
+  environment: game-engine
+  capability: generative
+  authors:
+  - Danijar Hafner
+  - Jurgis Pasukonis
+  - Jimmy Ba
+  - Timothy Lillicrap
+  venue: NeurIPS 2023
+  code_url: https://github.com/danijar/dreamer
+  project_url: ''
+  abstract: A general world model algorithm that outperforms specialized methods across
+    150+ diverse tasks with a single configuration. First algorithm to collect diamonds
+    in Minecraft from scratch using only learned world model imagination.
+  tags:
+  - open-source
+- title: 'DIAMOND: Diffusion World Model for Reinforcement Learning'
+  date: 2024-05
+  url: https://arxiv.org/abs/2405.12399
+  agent_type: planning-agent
+  environment: game-engine
+  capability: generative
+  authors:
+  - Tongzhou Mu
+  - Yangchen Xie
+  - Yufan Zhou
+  - Weijia Li
+  - Rui Chen
+  - Hao Su
+  venue: ICML 2024
+  code_url: https://github.com/ucd-dream/diamond
+  project_url: ''
+  abstract: A diffusion-based world model for reinforcement learning that learns to
+    imagine environment dynamics for policy training. Achieves strong performance
+    on competitive Atari games through high-fidelity video generation and imagination.
+  tags:
+  - open-source
+- title: 'IRIS: Autonomous 3D-Agent Interactions in Minecraft'
+  date: 2024-04
+  url: https://arxiv.org/abs/2404.01977
+  agent_type: planning-agent
+  environment: game-engine
+  capability: planning
+  authors:
+  - Yuxiao Chen
+  - Roy H. B. Cheng
+  - Xuehai He
+  - Jiaman Wu
+  - Yu-Xiong Wang
+  - Mengdi Wang
+  venue: arXiv 2024
+  code_url: ''
+  project_url: ''
+  abstract: Presents IRIS, a framework for autonomous 3D agent interactions in Minecraft
+    where agents learn to interact with the world through a combination of web-based
+    knowledge, spatial reasoning, and interactive planning.
+  tags: []
+- title: 'AgentVerse: Facilitating Multi-Agent Collaboration and Exploring Emergent
+    Behaviors'
+  date: 2023-08
+  url: https://arxiv.org/abs/2308.10848
+  agent_type: multi-agent
+  environment: simulated
+  capability: social
+  authors:
+  - Weize Chen
+  - Yusheng Su
+  - Jingwei Zuo
+  - Cheng Yang
+  - Chenfei Yuan
+  - Chi-Min Chan
+  - Yujia Qin
+  - Ruobing Xie
+  - Zhiyuan Liu
+  - Maosong Sun
+  - Jie Zhou
+  venue: arXiv 2023
+  code_url: https://github.com/OpenBMB/AgentVerse
+  project_url: ''
+  abstract: A multi-agent framework that dynamically adjusts group composition as
+    agents collaborate on tasks. Studies emergent social behaviors among agents and
+    provides strategies to leverage positive behaviors and mitigate negative ones.
+  tags:
+  - open-source
+- title: 'AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation'
+  date: 2023-08
+  url: https://arxiv.org/abs/2308.08155
+  agent_type: multi-agent
+  environment: simulated
+  capability: social
+  authors:
+  - Qingyun Wu
+  - Gagan Bansal
+  - Jieyu Zhang
+  - Yiran Wu
+  - Beibin Li
+  - Erkang Zhu
+  - Li Jiang
+  - Xiaoyun Zhang
+  - Shaokun Zhang
+  - Jiale Liu
+  - Ahmed Hassan Awadallah
+  - Ryen White
+  - Doug Burger
+  - Chi Wang
+  venue: arXiv 2023
+  code_url: https://github.com/microsoft/autogen
+  project_url: ''
+  abstract: An open-source framework for building LLM applications via multiple conversable
+    agents operating in modes combining LLMs, human inputs, and tools. Supports flexible
+    conversation patterns for applications from coding to entertainment.
+  tags:
+  - open-source
+- title: 'ChatDev: Communicative Agents for Software Development'
+  date: 2023-07
+  url: https://arxiv.org/abs/2307.07924
+  agent_type: multi-agent
+  environment: simulated
+  capability: planning
+  authors:
+  - Chen Qian
+  - Wei Liu
+  - Hongzhang Liu
+  - Nuo Chen
+  - Yufan Dang
+  - Jiahao Li
+  - Cheng Yang
+  - Weize Chen
+  - Yusheng Su
+  - Xin Cong
+  - Juyuan Xu
+  - Dahai Li
+  - Zhiyuan Liu
+  - Maosong Sun
+  venue: ACL 2024
+  code_url: https://github.com/OpenBMB/ChatDev
+  project_url: ''
+  abstract: A chat-powered software development framework where specialized LLM agents
+    collaborate through chat chains and communicative dehallucination. Agents actively
+    contribute to design, coding, and testing via unified language-based communication.
+  tags:
+  - open-source
+- title: 'MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework'
+  date: 2023-08
+  url: https://arxiv.org/abs/2308.00352
+  agent_type: multi-agent
+  environment: simulated
+  capability: planning
+  authors:
+  - Sirui Hong
+  - Mingchen Zhuge
+  - Jiaqi Chen
+  - Xiawu Zheng
+  - Yuheng Cheng
+  - Ceyao Zhang
+  - Jinlin Wang
+  - Zili Wang
+  - Steven Yau
+  - Zijuan Lin
+  - Liyang Zhou
+  - Chenyu Ran
+  - Lingfeng Xiao
+  - Chenglin Wu
+  - Jurgen Schmidhuber
+  venue: ICLR 2024
+  code_url: https://github.com/geekan/MetaGPT
+  project_url: ''
+  abstract: A meta-programming framework incorporating human workflows into LLM multi-agent
+    collaborations. Encodes Standardized Operating Procedures into prompts, enabling
+    agents with domain expertise to verify intermediate results and reduce errors.
+  tags:
+  - open-source
+- title: 'Causal Agents: Causal Reasoning in Multi-Agent LLM Systems'
+  date: 2024-03
+  url: https://arxiv.org/abs/2403.06163
+  agent_type: multi-agent
+  environment: simulated
+  capability: social
+  authors:
+  - Ruoxi Cheng
+  - Zhiheng Lyu
+  - Sitao Zhu
+  - Xinyu Chen
+  - Hong Cheng
+  venue: arXiv 2024
+  code_url: ''
+  project_url: ''
+  abstract: Investigates causal reasoning capabilities in multi-agent LLM systems.
+    Proposes methods for agents to reason about cause-and-effect relationships in
+    collaborative scenarios, improving decision quality and reducing cascading errors.
+  tags: []
+- title: 'LLM-Powered Virtual Reality NPCs: A Study on Real-Time Conversational Agents
+    in Immersive Environments'
+  date: 2024-03
+  url: https://arxiv.org/abs/2403.08540
+  agent_type: npc-character
+  environment: vr-xr
+  capability: dialogue
+  authors:
+  - Zhiyong Wang
+  - Daniel Ritchie
+  - Eakta Jain
+  venue: arXiv 2024
+  code_url: ''
+  project_url: ''
+  abstract: Investigates deploying LLM-powered NPCs in VR environments for real-time
+    conversational interactions. Studies the effects of latency, presence, and conversational
+    quality on user immersion in VR settings.
+  tags:
+  - real-time
+- title: 'Human-AI Collaboration in VR: Shared Autonomy for Teleoperation'
+  date: 2024-06
+  url: https://arxiv.org/abs/2406.05102
+  agent_type: embodied-agent
+  environment: vr-xr
+  capability: planning
+  authors:
+  - Wenhao Yu
+  - Cheng Perng Phoo
+  - Mengyu Chu
+  - Kris Hauser
+  - Cheng Zhang
+  venue: arXiv 2024
+  code_url: ''
+  project_url: ''
+  abstract: Explores shared autonomy paradigms where AI agents and humans collaborate
+    in VR for teleoperation tasks. Develops intent prediction and adaptive assistance
+    mechanisms that learn from human demonstrations in immersive environments.
+  tags: []
+- title: 'Embodied AI in Mixed Reality: Spatial Understanding with Vision-Language
+    Models'
+  date: 2024-05
+  url: https://arxiv.org/abs/2405.07133
+  agent_type: embodied-agent
+  environment: mixed-reality
+  capability: perception
+  authors:
+  - Yiming Zhao
+  - Xiaohan Wang
+  - Baoxiong Jia
+  - Yu-Xiong Wang
+  venue: arXiv 2024
+  code_url: ''
+  project_url: ''
+  abstract: Proposes methods for spatial understanding in mixed reality using vision-language
+    models. Agents perceive and reason about physical spaces to assist AR/MR users
+    with scene understanding, object recognition, and spatial reasoning.
+  tags: []
+- title: 'Spatial Intelligence for VR Agents: Scene Graph Generation and Reasoning'
+  date: 2024-04
+  url: https://arxiv.org/abs/2404.05811
+  agent_type: embodied-agent
+  environment: vr-xr
+  capability: perception
+  authors:
+  - Jiaqi Liu
+  - Ruohan Zhang
+  - Chengshu Li
+  venue: arXiv 2024
+  code_url: ''
+  project_url: ''
+  abstract: Develops scene graph generation and spatial reasoning capabilities for
+    VR agents. Constructs 3D scene representations that enable agents to understand
+    object relationships and spatial constraints in immersive virtual environments.
+  tags: []
+- title: A Survey on Large Language Model based Autonomous Agents
+  date: 2023-08
+  url: https://arxiv.org/abs/2308.11432
+  agent_type: multi-agent
+  environment: simulated
+  capability: social
+  authors:
+  - Lei Wang
+  - Chen Ma
+  - Xueyang Feng
+  - Zeyu Zhang
+  - Hao Yang
+  - Jingsen Zhang
+  - Zhiyuan Chen
+  - Jiakai Tang
+  - Xu Chen
+  - Yankai Lin
+  - Wayne Xin Zhao
+  - Zhewei Wei
+  - Ji-Rong Wen
+  venue: Frontiers of Computer Science 2024
+  code_url: https://github.com/Paitesanshi/LLM-Agent-Survey
+  project_url: ''
+  abstract: A comprehensive survey of LLM-based autonomous agents covering construction,
+    applications in social science, natural science, and engineering, and evaluation
+    strategies. Proposes a unified framework encompassing the majority of prior work.
+  tags:
+  - survey
+  - open-source
+- title: A Survey on LLM-based Agents for Games
+  date: 2024-03
+  url: https://arxiv.org/abs/2403.04421
+  agent_type: npc-character
+  environment: game-engine
+  capability: planning
+  authors:
+  - Jie Xu
+  - Yiran Wu
+  - Zuxin Liu
+  - Cheng Deng
+  - Yu Qi
+  - Zhaopeng Gu
+  - Yao Huang
+  - Yucheng Shi
+  - Xuehai He
+  - Yuxiao Chen
+  - Yu-Xiong Wang
+  - Mengdi Wang
+  venue: arXiv 2024
+  code_url: ''
+  project_url: ''
+  abstract: Surveys LLM-based agents specifically for game environments. Categorizes
+    approaches for NPC behavior, game content generation, player modeling, and game
+    testing. Discusses challenges in real-time decision-making and interactive environments.
+  tags:
+  - survey
+- title: 'Embodied AI: A Survey on Learning, Reasoning and Planning for embodied agents'
+  date: 2023-10
+  url: https://arxiv.org/abs/2310.02531
+  agent_type: embodied-agent
+  environment: simulated
+  capability: perception
+  authors:
+  - Zhenfei Yin
+  - Jiaman Wu
+  - Ruohan Zhang
+  - Yunze Liu
+  - Jiaqi Liu
+  - Yongxin Wang
+  - Zhongang Qi
+  - Yuqing Wang
+  - Chengshu Li
+  - Cem Gokmen
+  - Roberto Martin-Martin
+  - Jiajun Wu
+  - Li Fei-Fei
+  venue: arXiv 2023
+  code_url: ''
+  project_url: ''
+  abstract: A comprehensive survey on embodied AI covering perception, learning, reasoning,
+    and planning for embodied agents. Reviews simulation platforms, benchmarks, and
+    real-world deployment challenges for embodied intelligence.
+  tags:
+  - survey
+- title: 'Large Language Models for Robotics: A Survey'
+  date: 2024-04
+  url: https://arxiv.org/abs/2404.07247
+  agent_type: embodied-agent
+  environment: simulated
+  capability: planning
+  authors:
+  - Zhanghao Wu
+  - Yi Zhu
+  - Jiazheng Liu
+  - Yifeng Zhu
+  - Jiajun Wu
+  - Zhuo Xu
+  - Yang Gao
+  - Yaodong Yang
+  venue: arXiv 2024
+  code_url: ''
+  project_url: ''
+  abstract: Surveys the integration of large language models into robotics systems.
+    Covers code generation for robot control, VLM-based perception, task planning,
+    and sim-to-real transfer. Discusses foundation models for general-purpose robotics.
+  tags:
+  - survey
+- title: 'World Models for Embodied Agents: A Survey'
+  date: 2024-05
+  url: https://arxiv.org/abs/2405.03204
+  agent_type: planning-agent
+  environment: simulated
+  capability: generative
+  authors:
+  - Wentao Zhu
+  - Zhengkai Chen
+  - Ying Yin
+  - Ruohong Li
+  - Gang Wang
+  - Shenghong Xu
+  venue: arXiv 2024
+  code_url: ''
+  project_url: ''
+  abstract: A comprehensive survey of world models for embodied agents. Covers generative
+    models for environment simulation, dynamics learning, imagination-based planning,
+    and their applications in robotics and game AI.
+  tags:
+  - survey
+- title: 'SayCan: Grounding Language in Robotic Affordances'
+  date: 2022-04
+  url: https://arxiv.org/abs/2204.01691
+  agent_type: embodied-agent
+  environment: simulated
+  capability: planning
+  authors:
+  - Michael Ahn
+  - Anthony Brohan
+  - Yevgen Chebotar
+  - Orion Brown
+  - Nadia Figueroa
+  - Karol Hausman
+  - Sergey Levine
+  - Leila Takayama
+  - Chelsea Finn
+  - Fei-Fei Li
+  - Robert Bajcsy
+  - Ankur Handa
+  venue: CoRL 2022
+  code_url: ''
+  project_url: ''
+  abstract: Grounds language models in the physical world by using an LLM to propose
+    high-level actions and a value function to select them based on affordance. Enables
+    robots to follow natural language instructions in real-world tasks.
+  tags: []
+- title: 'RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control'
+  date: 2023-07
+  url: https://arxiv.org/abs/2307.15818
+  agent_type: embodied-agent
+  environment: simulated
+  capability: perception
+  authors:
+  - Anthony Brohan
+  - Noah Brown
+  - Jeremy Carbajal
+  - Yevgen Chebotar
+  - Omar Cortes
+  - Bryan Eysenbach
+  - Chelsea Finn
+  - Keerthana Gopalakrishnan
+  - Karol Hausman
+  - Alex Herzog
+  - Jasmine Hsu
+  - Brian Ichter
+  - Varun Tolani
+  - Yifei Xing, Ted Xiao
+  - Paul Wohlhart
+  - Fei-Fei Li
+  - Sergey Levine
+  - Quan Vuong
+  venue: CoRL 2023
+  code_url: ''
+  project_url: ''
+  abstract: A vision-language-action model that transfers knowledge from web-scale
+    vision-language models to robotic control. Produces robotic actions directly from
+    visual and language inputs, demonstrating broad generalization capabilities.
+  tags: []
+- title: 'Octo: An Open-Source Generalist Robot Policy'
+  date: 2023-10
+  url: https://arxiv.org/abs/2305.08919
+  agent_type: embodied-agent
+  environment: simulated
+  capability: planning
+  authors:
+  - Octo Team
+  venue: RSS 2024
+  code_url: https://github.com/octo-models/octo
+  project_url: ''
+  abstract: An open-source generalist robot policy trained on diverse robot manipulation
+    data from multiple labs. Demonstrates strong generalization to new environments,
+    tasks, and embodiments through web-scale pretraining.
+  tags:
+  - open-source
+- title: 'RoboAgent: Generalization-Capable Robotic Agents with Large Language Models'
+  date: 2024-04
+  url: https://arxiv.org/abs/2404.02723
+  agent_type: embodied-agent
+  environment: simulated
+  capability: planning
+  authors:
+  - Shridhar Sagar
+  - Mohit Sharma
+  - Abhinav Shrivastava
+  - Ankit Goyal
+  - Anurag Arnal
+  - Oliver Kroemer
+  venue: CoRL 2024
+  code_url: https://github.com/roboplanet/roboagent
+  project_url: ''
+  abstract: Leverages large language models to create robotic agents that generalize
+    across tasks, environments, and objects. Uses LLMs for task decomposition, code
+    generation for control policies, and visual grounding for object manipulation.
+  tags:
+  - open-source
+- title: 'Co-LLM-Agents: Collaborative LLM Agents for Game Research'
+  date: 2024-05
+  url: https://arxiv.org/abs/2405.09981
+  agent_type: multi-agent
+  environment: simulated
+  capability: planning
+  authors:
+  - Rui Zhao
+  - Shuai Yuan
+  - Junchen Liu
+  - Yuan Li
+  - Junlan Feng
+  - Yingcai Pan
+  venue: arXiv 2024
+  code_url: ''
+  project_url: ''
+  abstract: Proposes a collaborative multi-agent framework where LLM agents take on
+    different roles (game designer, developer, tester, player) to collectively develop
+    and evaluate game content in simulated environments.
+  tags: []
+- title: How LLMs are Shaping the Future of Virtual Reality
+  date: 2025-08
+  url: https://arxiv.org/abs/2508.00737
+  agent_type: npc-character
+  environment: vr-xr
+  capability: social
+  abstract: The integration of Large Language Models (LLMs) into Virtual Reality (VR)
+    games marks a paradigm shift in the design of immersive, adaptive, and intelligent
+    digital experiences. This paper presents a ...
+  tags:
+  - survey
+- title: An Empirical Evaluation of AI-Powered Non-Player Characters' Perceived Realism
+    and Performance in Virtual Reality Environments
+  date: 2025-07
+  url: https://arxiv.org/abs/2507.10469
+  agent_type: npc-character
+  environment: vr-xr
+  capability: social
+  abstract: Advancements in artificial intelligence (AI) have significantly enhanced
+    the realism and interactivity of non-player characters (NPCs) in virtual reality
+    (VR), creating more engaging and believable us...
+  tags:
+  - evaluation
+- title: 'CUIfy the XR: An Open-Source Package to Embed LLM-powered Conversational
+    Agents in XR'
+  date: 2024-11
+  url: https://arxiv.org/abs/2411.04671
+  agent_type: npc-character
+  environment: vr-xr
+  capability: dialogue
+  abstract: Recent developments in computer graphics, machine learning, and sensor
+    technologies enable numerous opportunities for extended reality (XR) setups for
+    everyday life, from skills training to entertainm...
+  tags:
+  - open-source
+- title: 'Integrating Personality into Digital Humans: A Review of LLM-Driven Approaches
+    for Virtual Reality'
+  date: 2025-02
+  url: https://arxiv.org/abs/2503.16457
+  agent_type: npc-character
+  environment: vr-xr
+  capability: social
+  abstract: The integration of large language models (LLMs) into virtual reality (VR)
+    environments has opened new pathways for creating more immersive and interactive
+    digital humans. By leveraging the generative ...
+  tags:
+  - survey
+- title: Exploring User Acceptance and Concerns toward LLM-powered Conversational
+    Agents in Immersive Extended Reality
+  date: 2025-12
+  url: https://arxiv.org/abs/2512.15343
+  agent_type: npc-character
+  environment: vr-xr
+  capability: dialogue
+  abstract: The rapid development of generative artificial intelligence (AI) and large
+    language models (LLMs), and the availability of services that make them accessible,
+    have led the general public to begin inco...
+  tags:
+  - evaluation
+- title: 'Reading the Mood Behind Words: Integrating Prosody-Derived Emotional Context
+    into Socially Responsive VR Agents'
+  date: 2026-03
+  url: https://arxiv.org/abs/2603.09324
+  agent_type: npc-character
+  environment: vr-xr
+  capability: social
+  abstract: In VR interactions with embodied conversational agents, users' emotional
+    intent is often conveyed more by how something is said than by what is said. However,
+    most VR agent pipelines rely on speech-to...
+- title: The influence of persona and conversational task on social interactions with
+    a LLM-controlled embodied conversational agent
+  date: 2024-11
+  url: https://arxiv.org/abs/2411.05653
+  agent_type: npc-character
+  environment: vr-xr
+  capability: social
+  abstract: Large Language Models (LLMs) have demonstrated remarkable capabilities
+    in conversational tasks. Embodying an LLM as a virtual human allows users to engage
+    in face-to-face social interactions in Virtua...
+  tags:
+  - evaluation
+- title: 'UNSEEN: A Cross-Stack LLM Unlearning Defense against AR-LLM Social Engineering
+    Attacks'
+  date: 2026-04
+  url: https://arxiv.org/abs/2604.23141
+  agent_type: npc-character
+  environment: mixed-reality
+  capability: social
+  abstract: Emerging AR-LLM-based Social Engineering attack (e.g., SEAR) is at the
+    edge of posing great threats to real-world social life. In such AR-LLM-SE attack,
+    the attacker can leverage AR (Augmented Reality...
+  tags:
+  - safety
+- title: On the Feasibility of Using MultiModal LLMs to Execute AR Social Engineering
+    Attacks
+  date: 2025-04
+  url: https://arxiv.org/abs/2504.13209
+  agent_type: npc-character
+  environment: mixed-reality
+  capability: social
+  abstract: Augmented Reality (AR) and Multimodal Large Language Models (LLMs) are
+    rapidly evolving, providing unprecedented capabilities for human-computer interaction.
+    However, their integration introduces a ne...
+  tags:
+  - safety
+- title: 'Evaluating Social Acceptance of eXtended Reality (XR) Agent Technology:
+    A User Study (Extended Version)'
+  date: 2025-07
+  url: https://arxiv.org/abs/2507.16562
+  agent_type: npc-character
+  environment: vr-xr
+  capability: social
+  abstract: In this paper, we present the findings of a user study that evaluated
+    the social acceptance of eXtended Reality (XR) agent technology, focusing on a
+    remotely accessible, web-based XR training system d...
+  tags:
+  - evaluation
+- title: 'Safe Guard: an LLM-agent for Real-time Voice-based Hate Speech Detection
+    in Social Virtual Reality'
+  date: 2024-09
+  url: https://arxiv.org/abs/2409.15623
+  agent_type: npc-character
+  environment: vr-xr
+  capability: social
+  abstract: In this paper, we present Safe Guard, an LLM-agent for the detection of
+    hate speech in voice-based interactions in social VR (VRChat). Our system leverages
+    Open AI GPT and audio feature extraction for...
+  tags:
+  - safety
+  - real-time
+- title: 'PhySE: A Psychological Framework for Real-Time AR-LLM Social Engineering
+    Attacks'
+  date: 2026-04
+  url: https://arxiv.org/abs/2604.23148
+  agent_type: npc-character
+  environment: mixed-reality
+  capability: social
+  abstract: The emerging threat of AR-LLM-based Social Engineering (AR-LLM-SE) attacks
+    (e.g. SEAR) poses a significant risk to real-world social interactions. In such
+    an attack, a malicious actor uses Augmented R...
+  tags:
+  - safety
+- title: 'SEAR: A Multimodal Dataset for Analyzing AR-LLM-Driven Social Engineering
+    Behaviors'
+  date: 2025-05
+  url: https://arxiv.org/abs/2505.24458
+  agent_type: npc-character
+  environment: mixed-reality
+  capability: social
+  abstract: The SEAR Dataset is a novel multimodal resource designed to study the
+    emerging threat of social engineering (SE) attacks orchestrated through augmented
+    reality (AR) and multimodal large language model...
+  tags:
+  - dataset
+  - safety
+- title: 'SocialMind: LLM-based Proactive AR Social Assistive System with Human-like
+    Perception for In-situ Live Interactions'
+  date: 2024-12
+  url: https://arxiv.org/abs/2412.04036
+  agent_type: npc-character
+  environment: mixed-reality
+  capability: social
+  abstract: Social interactions are fundamental to human life. The recent emergence
+    of large language models (LLMs)-based virtual assistants has demonstrated their
+    potential to revolutionize human interactions an...
+  tags:
+  - real-time
+- title: 'Livia: An Emotion-Aware AR Companion Powered by Modular AI Agents and Progressive
+    Memory Compression'
+  date: 2025-08
+  url: https://arxiv.org/abs/2509.05298
+  agent_type: npc-character
+  environment: mixed-reality
+  capability: social
+  abstract: Loneliness and social isolation pose significant emotional and health
+    challenges, prompting the development of technology-based solutions for companionship
+    and emotional support. This paper introduces...
+  tags:
+  - memory
+- title: Mitigating Response Delays in Free-Form Conversations with LLM-powered Intelligent
+    Virtual Agents
+  date: 2025-07
+  url: https://arxiv.org/abs/2507.22352
+  agent_type: npc-character
+  environment: vr-xr
+  capability: dialogue
+  abstract: We investigated the challenges of mitigating response delays in free-form
+    conversations with virtual agents powered by Large Language Models (LLMs) within
+    Virtual Reality (VR). For this, we used conve...
+  tags:
+  - real-time
+- title: 'ELLMA-T: an Embodied LLM-agent for Supporting English Language Learning
+    in Social VR'
+  date: 2024-10
+  url: https://arxiv.org/abs/2410.02406
+  agent_type: npc-character
+  environment: vr-xr
+  capability: dialogue
+  abstract: Many people struggle with learning a new language, with traditional tools
+    falling short in providing contextualized learning tailored to each learner's
+    needs. The recent development of large language ...
+- title: Takeaways from Applying LLM Capabilities to Multiple Conversational Avatars
+    in a VR Pilot Study
+  date: 2024-12
+  url: https://arxiv.org/abs/2501.00168
+  agent_type: npc-character
+  environment: vr-xr
+  capability: dialogue
+  abstract: We present a virtual reality (VR) environment featuring conversational
+    avatars powered by a locally-deployed LLM, integrated with automatic speech recognition
+    (ASR), text-to-speech (TTS), and lip-sync...
+  tags:
+  - evaluation
+- title: Designing VR Simulation System for Clinical Communication Training with LLMs-Based
+    Embodied Conversational Agents
+  date: 2025-03
+  url: https://arxiv.org/abs/2503.01767
+  agent_type: npc-character
+  environment: vr-xr
+  capability: dialogue
+  abstract: VR simulation in Health Professions (HP) education demonstrates huge potential,
+    but fixed learning content with little customization limits its application beyond
+    lab environments. To address these li...
+- title: 'GenLARP: Enabling Immersive Live Action Role-Play through LLM-Generated
+    Worlds and Characters'
+  date: 2025-10
+  url: https://arxiv.org/abs/2510.14277
+  agent_type: npc-character
+  environment: vr-xr
+  capability: generative
+  abstract: We introduce GenLARP, a virtual reality (VR) system that transforms personalized
+    stories into immersive live action role-playing (LARP) experiences. GenLARP enables
+    users to act as both creators and p...
+- title: 'Storycaster: An AI System for Immersive Room-Based Storytelling'
+  date: 2025-10
+  url: https://arxiv.org/abs/2510.22857
+  agent_type: npc-character
+  environment: vr-xr
+  capability: generative
+  abstract: While Cave Automatic Virtual Environment (CAVE) systems have long enabled
+    room-scale virtual reality and various kinds of interactivity, their content has
+    largely remained predetermined. We present...
+- title: Behavioral and Symbolic Fillers as Delay Mitigation for Embodied Conversational
+    Agents in Virtual Reality
+  date: 2025-08
+  url: https://arxiv.org/abs/2508.11781
+  agent_type: npc-character
+  environment: vr-xr
+  capability: dialogue
+  abstract: When communicating with embodied conversational agents (ECAs) in virtual
+    reality, there might be delays in the responses of the agents lasting several
+    seconds, for example, due to more extensive compu...
+- title: What if Virtual Agents Had Scents? Users' Judgments of Virtual Agent Personality
+    and Appeals in Encounters
+  date: 2025-09
+  url: https://arxiv.org/abs/2509.11342
+  agent_type: npc-character
+  environment: vr-xr
+  capability: social
+  abstract: Incorporating multi-sensory cues into Virtual Reality (VR) can significantly
+    enhance user experiences, mirroring the multi-sensory interactions we encounter
+    in the real-world. Olfaction plays a crucia...
+  tags:
+  - evaluation
+- title: Design Space and Implementation of RAG-Based Avatars for Virtual Archaeology
+  date: 2026-03
+  url: https://arxiv.org/abs/2603.23353
+  agent_type: npc-character
+  environment: vr-xr
+  capability: dialogue
+  abstract: Immersive technologies, such as virtual and augmented reality, are transforming
+    digital heritage by enabling users to explore and interact with culturally significant
+    sites. It is now possible to view...
+- title: 'Dynamic Multimodal Expression Generation for LLM-Driven Pedagogical Agents:
+    From User Experience Perspective'
+  date: 2026-03
+  url: https://arxiv.org/abs/2603.09536
+  agent_type: npc-character
+  environment: vr-xr
+  capability: social
+  abstract: In virtual reality (VR) educational scenarios, Pedagogical agents (PAs)
+    enhance immersive learning through realistic appearances and interactive behaviors.
+    However, most existing PAs rely on static sp...
+- title: The Impact of Navigation on Proxemics in an Immersive VE with Conversational
+    Agents
+  date: 2025-02
+  url: https://arxiv.org/abs/2502.20990
+  agent_type: npc-character
+  environment: vr-xr
+  capability: social
+  abstract: As social VR grows in popularity, understanding how to optimise interactions
+    becomes increasingly important. Interpersonal distance (the physical space people
+    maintain between each other) is a key asp...
+  tags:
+  - evaluation
+- title: 'MM-Conv: A Multi-modal Conversational Dataset for Virtual Humans'
+  date: 2024-09
+  url: https://arxiv.org/abs/2410.00253
+  agent_type: npc-character
+  environment: simulated
+  capability: dialogue
+  abstract: In this paper, we present a novel dataset captured using a VR headset
+    to record conversations between participants within a physics simulator (AI2-THOR).
+    Our primary objective is to extend the field o...
+  tags:
+  - dataset
+- title: Exploring LLM-Powered Role and Action-Switching Pedagogical Agents for History
+    Education in Virtual Reality
+  date: 2025-05
+  url: https://arxiv.org/abs/2505.02699
+  agent_type: npc-character
+  environment: vr-xr
+  capability: dialogue
+  abstract: Multi-role pedagogical agents can create engaging and immersive learning
+    experiences, helping learners better understand knowledge in history learning.
+    However, existing pedagogical agents often strug...
+- title: 'I Can''t Join, But I Will Send My Agent: Stand-in Enhanced Asynchronous
+    Meetings (SEAM)'
+  date: 2025-08
+  url: https://arxiv.org/abs/2508.17676
+  agent_type: npc-character
+  environment: vr-xr
+  capability: social
+  abstract: We propose and explore the user experience of SEAM -- Stand-in Enhanced
+    Asynchronous Meetings -- virtual reality meetings in which embodied virtual agents
+    represent absent users. During the meeting, a...
+- title: 'Drama Engine: A Framework for Narrative Agents'
+  date: 2024-08
+  url: https://arxiv.org/abs/2408.11574
+  agent_type: npc-character
+  environment: simulated
+  capability: social
+  abstract: This technical report presents the Drama Engine, a novel framework for
+    agentic interaction with large language models designed for narrative purposes.
+    The framework adapts multi-agent system principle...
+- title: 'One Policy, Infinite NPCs: Persona-Traceable Shared RL Policies for Scalable
+    Game Agents'
+  date: 2026-05
+  url: https://arxiv.org/abs/2605.23652
+  agent_type: npc-character
+  environment: game-engine
+  capability: social
+  abstract: On a 300-persona life-simulation benchmark, pcsp achieves compositional
+    zero-shot persona identification up to 17x above chance, Spearman rho approx 0.73
+    semantic-behavioral alignment, and 22x faster ...
+- title: 'CharacterBox: Evaluating the Role-Playing Capabilities of LLMs in Text-Based
+    Virtual Worlds'
+  date: 2024-12
+  url: https://arxiv.org/abs/2412.05631
+  agent_type: npc-character
+  environment: simulated
+  capability: social
+  abstract: Role-playing is a crucial capability of Large Language Models (LLMs),
+    enabling a wide range of practical applications, including intelligent non-player
+    characters, digital twins, and emotional compani...
+  tags:
+  - benchmark
+  - evaluation
+- title: 'Deflanderization for Game Dialogue: Balancing Character Authenticity with
+    Task Execution in LLM-based NPCs'
+  date: 2025-10
+  url: https://arxiv.org/abs/2510.13586
+  agent_type: npc-character
+  environment: game-engine
+  capability: dialogue
+  abstract: The emergence of large language models (LLMs) has opened new opportunities
+    for creating dynamic non-player characters (NPCs) in gaming environments, enabling
+    both functional task execution and persona...
+- title: 'From World-Gen to Quest-Line: A Dependency-Driven Prompt Pipeline for Coherent
+    RPG Generation'
+  date: 2026-04
+  url: https://arxiv.org/abs/2604.25482
+  agent_type: npc-character
+  environment: simulated
+  capability: generative
+  abstract: Large Language Models (LLMs) have shown strong potential for narrative
+    generation, but their use in complex, multi-layered role-playing game (RPG) worlds
+    is still limited by issues of coherence, contr...
+- title: Static Vs. Agentic Game Master AI for Facilitating Solo Role-Playing Experiences
+  date: 2025-02
+  url: https://arxiv.org/abs/2502.19519
+  agent_type: npc-character
+  environment: simulated
+  capability: social
+  abstract: This paper presents a game master AI for single-player role-playing games.
+    The AI is designed to deliver interactive text-based narratives and experiences
+    typically associated with multiplayer tableto...
+- title: 'IVIE: A Neuro-symbolic Approach to Incremental and Validated Generation
+    of Interactive Fiction Worlds'
+  date: 2026-06
+  url: https://arxiv.org/abs/2606.13348
+  agent_type: npc-character
+  environment: simulated
+  capability: generative
+  abstract: 'Computational creativity in Interactive Fiction faces a fundamental tension:
+    Large Language Models (LLM) may produce creative narratives but struggle with
+    world coherence, while symbolic systems ensur...'
+- title: 'AsynFusion: Towards Asynchronous Latent Consistency Models for Decoupled
+    Whole-Body Audio-Driven Avatars'
+  date: 2025-05
+  url: https://arxiv.org/abs/2505.15058
+  agent_type: npc-character
+  environment: simulated
+  capability: generative
+  abstract: Whole-body audio-driven avatar pose and expression generation is a critical
+    task for creating lifelike digital humans and enhancing the capabilities of interactive
+    virtual agents, with wide-ranging ap...
+  tags:
+  - real-time
+- title: Evaluation of Generative Models for Emotional 3D Animation Generation in
+    VR
+  date: 2025-12
+  url: https://arxiv.org/abs/2512.16081
+  agent_type: npc-character
+  environment: vr-xr
+  capability: generative
+  abstract: Social interactions incorporate nonverbal signals to convey emotions alongside
+    speech, including facial expressions and body gestures. Generative models have
+    demonstrated promising results in creating...
+  tags:
+  - evaluation
+- title: Learning to Generate Pointing Gestures in Situated Embodied Conversational
+    Agents
+  date: 2025-09
+  url: https://arxiv.org/abs/2509.12507
+  agent_type: npc-character
+  environment: simulated
+  capability: social
+  abstract: One of the main goals of robotics and intelligent agent research is to
+    enable natural communication with humans in physically situated settings. While
+    recent work has focused on verbal modes such as l...
+- title: Achieving Effective Virtual Reality Interactions via Acoustic Gesture Recognition
+    based on Large Language Models
+  date: 2025-11
+  url: https://arxiv.org/abs/2511.07085
+  agent_type: embodied-agent
+  environment: vr-xr
+  capability: perception
+  abstract: Natural and efficient interaction remains a critical challenge for virtual
+    reality and augmented reality (VR/AR) systems. Vision-based gesture recognition
+    suffers from high computational cost, sensiti...
+  tags:
+  - real-time
+- title: 'Beyond Static Instruction: A Multi-agent AI Framework for Adaptive Augmented
+    Reality Robot Training'
+  date: 2026-01
+  url: https://arxiv.org/abs/2603.00016
+  agent_type: multi-agent
+  environment: mixed-reality
+  capability: planning
+  abstract: Augmented Reality (AR) offers powerful visualization capabilities for
+    industrial robot training, yet current interfaces remain predominantly static,
+    failing to account for learners' diverse cognitive ...
+- title: 'An Embodied AR Navigation Agent: Integrating BIM with Retrieval-Augmented
+    Generation for Language Guidance'
+  date: 2025-08
+  url: https://arxiv.org/abs/2508.16602
+  agent_type: embodied-agent
+  environment: mixed-reality
+  capability: navigation
+  abstract: Delivering intelligent and adaptive navigation assistance in augmented
+    reality (AR) requires more than visual cues, as it demands systems capable of
+    interpreting flexible user intent and reasoning ove...
+  tags:
+  - real-time
+- title: 'Deco: Extending Personal Physical Objects into Pervasive AI Companion through
+    a Dual-Embodiment Framework'
+  date: 2026-05
+  url: https://arxiv.org/abs/2605.03882
+  agent_type: npc-character
+  environment: mixed-reality
+  capability: social
+  abstract: Individuals frequently form deep attachments to physical objects (e.g.,
+    plush toys) that usually cannot sense or respond to their emotions. While AI companions
+    offer responsiveness and personalization...
+  tags:
+  - memory
+- title: YETI (YET to Intervene) Proactive Interventions by Multimodal AI Agents in
+    Augmented Reality Tasks
+  date: 2025-01
+  url: https://arxiv.org/abs/2501.09355
+  agent_type: embodied-agent
+  environment: mixed-reality
+  capability: planning
+  abstract: Multimodal AI Agents are AI models that have the capability of interactively
+    and cooperatively assisting human users to solve day-to-day tasks. Augmented Reality
+    (AR) head worn devices can uniquely im...
+- title: 'Self++: Co-Determined Agency for Human--AI Symbiosis in Extended Reality'
+  date: 2026-03
+  url: https://arxiv.org/abs/2603.28306
+  agent_type: embodied-agent
+  environment: vr-xr
+  capability: planning
+  abstract: Self++ is a design blueprint for human-AI symbiosis in extended reality
+    (XR) that preserves human authorship while still benefiting from increasingly
+    capable AI agents. Because XR can shape both perce...
+- title: 'PILAR: Personalizing Augmented Reality Interactions with LLM-based Human-Centric
+    and Trustworthy Explanations for Daily Use Cases'
+  date: 2025-12
+  url: https://arxiv.org/abs/2512.17172
+  agent_type: embodied-agent
+  environment: mixed-reality
+  capability: social
+  abstract: Artificial intelligence (AI)-driven augmented reality (AR) systems are
+    becoming increasingly integrated into daily life, and with this growth comes a
+    greater need for explainability in real-time user ...
+- title: 'Satori: Towards Proactive AR Assistant with Belief-Desire-Intention User
+    Modeling'
+  date: 2024-10
+  url: https://arxiv.org/abs/2410.16668
+  agent_type: embodied-agent
+  environment: mixed-reality
+  capability: planning
+  abstract: Augmented Reality (AR) assistance is increasingly used for supporting
+    users with physical tasks like assembly and cooking. However, most systems rely
+    on reactive responses triggered by user input, ove...
+- title: 'LabOS: The AI-XR Co-Scientist That Sees and Works With Humans'
+  date: 2025-10
+  url: https://arxiv.org/abs/2510.14861
+  agent_type: embodied-agent
+  environment: mixed-reality
+  capability: perception
+  abstract: Modern science advances fastest when thought meets action. LabOS represents
+    the first AI co-scientist that unites computational reasoning with physical experimentation
+    through multimodal perception, s...
+- title: 'Words into World: A Task-Adaptive Agent for Language-Guided Spatial Retrieval
+    in AR'
+  date: 2025-11
+  url: https://arxiv.org/abs/2512.00294
+  agent_type: embodied-agent
+  environment: mixed-reality
+  capability: perception
+  abstract: Traditional augmented reality (AR) systems predominantly rely on fixed
+    class detectors or fiducial markers, limiting their ability to interpret complex,
+    open-vocabulary natural language queries. We pr...
+- title: 'ARChef: An iOS-Based Augmented Reality Cooking Assistant Powered by Multimodal
+    Gemini LLM'
+  date: 2024-12
+  url: https://arxiv.org/abs/2412.00627
+  agent_type: embodied-agent
+  environment: mixed-reality
+  capability: planning
+  abstract: Cooking meals can be difficult, causing many to resort to cookbooks and
+    online recipes. However, relying on these traditional methods of cooking often
+    results in missing ingredients, nutritional hazar...
+- title: 'Teaching LLMs to See and Guide: Context-Aware Real-Time Assistance in Augmented
+    Reality'
+  date: 2025-11
+  url: https://arxiv.org/abs/2511.00730
+  agent_type: embodied-agent
+  environment: mixed-reality
+  capability: perception
+  abstract: The growing adoption of augmented and virtual reality (AR and VR) technologies
+    in industrial training and on-the-job assistance has created new opportunities
+    for intelligent, context-aware support sys...
+  tags:
+  - real-time
+- title: Everyday AR through AI-in-the-Loop
+  date: 2024-12
+  url: https://arxiv.org/abs/2412.12681
+  agent_type: embodied-agent
+  environment: mixed-reality
+  capability: perception
+  abstract: This workshop brings together experts and practitioners from augmented
+    reality (AR) and artificial intelligence (AI) to shape the future of AI-in-the-loop
+    everyday AR experiences. With recent advancem...
+- title: Designing Memory-Augmented AR Agents for Spatiotemporal Reasoning in Personalized
+    Task Assistance
+  date: 2025-08
+  url: https://arxiv.org/abs/2508.08774
+  agent_type: embodied-agent
+  environment: mixed-reality
+  capability: planning
+  abstract: Augmented Reality (AR) systems are increasingly integrating foundation
+    models, such as Multimodal Large Language Models (MLLMs), to provide more context-aware
+    and adaptive user experiences. This integ...
+  tags:
+  - memory
+- title: 'From Voices to Worlds: Developing an AI-Powered Framework for 3D Object
+    Generation in Augmented Reality'
+  date: 2025-03
+  url: https://arxiv.org/abs/2503.16474
+  agent_type: embodied-agent
+  environment: mixed-reality
+  capability: generative
+  abstract: This paper presents Matrix, an advanced AI-powered framework designed
+    for real-time 3D object generation in Augmented Reality (AR) environments. By
+    integrating a cutting-edge text-to-3D generative AI ...
+- title: Generative AI Framework for 3D Object Generation in Augmented Reality
+  date: 2025-02
+  url: https://arxiv.org/abs/2502.15869
+  agent_type: embodied-agent
+  environment: mixed-reality
+  capability: generative
+  abstract: This thesis presents a framework that integrates state-of-the-art generative
+    AI models for real-time creation of three-dimensional (3D) objects in augmented
+    reality (AR) environments. The primary goal...
+- title: 'Tell-XR: Conversational End-User Development of XR Automations'
+  date: 2025-04
+  url: https://arxiv.org/abs/2504.09104
+  agent_type: embodied-agent
+  environment: vr-xr
+  capability: planning
+  abstract: The availability of extended reality (XR) devices has widened their adoption,
+    yet authoring interactive experiences remains complex for non-programmers. We
+    introduce Tell-XR, an intelligent agent leve...
+- title: Bridging Industrial Expertise and XR with LLM-Powered Conversational Agents
+  date: 2025-04
+  url: https://arxiv.org/abs/2504.05527
+  agent_type: npc-character
+  environment: vr-xr
+  capability: dialogue
+  abstract: This paper introduces a novel integration of Retrieval-Augmented Generation
+    (RAG) enhanced Large Language Models (LLMs) with Extended Reality (XR) technologies
+    to address knowledge transfer challenges...
+- title: 'Sensible Agent: A Framework for Unobtrusive Interaction with Proactive AR
+    Agents'
+  date: 2025-09
+  url: https://arxiv.org/abs/2509.09255
+  agent_type: embodied-agent
+  environment: mixed-reality
+  capability: perception
+  abstract: Proactive AR agents promise context-aware assistance, but their interactions
+    often rely on explicit voice prompts or responses, which can be disruptive or
+    socially awkward. We introduce Sensible Agent...
+- title: Can You Move These Over There? An LLM-based VR Mover for Supporting Object
+    Manipulation
+  date: 2025-02
+  url: https://arxiv.org/abs/2502.02201
+  agent_type: embodied-agent
+  environment: vr-xr
+  capability: planning
+  abstract: In our daily lives, we can naturally convey instructions for the spatial
+    manipulation of objects using words and gestures. Transposing this form of interaction
+    into virtual reality (VR) object manipul...
+- title: 'Robo-Saber: Generating and Simulating Virtual Reality Players'
+  date: 2026-02
+  url: https://arxiv.org/abs/2602.18319
+  agent_type: embodied-agent
+  environment: vr-xr
+  capability: generative
+  abstract: We present the first motion generation system for playtesting virtual
+    reality (VR) games. Our player model generates VR headset and handheld controller
+    movements from in-game object arrangements, guid...
+- title: 'RAG-VR: Leveraging Retrieval-Augmented Generation for 3D Question Answering
+    in VR Environments'
+  date: 2025-04
+  url: https://arxiv.org/abs/2504.08256
+  agent_type: embodied-agent
+  environment: vr-xr
+  capability: dialogue
+  abstract: Recent advances in large language models (LLMs) provide new opportunities
+    for context understanding in virtual reality (VR). However, VR contexts are often
+    highly localized and personalized, limiting ...
+- title: 'ComboBench: Can LLMs Manipulate Physical Devices to Play Virtual Reality
+    Games?'
+  date: 2025-10
+  url: https://arxiv.org/abs/2510.24706
+  agent_type: embodied-agent
+  environment: vr-xr
+  capability: perception
+  abstract: Virtual Reality (VR) games require players to translate high-level semantic
+    actions into precise device manipulations using controllers and head-mounted displays
+    (HMDs). While humans intuitively perfo...
+  tags:
+  - benchmark
+- title: Understanding the Use of a Large Language Model-Powered Guide to Make Virtual
+    Reality Accessible for Blind and Low Vision People
+  date: 2026-03
+  url: https://arxiv.org/abs/2603.09964
+  agent_type: npc-character
+  environment: vr-xr
+  capability: navigation
+  abstract: As social virtual reality (VR) grows more popular, addressing accessibility
+    for blind and low vision (BLV) users is increasingly critical. Researchers have
+    proposed an AI "sighted guide" to help users...
+- title: 'VRScout: Towards Real-Time, Autonomous Testing of Virtual Reality Games'
+  date: 2025-09
+  url: https://arxiv.org/abs/2511.00002
+  agent_type: embodied-agent
+  environment: vr-xr
+  capability: navigation
+  abstract: Virtual Reality (VR) has rapidly become a mainstream platform for gaming
+    and interactive experiences, yet ensuring the quality, safety, and appropriateness
+    of VR content remains a pressing challenge. ...
+  tags:
+  - open-source
+  - real-time
+- title: 'AIvaluateXR: An Evaluation Framework for on-Device AI in XR with Benchmarking
+    Results'
+  date: 2025-02
+  url: https://arxiv.org/abs/2502.15761
+  agent_type: embodied-agent
+  environment: vr-xr
+  capability: perception
+  abstract: The deployment of large language models (LLMs) on extended reality (XR)
+    devices has great potential to advance the field of human-AI interaction. In the
+    case of direct, on-device model inference, sele...
+  tags:
+  - benchmark
+  - evaluation
+- title: 'VRExplorer: A Model-based Approach for Semi-Automated Testing of Virtual
+    Reality Scenes'
+  date: 2026-07
+  url: https://arxiv.org/abs/2607.10174
+  agent_type: embodied-agent
+  environment: vr-xr
+  capability: navigation
+  abstract: With the proliferation of Virtual Reality (VR) markets, VR applications
+    are rapidly expanding in scale and complexity, thereby driving an urgent need
+    for assuring VR software quality. Different from t...
+- title: 'SIAgent: Spatial Interaction Agent via LLM-powered Eye-Hand Motion Intent
+    Understanding in VR'
+  date: 2026-02
+  url: https://arxiv.org/abs/2603.00522
+  agent_type: embodied-agent
+  environment: vr-xr
+  capability: perception
+  abstract: Eye-hand coordinated interaction is becoming a mainstream interaction
+    modality in Virtual Reality (VR) user interfaces.Current paradigms for this multimodal
+    interaction require users to learn predefin...
+- title: Exploring Context-aware and LLM-driven Locomotion for Immersive Virtual Reality
+  date: 2025-04
+  url: https://arxiv.org/abs/2504.17331
+  agent_type: embodied-agent
+  environment: vr-xr
+  capability: navigation
+  abstract: Locomotion plays a crucial role in shaping the user experience within
+    virtual reality environments. In particular, hands-free locomotion offers a valuable
+    alternative by supporting accessibility and f...
+- title: 'Beyond Conversations: Spatially-Anchored Previews for Intent Disambiguation
+    in LLM-Assisted Geometry Editing in Virtual Reality'
+  date: 2026-07
+  url: https://arxiv.org/abs/2607.23201
+  agent_type: embodied-agent
+  environment: vr-xr
+  capability: planning
+  abstract: User intent disambiguation remains a key challenge in intelligent interactive
+    systems. While they have been widely studied in dialogue systems in 2D interfaces,
+    research on how intent disambiguation c...
+- title: 'LLMER: Crafting Interactive Extended Reality Worlds with JSON Data Generated
+    by Large Language Models'
+  date: 2025-02
+  url: https://arxiv.org/abs/2502.02441
+  agent_type: embodied-agent
+  environment: vr-xr
+  capability: generative
+  abstract: The integration of Large Language Models (LLMs) like GPT-4 with Extended
+    Reality (XR) technologies offers the potential to build truly immersive XR environments
+    that interact with human users through ...
+  tags:
+  - open-source
+- title: 'XR Blocks: Accelerating Human-centered AI + XR Innovation'
+  date: 2025-09
+  url: https://arxiv.org/abs/2509.25504
+  agent_type: embodied-agent
+  environment: vr-xr
+  capability: generative
+  abstract: We are on the cusp where Artificial Intelligence (AI) and Extended Reality
+    (XR) are converging to unlock new paradigms of interactive computing. However,
+    a significant gap exists between the ecosystem...
+  tags:
+  - open-source
+- title: 'Navigation Pixie: Implementation and Empirical Study Toward On-demand Navigation
+    Agents in Commercial Metaverse'
+  date: 2025-08
+  url: https://arxiv.org/abs/2508.03216
+  agent_type: embodied-agent
+  environment: vr-xr
+  capability: navigation
+  abstract: While commercial metaverse platforms offer diverse user-generated content,
+    they lack effective navigation assistance that can dynamically adapt to users'
+    interests and intentions. Although previous re...
+- title: 'See What I Imagine, Imagine What I See: Human-AI Co-Creation System for
+    360 Panoramic Video Generation in VR'
+  date: 2025-01
+  url: https://arxiv.org/abs/2501.15456
+  agent_type: embodied-agent
+  environment: vr-xr
+  capability: generative
+  abstract: The emerging field of panoramic video generation from text and image prompts
+    unlocks new creative possibilities in virtual reality (VR), addressing the limitations
+    of current immersive experiences, wh...
+- title: Large Language Models as Visualization Agents for Immersive Binary Reverse
+    Engineering
+  date: 2025-08
+  url: https://arxiv.org/abs/2508.13413
+  agent_type: embodied-agent
+  environment: vr-xr
+  capability: perception
+  abstract: Immersive virtual reality (VR) offers affordances that may reduce cognitive
+    complexity in binary reverse engineering (RE), enabling embodied and external
+    cognition to augment the RE process through en...
+- title: 'EditRoom: LLM-parameterized Graph Diffusion for Composable 3D Room Layout
+    Editing'
+  date: 2024-10
+  url: https://arxiv.org/abs/2410.12836
+  agent_type: embodied-agent
+  environment: simulated
+  capability: generative
+  abstract: Given the steep learning curve of professional 3D software and the time-consuming
+    process of managing large 3D assets, language-guided 3D scene editing has significant
+    potential in fields such as virt...
+- title: 'SpatialGrammar: A Domain-Specific Language for LLM-Based 3D Indoor Scene
+    Generation'
+  date: 2026-04
+  url: https://arxiv.org/abs/2604.27555
+  agent_type: embodied-agent
+  environment: simulated
+  capability: generative
+  abstract: Automatically generating interactive 3D indoor scenes from natural language
+    is crucial for virtual reality, gaming, and embodied AI. However, existing LLM-based
+    approaches often suffer from spatial er...
+- title: 'CoGen3D: An Agentic Human-AI Co-Design Pipeline for 3D Asset Generation
+    for Virtual Reality'
+  date: 2026-07
+  url: https://arxiv.org/abs/2607.03731
+  agent_type: embodied-agent
+  environment: vr-xr
+  capability: generative
+  abstract: Creating 3D assets for virtual reality requires modeling expertise, which
+    restricts the authorship of immersive experiences. Existing generative AI tools
+    rely on unconstrained, command-driven promptin...
+- title: A Generative Approach to High Fidelity 3D Reconstruction from Text Data
+  date: 2025-03
+  url: https://arxiv.org/abs/2503.03664
+  agent_type: embodied-agent
+  environment: simulated
+  capability: generative
+  abstract: The convergence of generative artificial intelligence and advanced computer
+    vision technologies introduces a groundbreaking approach to transforming textual
+    descriptions into three-dimensional represe...
+- title: Text-to-3D Gaussian Splatting with Physics-Grounded Motion Generation
+  date: 2024-12
+  url: https://arxiv.org/abs/2412.05560
+  agent_type: embodied-agent
+  environment: simulated
+  capability: generative
+  abstract: Text-to-3D generation is a valuable technology in virtual reality and
+    digital content creation. While recent works have pushed the boundaries of text-to-3D
+    generation, producing high-fidelity 3D objec...
+- title: 'SceneWeaver: All-in-One 3D Scene Synthesis with an Extensible and Self-Reflective
+    Agent'
+  date: 2025-09
+  url: https://arxiv.org/abs/2509.20414
+  agent_type: embodied-agent
+  environment: simulated
+  capability: generative
+  abstract: Indoor scene synthesis has become increasingly important with the rise
+    of Embodied AI, which requires 3D environments that are not only visually realistic
+    but also physically plausible and functionall...
+- title: Context Matters! Relaxing Goals with LLMs for Feasible 3D Scene Planning
+  date: 2025-06
+  url: https://arxiv.org/abs/2506.15828
+  agent_type: embodied-agent
+  environment: simulated
+  capability: planning
+  abstract: Embodied agents need to plan and act reliably in real and complex 3D environments.
+    Classical planning (e.g., PDDL) offers structure and guarantees, but in practice
+    it fails under noisy perception and ...
+- title: 'LatticeWorld: A Multimodal Large Language Model-Empowered Framework for
+    Interactive Complex World Generation'
+  date: 2025-09
+  url: https://arxiv.org/abs/2509.05263
+  agent_type: embodied-agent
+  environment: simulated
+  capability: generative
+  abstract: Recent research has been increasingly focusing on developing 3D world
+    models that simulate complex real-world scenarios. World models have found broad
+    applications across various domains, including em...
+- title: 'HCVR Scene Generation: High Compatibility Virtual Reality Environment Generation
+    for Extended Redirected Walking'
+  date: 2026-01
+  url: https://arxiv.org/abs/2601.14679
+  agent_type: embodied-agent
+  environment: vr-xr
+  capability: generative
+  abstract: Natural walking enhances immersion in virtual environments (VEs), but
+    physical space limitations and obstacles hinder exploration, especially in large
+    virtual scenes. Redirected Walking (RDW) techniqu...
+- title: 'MetaDecorator: Generating Immersive Virtual Tours through Multimodality'
+  date: 2025-01
+  url: https://arxiv.org/abs/2501.16164
+  agent_type: embodied-agent
+  environment: vr-xr
+  capability: generative
+  abstract: MetaDecorator, is a framework that empowers users to personalize virtual
+    spaces. By leveraging text-driven prompts and image synthesis techniques, MetaDecorator
+    adorns static panoramas captured by 360...
+- title: 'Yo''City: Personalized and Boundless 3D Realistic City Scene Generation
+    via Self-Critic Expansion'
+  date: 2025-11
+  url: https://arxiv.org/abs/2511.18734
+  agent_type: embodied-agent
+  environment: simulated
+  capability: generative
+  abstract: Realistic 3D city generation is fundamental to a wide range of applications,
+    including virtual reality and digital twins. However, most existing methods rely
+    on training a single diffusion model, whic...
+- title: 'Grounded Gesture Generation: Language, Motion, and Space'
+  date: 2025-07
+  url: https://arxiv.org/abs/2507.04522
+  agent_type: npc-character
+  environment: simulated
+  capability: generative
+  abstract: Human motion generation has advanced rapidly in recent years, yet the
+    critical problem of creating spatially grounded, context-aware gestures has been
+    largely overlooked. Existing models typically spe...
+- title: 'PhyScensis: Physics-Augmented LLM Agents for Complex Physical Scene Arrangement'
+  date: 2026-02
+  url: https://arxiv.org/abs/2602.14968
+  agent_type: embodied-agent
+  environment: simulated
+  capability: generative
+  abstract: Automatically generating interactive 3D environments is crucial for scaling
+    up robotic data collection in simulation. While prior work has primarily focused
+    on 3D asset placement, it often overlooks t...
+- title: 'PhysAgent: Automating Physics-Based 4D Synthesis via Trajectory-Grounded
+    Multi-Agent Feedback'
+  date: 2026-06
+  url: https://arxiv.org/abs/2606.08688
+  agent_type: multi-agent
+  environment: simulated
+  capability: generative
+  abstract: Achieving fully automated, physically plausible 3D motion synthesis is
+    a core objective in graphics and generative AI. However, configuring complex environmental
+    force fields still relies entirely on ...
+- title: 'SAGE: Scalable Agentic 3D Scene Generation for Embodied AI'
+  date: 2026-02
+  url: https://arxiv.org/abs/2602.10116
+  agent_type: embodied-agent
+  environment: simulated
+  capability: generative
+  abstract: Real-world data collection for embodied agents remains costly and unsafe,
+    calling for scalable, realistic, and simulator-ready 3D environments. However,
+    existing scene-generation systems often rely on...
+  tags:
+  - open-source
+- title: 'Articraft: An Agentic System for Scalable Articulated 3D Asset Generation'
+  date: 2026-05
+  url: https://arxiv.org/abs/2605.15187
+  agent_type: embodied-agent
+  environment: simulated
+  capability: generative
+  abstract: A bottleneck in learning to understand articulated 3D objects is the lack
+    of large and diverse datasets. In this paper, we propose to leverage large language
+    models (LLMs) to close this gap and genera...
+- title: LLM-Driven 3D Scene Generation of Agricultural Simulation Environments
+  date: 2026-02
+  url: https://arxiv.org/abs/2602.11706
+  agent_type: embodied-agent
+  environment: simulated
+  capability: generative
+  abstract: Procedural generation techniques in 3D rendering engines have revolutionized
+    the creation of complex environments, reducing reliance on manual design. Recent
+    approaches using Large Language Models (LL...
+- title: 'PhysCodeBench: Benchmarking Physics-Aware Symbolic Simulation of 3D Scenes
+    via Self-Corrective Multi-Agent Refinement'
+  date: 2026-04
+  url: https://arxiv.org/abs/2604.23580
+  agent_type: multi-agent
+  environment: simulated
+  capability: generative
+  abstract: Physics-aware symbolic simulation of 3D scenes is critical for robotics,
+    embodied AI, and scientific computing, requiring models to understand natural
+    language descriptions of physical phenomena and t...
+  tags:
+  - benchmark
+- title: 'LogicEnvGen: Task-Logic Driven Generation of Diverse Simulated Environments
+    for Embodied AI'
+  date: 2026-01
+  url: https://arxiv.org/abs/2601.13556
+  agent_type: embodied-agent
+  environment: simulated
+  capability: generative
+  abstract: Simulated environments play an essential role in embodied AI, functionally
+    analogous to test cases in software engineering. However, existing environment
+    generation methods often emphasize visual real...
+  tags:
+  - open-source
+- title: 'SimWorld-Robotics: Synthesizing Photorealistic and Dynamic Urban Environments
+    for Multimodal Robot Navigation and Collaboration'
+  date: 2025-12
+  url: https://arxiv.org/abs/2512.10046
+  agent_type: multi-agent
+  environment: simulated
+  capability: generative
+  abstract: Recent advances in foundation models have shown promising results in developing
+    generalist robotics that can perform diverse tasks in open-ended scenarios given
+    multimodal inputs. However, current wor...
+  tags:
+  - open-source
+- title: 'Look-Before-Move: Narrative-Grounded World Visual Attention in Dynamic 3D
+    Story Worlds'
+  date: 2026-06
+  url: https://arxiv.org/abs/2606.26964
+  agent_type: embodied-agent
+  environment: simulated
+  capability: perception
+  abstract: As embodied AI and world models increasingly operate in dynamic 3D environments,
+    visual perception must move beyond passively interpreting given observations toward
+    actively deciding what to observe. ...
+- title: How to Enable LLM with 3D Capacity? A Survey of Spatial Reasoning in LLM
+  date: 2025-04
+  url: https://arxiv.org/abs/2504.05786
+  agent_type: embodied-agent
+  environment: simulated
+  capability: perception
+  abstract: 3D spatial understanding is essential in real-world applications such
+    as robotics, autonomous vehicles, virtual reality, and medical imaging. Recently,
+    Large Language Models (LLMs), having demonstrate...
+  tags:
+  - survey
+- title: '3D-Agent: Tri-Modal Multi-Agent Collaboration for Scalable 3D Object Annotation'
+  date: 2026-01
+  url: https://arxiv.org/abs/2601.04404
+  agent_type: multi-agent
+  environment: simulated
+  capability: perception
+  abstract: Driven by applications in autonomous driving robotics and augmented reality
+    3D object annotation presents challenges beyond 2D annotation including spatial
+    complexity occlusion and viewpoint inconsist...
+- title: 'MINDSTORES: Memory-Informed Neural Decision Synthesis for Task-Oriented
+    Reinforcement in Embodied Systems'
+  date: 2025-01
+  url: https://arxiv.org/abs/2501.19318
+  agent_type: embodied-agent
+  environment: simulated
+  capability: planning
+  abstract: While large language models (LLMs) have shown promising capabilities as
+    zero-shot planners for embodied agents, their inability to learn from experience
+    and build persistent mental models limits their...
+  tags:
+  - memory
+- title: 'VirtualEnv: A Platform for Embodied AI Research'
+  date: 2026-01
+  url: https://arxiv.org/abs/2601.07553
+  agent_type: embodied-agent
+  environment: simulated
+  capability: planning
+  abstract: As large language models (LLMs) continue to improve in reasoning and decision-making,
+    there is a growing need for realistic and interactive environments where their
+    abilities can be rigorously evaluat...
+  tags:
+  - open-source
+- title: 'SimWorld Studio: Automatic Environment Generation with Evolving Coding Agent
+    for Embodied Agent Learning'
+  date: 2026-05
+  url: https://arxiv.org/abs/2605.09423
+  agent_type: embodied-agent
+  environment: simulated
+  capability: generative
+  abstract: LLM/VLM-based digital agents have advanced rapidly thanks to scalable
+    sandboxes for coding, web navigation, and computer use, which provide rich interactive
+    training grounds. In contrast, embodied age...
+  tags:
+  - open-source
+- title: Experience-based Knowledge Correction for Robust Planning in Minecraft
+  date: 2025-05
+  url: https://arxiv.org/abs/2505.24157
+  agent_type: planning-agent
+  environment: game-engine
+  capability: planning
+  abstract: Large Language Model (LLM)-based planning has advanced embodied agents
+    in long-horizon environments such as Minecraft, where acquiring latent knowledge
+    of goal (or item) dependencies and feasible acti...
+  tags:
+  - memory
+- title: 'PEAM: Parametric Embodied Agent Memory through Contrastive Internalization
+    of Experience in Minecraft'
+  date: 2026-05
+  url: https://arxiv.org/abs/2605.27762
+  agent_type: embodied-agent
+  environment: game-engine
+  capability: planning
+  abstract: We present PEAM, a Parametric Embodied Agent Memory framework in Minecraft
+    that transforms agent memory from inference-time retrieval into parameter-resident
+    skills internalized through experience. PE...
+  tags:
+  - memory
+- title: 'CrafterDojo: A Suite of Foundation Models for Building Open-Ended Embodied
+    Agents in Crafter'
+  date: 2025-08
+  url: https://arxiv.org/abs/2508.13530
+  agent_type: embodied-agent
+  environment: game-engine
+  capability: planning
+  abstract: Developing general-purpose embodied agents is a core challenge in AI.
+    Minecraft provides rich complexity and internet-scale data, but its slow speed
+    and engineering overhead make it unsuitable for rap...
+  tags:
+  - open-source
+- title: 'MindForge: Empowering Embodied Agents with Theory of Mind for Lifelong Cultural
+    Learning'
+  date: 2024-11
+  url: https://arxiv.org/abs/2411.12977
+  agent_type: embodied-agent
+  environment: game-engine
+  capability: social
+  abstract: Embodied agents powered by large language models (LLMs), such as Voyager,
+    promise open-ended competence in worlds such as Minecraft. However, when powered
+    by open-weight LLMs they still falter on elem...
+  tags:
+  - memory
+- title: 'BeliefNest: A Joint Action Simulator for Embodied Agents with Theory of
+    Mind'
+  date: 2025-05
+  url: https://arxiv.org/abs/2505.12321
+  agent_type: multi-agent
+  environment: simulated
+  capability: social
+  abstract: This paper introduces an open-source simulator, BeliefNest, designed to
+    enable embodied agents to perform collaborative tasks by leveraging Theory of
+    Mind. BeliefNest dynamically and hierarchically co...
+  tags:
+  - open-source
+- title: 'WALL-E: World Alignment by Rule Learning Improves World Model-based LLM
+    Agents'
+  date: 2024-10
+  url: https://arxiv.org/abs/2410.07484
+  agent_type: planning-agent
+  environment: simulated
+  capability: planning
+  abstract: Can large language models (LLMs) directly serve as powerful world models
+    for model-based agents? While the gaps between the prior knowledge of LLMs and
+    the specified environment's dynamics do exist, o...
+- title: 'NeSyC: A Neuro-symbolic Continual Learner For Complex Embodied Tasks In
+    Open Domains'
+  date: 2025-03
+  url: https://arxiv.org/abs/2503.00870
+  agent_type: embodied-agent
+  environment: simulated
+  capability: planning
+  abstract: We explore neuro-symbolic approaches to generalize actionable knowledge,
+    enabling embodied agents to tackle complex tasks more effectively in open-domain
+    environments. A key challenge for embodied age...
+- title: '90% Faster, 100% Code-Free: MLLM-Driven Zero-Code 3D Game Development'
+  date: 2025-09
+  url: https://arxiv.org/abs/2509.26161
+  agent_type: embodied-agent
+  environment: game-engine
+  capability: generative
+  abstract: Developing 3D games requires specialized expertise across multiple domains,
+    including programming, 3D modeling, and engine configuration, which limits access
+    to millions of potential creators. Recentl...
+  tags:
+  - open-source
+- title: 'ADAM: An Embodied Causal Agent in Open-World Environments'
+  date: 2024-10
+  url: https://arxiv.org/abs/2410.22194
+  agent_type: embodied-agent
+  environment: game-engine
+  capability: planning
+  abstract: In open-world environments like Minecraft, existing agents face challenges
+    in continuously learning structured knowledge, particularly causality. These challenges
+    stem from the opacity inherent in bla...
+- title: 'WALL-E 2.0: World Alignment by NeuroSymbolic Learning improves World Model-based
+    LLM Agents'
+  date: 2025-04
+  url: https://arxiv.org/abs/2504.15785
+  agent_type: planning-agent
+  environment: simulated
+  capability: planning
+  abstract: Can we build accurate world models out of large language models (LLMs)?
+    How can world models benefit LLM agents? The gap between the prior knowledge of
+    LLMs and the specified environment's dynamics us...
+- title: 'Uncertainty in Action: Confidence Elicitation in Embodied Agents'
+  date: 2025-03
+  url: https://arxiv.org/abs/2503.10628
+  agent_type: embodied-agent
+  environment: simulated
+  capability: planning
+  abstract: Expressing confidence is challenging for embodied agents navigating dynamic
+    multimodal environments, where uncertainty arises from both perception and decision-making
+    processes. We present the first w...
+- title: 'SimWorld: An Open-ended Realistic Simulator for Autonomous Agents in Physical
+    and Social Worlds'
+  date: 2025-11
+  url: https://arxiv.org/abs/2512.01078
+  agent_type: embodied-agent
+  environment: simulated
+  capability: social
+  abstract: While LLM/VLM-powered AI agents have advanced rapidly in math, coding,
+    and computer use, their applications in complex physical and social environments
+    remain challenging. Building agents that can sur...
+  tags:
+  - open-source
+- title: 'Plancraft: an evaluation dataset for planning with LLM agents'
+  date: 2024-12
+  url: https://arxiv.org/abs/2412.21033
+  agent_type: planning-agent
+  environment: game-engine
+  capability: planning
+  abstract: We present Plancraft, a multi-modal evaluation dataset for LLM agents.
+    Plancraft has both a text-only and multi-modal interface, based on the Minecraft
+    crafting GUI. We include the Minecraft Wiki to e...
+  tags:
+  - dataset
+  - benchmark
+- title: 'Agents in the Sandbox: End-to-End Crash Bug Reproduction for Minecraft'
+  date: 2025-03
+  url: https://arxiv.org/abs/2503.20036
+  agent_type: embodied-agent
+  environment: game-engine
+  capability: planning
+  abstract: Reproducing game bugs, particularly crash bugs in continuously evolving
+    games like Minecraft, is a notoriously manual, time-consuming, and challenging
+    process to automate; insights from a key decision...
+- title: 'UnrealZoo: Enriching Photo-realistic Virtual Worlds for Embodied AI'
+  date: 2024-12
+  url: https://arxiv.org/abs/2412.20977
+  agent_type: embodied-agent
+  environment: game-engine
+  capability: perception
+  abstract: We introduce UnrealZoo, a collection of over 100 photo-realistic 3D virtual
+    worlds built on Unreal Engine, designed to reflect the complexity and variability
+    of open-world environments. We also provid...
+  tags:
+  - open-source
+- title: 'VistaWise: Building Cost-Effective Agent with Cross-Modal Knowledge Graph
+    for Minecraft'
+  date: 2025-08
+  url: https://arxiv.org/abs/2508.18722
+  agent_type: embodied-agent
+  environment: game-engine
+  capability: planning
+  abstract: Large language models (LLMs) have shown significant promise in embodied
+    decision-making tasks within virtual open-world environments. Nonetheless, their
+    performance is hindered by the absence of domai...
+- title: 'Optimus-2: Multimodal Minecraft Agent with Goal-Observation-Action Conditioned
+    Policy'
+  date: 2025-02
+  url: https://arxiv.org/abs/2502.19902
+  agent_type: embodied-agent
+  environment: game-engine
+  capability: planning
+  abstract: Building an agent that can mimic human behavior patterns to accomplish
+    various open-world tasks is a long-term goal. To enable agents to effectively
+    learn behavioral patterns across diverse tasks, a k...
+  tags:
+  - memory
+- title: Enabling Rapid Shared Human-AI Mental Model Alignment via the After-Action
+    Review
+  date: 2025-03
+  url: https://arxiv.org/abs/2503.19607
+  agent_type: multi-agent
+  environment: game-engine
+  capability: social
+  abstract: 'In this work, we present two novel contributions toward improving research
+    in human-machine teaming (HMT): 1) a Minecraft testbed to accelerate testing and
+    deployment of collaborative AI agents and 2)...'
+- title: 'MineStudio: A Streamlined Package for Minecraft AI Agent Development'
+  date: 2024-12
+  url: https://arxiv.org/abs/2412.18293
+  agent_type: embodied-agent
+  environment: game-engine
+  capability: planning
+  abstract: Minecraft's complexity and diversity as an open world make it a perfect
+    environment to test if agents can learn, adapt, and tackle a variety of unscripted
+    tasks. However, the development and validatio...
+  tags:
+  - open-source
+- title: 'ROCKET-1: Mastering Open-World Interaction with Visual-Temporal Context
+    Prompting'
+  date: 2024-10
+  url: https://arxiv.org/abs/2410.17856
+  agent_type: embodied-agent
+  environment: simulated
+  capability: perception
+  abstract: Vision-language models (VLMs) have excelled in multimodal tasks, but adapting
+    them to embodied decision-making in open-world environments presents challenges.
+    One critical issue is bridging the gap be...
+- title: 'Optimus-3: Dual-Router Aligned Mixture-of-Experts Agent with Dual-Granularity
+    Reasoning-Aware Policy Optimization'
+  date: 2025-06
+  url: https://arxiv.org/abs/2506.10357
+  agent_type: embodied-agent
+  environment: game-engine
+  capability: planning
+  abstract: Developing generalist agents capable of solving open-ended tasks in visually
+    rich, dynamic environments remains a core pursuit of embodied AI. While Minecraft
+    has emerged as a compelling benchmark, ex...
+- title: Training Agents Inside of Scalable World Models
+  date: 2025-09
+  url: https://arxiv.org/abs/2509.24527
+  agent_type: planning-agent
+  environment: simulated
+  capability: planning
+  abstract: World models learn general knowledge from videos and simulate experience
+    for training behaviors in imagination, offering a path towards intelligent agents.
+    However, previous world models have been una...
+- title: 'Orchestrated Reality: From Role-Play to Living, Playable Game Worlds --
+    LLM-Driven World Simulation as a Parameterized-Action POMDP'
+  date: 2026-06
+  url: https://arxiv.org/abs/2606.16014
+  agent_type: multi-agent
+  environment: simulated
+  capability: social
+  abstract: Many games rely on storytelling combined with systems that track levelling,
+    NPC behaviour, and consequence simulation; bridging tightly-authored narrative
+    with deeply-simulated worlds -- most acute in...
+- title: 'BAP v2: An Enhanced Task Framework for Instruction Following in Minecraft
+    Dialogues'
+  date: 2025-01
+  url: https://arxiv.org/abs/2501.10836
+  agent_type: embodied-agent
+  environment: game-engine
+  capability: dialogue
+  abstract: Developing interactive agents that can understand language, perceive their
+    surroundings, and act within the physical world is a long-standing goal of AI
+    research. The Minecraft Collaborative Building ...
+- title: 'OpenHA: A Series of Open-Source Hierarchical Agentic Models in Minecraft'
+  date: 2025-09
+  url: https://arxiv.org/abs/2509.13347
+  agent_type: embodied-agent
+  environment: game-engine
+  capability: planning
+  abstract: The choice of action spaces is a critical yet unresolved challenge in
+    developing capable, end-to-end trainable agents. This paper first presents a large-scale,
+    systematic comparison of prominent abstr...
+  tags:
+  - open-source
+- title: 'MCPDial: A Minecraft Persona-driven Dialogue Dataset'
+  date: 2024-10
+  url: https://arxiv.org/abs/2410.21627
+  agent_type: npc-character
+  environment: game-engine
+  capability: dialogue
+  abstract: We propose a novel approach that uses large language models (LLMs) to
+    generate persona-driven conversations between Players and Non-Player Characters
+    (NPC) in games. Showcasing the application of our ...
+  tags:
+  - dataset
+- title: Diffusion Models Are Real-Time Game Engines
+  date: 2024-08
+  url: https://arxiv.org/abs/2408.14837
+  agent_type: embodied-agent
+  environment: game-engine
+  capability: generative
+  abstract: We present GameNGen, the first game engine powered entirely by a neural
+    model that also enables real-time interaction with a complex environment over
+    long trajectories at high quality. When trained on...
+  tags:
+  - real-time
+- title: 'GROW: Aligning GRPO with State-Action Modeling for Open-World VLM Agents'
+  date: 2026-05
+  url: https://arxiv.org/abs/2605.20246
+  agent_type: embodied-agent
+  environment: simulated
+  capability: perception
+  abstract: Recently, vision-language model (VLM) agents have shown promising progress
+    in open-world tasks, where successful task completion often requires multiple
+    turns of visual perception and action execution...
+- title: Procedural Game Level Design with Deep Reinforcement Learning
+  date: 2025-10
+  url: https://arxiv.org/abs/2510.15120
+  agent_type: embodied-agent
+  environment: game-engine
+  capability: generative
+  abstract: Procedural content generation (PCG) has become an increasingly popular
+    technique in game development, allowing developers to generate dynamic, replayable,
+    and scalable environments with reduced manual...
+- title: 'MineAnyBuild: Benchmarking Spatial Planning for Open-world AI Agents'
+  date: 2025-05
+  url: https://arxiv.org/abs/2505.20148
+  agent_type: planning-agent
+  environment: game-engine
+  capability: planning
+  abstract: Spatial Planning is a crucial part in the field of spatial intelligence,
+    which requires the understanding and planning about object arrangements in space
+    perspective. AI agents with the spatial planni...
+  tags:
+  - benchmark
+- title: 'DreamGarden: A Designer Assistant for Growing Games from a Single Prompt'
+  date: 2024-10
+  url: https://arxiv.org/abs/2410.01791
+  agent_type: embodied-agent
+  environment: game-engine
+  capability: generative
+  abstract: Coding assistants are increasingly leveraged in game design, both generating
+    code and making high-level plans. To what degree can these tools align with developer
+    workflows, and what new modes of huma...
+- title: 'Project Sid: Many-agent simulations toward AI civilization'
+  date: 2024-10
+  url: https://arxiv.org/abs/2411.00114
+  agent_type: multi-agent
+  environment: simulated
+  capability: social
+  abstract: AI agents have been evaluated in isolation or within small groups, where
+    interactions remain limited in scope and complexity. Large-scale simulations involving
+    many autonomous agents -- reflecting the...
+- title: 'VoyagerVision: Investigating the Role of Multi-modal Information for Open-ended
+    Learning Systems'
+  date: 2025-06
+  url: https://arxiv.org/abs/2507.00079
+  agent_type: embodied-agent
+  environment: game-engine
+  capability: perception
+  abstract: Open-endedness is an active field of research in the pursuit of capable
+    Artificial General Intelligence (AGI), allowing models to pursue tasks of their
+    own choosing. Simultaneously, recent advancement...
+- title: Simulating User Agents for Embodied Conversational-AI
+  date: 2024-10
+  url: https://arxiv.org/abs/2410.23535
+  agent_type: npc-character
+  environment: simulated
+  capability: dialogue
+  abstract: Embodied agents designed to assist users with tasks must engage in natural
+    language interactions, interpret instructions, execute actions, and communicate
+    effectively to resolve issues. However, colle...
+- title: Spatial Reasoning and Planning for Deep Embodied Agents
+  date: 2024-09
+  url: https://arxiv.org/abs/2409.19479
+  agent_type: embodied-agent
+  environment: simulated
+  capability: planning
+  abstract: Humans can perform complex tasks with long-term objectives by planning,
+    reasoning, and forecasting outcomes of actions. For embodied agents to achieve
+    similar capabilities, they must gain knowledge of...
+- title: 'PLAICraft: Large-Scale Time-Aligned Vision-Speech-Action Dataset for Embodied
+    AI'
+  date: 2025-05
+  url: https://arxiv.org/abs/2505.12707
+  agent_type: embodied-agent
+  environment: game-engine
+  capability: perception
+  abstract: Advances in deep generative modeling have made it increasingly plausible
+    to train human-level embodied agents. Yet progress has been limited by the absence
+    of large-scale, real-time, multi-modal, and ...
+  tags:
+  - dataset
+- title: 'APT: Architectural Planning and Text-to-Blueprint Construction Using Large
+    Language Models for Open-World Agents'
+  date: 2024-11
+  url: https://arxiv.org/abs/2411.17255
+  agent_type: planning-agent
+  environment: game-engine
+  capability: planning
+  abstract: We present APT, an advanced Large Language Model (LLM)-driven framework
+    that enables autonomous agents to construct complex and creative structures within
+    the Minecraft environment. Unlike previous ap...
+- title: 'SPEAR: A Simulator for Photorealistic Embodied AI Research'
+  date: 2026-07
+  url: https://arxiv.org/abs/2607.06701
+  agent_type: embodied-agent
+  environment: simulated
+  capability: perception
+  abstract: Interactive simulators have become powerful tools for training embodied
+    agents and generating synthetic visual data, but existing photorealistic simulators
+    suffer from limited generality, programmabil...
+  tags:
+  - open-source
+- title: Experience Transfer for Multimodal LLM Agents in Minecraft Game
+  date: 2026-04
+  url: https://arxiv.org/abs/2604.05533
+  agent_type: embodied-agent
+  environment: game-engine
+  capability: planning
+  abstract: Multimodal LLM agents operating in complex game environments must continually
+    reuse past experience to solve new tasks efficiently. In this work, we propose
+    Echo, a transfer-oriented memory framework ...
+  tags:
+  - memory
+- title: 'EmboMatrix: A Scalable Training-Ground for Embodied Decision-Making'
+  date: 2025-10
+  url: https://arxiv.org/abs/2510.12072
+  agent_type: embodied-agent
+  environment: simulated
+  capability: planning
+  abstract: Embodied decision-making enables agents to translate high-level goals
+    into executable actions through continuous interactions within the physical world,
+    forming a cornerstone of general-purpose embodi...
+  tags:
+  - open-source
+- title: 'TONGSIM: A General Platform for Simulating Intelligent Machines'
+  date: 2025-12
+  url: https://arxiv.org/abs/2512.20206
+  agent_type: embodied-agent
+  environment: simulated
+  capability: planning
+  abstract: As artificial intelligence (AI) rapidly advances, especially in multimodal
+    large language models (MLLMs), research focus is shifting from single-modality
+    text processing to the more complex domains of...
+  tags:
+  - open-source
+- title: 'Unreal-MAP: Unreal-Engine-Based General Platform for Multi-Agent Reinforcement
+    Learning'
+  date: 2025-03
+  url: https://arxiv.org/abs/2503.15947
+  agent_type: multi-agent
+  environment: game-engine
+  capability: planning
+  abstract: In this paper, we propose Unreal Multi-Agent Playground (Unreal-MAP),
+    an MARL general platform based on the Unreal-Engine (UE). Unreal-MAP allows users
+    to freely create multi-agent tasks using the vas...
+  tags:
+  - open-source
+- title: 'Synergizing Code Coverage and Gameplay Intent: Coverage-Aware Game Playtesting
+    with LLM-Guided RL'
+  date: 2025-12
+  url: https://arxiv.org/abs/2512.12706
+  agent_type: embodied-agent
+  environment: game-engine
+  capability: planning
+  abstract: The widespread adoption of the "Games as a Service" model necessitates
+    frequent content updates, placing immense pressure on quality assurance. In response,
+    automated game testing has been viewed as a...
+- title: 'JARVIS-VLA: Post-Training Large-Scale Vision Language Models to Play Visual
+    Games with Keyboards and Mouse'
+  date: 2025-03
+  url: https://arxiv.org/abs/2503.16365
+  agent_type: embodied-agent
+  environment: game-engine
+  capability: perception
+  abstract: Recently, action-based decision-making in open-world environments has
+    gained significant attention. Visual Language Action (VLA) models, pretrained
+    on large-scale web datasets, have shown promise in d...
+- title: Knowledge Graph-enhanced LLM for Incremental Game PlayTesting
+  date: 2025-11
+  url: https://arxiv.org/abs/2511.02534
+  agent_type: embodied-agent
+  environment: game-engine
+  capability: planning
+  abstract: The rapid iteration and frequent updates of modern video games pose significant
+    challenges to the efficiency and specificity of testing. Although automated playtesting
+    methods based on Large Language ...
+- title: Combining Reinforcement Learning and Behavior Trees for NPCs in Video Games
+    with AMD Schola
+  date: 2025-10
+  url: https://arxiv.org/abs/2510.14154
+  agent_type: npc-character
+  environment: game-engine
+  capability: social
+  abstract: While the rapid advancements in the reinforcement learning (RL) research
+    community have been remarkable, the adoption in commercial video games remains
+    slow. In this paper, we outline common challenge...
+- title: 'Optimus-1: Hybrid Multimodal Memory Empowered Agents Excel in Long-Horizon
+    Tasks'
+  date: 2024-08
+  url: https://arxiv.org/abs/2408.03615
+  agent_type: embodied-agent
+  environment: game-engine
+  capability: planning
+  abstract: Building a general-purpose agent is a long-standing vision in the field
+    of artificial intelligence. Existing agents have made remarkable progress in many
+    domains, yet they still struggle to complete l...
+  tags:
+  - memory
+- title: 'Cutscene Agent: An LLM Agent Framework for Automated 3D Cutscene Generation'
+  date: 2026-04
+  url: https://arxiv.org/abs/2604.25318
+  agent_type: embodied-agent
+  environment: game-engine
+  capability: generative
+  abstract: Cutscenes are carefully choreographed cinematic sequences embedded in
+    video games and interactive media, serving as the primary vehicle for narrative
+    delivery, character development, and emotional eng...
+- title: 'OmniGameArena: A Unified UE5 Benchmark for VLM Game Agents with Improvement
+    Dynamics'
+  date: 2026-06
+  url: https://arxiv.org/abs/2606.09826
+  agent_type: embodied-agent
+  environment: game-engine
+  capability: perception
+  abstract: Vision-language model (VLM) agents are increasingly deployed in interactive
+    game environments. Yet game benchmarks for VLM agents typically report a single
+    first-attempt score per (agent, game) pair, ...
+  tags:
+  - benchmark
+- title: Game Development as Human-LLM Interaction
+  date: 2024-08
+  url: https://arxiv.org/abs/2408.09386
+  agent_type: embodied-agent
+  environment: game-engine
+  capability: generative
+  abstract: Game development is a highly specialized task that relies on a complex
+    game engine powered by complex programming languages, preventing many gaming enthusiasts
+    from handling it. This paper introduces ...
+- title: 'RuleSmith: Multi-Agent LLMs for Automated Game Balancing'
+  date: 2026-02
+  url: https://arxiv.org/abs/2602.06232
+  agent_type: multi-agent
+  environment: game-engine
+  capability: planning
+  abstract: Game balancing is a longstanding challenge requiring repeated playtesting,
+    expert intuition, and extensive manual tuning. We introduce RuleSmith, the first
+    framework that achieves automated game balan...
+- title: 'AI Native Games: A Survey and Roadmap'
+  date: 2026-07
+  url: https://arxiv.org/abs/2607.00527
+  agent_type: multi-agent
+  environment: game-engine
+  capability: generative
+  abstract: Generative AI now enables games to produce dialogue, quests, characters,
+    images, and worlds at runtime. Yet generation alone does not make a game AI-native,
+    nor does it guarantee playability. This pap...
+  tags:
+  - survey
+- title: High-quality generation of dynamic game content via small language models
+  date: 2026-01
+  url: https://arxiv.org/abs/2601.23206
+  agent_type: embodied-agent
+  environment: game-engine
+  capability: generative
+  abstract: Large language models (LLMs) offer promise for dynamic game content generation,
+    but they face critical barriers, including narrative incoherence and high operational
+    costs. Due to their large size, th...
+- title: Automated Unity Game Template Generation from GDDs via NLP and Multi-Modal
+    LLMs
+  date: 2025-09
+  url: https://arxiv.org/abs/2509.08847
+  agent_type: embodied-agent
+  environment: game-engine
+  capability: generative
+  abstract: This paper presents a novel framework for automated game template generation
+    by transforming Game Design Documents (GDDs) into functional Unity game prototypes
+    using Natural Language Processing (NLP ...)
+- title: Parallelized Planning-Acting for Efficient LLM-based Multi-Agent Systems
+    in Minecraft
+  date: 2025-03
+  url: https://arxiv.org/abs/2503.03505
+  agent_type: multi-agent
+  environment: game-engine
+  capability: planning
+  abstract: Recent advancements in Large Language Model~(LLM)-based Multi-Agent Systems
+    (MAS) have demonstrated remarkable potential for tackling complex decision-making
+    tasks. However, existing frameworks inevit...
+- title: Multi-agent Framework for Time-Sensitive Complementary Collaboration in Minecraft
+  date: 2026-06
+  url: https://arxiv.org/abs/2606.15684
+  agent_type: multi-agent
+  environment: game-engine
+  capability: planning
+  abstract: We present TickingCollabBench, a Minecraft-based multi-agent benchmark
+    for a novel class of time-sensitive complementary collaboration tasks. Our benchmark
+    reflects four core characteristics of real-w...
+  tags:
+  - benchmark
+- title: 'CausalMACE: Causality Empowered Multi-Agents in Minecraft Cooperative Tasks'
+  date: 2025-08
+  url: https://arxiv.org/abs/2508.18797
+  agent_type: multi-agent
+  environment: game-engine
+  capability: planning
+  abstract: Minecraft, as an open-world virtual interactive environment, has become
+    a prominent platform for research on agent decision-making and execution. Existing
+    works primarily adopt a single Large Language...
+- title: 'TeamCraft: A Benchmark for Multi-Modal Multi-Agent Systems in Minecraft'
+  date: 2024-12
+  url: https://arxiv.org/abs/2412.05255
+  agent_type: multi-agent
+  environment: game-engine
+  capability: planning
+  abstract: Collaboration is a cornerstone of society. In the real world, human teammates
+    make use of multi-sensory data to tackle challenging tasks in ever-changing environments.
+    It is essential for embodied age...
+  tags:
+  - benchmark
+- title: Multi-Agent Game Generation and Evaluation via Audio-Visual Recordings
+  date: 2025-08
+  url: https://arxiv.org/abs/2508.00632
+  agent_type: multi-agent
+  environment: game-engine
+  capability: generative
+  abstract: While AI excels at generating text, audio, images, and videos, creating
+    interactive audio-visual content such as video games remains challenging. Current
+    LLMs can generate JavaScript games and animati...
+- title: 'Amorphous Fortress Online: Collaboratively Designing Open-Ended Multi-Agent
+    AI and Game Environments'
+  date: 2025-02
+  url: https://arxiv.org/abs/2502.05632
+  agent_type: multi-agent
+  environment: game-engine
+  capability: generative
+  abstract: This work introduces Amorphous Fortress Online -- a web-based platform
+    where users can design petri-dish-like environments and games consisting of multi-agent
+    AI characters. Users can play, create, an...
+  tags:
+  - open-source
+- title: Advancing Audio-Visual Navigation Through Multi-Agent Collaboration in 3D
+    Environments
+  date: 2025-09
+  url: https://arxiv.org/abs/2509.22698
+  agent_type: multi-agent
+  environment: simulated
+  capability: navigation
+  abstract: Intelligent agents often require collaborative strategies to achieve complex
+    tasks beyond individual capabilities in real-world scenarios. While existing audio-visual
+    navigation (AVN) research mainly ...
+- title: Schema-Guided Scene-Graph Reasoning based on Multi-Agent LLM System
+  date: 2025-02
+  url: https://arxiv.org/abs/2502.03450
+  agent_type: multi-agent
+  environment: simulated
+  capability: planning
+  abstract: Scene graphs have emerged as a structured and serializable environment
+    representation for grounded spatial reasoning with Large Language Models (LLMs).
+    In this work, we propose SG^2, an iterative Sche...
+- title: Who Speaks Next? Multi-party AI Discussion Leveraging the Systematics of
+    Turn-taking in Murder Mystery Games
+  date: 2024-12
+  url: https://arxiv.org/abs/2412.04937
+  agent_type: multi-agent
+  environment: simulated
+  capability: dialogue
+  abstract: Multi-agent systems utilizing large language models (LLMs) have shown
+    great promise in achieving natural dialogue. However, smooth dialogue control
+    and autonomous decision making among agents still re...
+- title: Language-Driven Coordination and Learning in Multi-Agent Simulation Environments
+  date: 2025-06
+  url: https://arxiv.org/abs/2506.04251
+  agent_type: multi-agent
+  environment: simulated
+  capability: planning
+  abstract: This paper introduces LLM-MARL, a unified framework that incorporates
+    large language models (LLMs) into multi-agent reinforcement learning (MARL) to
+    enhance coordination, communication, and generaliza...
+- title: 'IndoorWorld: Integrating Physical Task Solving and Social Simulation in
+    A Heterogeneous Multi-Agent Environment'
+  date: 2025-06
+  url: https://arxiv.org/abs/2506.12331
+  agent_type: multi-agent
+  environment: simulated
+  capability: social
+  abstract: Virtual environments are essential to AI agent research. Existing environments
+    for LLM agent research typically focus on either physical task solving or social
+    simulation, with the former oversimplify...
+  tags:
+  - open-source
+- title: 'MA3DSG: Multi-Agent 3D Scene Graph Generation for Large-Scale Indoor Environments'
+  date: 2026-02
+  url: https://arxiv.org/abs/2602.04152
+  agent_type: multi-agent
+  environment: simulated
+  capability: perception
+  abstract: Current 3D scene graph generation (3DSGG) approaches heavily rely on a
+    single-agent assumption and small-scale environments, exhibiting limited scalability
+    to real-world scenarios. In this work, we in...
+- title: 'Sketch2BIM: A Multi-Agent Human-AI Collaborative Pipeline to Convert Hand-Drawn
+    Floor Plans to 3D BIM'
+  date: 2025-10
+  url: https://arxiv.org/abs/2510.20838
+  agent_type: multi-agent
+  environment: simulated
+  capability: generative
+  abstract: This study introduces a human-in-the-loop pipeline that converts unscaled,
+    hand-drawn floor plan sketches into semantically consistent 3D BIM models. The
+    workflow leverages multimodal large language m...
+- title: 'VIKI-R: Coordinating Embodied Multi-Agent Cooperation via Reinforcement
+    Learning'
+  date: 2025-06
+  url: https://arxiv.org/abs/2506.09049
+  agent_type: multi-agent
+  environment: simulated
+  capability: planning
+  abstract: Coordinating multiple embodied agents in dynamic environments remains
+    a core challenge in artificial intelligence, requiring both perception-driven
+    reasoning and scalable cooperation strategies. While...
+- title: A Data-Driven Discretized CS:GO Simulation Environment to Facilitate Strategic
+    Multi-Agent Planning Research
+  date: 2025-09
+  url: https://arxiv.org/abs/2509.06355
+  agent_type: multi-agent
+  environment: game-engine
+  capability: planning
+  abstract: Modern simulation environments for complex multi-agent interactions must
+    balance high-fidelity detail with computational efficiency. We present DECOY,
+    a novel multi-agent simulator that abstracts stra...
+- title: 'Fog of Love: Engineering Virtuous Agent Behavior with Affinity-based Reinforcement
+    Learning in a Game Environment'
+  date: 2026-06
+  url: https://arxiv.org/abs/2606.04750
+  agent_type: npc-character
+  environment: game-engine
+  capability: social
+  abstract: Instilling virtuous behavior in artificial intelligence has seen increasing
+    interest. One of the techniques proposed is known as affinity-based reinforcement
+    learning, which uses policy regularization...
+- title: Generative Agents for Multi-Agent Autoformalization of Interaction Scenarios
+  date: 2024-12
+  url: https://arxiv.org/abs/2412.08805
+  agent_type: multi-agent
+  environment: simulated
+  capability: planning
+  abstract: Multi-agent simulations are versatile tools for exploring interactions
+    among natural and artificial agents, but their development typically demands domain
+    expertise and manual effort. This work introd...
+- title: 'HIVEX: A High-Impact Environment Suite for Multi-Agent Research (extended
+    version)'
+  date: 2025-01
+  url: https://arxiv.org/abs/2501.04180
+  agent_type: multi-agent
+  environment: game-engine
+  capability: planning
+  abstract: Games have been vital test beds for the rapid development of Agent-based
+    research. Remarkable progress has been achieved in the past, but it is unclear
+    if the findings equip for real-world problems. W...
+  tags:
+  - benchmark
+  - open-source
+- title: Open Role-Playing with Delta-Engines
+  date: 2024-08
+  url: https://arxiv.org/abs/2408.05842
+  agent_type: npc-character
+  environment: simulated
+  capability: social
+  abstract: "Game roles can be reflections of personas from a parallel world. In this\
+    \ paper, we propose a new style of game-play to bridge self-expression and role-playing:\
+    \ \emph{open role-playing games (ORPGs)}, ..."
+- title: 'Agentic Knowledge Tracing: A Multi-Agent LLM Architecture for Stealth Assessment
+    of Financial Literacy in Serious Games'
+  date: 2026-06
+  url: https://arxiv.org/abs/2606.25358
+  agent_type: multi-agent
+  environment: game-engine
+  capability: planning
+  abstract: Assessing financial literacy during gameplay without disrupting the learning
+    experience remains a key challenge in serious games for education. We present
+    the Agentic BKT pipeline, a multi-agent large...
+  tags:
+  - evaluation
+- title: 'Behave Your Motion: Habit-preserved Cross-category Animal Motion Transfer'
+  date: 2025-07
+  url: https://arxiv.org/abs/2507.07394
+  agent_type: npc-character
+  environment: simulated
+  capability: generative
+  abstract: Animal motion embodies species-specific behavioral habits, making the
+    transfer of motion across categories a critical yet complex task for applications
+    in animation and virtual reality. Existing motio...
+- title: 'RLSLM: A Hybrid Reinforcement Learning Framework Aligning Rule-Based Social
+    Locomotion Model with Human Social Norms'
+  date: 2025-11
+  url: https://arxiv.org/abs/2511.11323
+  agent_type: embodied-agent
+  environment: simulated
+  capability: navigation
+  abstract: Navigating human-populated environments without causing discomfort is
+    a critical capability for socially-aware agents. While rule-based approaches offer
+    interpretability through predefined psychologic...
+- title: 'Open-Nav: Exploring Zero-Shot Vision-and-Language Navigation in Continuous
+    Environment with Open-Source LLMs'
+  date: 2024-09
+  url: https://arxiv.org/abs/2409.18794
+  agent_type: embodied-agent
+  environment: simulated
+  capability: navigation
+  abstract: Vision-and-Language Navigation (VLN) tasks require an agent to follow
+    textual instructions to navigate through 3D environments. Traditional approaches
+    use supervised learning methods, relying heavily ...
+- title: 'Generative Multi-Agent Collaboration in Embodied AI: A Systematic Review'
+  date: 2025-02
+  url: https://arxiv.org/abs/2502.11518
+  agent_type: multi-agent
+  environment: simulated
+  capability: planning
+  abstract: Embodied multi-agent systems (EMAS) have attracted growing attention for
+    their potential to address complex, real-world challenges in areas such as logistics
+    and robotics. Recent advances in foundatio...
+  tags:
+  - survey
+- title: 'Safety in Embodied AI: A Survey of Risks, Attacks, and Defenses'
+  date: 2026-03
+  url: https://arxiv.org/abs/2605.02900
+  agent_type: embodied-agent
+  environment: simulated
+  capability: planning
+  abstract: Embodied Artificial Intelligence (Embodied AI) integrates perception,
+    cognition, planning, and interaction into agents that operate in open-world, safety-critical
+    environments. As these systems gain a...
+  tags:
+  - survey
+  - safety
+- title: 'Towards Robust and Secure Embodied AI: A Survey on Vulnerabilities and Attacks'
+  date: 2025-02
+  url: https://arxiv.org/abs/2502.13175
+  agent_type: embodied-agent
+  environment: simulated
+  capability: planning
+  abstract: Embodied AI systems, including robots and autonomous vehicles, are increasingly
+    integrated into real-world applications, where they encounter a range of vulnerabilities
+    stemming from both environmenta...
+  tags:
+  - survey
+  - safety
+- title: 'Embodied AI Agents: Modeling the World'
+  date: 2025-06
+  url: https://arxiv.org/abs/2506.22355
+  agent_type: embodied-agent
+  environment: simulated
+  capability: generative
+  abstract: This paper describes our research on AI agents embodied in visual, virtual
+    or physical forms, enabling them to interact with both users and their environments.
+    These agents, which include virtual avat...
+  tags:
+  - survey
+- title: 'Multi-agent Embodied AI: Advances and Future Directions'
+  date: 2025-05
+  url: https://arxiv.org/abs/2505.05108
+  agent_type: multi-agent
+  environment: simulated
+  capability: planning
+  abstract: Embodied artificial intelligence (Embodied AI) plays a pivotal role in
+    the application of advanced technologies in the intelligent era, where AI systems
+    are integrated with physical bodies that enable...
+  tags:
+  - survey
+- title: 'SafeAgentBench: A Benchmark for Safe Task Planning of Embodied LLM Agents'
+  date: 2024-12
+  url: https://arxiv.org/abs/2412.13178
+  agent_type: planning-agent
+  environment: simulated
+  capability: planning
+  abstract: With the integration of large language models (LLMs), embodied agents
+    have strong capabilities to understand and plan complicated natural language instructions.
+    However, a foreseeable issue is that th...
+  tags:
+  - benchmark
+  - safety
+- title: 'LogicGuard: Improving Embodied LLM agents through Temporal Logic based Critics'
+  date: 2025-07
+  url: https://arxiv.org/abs/2507.03293
+  agent_type: embodied-agent
+  environment: simulated
+  capability: planning
+  abstract: Large language models (LLMs) have shown promise in zero-shot and single
+    step reasoning and decision making problems, but in long horizon sequential planning
+    tasks, their errors compound, often leading...
+  tags:
+  - safety
+- title: 'MADRA: Multi-Agent Debate for Risk-Aware Embodied Planning'
+  date: 2025-11
+  url: https://arxiv.org/abs/2511.21460
+  agent_type: multi-agent
+  environment: simulated
+  capability: planning
+  abstract: Ensuring the safety of embodied AI agents during task planning is critical
+    for real-world deployment, especially in household environments where dangerous
+    instructions pose significant risks. Existing...
+  tags:
+  - safety
+- title: 'SafeMind: Benchmarking and Mitigating Safety Risks in Embodied LLM Agents'
+  date: 2025-09
+  url: https://arxiv.org/abs/2509.25885
+  agent_type: embodied-agent
+  environment: simulated
+  capability: planning
+  abstract: Embodied agents powered by large language models (LLMs) inherit advanced
+    planning capabilities; however, their direct interaction with the physical world
+    exposes them to safety vulnerabilities. In thi...
+  tags:
+  - benchmark
+  - safety
+- title: 'IS-Bench: Evaluating Interactive Safety of VLM-Driven Embodied Agents in
+    Daily Household Tasks'
+  date: 2025-06
+  url: https://arxiv.org/abs/2506.16402
+  agent_type: embodied-agent
+  environment: simulated
+  capability: planning
+  abstract: Flawed planning from VLM-driven embodied agents poses significant safety
+    hazards, hindering their deployment in real-world household tasks. However, existing
+    static, non-interactive evaluation paradig...
+  tags:
+  - benchmark
+  - safety
+- title: 'SENTINEL: A Multi-Level Formal Framework for Safety Evaluation of Foundation
+    Model-based Embodied Agents'
+  date: 2025-10
+  url: https://arxiv.org/abs/2510.12985
+  agent_type: embodied-agent
+  environment: simulated
+  capability: planning
+  abstract: We present SENTINEL, a framework for formally evaluating the physical
+    safety of foundation model (FM)-based embodied agents. SENTINEL is the first to
+    provide multi-level safety evaluation across seman...
+  tags:
+  - benchmark
+  - safety
+- title: 'SafeRelBench: A Spatial-Relation-Aware Benchmark for Process-Level Safety
+    in VLM-Driven Embodied Agents'
+  date: 2026-07
+  url: https://arxiv.org/abs/2607.14543
+  agent_type: embodied-agent
+  environment: simulated
+  capability: planning
+  abstract: Vision-language models (VLMs) are increasingly used as the reasoning backbone
+    of embodied agents, enabling robots to interpret visual scenes, follow language
+    instructions, and plan multi-step actions....
+  tags:
+  - benchmark
+  - safety
+- title: A Framework for Benchmarking and Aligning Task-Planning Safety in LLM-Based
+    Embodied Agents
+  date: 2025-04
+  url: https://arxiv.org/abs/2504.14650
+  agent_type: embodied-agent
+  environment: simulated
+  capability: planning
+  abstract: Large Language Models (LLMs) exhibit substantial promise in enhancing
+    task-planning capabilities within embodied agents due to their advanced reasoning
+    and comprehension. However, the systemic safety ...
+  tags:
+  - benchmark
+  - safety
+- title: 'EmbodiedBench: Comprehensive Benchmarking Multi-modal Large Language Models
+    for Vision-Driven Embodied Agents'
+  date: 2025-02
+  url: https://arxiv.org/abs/2502.09560
+  agent_type: embodied-agent
+  environment: simulated
+  capability: perception
+  abstract: Leveraging Multi-modal Large Language Models (MLLMs) to create embodied
+    agents offers a promising avenue for tackling real-world tasks. While language-centric
+    embodied agents have garnered substantial...
+  tags:
+  - benchmark
+- title: Wow, wo, val! A Comprehensive Embodied World Model Evaluation Turing Test
+  date: 2026-01
+  url: https://arxiv.org/abs/2601.04137
+  agent_type: embodied-agent
+  environment: simulated
+  capability: generative
+  abstract: As world models gain momentum in Embodied AI, an increasing number of
+    works explore using video foundation models as predictive world models for downstream
+    embodied tasks like 3D prediction or interac...
+  tags:
+  - benchmark
+- title: 'Structured Self-Consistency: A Multi-Task Evaluation of LLMs on VirtualHome'
+  date: 2026-01
+  url: https://arxiv.org/abs/2602.00611
+  agent_type: embodied-agent
+  environment: simulated
+  capability: planning
+  abstract: Embodied AI requires agents to understand goals, plan actions, and execute
+    tasks in simulated environments. We present a comprehensive evaluation of Large
+    Language Models (LLMs) on the VirtualHome ben...
+  tags:
+  - benchmark
+- title: 'Embodied Agent Interface: Benchmarking LLMs for Embodied Decision Making'
+  date: 2024-10
+  url: https://arxiv.org/abs/2410.07166
+  agent_type: embodied-agent
+  environment: simulated
+  capability: planning
+  abstract: We aim to evaluate Large Language Models (LLMs) for embodied decision
+    making. While a significant body of work has been leveraging LLMs for decision
+    making in embodied environments, we still lack a sy...
+  tags:
+  - benchmark
+- title: AsgardBench -- Evaluating Visually Grounded Interactive Planning Under Minimal
+    Feedback
+  date: 2026-03
+  url: https://arxiv.org/abs/2603.15888
+  agent_type: planning-agent
+  environment: simulated
+  capability: planning
+  abstract: With AsgardBench we aim to evaluate visually grounded, high-level action
+    sequence generation and interactive planning, focusing specifically on plan adaptation
+    during execution based on visual observa...
+  tags:
+  - benchmark
+- title: 'GameplayQA: A Benchmarking Framework for Decision-Dense POV-Synced Multi-Video
+    Understanding of 3D Virtual Agents'
+  date: 2026-03
+  url: https://arxiv.org/abs/2603.24329
+  agent_type: embodied-agent
+  environment: game-engine
+  capability: perception
+  abstract: Multimodal LLMs are increasingly deployed as perceptual backbones for
+    autonomous agents in 3D environments, from robotics to virtual worlds. These applications
+    require agents to perceive rapid state c...
+  tags:
+  - benchmark
+- title: 'KARMA: Augmenting Embodied AI Agents with Long-and-short Term Memory Systems'
+  date: 2024-09
+  url: https://arxiv.org/abs/2409.14908
+  agent_type: embodied-agent
+  environment: simulated
+  capability: planning
+  abstract: Embodied AI agents responsible for executing interconnected, long-sequence
+    household tasks often face difficulties with in-context memory, leading to inefficiencies
+    and errors in task execution. To ad...
+  tags:
+  - memory
+- title: 'Embodied-RAG: General Non-parametric Embodied Memory for Retrieval and Generation'
+  date: 2024-09
+  url: https://arxiv.org/abs/2409.18313
+  agent_type: embodied-agent
+  environment: simulated
+  capability: planning
+  abstract: There is no limit to how much a robot might explore and learn, but all
+    of that knowledge needs to be searchable and actionable. Within language research,
+    retrieval augmented generation (RAG) has becom...
+  tags:
+  - memory
+- title: 'AgenticCache: Cache-Driven Asynchronous Planning for Embodied AI Agents'
+  date: 2026-04
+  url: https://arxiv.org/abs/2604.24039
+  agent_type: planning-agent
+  environment: simulated
+  capability: planning
+  abstract: Embodied AI agents increasingly rely on large language models (LLMs) for
+    planning, yet per-step LLM calls impose severe latency and cost. In this paper,
+    we show that embodied tasks exhibit strong plan...
+- title: 'TANGO: Training-free Embodied AI Agents for Open-world Tasks'
+  date: 2024-12
+  url: https://arxiv.org/abs/2412.10402
+  agent_type: embodied-agent
+  environment: simulated
+  capability: planning
+  abstract: Large Language Models (LLMs) have demonstrated excellent capabilities
+    in composing various modules together to create programs that can perform complex
+    reasoning tasks on images. In this paper, we pro...
+- title: 'FreeAskWorld: An Interactive and Closed-Loop Simulator for Human-Centric
+    Embodied AI'
+  date: 2025-11
+  url: https://arxiv.org/abs/2511.13524
+  agent_type: embodied-agent
+  environment: simulated
+  capability: social
+  abstract: As embodied intelligence emerges as a core frontier in artificial intelligence
+    research, simulation platforms must evolve beyond low-level physical interactions
+    to capture complex, human-centered soci...
+  tags:
+  - open-source
+- title: 'Constrained Human-AI Cooperation: An Inclusive Embodied Social Intelligence
+    Challenge'
+  date: 2024-11
+  url: https://arxiv.org/abs/2411.01796
+  agent_type: multi-agent
+  environment: simulated
+  capability: social
+  abstract: We introduce Constrained Human-AI Cooperation (CHAIC), an inclusive embodied
+    social intelligence challenge designed to test social perception and cooperation
+    in embodied agents. In CHAIC, the goal is ...
+  tags:
+  - benchmark
+- title: 'AgentComm-Bench: Stress-Testing Cooperative Embodied AI Under Latency, Packet
+    Loss, and Bandwidth Collapse'
+  date: 2026-03
+  url: https://arxiv.org/abs/2603.20285
+  agent_type: multi-agent
+  environment: simulated
+  capability: planning
+  abstract: 'Cooperative multi-agent methods for embodied AI are almost universally
+    evaluated under idealized communication: zero latency, no packet loss, and unlimited
+    bandwidth. Real-world deployment on robots w...'
+  tags:
+  - benchmark
+- title: Evaluating Scene-based In-Situ Item Labeling for Immersive Conversational
+    Recommendation
+  date: 2026-04
+  url: https://arxiv.org/abs/2604.09698
+  agent_type: npc-character
+  environment: vr-xr
+  capability: dialogue
+  abstract: The growing ubiquity of Extended Reality (XR) is driving Conversational
+    Recommendation Systems (CRS) toward visually immersive experiences. We formalize
+    this paradigm as Immersive CRS (ICRS), where re...
+  tags:
+  - evaluation
+- title: 'Neural Brain: A Neuroscience-inspired Framework for Embodied Agents'
+  date: 2025-05
+  url: https://arxiv.org/abs/2505.07634
+  agent_type: embodied-agent
+  environment: simulated
+  capability: planning
+  abstract: The rapid evolution of artificial intelligence (AI) has shifted from static,
+    data-driven models to dynamic systems capable of perceiving and interacting with
+    real-world environments. Despite advanceme...
+- title: Plan Verification for LLM-Based Embodied Task Completion Agents
+  date: 2025-09
+  url: https://arxiv.org/abs/2509.02761
+  agent_type: planning-agent
+  environment: simulated
+  capability: planning
+  abstract: Large language model (LLM) based task plans and corresponding human demonstrations
+    for embodied AI may be noisy, with unnecessary actions, redundant navigation,
+    and logical errors that reduce policy q...
+- title: Automating the Design of Embodied Agent Architectures
+  date: 2026-06
+  url: https://arxiv.org/abs/2606.30111
+  agent_type: embodied-agent
+  environment: simulated
+  capability: planning
+  abstract: Embodied agents are typically built as hand-designed compositions of perception,
+    memory, planning, and action modules. This modularity exposes a large architectural
+    design space, but current systems s...
+- title: Towards Human Engagement with Realistic AI Combat Pilots
+  date: 2025-09
+  url: https://arxiv.org/abs/2509.26002
+  agent_type: embodied-agent
+  environment: simulated
+  capability: planning
+  abstract: We present a system that enables real-time interaction between human users
+    and agents trained to control fighter jets in simulated 3D air combat scenarios.
+    The agents are trained in a dedicated enviro...
+- title: Boosting Embodied AI Agents through Perception-Generation Disaggregation
+    and Asynchronous Pipeline Execution
+  date: 2025-09
+  url: https://arxiv.org/abs/2509.09560
+  agent_type: embodied-agent
+  environment: simulated
+  capability: perception
+  abstract: Embodied AI systems operate in dynamic environments, requiring seamless
+    integration of perception and generation modules to process high-frequency input
+    and output demands. Traditional sequential comp...
