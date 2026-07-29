@@ -3,7 +3,17 @@ name: Validate papers.yaml
 on:
   push:
     branches: [main]
+    paths:
+      - papers.yaml
+      - scripts/**
   pull_request:
+    paths:
+      - papers.yaml
+      - scripts/**
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   validate:

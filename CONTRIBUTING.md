@@ -167,13 +167,13 @@ pip install -r requirements.txt
 | `python3 scripts/validate_papers.py --fix` | Validate and auto-fix URL normalization |
 | `python3 scripts/generate_readme.py` | Regenerate `README.md` from `papers.yaml` |
 | `python3 scripts/generate_readme.py --check` | Check if README is up-to-date (CI use) |
-| `python3 scripts/fetch_metadata.py` | Fetch authors/venue/abstract from arXiv and Semantic Scholar |
-| `python3 scripts/fetch_metadata.py --dry-run` | Preview metadata fetches without modifying files |
-| `python3 scripts/fetch_metadata_bulk.py` | Batch-fetch metadata (50 papers per request) |
-| `python3 scripts/fetch_new_papers.py` | Discover new agentic VR papers from arXiv |
-| `python3 scripts/fetch_new_papers.py --dry-run` | Preview new papers without creating anything |
+| `python3 scripts/fetch/fetch_metadata.py` | Fetch authors/venue/abstract from arXiv and Semantic Scholar |
+| `python3 scripts/fetch/fetch_metadata.py --dry-run` | Preview metadata fetches without modifying files |
+| `python3 scripts/fetch/fetch_metadata_bulk.py` | Batch-fetch metadata (50 papers per request) |
+| `python3 scripts/fetch/fetch_new_papers.py` | Discover new agentic VR papers from arXiv |
+| `python3 scripts/fetch/fetch_new_papers.py --dry-run` | Preview new papers without creating anything |
 | `python3 scripts/export_bibtex.py` | Export `papers.yaml` to BibTeX |
-| `python3 scripts/generate_analysis.py` | Generate `docs/graph_analysis.html` with interactive charts |
+| `python3 scripts/analysis/generate_analysis.py` | Generate `docs/graph_analysis.html` with interactive charts |
 
 ## PR Process
 

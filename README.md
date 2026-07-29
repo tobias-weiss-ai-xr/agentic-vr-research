@@ -8,6 +8,8 @@
 [![GitHub](https://img.shields.io/badge/GitHub-tobias--weiss--ai--xr/agentic--vr--research-181717.svg?logo=github)](https://github.com/tobias-weiss-ai-xr/agentic-vr-research)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg?)](LICENSE)
 [![CI](https://img.shields.io/github/actions/workflow/status/tobias-weiss-ai-xr/agentic-vr-research/validate.yml?label=CI&logo=github)](https://github.com/tobias-weiss-ai-xr/agentic-vr-research/actions/workflows/validate.yml)
+[![Agent Memory Survey](https://img.shields.io/badge/Agent_Memory_Survey-b31b1b.svg?logo=arxiv)](https://github.com/tobias-weiss-ai-xr/agent-memory-research)
+[![AMBench](https://img.shields.io/badge/Benchmark-AMBench-004D40.svg?logo=github)](https://github.com/tobias-weiss-ai-xr/agent-memory-bench)
 
 </div>
 
