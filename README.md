@@ -2349,6 +2349,23 @@ Papers are classified along three orthogonal dimensions:
 <!-- PAPER_LIST_END -->
 <!-- PAPER_LIST_END -->
 
+## 🔗 Related Projects
+
+### Similar Surveys & Paper Collections
+
+- **[Awesome Embodied VLA, VA, VLN](https://github.com/jonyzhang2023/awesome-embodied-vla-va-vln)** ⭐ 3,419 — State-of-the-art embodied AI covering Vision-Language-Action models and navigation. Adjacent to memory for spatial/visual contexts in 3D.
+- **[Awesome World Models](https://github.com/knightnemo/Awesome-World-Models)** ⭐ 3,242 — World modeling works including generative models and dynamical systems for agents in simulated environments.
+- **[Awesome Embodied Robotics and Agent](https://github.com/zchoi/Awesome-Embodied-Robotics-and-Agent)** ⭐ 1,838 — Embodied AI or robots with LLMs: scene understanding, navigation, planning, manipulation.
+- **[Awesome LLM Game Agent Papers](https://github.com/git-disl/awesome-LLM-game-agent-papers)** ⭐ 939 — ACM CSUR survey of LLM-based game agents covering NPC AI and game-based benchmarks.
+- **[AI Game Dev Tools](https://github.com/Yuan-ManX/ai-game-devtools)** ⭐ 1,283 — AI in game engines (Unity/Unreal): LLMs, world models, 3D generation, animation.
+- **[Awesome Game AI](https://github.com/datamllab/awesome-game-ai)** ⭐ 971 — Game AI with focus on multi-agent reinforcement learning.
+- **[Awesome Embodied Vision](https://github.com/ChanganVR/awesome-embodied-vision)** ⭐ 704 — Embodied vision research: visual navigation, VLN, visual exploration in 3D.
+
+### Sibling Repositories
+
+- **[Agent Memory Survey](https://github.com/tobias-weiss-ai-xr/agent-memory-research)** — Living survey of 1,047 agent memory papers across a 6-dimension taxonomy.
+- **[AMBench](https://github.com/tobias-weiss-ai-xr/agent-memory-bench)** — Unified benchmark for agent memory systems covering all 27 taxonomy cells.
+
 ## 📖 Citation
 
 If you use this work, please cite:
