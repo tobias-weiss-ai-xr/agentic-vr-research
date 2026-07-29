@@ -130,7 +130,7 @@ def fetch_batch(arxiv_ids):
 
 
 def main():
-    yaml_path = Path(__file__).resolve().parent.parent / "papers.yaml"
+    yaml_path = Path(__file__).resolve().parent.parent.parent / "papers.yaml"
     if not yaml_path.exists():
         print(f"ERROR: {yaml_path} not found", flush=True)
         sys.exit(1)

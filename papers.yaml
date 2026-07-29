@@ -96121,3 +96121,3321 @@ papers:
     platform that addresses these limitations through four key innovations: (a) a
     distributed '
   tags: []
+- title: 'Enter: Graduated Realism: A Pedagogical Framework for AI-Powered Avatars
+    in Virtual Reality Teacher Training'
+  date: 2025-06
+  url: https://arxiv.org/abs/2506.11890
+  agent_type: npc-character
+  environment: vr-xr
+  capability: generative
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Virtual Reality simulators offer a powerful tool for teacher training,
+    yet the integration of AI-powered student avatars presents a critical challenge:
+    determining the optimal level of avatar realism for effective pedagogy. This literature
+    review examines the evolution of avatar realism in VR teacher training, synthesizes
+    its theoretical implications, and proposes a new pedagogical framework to guide
+    future design. Through a systematic review, this paper traces the progression
+    from human-control'
+- title: Moving Avatars and Agents in Social Extended Reality Environments
+  date: 2023-06
+  url: https://arxiv.org/abs/2306.14484
+  agent_type: npc-character
+  environment: vr-xr
+  capability: navigation
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Natural interaction between multiple users within a shared virtual environment
+    (VE) relies on each other's awareness of the current position of the interaction
+    partners. This, however, cannot be warranted when users employ noncontinuous locomotion
+    techniques, such as teleportation, which may cause confusion among bystanders.
+    In this paper, we pursue two approaches to create a pleasant experience for both
+    the moving user and the bystanders observing that movement. First, we will introduce
+    a Smart
+- title: 'Adaptive Gen-AI Guidance in Virtual Reality: A Multimodal Exploration of
+    Engagement in Neapolitan Pizza-Making'
+  date: 2024-11
+  url: https://arxiv.org/abs/2411.18438
+  agent_type: npc-character
+  environment: vr-xr
+  capability: social
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Virtual reality (VR) offers promising opportunities for procedural learning,
+    particularly in preserving intangible cultural heritage. Advances in generative
+    artificial intelligence (Gen-AI) further enrich these experiences by enabling
+    adaptive learning pathways. However, evaluating such adaptive systems using traditional
+    temporal metrics remains challenging due to the inherent variability in Gen-AI
+    response times. To address this, our study employs multimodal behavioural metrics,
+    including visua
+- title: Facilitating Self-monitored Physical Rehabilitation with Virtual Reality
+    and Haptic feedback
+  date: 2022-09
+  url: https://arxiv.org/abs/2209.12018
+  agent_type: npc-character
+  environment: vr-xr
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Physical rehabilitation is essential to recovery from joint replacement
+    operations. As a representation, total knee arthroplasty (TKA) requires patients
+    to conduct intensive physical exercises to regain the knee's range of motion and
+    muscle strength. However, current joint replacement physical rehabilitation methods
+    rely highly on therapists for supervision, and existing computer-assisted systems
+    lack consideration for enabling self-monitoring, making at-home physical rehabilitation
+    difficult. I
+- title: CreepyCoCreator? Investigating AI Representation Modes for 3D Object Co-Creation
+    in Virtual Reality
+  date: 2025-02
+  url: https://arxiv.org/abs/2502.03069
+  agent_type: npc-character
+  environment: vr-xr
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Generative AI in Virtual Reality offers the potential for collaborative
+    object-building, yet challenges remain in aligning AI contributions with user
+    expectations. In particular, users often struggle to understand and collaborate
+    with AI when its actions are not transparently represented. This paper thus explores
+    the co-creative object-building process through a Wizard-of-Oz study, focusing
+    on how AI can effectively convey its intent to users during object customization
+    in Virtual Reality. Inspi
+- title: Is it Me? Toward Self-Extension to AI Avatars in Virtual Reality
+  date: 2026-03
+  url: https://arxiv.org/abs/2603.06030
+  agent_type: npc-character
+  environment: vr-xr
+  capability: dialogue
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Advances in generative AI, speech synthesis, and embodied avatars enable
+    systems that not only assist communication, but can act as proxies on users' behalf.
+    Prior work in HCI has largely focused on systems as external tools, with less
+    attention paid to the experiential consequences of users' speech and actions becoming
+    assimilated with AI-generated output. We introduce the design and implementation
+    of ProxyMe, a work-in-progress VR prototype that allows users to embody an avatar
+    whose voice and
+- title: 'Since U Been Gone: Augmenting Context-Aware Transcriptions for Re-engaging
+    in Immersive VR Meetings'
+  date: 2025-03
+  url: https://arxiv.org/abs/2503.16739
+  agent_type: npc-character
+  environment: vr-xr
+  capability: social
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Maintaining engagement in immersive meetings is challenging, particularly
+    when users must catch up on missed content after disruptions. While transcription
+    interfaces can help, table-fixed panels have the potential to distract users from
+    the group, diminishing social presence, while avatar-fixed captions fail to provide
+    past context. We present EngageSync, a context-aware avatar-fixed transcription
+    interface that adapts based on user engagement, offering live transcriptions and
+    LLM-generated sum
+- title: 'Real-and-Present: Investigating the Use of Life-Size 2D Video Avatars in
+    HMD-Based AR Teleconferencing'
+  date: 2024-01
+  url: https://arxiv.org/abs/2401.02171
+  agent_type: npc-character
+  environment: mixed-reality
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Augmented Reality (AR) teleconferencing allows separately located users
+    to interact with each other in 3D through agents in their own physical environments.
+    Existing methods leveraging volumetric capturing and reconstruction can provide
+    a high-fidelity experience but are often too complex and expensive for everyday
+    usage. Other solutions target mobile and effortless-to-setup teleconferencing
+    on AR Head Mounted Displays (HMD). They directly transplant the conventional video
+    conferencing onto an A
+- title: 'Symbolically Scaffolded Play: Designing Role-Sensitive Prompts for Generative
+    NPC Dialogue'
+  date: 2025-10
+  url: https://arxiv.org/abs/2510.25820
+  agent_type: npc-character
+  environment: simulated
+  capability: dialogue
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Large Language Models (LLMs) promise to transform interactive games by
+    enabling non-player characters (NPCs) to sustain unscripted dialogue. Yet it remains
+    unclear whether constrained prompts actually improve player experience. We investigate
+    this question through The Interview, a voice-based detective game powered by GPT-4o.
+    A within-subjects usability study ($N=10$) compared high-constraint (HCP) and
+    low-constraint (LCP) prompts, revealing no reliable experiential differences beyond
+    sensitivit
+- title: 'Super Kawaii Vocalics: Amplifying the "Cute" Factor in Computer Voice'
+  date: 2025-05
+  url: https://arxiv.org/abs/2507.06235
+  agent_type: npc-character
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: '"Kawaii" is the Japanese concept of cute, which carries sociocultural
+    connotations related to social identities and emotional responses. Yet, virtually
+    all work to date has focused on the visual side of kawaii, including in studies
+    of computer agents and social robots. In pursuit of formalizing the new science
+    of kawaii vocalics, we explored what elements of voice relate to kawaii and how
+    they might be manipulated, manually and automatically. We conducted a four-phase
+    study (grand N = 512) with '
+- title: 'LPM 1.0: Video-based Character Performance Model'
+  date: 2026-04
+  url: https://arxiv.org/abs/2604.07823
+  agent_type: npc-character
+  environment: simulated
+  capability: dialogue
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Performance, the externalization of intent, emotion, and personality through
+    visual, vocal, and temporal behavior, is what makes a character alive. Learning
+    such performance from video is a promising alternative to traditional 3D pipelines.
+    However, existing video models struggle to jointly achieve high expressiveness,
+    real-time inference, and long-horizon identity stability, a tension we call the
+    performance trilemma. Conversation is the most comprehensive performance scenario,
+    as characters si
+- title: Human-like Bots for Tactical Shooters Using Compute-Efficient Sensors
+  date: 2024-12
+  url: https://arxiv.org/abs/2501.00078
+  agent_type: planning-agent
+  environment: game-engine
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Artificial intelligence (AI) has enabled agents to master complex video
+    games, from first-person shooters like Counter-Strike to real-time strategy games
+    such as StarCraft II and racing games like Gran Turismo. While these achievements
+    are notable, applying these AI methods in commercial video game production remains
+    challenging due to computational constraints. In commercial scenarios, the majority
+    of computational resources are allocated to 3D rendering, leaving limited capacity
+    for AI methods
+- title: 'Comparing Photorealistic and Animated Embodied Conversational Agents in
+    Serious Games: An Empirical Study on User Experience'
+  date: 2023-10
+  url: https://arxiv.org/abs/2310.17300
+  agent_type: npc-character
+  environment: game-engine
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Embodied conversational agents (ECAs) are paradigms of conversational
+    user interfaces in the form of embodied characters. While ECAs offer various manipulable
+    features, this paper focuses on a study conducted to explore two distinct levels
+    of presentation realism. The two agent versions are photorealistic and animated.
+    The study aims to provide insights and design suggestions for speech-enabled ECAs
+    within serious game environments. A within-subjects, two-by-two factorial design
+    was employed for
+- title: 'CORA: Benchmarks, Baselines, and Metrics as a Platform for Continual Reinforcement
+    Learning Agents'
+  date: 2021-10
+  url: https://arxiv.org/abs/2110.10067
+  agent_type: planning-agent
+  environment: game-engine
+  capability: planning
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Progress in continual reinforcement learning has been limited due to
+    several barriers to entry: missing code, high compute requirements, and a lack
+    of suitable benchmarks. In this work, we present CORA, a platform for Continual
+    Reinforcement Learning Agents that provides benchmarks, baselines, and metrics
+    in a single code package. The benchmarks we provide are designed to evaluate different
+    aspects of the continual RL challenge, such as catastrophic forgetting, plasticity,
+    ability to generalize,'
+- title: General Modular Harness for LLM Agents in Multi-Turn Gaming Environments
+  date: 2025-07
+  url: https://arxiv.org/abs/2507.11633
+  agent_type: planning-agent
+  environment: game-engine
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We introduce a modular harness design for LLM agents that composes of
+    perception, memory, and reasoning components, enabling a single LLM or VLM backbone
+    to tackle a wide spectrum of multi turn gaming environments without domain-specific
+    engineering. Using classic and modern game suites as low-barrier, high-diversity
+    testbeds, our framework provides a unified workflow for analyzing how each module
+    affects performance across dynamic interactive settings. Extensive experiments
+    demonstrate that the
+- title: An Interactive Agent Foundation Model
+  date: 2024-02
+  url: https://arxiv.org/abs/2402.05929
+  agent_type: embodied-agent
+  environment: game-engine
+  capability: generative
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: The development of artificial intelligence systems is transitioning from
+    creating static, task-specific models to dynamic, agent-based systems capable
+    of performing well in a wide range of applications. We propose an Interactive
+    Agent Foundation Model that uses a novel multi-task agent training paradigm for
+    training AI agents across a wide range of domains, datasets, and tasks. Our training
+    paradigm unifies diverse pre-training strategies, including visual masked auto-encoders,
+    language modeling
+- title: 'Video-Enhanced Offline Reinforcement Learning: A Model-Based Approach'
+  date: 2025-05
+  url: https://arxiv.org/abs/2505.06482
+  agent_type: embodied-agent
+  environment: game-engine
+  capability: social
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Offline reinforcement learning (RL) enables policy optimization using
+    static datasets, avoiding the risks and costs of extensive real-world exploration.
+    However, it struggles with suboptimal offline behaviors and inaccurate value estimation
+    due to the lack of environmental interaction. We present Video-Enhanced Offline
+    RL (VeoRL), a model-based method that constructs an interactive world model from
+    diverse, unlabeled video data readily available online. Leveraging model-based
+    behavior guidance, '
+- title: Controlled-rearing studies of newborn chicks and deep neural networks
+  date: 2021-12
+  url: https://arxiv.org/abs/2112.06106
+  agent_type: planning-agent
+  environment: game-engine
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Convolutional neural networks (CNNs) can now achieve human-level performance
+    on challenging object recognition tasks. CNNs are also the leading quantitative
+    models in terms of predicting neural and behavioral responses in visual recognition
+    tasks. However, there is a widely accepted critique of CNN models: unlike newborn
+    animals, which learn rapidly and efficiently, CNNs are thought to be "data hungry,"
+    requiring massive amounts of training data to develop accurate models for object
+    recognition.'
+- title: Differentially Encoded Observation Spaces for Perceptive Reinforcement Learning
+  date: 2023-10
+  url: https://arxiv.org/abs/2310.01767
+  agent_type: embodied-agent
+  environment: game-engine
+  capability: generative
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Perceptive deep reinforcement learning (DRL) has lead to many recent breakthroughs
+    for complex AI systems leveraging image-based input data. Applications of these
+    results range from super-human level video game agents to dexterous, physically
+    intelligent robots. However, training these perceptive DRL-enabled systems remains
+    incredibly compute and memory intensive, often requiring huge training datasets
+    and large experience replay buffers. This poses a challenge for the next generation
+    of field r
+- title: Discrete Control in Real-World Driving Environments using Deep Reinforcement
+    Learning
+  date: 2022-11
+  url: https://arxiv.org/abs/2211.15920
+  agent_type: multi-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Training self-driving cars is often challenging since they require a vast
+    amount of labeled data in multiple real-world contexts, which is computationally
+    and memory intensive. Researchers often resort to driving simulators to train
+    the agent and transfer the knowledge to a real-world setting. Since simulators
+    lack realistic behavior, these methods are quite inefficient. To address this
+    issue, we introduce a framework (perception, planning, and control) in a real-world
+    driving environment that t
+- title: Towards Objective Metrics for Procedurally Generated Video Game Levels
+  date: 2022-01
+  url: https://arxiv.org/abs/2201.10334
+  agent_type: planning-agent
+  environment: game-engine
+  capability: generative
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: With increasing interest in procedural content generation by academia
+    and game developers alike, it is vital that different approaches can be compared
+    fairly. However, evaluating procedurally generated video game levels is often
+    difficult, due to the lack of standardised, game-independent metrics. In this
+    paper, we introduce two simulation-based evaluation metrics that involve analysing
+    the behaviour of an A* agent to measure the diversity and difficulty of generated
+    levels in a general, game-in
+- title: 'Depth-CUPRL: Depth-Imaged Contrastive Unsupervised Prioritized Representations
+    in Reinforcement Learning for Mapless Navigation of Unmanned Aerial Vehicles'
+  date: 2022-06
+  url: https://arxiv.org/abs/2206.15211
+  agent_type: planning-agent
+  environment: game-engine
+  capability: navigation
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Reinforcement Learning (RL) has presented an impressive performance in
+    video games through raw pixel imaging and continuous control tasks. However, RL
+    performs poorly with high-dimensional observations such as raw pixel images. It
+    is generally accepted that physical state-based RL policies such as laser sensor
+    measurements give a more sample-efficient result than learning by pixels. This
+    work presents a new approach that extracts information from a depth map estimation
+    to teach an RL agent to pe
+- title: 'GrowSpace: Learning How to Shape Plants'
+  date: 2021-10
+  url: https://arxiv.org/abs/2110.08307
+  agent_type: planning-agent
+  environment: game-engine
+  capability: planning
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Plants are dynamic systems that are integral to our existence and survival.
+    Plants face environment changes and adapt over time to their surrounding conditions.
+    We argue that plant responses to an environmental stimulus are a good example
+    of a real-world problem that can be approached within a reinforcement learning
+    (RL)framework. With the objective of controlling a plant by moving the light source,
+    we propose GrowSpace, as a new RL benchmark. The back-end of the simulator is
+    implemented using t
+- title: Are Vision Transformers More Data Hungry Than Newborn Visual Systems?
+  date: 2023-12
+  url: https://arxiv.org/abs/2312.02843
+  agent_type: embodied-agent
+  environment: game-engine
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Vision transformers (ViTs) are top performing models on many computer
+    vision benchmarks and can accurately predict human behavior on object recognition
+    tasks. However, researchers question the value of using ViTs as models of biological
+    learning because ViTs are thought to be more data hungry than brains, with ViTs
+    requiring more training data to reach similar levels of performance. To test this
+    assumption, we directly compared the learning abilities of ViTs and animals, by
+    performing parallel c
+- title: Learning Dark Souls Combat Through Pixel Input With Neuroevolution
+  date: 2025-07
+  url: https://arxiv.org/abs/2507.03793
+  agent_type: npc-character
+  environment: game-engine
+  capability: planning
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: This paper investigates the application of Neuroevolution of Augmenting
+    Topologies (NEAT) to automate gameplay in Dark Souls, a notoriously challenging
+    action role-playing game characterized by complex combat mechanics, dynamic environments,
+    and high-dimensional visual inputs. Unlike traditional reinforcement learning
+    or game playing approaches, our method evolves neural networks directly from raw
+    pixel data, circumventing the need for explicit game-state information. To facilitate
+    this approach
+- title: 'Multimodal Transformer Models for Turn-taking Prediction: Effects on Conversational
+    Dynamics of Human-Agent Interaction during Cooperative Gameplay'
+  date: 2025-02
+  url: https://arxiv.org/abs/2503.16432
+  agent_type: npc-character
+  environment: game-engine
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: This study investigates multimodal turn-taking prediction within human-agent
+    interactions (HAI), particularly focusing on cooperative gaming environments.
+    It comprises both model development and subsequent user study, aiming to refine
+    our understanding and improve conversational dynamics in spoken dialogue systems
+    (SDSs). For the modeling phase, we introduce a novel transformer-based deep learning
+    (DL) model that simultaneously integrates multiple modalities - text, vision,
+    audio, and contextual
+- title: Expert Human-Level Driving in Gran Turismo Sport Using Deep Reinforcement
+    Learning with Image-based Representation
+  date: 2021-11
+  url: https://arxiv.org/abs/2111.06449
+  agent_type: planning-agent
+  environment: game-engine
+  capability: planning
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: When humans play virtual racing games, they use visual environmental information
+    on the game screen to understand the rules within the environments. In contrast,
+    a state-of-the-art realistic racing game AI agent that outperforms human players
+    does not use image-based environmental information but the compact and precise
+    measurements provided by the environment. In this paper, a vision-based control
+    algorithm is proposed and compared with human player performances under the same
+    conditions in rea
+- title: 'Lucy-SKG: Learning to Play Rocket League Efficiently Using Deep Reinforcement
+    Learning'
+  date: 2023-05
+  url: https://arxiv.org/abs/2305.15801
+  agent_type: planning-agent
+  environment: game-engine
+  capability: planning
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: A successful tactic that is followed by the scientific community for advancing
+    AI is to treat games as problems, which has been proven to lead to various breakthroughs.
+    We adapt this strategy in order to study Rocket League, a widely popular but rather
+    under-explored 3D multiplayer video game with a distinct physics engine and complex
+    dynamics that pose a significant challenge in developing efficient and high-performance
+    game-playing agents. In this paper, we present Lucy-SKG, a Reinforcement Le
+- title: 'SIGMA: An Open-Source Interactive System for Mixed-Reality Task Assistance
+    Research'
+  date: 2024-05
+  url: https://arxiv.org/abs/2405.13035
+  agent_type: planning-agent
+  environment: mixed-reality
+  capability: generative
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We introduce an open-source system called SIGMA (short for "Situated Interactive
+    Guidance, Monitoring, and Assistance") as a platform for conducting research on
+    task-assistive agents in mixed-reality scenarios. The system leverages the sensing
+    and rendering affordances of a head-mounted mixed-reality device in conjunction
+    with large language and vision models to guide users step by step through procedural
+    tasks. We present the system's core capabilities, discuss its overall design and
+    implementa
+- title: Multi-Agent Deep Reinforcement Learning for Dynamic Avatar Migration in AIoT-enabled
+    Vehicular Metaverses with Trajectory Prediction
+  date: 2023-06
+  url: https://arxiv.org/abs/2306.14683
+  agent_type: multi-agent
+  environment: mixed-reality
+  capability: navigation
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Avatars, as promising digital assistants in Vehicular Metaverses, can
+    enable drivers and passengers to immerse in 3D virtual spaces, serving as a practical
+    emerging example of Artificial Intelligence of Things (AIoT) in intelligent vehicular
+    environments. The immersive experience is achieved through seamless human-avatar
+    interaction, e.g., augmented reality navigation, which requires intensive resources
+    that are inefficient and impractical to process on intelligent vehicles locally.
+    Fortunately,
+- title: 'DSR-Diff: Depth Map Super-Resolution with Diffusion Model'
+  date: 2023-11
+  url: https://arxiv.org/abs/2311.09919
+  agent_type: planning-agent
+  environment: mixed-reality
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Color-guided depth map super-resolution (CDSR) improve the spatial resolution
+    of a low-quality depth map with the corresponding high-quality color map, benefiting
+    various applications such as 3D reconstruction, virtual reality, and augmented
+    reality. While conventional CDSR methods typically rely on convolutional neural
+    networks or transformers, diffusion models (DMs) have demonstrated notable effectiveness
+    in high-level vision tasks. In this work, we present a novel CDSR paradigm that
+    utilizes '
+- title: (1D) Ordered Tokens Enable Efficient Test-Time Search
+  date: 2026-04
+  url: https://arxiv.org/abs/2604.15453
+  agent_type: planning-agent
+  environment: simulated
+  capability: generative
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Tokenization is a key component of autoregressive (AR) generative models,
+    converting raw data into more manageable units for modeling. Commonly, tokens
+    describe local information, such as regions of pixels in images or word pieces
+    in text, and AR generation predicts these tokens in a fixed order. A worthwhile
+    question is whether token structures affect the ability to steer the generation
+    through test-time search, where multiple candidate generations are explored and
+    evaluated by a verifier. Usin
+- title: 'Transit for All: Mapping Equitable Bike2Subway Connection using Region Representation
+    Learning'
+  date: 2025-06
+  url: https://arxiv.org/abs/2506.15113
+  agent_type: planning-agent
+  environment: mixed-reality
+  capability: planning
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Ensuring equitable public transit access remains challenging, particularly
+    in densely populated cities like New York City (NYC), where low-income and minority
+    communities often face limited transit accessibility. Bike-sharing systems (BSS)
+    can bridge these equity gaps by providing affordable first- and last-mile connections.
+    However, strategically expanding BSS into underserved neighborhoods is difficult
+    due to uncertain bike-sharing demand at newly planned ("cold-start") station locations
+    and l
+- title: 'Integrating Artificial Intelligence and Augmented Reality in Robotic Surgery:
+    An Initial dVRK Study Using a Surgical Education Scenario'
+  date: 2022-01
+  url: https://arxiv.org/abs/2201.00383
+  agent_type: embodied-agent
+  environment: mixed-reality
+  capability: generative
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Robot-assisted surgery has become progressively more and more popular
+    due to its clinical advantages. In the meanwhile, the artificial intelligence
+    and augmented reality in robotic surgery are developing rapidly and receive lots
+    of attention. However, current methods have not discussed the coherent integration
+    of AI and AR in robotic surgery. In this paper, we develop a novel system by seamlessly
+    merging artificial intelligence module and augmented reality visualization to
+    automatically generate
+- title: A Unified Architecture for Dynamic Role Allocation and Collaborative Task
+    Planning in Mixed Human-Robot Teams
+  date: 2023-01
+  url: https://arxiv.org/abs/2301.08038
+  agent_type: planning-agent
+  environment: mixed-reality
+  capability: social
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: The growing deployment of human-robot collaborative processes in several
+    industrial applications, such as handling, welding, and assembly, unfolds the
+    pursuit of systems which are able to manage large heterogeneous teams and, at
+    the same time, monitor the execution of complex tasks. In this paper, we present
+    a novel architecture for dynamic role allocation and collaborative task planning
+    in a mixed human-robot team of arbitrary size. The architecture capitalizes on
+    a centralized reactive and mod
+- title: AI-Powered Augmented Reality for Satellite Assembly, Integration and Test
+  date: 2024-09
+  url: https://arxiv.org/abs/2409.18101
+  agent_type: planning-agent
+  environment: mixed-reality
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: The integration of Artificial Intelligence (AI) and Augmented Reality
+    (AR) is set to transform satellite Assembly, Integration, and Testing (AIT) processes
+    by enhancing precision, minimizing human error, and improving operational efficiency
+    in cleanroom environments. This paper presents a technical description of the
+    European Space Agency's (ESA) project "AI for AR in Satellite AIT," which combines
+    real-time computer vision and AR systems to assist technicians during satellite
+    assembly. Leveragi
+- title: Towards a Reliable Offline Personal AI Assistant for Long Duration Spaceflight
+  date: 2024-10
+  url: https://arxiv.org/abs/2410.16397
+  agent_type: npc-character
+  environment: mixed-reality
+  capability: generative
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: As humanity prepares for new missions to the Moon and Mars, astronauts
+    will need to operate with greater autonomy, given the communication delays that
+    make real-time support from Earth difficult. For instance, messages between Mars
+    and Earth can take up to 24 minutes, making quick responses impossible. This limitation
+    poses a challenge for astronauts who must rely on in-situ tools to access the
+    large volume of data from spacecraft sensors, rovers, and satellites, data that
+    is often fragmented an
+- title: 'MRGEN: A Conceptual Framework for LLM-Powered Mixed Reality Authoring Tools
+    for Education'
+  date: 2026-03
+  url: https://arxiv.org/abs/2604.15341
+  agent_type: planning-agent
+  environment: mixed-reality
+  capability: planning
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Mixed Reality (MR) offers immersive and multimodal opportunities for
+    education but remains difficult for teachers to author without technical expertise.
+    We propose MRGEN, a conceptual framework for LLM-powered authoring tools to support
+    teachers in creating MR learning activities that work on mobile devices (tablets
+    and smartphones). MRGEN articulates three axes: Learning Objectives, MR Modality,
+    and GAI Assistance. To validate our framework, we implemented a prototype based
+    on the open-source M'
+- title: 'From Instructions to Assistance: a Dataset Aligning Instruction Manuals
+    with Assembly Videos for Evaluating Multimodal LLMs'
+  date: 2026-03
+  url: https://arxiv.org/abs/2603.22321
+  agent_type: planning-agent
+  environment: mixed-reality
+  capability: generative
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: The recent advancements introduced by Large Language Models (LLMs) have
+    transformed how Artificial Intelligence (AI) can support complex, real world tasks,
+    pushing research outside the text boundaries towards multi modal contexts and
+    leading to Multimodal Large Language Models (MLMs). Given the current adoption
+    of LLM based assistants in solving technical or domain specific problems, the
+    natural continuation of this trend is to extend the input domains of these assistants
+    exploiting MLMs. Ideall
+- title: 'MAPF-World: Action World Model for Multi-Agent Path Finding'
+  date: 2025-08
+  url: https://arxiv.org/abs/2508.12087
+  agent_type: multi-agent
+  environment: simulated
+  capability: navigation
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Multi-agent path finding (MAPF) is the problem of planning conflict-free
+    paths from the designated start locations to goal positions for multiple agents.
+    It underlies a variety of real-world tasks, including multi-robot coordination,
+    robot-assisted logistics, and social navigation. Recent decentralized learnable
+    solvers have shown great promise for large-scale MAPF, especially when leveraging
+    foundation models and large datasets. However, these agents are reactive policy
+    models and exhibit limit
+- title: Hierarchical Path-planning from Speech Instructions with Spatial Concept-based
+    Topometric Semantic Mapping
+  date: 2022-03
+  url: https://arxiv.org/abs/2203.10820
+  agent_type: planning-agent
+  environment: simulated
+  capability: navigation
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Assisting individuals in their daily activities through autonomous mobile
+    robots, especially for users without specialized knowledge, is crucial. Specifically,
+    the capability of robots to navigate to destinations based on human speech instructions
+    is essential. While robots can take different paths to the same goal, the shortest
+    path is not always the best. A preferred approach is to accommodate waypoint specifications
+    flexibly, planning an improved alternative path, even with detours. Additiona
+- title: Episodic Memory Question Answering
+  date: 2022-05
+  url: https://arxiv.org/abs/2205.01652
+  agent_type: planning-agent
+  environment: mixed-reality
+  capability: dialogue
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Egocentric augmented reality devices such as wearable glasses passively
+    capture visual data as a human wearer tours a home environment. We envision a
+    scenario wherein the human communicates with an AI agent powering such a device
+    by asking questions (e.g., where did you last see my keys?). In order to succeed
+    at this task, the egocentric AI assistant must (1) construct semantically rich
+    and efficient scene memories that encode spatio-temporal information about objects
+    seen during the tour and (2
+- title: Inherent limitations of LLMs regarding spatial information
+  date: 2023-12
+  url: https://arxiv.org/abs/2312.03042
+  agent_type: planning-agent
+  environment: simulated
+  capability: navigation
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Despite the significant advancements in natural language processing capabilities
+    demonstrated by large language models such as ChatGPT, their proficiency in comprehending
+    and processing spatial information, especially within the domains of 2D and 3D
+    route planning, remains notably underdeveloped. This paper investigates the inherent
+    limitations of ChatGPT and similar models in spatial reasoning and navigation-related
+    tasks, an area critical for applications ranging from autonomous vehicle guidan
+- title: Adaptive 3D UI Placement in Mixed Reality Using Deep Reinforcement Learning
+  date: 2025-04
+  url: https://arxiv.org/abs/2504.21731
+  agent_type: npc-character
+  environment: mixed-reality
+  capability: planning
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Mixed Reality (MR) could assist users' tasks by continuously integrating
+    virtual content with their view of the physical environment. However, where and
+    how to place these content to best support the users has been a challenging problem
+    due to the dynamic nature of MR experiences. In contrast to prior work that investigates
+    optimization-based methods, we are exploring how reinforcement learning (RL) could
+    assist with continuous 3D content placement that is aware of users' poses and
+    their surroun
+- title: 'VisionAId: An Offline-First Multimodal Android Assistant for People with
+    Visual Impairment, Featuring Personalized Object Retrieval'
+  date: 2026-07
+  url: https://arxiv.org/abs/2607.02371
+  agent_type: npc-character
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Over 285 million people worldwide live with a visual impairment, for whom
+    everyday tasks such as avoiding obstacles, locating personal belongings, recognizing
+    familiar faces, or handling cash remain persistent obstacles to personal autonomy.
+    Existing assistive applications are typically limited to recognizing predefined
+    categories, depend heavily on cloud connectivity, or require dedicated hardware.
+    We present VisionAId, an Android application that turns a commodity smartphone
+    into a real-time v
+- title: 'NADIR: Differential Attention Flow for Non-Autoregressive Transliteration
+    in Indic Languages'
+  date: 2026-01
+  url: https://arxiv.org/abs/2601.12389
+  agent_type: planning-agent
+  environment: simulated
+  capability: planning
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'In this work, we argue that not all sequence-to-sequence tasks require
+    the strong inductive biases of autoregressive (AR) models. Tasks like multilingual
+    transliteration, code refactoring, grammatical correction or text normalization
+    often rely on local dependencies where the full modeling capacity of AR models
+    can be overkill, creating a trade-off between their high accuracy and high inference
+    latency. While non-autoregressive (NAR) models offer speed, they typically suffer
+    from hallucinations '
+- title: 'MobA: Multifaceted Memory-Enhanced Adaptive Planning for Efficient Mobile
+    Task Automation'
+  date: 2024-10
+  url: https://arxiv.org/abs/2410.13757
+  agent_type: planning-agent
+  environment: simulated
+  capability: social
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Existing Multimodal Large Language Model (MLLM)-based agents face significant
+    challenges in handling complex GUI (Graphical User Interface) interactions on
+    devices. These challenges arise from the dynamic and structured nature of GUI
+    environments, which integrate text, images, and spatial relationships, as well
+    as the variability in action spaces across different pages and tasks. To address
+    these limitations, we propose MobA, a novel MLLM-based mobile assistant system.
+    MobA introduces an adaptiv
+- title: 'Evaluating VLMs'' Spatial Reasoning Over Robot Motion: A Step Towards Robot
+    Planning with Motion Preferences'
+  date: 2026-03
+  url: https://arxiv.org/abs/2603.13100
+  agent_type: planning-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Understanding user instructions and object spatial relations in surrounding
+    environments is crucial for intelligent robot systems to assist humans in various
+    tasks. The natural language and spatial reasoning capabilities of Vision-Language
+    Models (VLMs) have the potential to enhance the generalization of robot planners
+    on new tasks, objects, and motion specifications. While foundation models have
+    been applied to task planning, it is still unclear the degree to which they have
+    the capability of s
+- title: Large Language Model-Assisted Planning of Electric Vehicle Charging Infrastructure
+    with Real-World Case Study
+  date: 2025-11
+  url: https://arxiv.org/abs/2511.19055
+  agent_type: planning-agent
+  environment: simulated
+  capability: generative
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: The growing demand for electric vehicle (EV) charging infrastructure presents
+    significant planning challenges, requiring efficient strategies for investment
+    and operation to deliver cost-effective charging services. However, the potential
+    benefits of EV charging assignment, particularly in response to varying spatial-temporal
+    patterns of charging demand, remain under-explored in infrastructure planning.
+    This paper proposes an integrated approach that jointly optimizes investment decisions
+    and ch
+- title: Generative AI-empowered Simulation for Autonomous Driving in Vehicular Mixed
+    Reality Metaverses
+  date: 2023-02
+  url: https://arxiv.org/abs/2302.08418
+  agent_type: planning-agent
+  environment: mixed-reality
+  capability: generative
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: In the vehicular mixed reality (MR) Metaverse, the distance between physical
+    and virtual entities can be overcome by fusing the physical and virtual environments
+    with multi-dimensional communications in autonomous driving systems. Assisted
+    by digital twin (DT) technologies, connected autonomous vehicles (AVs), roadside
+    units (RSU), and virtual simulators can maintain the vehicular MR Metaverse via
+    digital simulations for sharing data and making driving decisions collaboratively.
+    However, large-s
+- title: 'Beyond the Autoregressive Horizon: A Comprehensive Survey of Diffusion Models,
+    World Modelling, and State Space Models for Code'
+  date: 2026-04
+  url: https://arxiv.org/abs/2606.23690
+  agent_type: planning-agent
+  environment: simulated
+  capability: generative
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Autoregressive (AR) language models have driven significant progress in
+    automated software engineering, enabling powerful code generation and assistance
+    systems. However, the next-token prediction paradigm introduces structural limitations
+    for code reasoning, including restricted global planning, challenges in maintaining
+    long-range dependencies, and limited grounding in program execution semantics.
+    Noting the heavy skewness of existing literature towards AR models, we discuss
+    emerging paradigms
+- title: 'Task Memory Engine: Spatial Memory for Robust Multi-Step LLM Agents'
+  date: 2025-05
+  url: https://arxiv.org/abs/2505.19436
+  agent_type: npc-character
+  environment: simulated
+  capability: social
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Large Language Models (LLMs) falter in multi-step interactions -- often
+    hallucinating, repeating actions, or misinterpreting user corrections -- due to
+    reliance on linear, unstructured context. This fragility stems from the lack of
+    persistent memory to track evolving goals and task dependencies, undermining trust
+    in autonomous agents. We introduce the Task Memory Engine (TME), a modular memory
+    controller that transforms existing LLMs into robust, revision-aware agents without
+    fine-tuning. TME im
+- title: 'From Image Generation to Infrastructure Design: a Multi-agent Pipeline for
+    Street Design Generation'
+  date: 2025-09
+  url: https://arxiv.org/abs/2509.05469
+  agent_type: multi-agent
+  environment: simulated
+  capability: generative
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Realistic visual renderings of street-design scenarios are essential
+    for public engagement in active transportation planning. Traditional approaches
+    are labor-intensive, hindering collective deliberation and collaborative decision-making.
+    While AI-assisted generative design shows transformative potential by enabling
+    rapid creation of design scenarios, existing generative approaches typically require
+    large amounts of domain-specific training data and struggle to enable precise
+    spatial variations '
+- title: LLM-based Schema-Guided Extraction and Validation of Missing-Person Intelligence
+    from Heterogeneous Data Sources
+  date: 2026-04
+  url: https://arxiv.org/abs/2604.06571
+  agent_type: planning-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Missing-person and child-safety investigations rely on heterogeneous case
+    documents, including structured forms, bulletin-style posters, and narrative web
+    profiles. Variations in layout, terminology, and data quality impede rapid triage,
+    large-scale analysis, and search-planning workflows. This paper introduces the
+    Guardian Parser Pack, an AI-driven parsing and normalization pipeline that transforms
+    multi-source investigative documents into a unified, schema-compliant representation
+    suitable for
+- title: 'LLaVA-VSD: Large Language-and-Vision Assistant for Visual Spatial Description'
+  date: 2024-08
+  url: https://arxiv.org/abs/2408.04957
+  agent_type: planning-agent
+  environment: simulated
+  capability: dialogue
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Visual Spatial Description (VSD) aims to generate texts that describe
+    the spatial relationships between objects within images. Traditional visual spatial
+    relationship classification (VSRC) methods typically output the spatial relationship
+    between two objects in an image, often neglecting world knowledge and lacking
+    general language capabilities. In this paper, we propose a Large Language-and-Vision
+    Assistant for Visual Spatial Description, named LLaVA-VSD, which is designed for
+    the classificatio
+- title: Causality-enhanced Decision-Making for Autonomous Mobile Robots in Dynamic
+    Environments
+  date: 2025-04
+  url: https://arxiv.org/abs/2504.11901
+  agent_type: embodied-agent
+  environment: simulated
+  capability: social
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: The growing integration of robots in shared environments-such as warehouses,
+    shopping centres, and hospitals-demands a deep understanding of the underlying
+    dynamics and human behaviours, including how, when, and where individuals engage
+    in various activities and interactions. This knowledge goes beyond simple correlation
+    studies and requires a more comprehensive causal analysis. By leveraging causal
+    inference to model cause-and-effect relationships, we can better anticipate critical
+    environmenta
+- title: 'IMAIA: Interactive Maps AI Assistant for Travel Planning and Geo-Spatial
+    Intelligence'
+  date: 2025-07
+  url: https://arxiv.org/abs/2507.06993
+  agent_type: multi-agent
+  environment: simulated
+  capability: dialogue
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Map applications are still largely point-and-click, making it difficult
+    to ask map-centric questions or connect what a camera sees to the surrounding
+    geospatial context with view-conditioned inputs. We introduce IMAIA, an interactive
+    Maps AI Assistant that enables natural-language interaction with both vector (street)
+    maps and satellite imagery, and augments camera inputs with geospatial intelligence
+    to help users understand the world. IMAIA comprises two complementary components.
+    Maps Plus trea
+- title: Built Environment Reasoning from Remote Sensing Imagery Using Large Vision--Language
+    Models
+  date: 2026-05
+  url: https://arxiv.org/abs/2605.08404
+  agent_type: planning-agent
+  environment: simulated
+  capability: generative
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: This work investigates the use of large language models (LLMs) for tasks
+    in smart cities. The core idea is to leverage remote sensing imagery to characterize
+    the built environment, including design suggestions, constructability assessment,
+    landuse patterns, and risk identification. We examine remote sensing imagery at
+    multiple spatial scales as inputs for multimodal language modeling and evaluate
+    their effects on built-environment-related reasoning. In addition, we compare
+    state-of-the-art LLMs,
+- title: Combining Commonsense Reasoning and Knowledge Acquisition to Guide Deep Learning
+    in Robotics
+  date: 2022-01
+  url: https://arxiv.org/abs/2201.10266
+  agent_type: embodied-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Algorithms based on deep network models are being used for many pattern
+    recognition and decision-making tasks in robotics and AI. Training these models
+    requires a large labeled dataset and considerable computational resources, which
+    are not readily available in many domains. Also, it is difficult to explore the
+    internal representations and reasoning mechanisms of these models. As a step towards
+    addressing the underlying knowledge representation, reasoning, and learning challenges,
+    the architectu
+- title: Combating Spatial Disorientation in a Dynamic Self-Stabilization Task Using
+    AI Assistants
+  date: 2024-09
+  url: https://arxiv.org/abs/2409.14565
+  agent_type: planning-agent
+  environment: simulated
+  capability: planning
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Spatial disorientation is a leading cause of fatal aircraft accidents.
+    This paper explores the potential of AI agents to aid pilots in maintaining balance
+    and preventing unrecoverable losses of control by offering cues and corrective
+    measures that ameliorate spatial disorientation. A multi-axis rotation system
+    (MARS) was used to gather data from human subjects self-balancing in a spaceflight
+    analog condition. We trained models over this data to create "digital twins" that
+    exemplified performance
+- title: 'S2ED: From Story to Executable Descriptions for Consistency-Aware Story
+    Illustration'
+  date: 2026-05
+  url: https://arxiv.org/abs/2605.22448
+  agent_type: planning-agent
+  environment: simulated
+  capability: generative
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Multi-frame story illustration requires long-horizon coherence beyond
+    single-image text-to-image generation, including narrative decomposition and persistent
+    character identity, layout, and affect across frames. We propose Story-to-Executable
+    Descriptions (S2ED), a training-free, model-agnostic, prompt-layer framework that
+    converts a full story into a sequence of explicit, editable executable descriptions
+    for more consistent rendering. S2ED coordinates three agents to segment the narrative,
+    grou
+- title: Exploring Explainability in Video Action Recognition
+  date: 2024-04
+  url: https://arxiv.org/abs/2404.09067
+  agent_type: planning-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Image Classification and Video Action Recognition are perhaps the two
+    most foundational tasks in computer vision. Consequently, explaining the inner
+    workings of trained deep neural networks is of prime importance. While numerous
+    efforts focus on explaining the decisions of trained deep neural networks in image
+    classification, exploration in the domain of its temporal version, video action
+    recognition, has been scant. In this work, we take a deeper look at this problem.
+    We begin by revisiting Gra
+- title: Skinned Motion Retargeting with Spatially Adaptive Interaction Guidance
+  date: 2026-05
+  url: https://arxiv.org/abs/2605.19355
+  agent_type: planning-agent
+  environment: simulated
+  capability: social
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Retargeting motion across characters with varying body shapes while preserving
+    interaction semantics, such as self-contact and near-body proximity, remains a
+    challenging problem. While recent geometry-aware approaches address this by maintaining
+    spatial relationships between predefined corresponding regions, their reliance
+    on static correspondences often struggles when the target character exhibits exaggerated
+    body proportions. In this paper, we present a geometry-aware motion retargeting
+    framew
+- title: The Spatial and Temporal Resolution of Motor Intention in Multi-Target Prediction
+  date: 2026-03
+  url: https://arxiv.org/abs/2603.05418
+  agent_type: planning-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Reaching for grasping, and manipulating objects are essential motor functions
+    in everyday life. Decoding human motor intentions is a central challenge for rehabilitation
+    and assistive technologies. This study focuses on predicting intentions by inferring
+    movement direction and target location from multichannel electromyography (EMG)
+    signals, and investigating how spatially and temporally accurate such information
+    can be detected relative to movement onset. We present a computational pipeline
+    tha
+- title: Towards Better Visualizing the Decision Basis of Networks via Unfold and
+    Conquer Attribution Guidance
+  date: 2023-12
+  url: https://arxiv.org/abs/2312.14201
+  agent_type: planning-agent
+  environment: simulated
+  capability: planning
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Revealing the transparency of Deep Neural Networks (DNNs) has been widely
+    studied to describe the decision mechanisms of network inner structures. In this
+    paper, we propose a novel post-hoc framework, Unfold and Conquer Attribution Guidance
+    (UCAG), which enhances the explainability of the network decision by spatially
+    scrutinizing the input features with respect to the model confidence. Addressing
+    the phenomenon of missing detailed descriptions, UCAG sequentially complies with
+    the confidence of '
+- title: 'Vision-Integrated LLMs for Autonomous Driving Assistance : Human Performance
+    Comparison and Trust Evaluation'
+  date: 2025-02
+  url: https://arxiv.org/abs/2502.06843
+  agent_type: planning-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Traditional autonomous driving systems often struggle with reasoning in
+    complex, unexpected scenarios due to limited comprehension of spatial relationships.
+    In response, this study introduces a Large Language Model (LLM)-based Autonomous
+    Driving (AD) assistance system that integrates a vision adapter and an LLM reasoning
+    module to enhance visual understanding and decision-making. The vision adapter,
+    combining YOLOv4 and Vision Transformer (ViT), extracts comprehensive visual features,
+    while GPT-
+- title: Spatio-temporal Value Semantics-based Abstraction for Dense Deep Reinforcement
+    Learning
+  date: 2024-05
+  url: https://arxiv.org/abs/2405.15829
+  agent_type: planning-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Intelligent Cyber-Physical Systems (ICPS) represent a specialized form
+    of Cyber-Physical System (CPS) that incorporates intelligent components, notably
+    Convolutional Neural Networks (CNNs) and Deep Reinforcement Learning (DRL), to
+    undertake multifaceted tasks encompassing perception, decision-making, and control.
+    The utilization of DRL for decision-making facilitates dynamic interaction with
+    the environment, generating control actions aimed at maximizing cumulative rewards.
+    Nevertheless, the inh
+- title: 'Rank2Tell: A Multimodal Driving Dataset for Joint Importance Ranking and
+    Reasoning'
+  date: 2023-09
+  url: https://arxiv.org/abs/2309.06597
+  agent_type: planning-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: The widespread adoption of commercial autonomous vehicles (AVs) and advanced
+    driver assistance systems (ADAS) may largely depend on their acceptance by society,
+    for which their perceived trustworthiness and interpretability to riders are crucial.
+    In general, this task is challenging because modern autonomous systems software
+    relies heavily on black-box artificial intelligence models. Towards this goal,
+    this paper introduces a novel dataset, Rank2Tell, a multi-modal ego-centric dataset
+    for Rankin
+- title: 'Seeing Eye to Eye: Enabling Cognitive Alignment Through Shared First-Person
+    Perspective in Human-AI Collaboration'
+  date: 2026-03
+  url: https://arxiv.org/abs/2603.12701
+  agent_type: embodied-agent
+  environment: simulated
+  capability: social
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Despite advances in multimodal AI, current vision-based assistants often
+    remain inefficient in collaborative tasks. We identify two key gulfs: a communication
+    gulf, where users must translate rich parallel intentions into verbal commands
+    due to the channel mismatch , and an understanding gulf, where AI struggles to
+    interpret subtle embodied cues. To address these, we propose Eye2Eye, a framework
+    that leverages first-person perspective as a channel for human-AI cognitive alignment.
+    It integrates '
+- title: Towards Visuospatial Cognition via Hierarchical Fusion of Visual Experts
+  date: 2025-05
+  url: https://arxiv.org/abs/2505.12363
+  agent_type: planning-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: While Multimodal Large Language Models (MLLMs) excel at general vision-language
+    tasks, visuospatial cognition - reasoning about spatial layouts, relations, and
+    dynamics - remains a significant challenge. Existing models often lack the necessary
+    architectural components and specialized training data for fine-grained spatial
+    understanding. We introduce ViCA2 (Visuospatial Cognitive Assistant 2), a novel
+    MLLM designed to enhance spatial reasoning. ViCA2 features a dual vision encoder
+    architecture i
+- title: 'TEOChat: A Large Vision-Language Assistant for Temporal Earth Observation
+    Data'
+  date: 2024-10
+  url: https://arxiv.org/abs/2410.06234
+  agent_type: planning-agent
+  environment: simulated
+  capability: dialogue
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Large vision and language assistants have enabled new capabilities for
+    interpreting natural images. These approaches have recently been adapted to earth
+    observation data, but they are only able to handle single image inputs, limiting
+    their use for many real-world tasks. In this work, we develop a new vision and
+    language assistant called TEOChat that can engage in conversations about temporal
+    sequences of earth observation data. To train TEOChat, we curate an instruction-following
+    dataset compose
+- title: 'Text-to-Layout: A Generative Workflow for Drafting Architectural Floor Plans
+    Using LLMs'
+  date: 2025-08
+  url: https://arxiv.org/abs/2509.00543
+  agent_type: planning-agent
+  environment: simulated
+  capability: generative
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: This paper presents the development of an AI-powered workflow that uses
+    Large Language Models (LLMs) to assist in drafting schematic architectural floor
+    plans from natural language prompts. The proposed system interprets textual input
+    to automatically generate layout options including walls, doors, windows, and
+    furniture arrangements. It combines prompt engineering, a furniture placement
+    refinement algorithm, and Python scripting to produce spatially coherent draft
+    plans compatible with design t
+- title: 'Text-to-Stage: Spatial Layouts from Long-form Narratives'
+  date: 2026-03
+  url: https://arxiv.org/abs/2603.17832
+  agent_type: planning-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'In this work, we probe the ability of a language model to demonstrate
+    spatial reasoning from unstructured text, mimicking human capabilities and automating
+    a process that benefits many downstream media applications. Concretely, we study
+    the narrative-to-play task: inferring stage-play layouts (scenes, speaker positions,
+    movements, and room types) from text that lacks explicit spatial, positional,
+    or relational cues. We then introduce a dramaturgy-inspired deterministic evaluation
+    suite and, fina'
+- title: 'From Cues to Horizons: Dynamic Risk Horizon Profiling for Trajectory Prediction'
+  date: 2026-05
+  url: https://arxiv.org/abs/2606.00857
+  agent_type: planning-agent
+  environment: simulated
+  capability: navigation
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Accurate and reliable vehicle trajectory prediction is essential for safe
+    autonomous driving. Recent studies have incorporated safety risk into trajectory
+    prediction to quantify dangers posed by surrounding agents. However, most risk-aware
+    approaches use past risk information as a secondary signal to help guide decisions,
+    overlooking its future evolution and uncertainty. In this paper, we propose a
+    risk horizon profiling (RHP) module that incorporates a continuous, learnable
+    potential field mode
+- title: 'CareerPooler: AI-Powered Metaphorical Pool Simulation Improves Experience
+    and Outcomes in Career Exploration'
+  date: 2025-09
+  url: https://arxiv.org/abs/2509.11461
+  agent_type: planning-agent
+  environment: simulated
+  capability: dialogue
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Career exploration is uncertain, requiring decisions with limited information
+    and unpredictable outcomes. While generative AI offers new opportunities for career
+    guidance, most systems rely on linear chat interfaces that produce overly comprehensive
+    and idealized suggestions, overlooking the non-linear and effortful nature of
+    real-world trajectories. We present CareerPooler, a generative AI-powered system
+    that employs a pool-table metaphor to simulate career development as a spatial
+    and narrativ
+- title: 'SpatialUAV: Benchmarking Spatial Intelligence for Low-Altitude UAV Perception,
+    Collaboration, and Motion'
+  date: 2026-06
+  url: https://arxiv.org/abs/2606.27876
+  agent_type: planning-agent
+  environment: simulated
+  capability: navigation
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Spatial intelligence is essential for low-altitude unmanned aerial vehicle
+    (UAV) perception, collaboration, and navigation. However, existing UAV benchmarks
+    often emphasize image-level recognition, single-view understanding, or narrow
+    answer formats, leaving 3D spatial inference, multi-view collaboration, scene
+    dynamics, and diverse task formulations insufficiently evaluated. To address these
+    gaps, we introduce SpatialUAV, a real low-altitude UAV benchmark comprising 4,331
+    curated instances acro
+- title: Explainability of Recurrent Neural Networks for Enhancing P300-based Brain-Computer
+    Interfaces
+  date: 2026-05
+  url: https://arxiv.org/abs/2605.10121
+  agent_type: planning-agent
+  environment: simulated
+  capability: planning
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Brain-Computer Interfaces (BCIs) based on P300 event-related potentials
+    offer promising applications in health, education, and assistive technologies.
+    However, challenges related to inter- and intra-subject variability and the explainability
+    of Deep Learning (DL) models limit their practical deployment. In this work, we
+    present the Post-Recurrent Module (PRM), an additional layer designed to improve
+    both performance and transparency, incorporated into a Recurrent Neural Network
+    (RNN) architectur
+- title: Detecting AI Assistance in Abstract Complex Tasks
+  date: 2025-07
+  url: https://arxiv.org/abs/2507.10761
+  agent_type: planning-agent
+  environment: simulated
+  capability: generative
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Detecting assistance from artificial intelligence is increasingly important
+    as they become ubiquitous across complex tasks such as text generation, medical
+    diagnosis, and autonomous driving. Aid detection is challenging for humans, especially
+    when looking at abstract task data. Artificial neural networks excel at classification
+    thanks to their ability to quickly learn from and process large amounts of data
+    -- assuming appropriate preprocessing. We posit detecting help from AI as a classification
+- title: Topology-Assisted Spatio-Temporal Pattern Disentangling for Scalable MARL
+    in Large-scale Autonomous Traffic Control
+  date: 2025-06
+  url: https://arxiv.org/abs/2506.12453
+  agent_type: multi-agent
+  environment: simulated
+  capability: planning
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Intelligent Transportation Systems (ITSs) have emerged as a promising
+    solution towards ameliorating urban traffic congestion, with Traffic Signal Control
+    (TSC) identified as a critical component. Although Multi-Agent Reinforcement Learning
+    (MARL) algorithms have shown potential in optimizing TSC through real-time decision-making,
+    their scalability and effectiveness often suffer from large-scale and complex
+    environments. Typically, these limitations primarily stem from a fundamental mismatch
+    betw
+- title: Predicting Air Temperature from Volumetric Urban Morphology with Machine
+    Learning
+  date: 2025-01
+  url: https://arxiv.org/abs/2501.09469
+  agent_type: planning-agent
+  environment: simulated
+  capability: generative
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: In this study, we firstly introduce a method that converts CityGML data
+    into voxels which works efficiently and fast in high resolution for large scale
+    datasets such as cities but by sacrificing some building details to overcome the
+    limitations of previous voxelization methodologies that have been computationally
+    intensive and inefficient at transforming large-scale urban areas into voxel representations
+    for high resolution. Those voxelized 3D city data from multiple cities and corresponding
+    air
+- title: 'VQA$^2$: Visual Question Answering for Video Quality Assessment'
+  date: 2024-11
+  url: https://arxiv.org/abs/2411.03795
+  agent_type: planning-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: The advent and proliferation of large multi-modal models (LMMs) have introduced
+    new paradigms to computer vision, transforming various tasks into a unified visual
+    question answering framework. Video Quality Assessment (VQA), a classic field
+    in low-level visual perception, focused initially on quantitative video quality
+    scoring. However, driven by advances in LMMs, it is now progressing toward more
+    holistic visual quality understanding tasks. Recent studies in the image domain
+    have demonstrated t
+- title: 'RLEEGNet: Integrating Brain-Computer Interfaces with Adaptive AI for Intuitive
+    Responsiveness and High-Accuracy Motor Imagery Classification'
+  date: 2024-02
+  url: https://arxiv.org/abs/2402.09465
+  agent_type: planning-agent
+  environment: simulated
+  capability: planning
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Current approaches to prosthetic control are limited by their reliance
+    on traditional methods, which lack real-time adaptability and intuitive responsiveness.
+    These limitations are particularly pronounced in assistive technologies designed
+    for individuals with diverse cognitive states and motor intentions. In this paper,
+    we introduce a framework that leverages Reinforcement Learning (RL) with Deep
+    Q-Networks (DQN) for classification tasks. Additionally, we present a preprocessing
+    technique using
+- title: 'PinpointQA: A Dataset and Benchmark for Small Object-Centric Spatial Understanding
+    in Indoor Videos'
+  date: 2026-04
+  url: https://arxiv.org/abs/2604.08991
+  agent_type: embodied-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Small object-centric spatial understanding in indoor videos remains a
+    significant challenge for multimodal large language models (MLLMs), despite its
+    practical value for object search and assistive applications. Although existing
+    benchmarks have advanced video spatial intelligence, embodied reasoning, and diagnostic
+    perception, no existing benchmark directly evaluates whether a model can localize
+    a target object in video and express its position with sufficient precision for
+    downstream use. In t
+- title: Harnessing Artificial Intelligence to Infer Novel Spatial Biomarkers for
+    the Diagnosis of Eosinophilic Esophagitis
+  date: 2022-05
+  url: https://arxiv.org/abs/2205.13583
+  agent_type: npc-character
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Eosinophilic esophagitis (EoE) is a chronic allergic inflammatory condition
+    of the esophagus associated with elevated esophageal eosinophils. Second only
+    to gastroesophageal reflux disease, EoE is one of the leading causes of chronic
+    refractory dysphagia in adults and children. EoE diagnosis requires enumerating
+    the density of esophageal eosinophils in esophageal biopsies, a somewhat subjective
+    task that is time-consuming, thus reducing the ability to process the complex
+    tissue structure. Previo
+- title: 'ALIGN: A Vision-Language Framework for High-Accuracy Accident Location Inference
+    through Geo-Spatial Neural Reasoning'
+  date: 2025-11
+  url: https://arxiv.org/abs/2511.06316
+  agent_type: planning-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: In low- and middle-income countries, public safety and urban planning
+    initiatives frequently face a critical shortage of accurate, location-specific
+    road crash data. Extracting reliable geospatial information from unstructured
+    text requires overcoming the limitations of traditional text-based geocoding tools,
+    which often fail in multilingual environments with ambiguous place descriptions.
+    This study introduces ALIGN (Accident Location Inference through Geo-Spatial Neural
+    Reasoning), a vision-lan
+- title: Emergent Crowds Dynamics from Language-Driven Multi-Agent Interactions
+  date: 2025-08
+  url: https://arxiv.org/abs/2508.15047
+  agent_type: multi-agent
+  environment: simulated
+  capability: navigation
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Animating and simulating crowds using an agent-based approach is a well-established
+    area where every agent in the crowd is individually controlled such that global
+    human-like behaviour emerges. We observe that human navigation and movement in
+    crowds are often influenced by complex social and environmental interactions,
+    driven mainly by language and dialogue. However, most existing work does not consider
+    these dimensions and leads to animations where agent-agent and agent-environment
+    interactions
+- title: Tool-Augmented Spatiotemporal Reasoning for Streamlining Video Question Answering
+    Task
+  date: 2025-12
+  url: https://arxiv.org/abs/2512.10359
+  agent_type: planning-agent
+  environment: simulated
+  capability: dialogue
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Video Question Answering (VideoQA) task serves as a critical playground
+    for evaluating whether foundation models can effectively perceive, understand,
+    and reason about dynamic real-world scenarios. However, existing Multimodal Large
+    Language Models (MLLMs) struggle with simultaneously modeling spatial relationships
+    within video frames and understanding the causal dynamics of temporal evolution
+    on complex and reasoning-intensive VideoQA task. In this work, we equip MLLM with
+    a comprehensive and e
+- title: 'Surgical-MambaLLM: Mamba2-enhanced Multimodal Large Language Model for VQLA
+    in Robotic Surgery'
+  date: 2025-09
+  url: https://arxiv.org/abs/2509.16618
+  agent_type: embodied-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: In recent years, Visual Question Localized-Answering in robotic surgery
+    (Surgical-VQLA) has gained significant attention for its potential to assist medical
+    students and junior doctors in understanding surgical scenes. Recently, the rapid
+    development of Large Language Models (LLMs) has provided more promising solutions
+    for this task. However, current methods struggle to establish complex dependencies
+    between text and visual details, and have difficulty perceiving the spatial information
+    of surgi
+- title: Procedural Knowledge Extraction from Industrial Troubleshooting Guides Using
+    Vision Language Models
+  date: 2026-01
+  url: https://arxiv.org/abs/2601.22754
+  agent_type: planning-agent
+  environment: simulated
+  capability: generative
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Industrial troubleshooting guides encode diagnostic procedures in flowchart-like
+    diagrams where spatial layout and technical language jointly convey meaning. To
+    integrate this knowledge into operator support systems, which assist shop-floor
+    personnel in diagnosing and resolving equipment issues, the information must first
+    be extracted and structured for machine interpretation. However, when performed
+    manually, this extraction is labor-intensive and error-prone. Vision Language
+    Models offer poten
+- title: 'SurgLLM: A Versatile Large Multimodal Model with Spatial Focus and Temporal
+    Awareness for Surgical Video Understanding'
+  date: 2025-08
+  url: https://arxiv.org/abs/2509.00357
+  agent_type: planning-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Surgical video understanding is crucial for facilitating Computer-Assisted
+    Surgery (CAS) systems. Despite significant progress in existing studies, two major
+    limitations persist, including inadequate visual content perception and insufficient
+    temporal awareness in surgical videos, and hinder the development of versatile
+    CAS solutions. In this work, we propose the SurgLLM framework, an effective large
+    multimodal model tailored for versatile surgical video understanding tasks with
+    enhanced spatial
+- title: 'GISclaw: A Comprehensive Open-Source LLM Agent System for Realistic Multi-Step
+    Geospatial Analysis'
+  date: 2026-03
+  url: https://arxiv.org/abs/2603.26845
+  agent_type: multi-agent
+  environment: simulated
+  capability: planning
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Most LLM-driven GIS assistants solve narrow single-step tasks tightly
+    coupled to proprietary platforms such as ArcGIS or QGIS, limiting their use for
+    the multi-step, cross-format pipelines that define professional geospatial analysis.
+    We present GISclaw, a comprehensive open-source agent system that performs realistic
+    GIS analysis end to end - spatial joins, raster algebra, kriging interpolation,
+    machine-learning classification, network analysis, choropleth cartography - directly
+    through Python '
+- title: 'EndoARSS: Adapting Spatially-Aware Foundation Model for Efficient Activity
+    Recognition and Semantic Segmentation in Endoscopic Surgery'
+  date: 2025-06
+  url: https://arxiv.org/abs/2506.06830
+  agent_type: embodied-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Endoscopic surgery is the gold standard for robotic-assisted minimally
+    invasive surgery, offering significant advantages in early disease detection and
+    precise interventions. However, the complexity of surgical scenes, characterized
+    by high variability in different surgical activity scenarios and confused image
+    features between targets and the background, presents challenges for surgical
+    environment understanding. Traditional deep learning models often struggle with
+    cross-activity interference, '
+- title: Few-Shot Classification &amp; Segmentation Using Large Language Models Agent
+  date: 2023-11
+  url: https://arxiv.org/abs/2311.12065
+  agent_type: planning-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: The task of few-shot image classification and segmentation (FS-CS) requires
+    the classification and segmentation of target objects in a query image, given
+    only a few examples of the target classes. We introduce a method that utilises
+    large language models (LLM) as an agent to address the FS-CS problem in a training-free
+    manner. By making the LLM the task planner and off-the-shelf vision models the
+    tools, the proposed method is capable of classifying and segmenting target objects
+    using only image-
+- title: 'CropCat: Data Augmentation for Smoothing the Feature Distribution of EEG
+    Signals'
+  date: 2022-12
+  url: https://arxiv.org/abs/2212.06413
+  agent_type: planning-agent
+  environment: simulated
+  capability: generative
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Brain-computer interface (BCI) is a communication system between humans
+    and computers reflecting human intention without using a physical control device.
+    Since deep learning is robust in extracting features from data, research on decoding
+    electroencephalograms by applying deep learning has progressed in the BCI domain.
+    However, the application of deep learning in the BCI domain has issues with a
+    lack of data and overconfidence. To solve these issues, we proposed a novel data
+    augmentation method,
+- title: 'TypeDance: Creating Semantic Typographic Logos from Image through Personalized
+    Generation'
+  date: 2024-01
+  url: https://arxiv.org/abs/2401.11094
+  agent_type: npc-character
+  environment: simulated
+  capability: generative
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Semantic typographic logos harmoniously blend typeface and imagery to
+    represent semantic concepts while maintaining legibility. Conventional methods
+    using spatial composition and shape substitution are hindered by the conflicting
+    requirement for achieving seamless spatial fusion between geometrically dissimilar
+    typefaces and semantics. While recent advances made AI generation of semantic
+    typography possible, the end-to-end approaches exclude designer involvement and
+    disregard personalized design
+- title: Token-Efficient Multimodal Reasoning via Image Prompt Packaging
+  date: 2026-04
+  url: https://arxiv.org/abs/2604.02492
+  agent_type: planning-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Deploying large multimodal language models at scale is constrained by
+    token-based inference costs, yet the cost-performance behavior of visual prompting
+    strategies remains poorly characterized. We introduce Image Prompt Packaging (IPPg),
+    a prompting paradigm that embeds structured text directly into images to reduce
+    text token overhead, and benchmark it across five datasets, three frontier models
+    (GPT-4.1, GPT-4o, Claude 3.5 Sonnet), and two task families (VQA and code generation).
+    We derive a c
+- title: 'PuzzleAvatar: Assembling 3D Avatars from Personal Albums'
+  date: 2024-05
+  url: https://arxiv.org/abs/2405.14869
+  agent_type: npc-character
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Generating personalized 3D avatars is crucial for AR/VR. However, recent
+    text-to-3D methods that generate avatars for celebrities or fictional characters,
+    struggle with everyday people. Methods for faithful reconstruction typically require
+    full-body images in controlled settings. What if a user could just upload their
+    personal "OOTD" (Outfit Of The Day) photo collection and get a faithful avatar
+    in return? The challenge is that such casual photo collections contain diverse
+    poses, challenging vie
+- title: 'GenComUI: Exploring Generative Visual Aids as Medium to Support Task-Oriented
+    Human-Robot Communication'
+  date: 2025-02
+  url: https://arxiv.org/abs/2502.10678
+  agent_type: embodied-agent
+  environment: simulated
+  capability: social
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: This work investigates the integration of generative visual aids in human-robot
+    task communication. We developed GenComUI, a system powered by large language
+    models that dynamically generates contextual visual aids (such as map annotations,
+    path indicators, and animations) to support verbal task communication and facilitate
+    the generation of customized task programs for the robot. This system was informed
+    by a formative study that examined how humans use external visual tools to assist
+    verbal co
+- title: Hierarchical Knowledge Graphs for Story Understanding in Visual Narratives
+  date: 2025-04
+  url: https://arxiv.org/abs/2506.10008
+  agent_type: planning-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We present a hierarchical knowledge graph framework for the structured
+    semantic understanding of visual narratives, using comics as a representative
+    domain for multimodal storytelling. The framework organizes narrative content
+    across three levels-panel, event, and macro-event, by integrating symbolic graphs
+    that encode semantic, spatial, and temporal relationships. At the panel level,
+    it models visual elements such as characters, objects, and actions alongside textual
+    components including dialog
+- title: 'SceneLLM: Implicit Language Reasoning in LLM for Dynamic Scene Graph Generation'
+  date: 2024-12
+  url: https://arxiv.org/abs/2412.11026
+  agent_type: embodied-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Dynamic scenes contain intricate spatio-temporal information, crucial
+    for mobile robots, UAVs, and autonomous driving systems to make informed decisions.
+    Parsing these scenes into semantic triplets &lt;Subject-Predicate-Object&gt; for
+    accurate Scene Graph Generation (SGG) is highly challenging due to the fluctuating
+    spatio-temporal complexity. Inspired by the reasoning capabilities of Large Language
+    Models (LLMs), we propose SceneLLM, a novel framework that leverages LLMs as powerful
+    scene analy
+- title: 'DGFont++: Robust Deformable Generative Networks for Unsupervised Font Generation'
+  date: 2022-12
+  url: https://arxiv.org/abs/2212.14742
+  agent_type: planning-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Automatic font generation without human experts is a practical and significant
+    problem, especially for some languages that consist of a large number of characters.
+    Existing methods for font generation are often in supervised learning. They require
+    a large number of paired data, which are labor-intensive and expensive to collect.
+    In contrast, common unsupervised image-to-image translation methods are not applicable
+    to font generation, as they often define style as the set of textures and colors. '
+- title: End to End AI System for Surgical Gesture Sequence Recognition and Clinical
+    Outcome Prediction
+  date: 2025-11
+  url: https://arxiv.org/abs/2511.11899
+  agent_type: embodied-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Fine-grained analysis of intraoperative behavior and its impact on patient
+    outcomes remain a longstanding challenge. We present Frame-to-Outcome (F2O), an
+    end-to-end system that translates tissue dissection videos into gesture sequences
+    and uncovers patterns associated with postoperative outcomes. Leveraging transformer-based
+    spatial and temporal modeling and frame-wise classification, F2O robustly detects
+    consecutive short (~2 seconds) gestures in the nerve-sparing step of robot-assisted
+    radica
+- title: Artificial-Intelligence Grading Assistance for Handwritten Components of
+    a Calculus Exam
+  date: 2025-10
+  url: https://arxiv.org/abs/2510.05162
+  agent_type: planning-agent
+  environment: simulated
+  capability: planning
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We investigate whether contemporary multimodal LLMs can assist with grading
+    open-ended calculus at scale without eroding validity. In a large first-year exam,
+    students' handwritten work was graded by GPT-5 against the same rubric used by
+    teaching assistants (TAs), with fractional credit permitted; TA rubric decisions
+    served as ground truth. We calibrated a human-in-the-loop filter that combines
+    a partial-credit threshold with an Item Response Theory (2PL) risk measure based
+    on the deviation betw
+- title: AI-Guided Feature Segmentation Techniques to Model Features from Single Crystal
+    Diamond Growth
+  date: 2024-04
+  url: https://arxiv.org/abs/2404.08017
+  agent_type: planning-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Process refinement to consistently produce high-quality material over
+    a large area of the grown crystal, enabling various applications from optics crystals
+    to quantum detectors, has long been a goal for diamond growth. Machine learning
+    offers a promising path toward this goal, but faces challenges such as the complexity
+    of features within datasets, their time-dependency, and the volume of data produced
+    per growth run. Accurate spatial feature extraction from image to image for real-time
+    monitori
+- title: Boosting Audio Visual Question Answering via Key Semantic-Aware Cues
+  date: 2024-07
+  url: https://arxiv.org/abs/2407.20693
+  agent_type: planning-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'The Audio Visual Question Answering (AVQA) task aims to answer questions
+    related to various visual objects, sounds, and their interactions in videos. Such
+    naturally multimodal videos contain rich and complex dynamic audio-visual components,
+    with only a portion of them closely related to the given questions. Hence, effectively
+    perceiving audio-visual cues relevant to the given questions is crucial for correctly
+    answering them. In this paper, we propose a Temporal-Spatial Perception Model
+    (TSPM), '
+- title: 'Layout2Rendering: AI-aided Greenspace design'
+  date: 2024-04
+  url: https://arxiv.org/abs/2404.16067
+  agent_type: planning-agent
+  environment: simulated
+  capability: generative
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: In traditional human living environment landscape design, the establishment
+    of three-dimensional models is an essential step for designers to intuitively
+    present the spatial relationships of design elements, as well as a foundation
+    for conducting landscape analysis on the site. Rapidly and effectively generating
+    beautiful and realistic landscape spaces is a significant challenge faced by designers.
+    Although generative design has been widely applied in related fields, they mostly
+    generate three-d
+- title: Vision Transformers for Preoperative CT-Based Prediction of Histopathologic
+    Chemotherapy Response Score in High-Grade Serous Ovarian Carcinoma
+  date: 2026-04
+  url: https://arxiv.org/abs/2604.09197
+  agent_type: planning-agent
+  environment: simulated
+  capability: planning
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Purpose. High-grade serous ovarian carcinoma (HGSOC) is characterized
+    by pronounced biological and spatial heterogeneity and is frequently diagnosed
+    at an advanced stage. Neoadjuvant chemotherapy (NACT) followed by delayed primary
+    surgery is commonly employed in patients unsuitable for primary cytoreduction.
+    The Chemotherapy Response Score (CRS) is a validated histopathological biomarker
+    of response to NACT, but it is only available postoperatively. In this study,
+    we investigate whether pre-trea
+- title: 'MatteViT: High-Frequency-Aware Document Shadow Removal with Shadow Matte
+    Guidance'
+  date: 2025-12
+  url: https://arxiv.org/abs/2512.08789
+  agent_type: planning-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Document shadow removal is essential for enhancing the clarity of digitized
+    documents. Preserving high-frequency details (e.g., text edges and lines) is critical
+    in this process because shadows often obscure or distort fine structures. This
+    paper proposes a matte vision transformer (MatteViT), a novel shadow removal framework
+    that applies spatial and frequency-domain information to eliminate shadows while
+    preserving fine-grained structural details. To effectively retain these details,
+    we employ '
+- title: 'From Queries to Insights: Agentic LLM Pipelines for Spatio-Temporal Text-to-SQL'
+  date: 2025-10
+  url: https://arxiv.org/abs/2510.25997
+  agent_type: planning-agent
+  environment: simulated
+  capability: social
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Natural-language-to-SQL (NL-to-SQL) systems hold promise for democratizing
+    access to structured data, allowing users to query databases without learning
+    SQL. Yet existing systems struggle with realistic spatio-temporal queries, where
+    success requires aligning vague user phrasing with schema-specific categories,
+    handling temporal reasoning, and choosing appropriate outputs. We present an agentic
+    pipeline that extends a naive text-to-SQL baseline (llama-3-sqlcoder-8b) with
+    orchestration by a Mistr
+- title: Efficient Sequential Neural Network with Spatial-Temporal Attention and Linear
+    LSTM for Robust Lane Detection Using Multi-Frame Images
+  date: 2026-02
+  url: https://arxiv.org/abs/2602.03669
+  agent_type: planning-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Lane detection is a crucial perception task for all levels of automated
+    vehicles (AVs) and Advanced Driver Assistance Systems, particularly in mixed-traffic
+    environments where AVs must interact with human-driven vehicles (HDVs) and challenging
+    traffic scenarios. Current methods lack versatility in delivering accurate, robust,
+    and real-time compatible lane detection, especially vision-based methods often
+    neglect critical regions of the image and their spatial-temporal (ST) salience,
+    leading to po
+- title: 'CausalMob: Causal Human Mobility Prediction with LLMs-derived Human Intentions
+    toward Public Events'
+  date: 2024-12
+  url: https://arxiv.org/abs/2412.02155
+  agent_type: planning-agent
+  environment: simulated
+  capability: planning
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Large-scale human mobility exhibits spatial and temporal patterns that
+    can assist policymakers in decision making. Although traditional prediction models
+    attempt to capture these patterns, they often interfered by non-periodic public
+    events, such as disasters and occasional celebrations. Since regular human mobility
+    patterns are heavily affected by these events, estimating their causal effects
+    is critical to accurate mobility predictions. Although news articles provide unique
+    perspectives on the
+- title: Why Are You Wrong? Counterfactual Explanations for Language Grounding with
+    3D Objects
+  date: 2025-05
+  url: https://arxiv.org/abs/2505.06030
+  agent_type: embodied-agent
+  environment: simulated
+  capability: dialogue
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Combining natural language and geometric shapes is an emerging research
+    area with multiple applications in robotics and language-assisted design. A crucial
+    task in this domain is object referent identification, which involves selecting
+    a 3D object given a textual description of the target. Variability in language
+    descriptions and spatial relationships of 3D objects makes this a complex task,
+    increasing the need to better understand the behavior of neural network models
+    in this domain. However, l
+- title: Self-supervised Optimization of Hand Pose Estimation using Anatomical Features
+    and Iterative Learning
+  date: 2023-07
+  url: https://arxiv.org/abs/2307.03007
+  agent_type: planning-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Manual assembly workers face increasing complexity in their work. Human-centered
+    assistance systems could help, but object recognition as an enabling technology
+    hinders sophisticated human-centered design of these systems. At the same time,
+    activity recognition based on hand poses suffers from poor pose estimation in
+    complex usage scenarios, such as wearing gloves. This paper presents a self-supervised
+    pipeline for adapting hand pose estimation to specific use cases with minimal
+    human interactio
+- title: 'LUMINA-Net: Low-light Upgrade through Multi-stage Illumination and Noise
+    Adaptation Network for Image Enhancement'
+  date: 2025-02
+  url: https://arxiv.org/abs/2502.15186
+  agent_type: planning-agent
+  environment: simulated
+  capability: planning
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Low-light image enhancement (LLIE) is a crucial task in computer vision
+    aimed at enhancing the visual fidelity of images captured under low-illumination
+    conditions. Conventional methods frequently struggle with noise, overexposure,
+    and color distortion, leading to significant image quality degradation. To address
+    these challenges, we propose LUMINA-Net, an unsupervised deep learning framework
+    that learns adaptive priors from low-light image pairs by integrating multi-stage
+    illumination and refle
+- title: 'FIQ: Fundamental Question Generation with the Integration of Question Embeddings
+    for Video Question Answering'
+  date: 2025-07
+  url: https://arxiv.org/abs/2507.12816
+  agent_type: planning-agent
+  environment: simulated
+  capability: dialogue
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Video question answering (VQA) is a multimodal task that requires the
+    interpretation of a video to answer a given question. Existing VQA methods primarily
+    utilize question and answer (Q&amp;A) pairs to learn the spatio-temporal characteristics
+    of video content. However, these annotations are typically event-centric, which
+    is not enough to capture the broader context of each video. The absence of essential
+    details such as object types, spatial layouts, and descriptive attributes restricts
+    the mod
+- title: Indoor Localization for Personalized Ambient Assisted Living of Multiple
+    Users in Multi-Floor Smart Environments
+  date: 2022-07
+  url: https://arxiv.org/abs/2207.09025
+  agent_type: npc-character
+  environment: simulated
+  capability: social
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: This paper presents a multifunctional interdisciplinary framework that
+    makes four scientific contributions towards the development of personalized ambient
+    assisted living, with a specific focus to address the different and dynamic needs
+    of the diverse aging population in the future of smart living environments. First,
+    it presents a probabilistic reasoning-based mathematical approach to model all
+    possible forms of user interactions for any activity arising from the user diversity
+    of multiple user
+- title: 'UOPSL: Unpaired OCT Predilection Sites Learning for Fundus Image Diagnosis
+    Augmentation'
+  date: 2025-09
+  url: https://arxiv.org/abs/2509.08624
+  agent_type: planning-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Significant advancements in AI-driven multimodal medical image diagnosis
+    have led to substantial improvements in ophthalmic disease identification in recent
+    years. However, acquiring paired multimodal ophthalmic images remains prohibitively
+    expensive. While fundus photography is simple and cost-effective, the limited
+    availability of OCT data and inherent modality imbalance hinder further progress.
+    Conventional approaches that rely solely on fundus or textual features often fail
+    to capture fine-g
+- title: Benchmarking Pretrained Attention-based Models for Real-Time Recognition
+    in Robot-Assisted Esophagectomy
+  date: 2024-12
+  url: https://arxiv.org/abs/2412.03401
+  agent_type: embodied-agent
+  environment: simulated
+  capability: navigation
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Esophageal cancer is among the most common types of cancer worldwide.
+    It is traditionally treated using open esophagectomy, but in recent years, robot-assisted
+    minimally invasive esophagectomy (RAMIE) has emerged as a promising alternative.
+    However, robot-assisted surgery can be challenging for novice surgeons, as they
+    often suffer from a loss of spatial orientation. Computer-aided anatomy recognition
+    holds promise for improving surgical navigation, but research in this area remains
+    limited. In '
+- title: Probing the Gaps in ChatGPT Live Video Chat for Real-World Assistance for
+    People who are Blind or Visually Impaired
+  date: 2025-08
+  url: https://arxiv.org/abs/2508.03651
+  agent_type: planning-agent
+  environment: simulated
+  capability: dialogue
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Recent advancements in large multimodal models have provided blind or
+    visually impaired (BVI) individuals with new capabilities to interpret and engage
+    with the real world through interactive systems that utilize live video feeds.
+    However, the potential benefits and challenges of such capabilities to support
+    diverse real-world assistive tasks remain unclear. In this paper, we present findings
+    from an exploratory study with eight BVI participants. Participants used ChatGPT's
+    Advanced Voice with V
+- title: An Ontology for Unified Modeling of Tasks, Actions, Environments, and Capabilities
+    in Personal Service Robotics
+  date: 2025-09
+  url: https://arxiv.org/abs/2509.22434
+  agent_type: npc-character
+  environment: simulated
+  capability: social
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Personal service robots are increasingly used in domestic settings to
+    assist older adults and people requiring support. Effective operation involves
+    not only physical interaction but also the ability to interpret dynamic environments,
+    understand tasks, and choose appropriate actions based on context. This requires
+    integrating both hardware components (e.g. sensors, actuators) and software systems
+    capable of reasoning about tasks, environments, and robot capabilities. Frameworks
+    such as the Robot
+- title: Multi-Task Learning-Enabled Automatic Vessel Draft Reading for Intelligent
+    Maritime Surveillance
+  date: 2023-10
+  url: https://arxiv.org/abs/2310.07212
+  agent_type: planning-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: The accurate and efficient vessel draft reading (VDR) is an important
+    component of intelligent maritime surveillance, which could be exploited to assist
+    in judging whether the vessel is normally loaded or overloaded. The computer vision
+    technique with an excellent price-to-performance ratio has become a popular medium
+    to estimate vessel draft depth. However, the traditional estimation methods easily
+    suffer from several limitations, such as sensitivity to low-quality images, high
+    computational co
+- title: A Dynamic Scene Interaction Reasoning Framework for Scene-level Lane-Change
+    Intention and Trajectory Prediction of Multiple Interacting Vehicles
+  date: 2026-07
+  url: https://arxiv.org/abs/2607.09740
+  agent_type: multi-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Safe motion planning in advanced driver-assistance systems and autonomous
+    vehicles requires an accurate understanding of how the surrounding traffic scene
+    is likely to evolve. However, many existing lane-change prediction methods remain
+    centered on a single target vehicle, while multi-agent forecasting approaches
+    often describe scene evolution only through future positions and provide limited
+    explicit information about the maneuver associated with each vehicle. This study
+    proposes a dynamic scen
+- title: 'MIND: A Noise-Adaptive Denoising Framework for Medical Images Integrating
+    Multi-Scale Transformer'
+  date: 2025-08
+  url: https://arxiv.org/abs/2508.07817
+  agent_type: planning-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: The core role of medical images in disease diagnosis makes their quality
+    directly affect the accuracy of clinical judgment. However, due to factors such
+    as low-dose scanning, equipment limitations and imaging artifacts, medical images
+    are often accompanied by non-uniform noise interference, which seriously affects
+    structure recognition and lesion detection. This paper proposes a medical image
+    adaptive denoising model (MI-ND) that integrates multi-scale convolutional and
+    Transformer architecture,
+- title: 'STARN-GAT: A Multi-Modal Spatio-Temporal Graph Attention Network for Accident
+    Severity Prediction'
+  date: 2025-07
+  url: https://arxiv.org/abs/2507.20451
+  agent_type: planning-agent
+  environment: simulated
+  capability: planning
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Accurate prediction of traffic accident severity is critical for improving
+    road safety, optimizing emergency response strategies, and informing the design
+    of safer transportation infrastructure. However, existing approaches often struggle
+    to effectively model the intricate interdependencies among spatial, temporal,
+    and contextual variables that govern accident outcomes. In this study, we introduce
+    STARN-GAT, a Multi-Modal Spatio-Temporal Graph Attention Network, which leverages
+    adaptive graph co
+- title: 'BAT-RM: A Boundary-Aware Transformer with Region-Aware Multi-Directional
+    Mamba for Clinically Deployed Cervical Cancer Radiotherapy Auto-Contouring'
+  date: 2026-07
+  url: https://arxiv.org/abs/2607.11949
+  agent_type: planning-agent
+  environment: simulated
+  capability: planning
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We present a clinically deployed end-to-end auto-contouring system for
+    cervical cancer radiotherapy planning, anchored by the Boundary-Aware Transformer
+    with Region-Aware Mamba (BAT-RM), a hybrid architecture that integrates Sobel-gated
+    boundary attention, a linear-time, multi-directional Mamba module for long-range
+    context, and a boundary-skeleton-guided fusion gate. This design achieves linear-time
+    complexity for long-range context modeling, avoiding the quadratic cost of full
+    spatial self-att
+- title: 'SteerVTE: Seamless Video Text Editing with Style and Glyph Control'
+  date: 2026-06
+  url: https://arxiv.org/abs/2606.23254
+  agent_type: planning-agent
+  environment: simulated
+  capability: generative
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Visual text editing aims to precisely modify text in images and videos
+    while preserving stylistic consistency and visual realism. Despite significant
+    advances in the image domain, video text editing remains largely unexplored: it
+    is a localized task demanding stroke-level precision within small text regions,
+    which compounds the challenges of cross-frame accuracy, temporal coherence, and
+    stylistic fidelity. We introduce SteerVTE, a unified framework that \underline{\textbf{steer}}s
+    a frozen video'
+- title: 'The Keyhole Effect: Why Chat Interfaces Fail at Data Analysis'
+  date: 2026-02
+  url: https://arxiv.org/abs/2602.00947
+  agent_type: planning-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Chat has become the default interface for AI-assisted data analysis.
+    For multi-step, state-dependent analytical tasks, this is a mistake. Building
+    on Woods (1984) Keyhole Effect, the cognitive cost of viewing large information
+    spaces through narrow viewports, I show that chat interfaces systematically degrade
+    analytical performance through five mechanisms: (1) constant content displacement
+    defeats hippocampal spatial memory systems; (2) hidden state variables exceed
+    working memory capacity (appr'
+- title: 'QTSeg: A Query Token-Based Dual-Mix Attention Framework with Multi-Level
+    Feature Distribution for Medical Image Segmentation'
+  date: 2024-12
+  url: https://arxiv.org/abs/2412.17241
+  agent_type: planning-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Medical image segmentation plays a crucial role in assisting healthcare
+    professionals with accurate diagnoses and enabling automated diagnostic processes.
+    Traditional convolutional neural networks (CNNs) often struggle with capturing
+    long-range dependencies, while transformer-based architectures, despite their
+    effectiveness, come with increased computational complexity. Recent efforts have
+    focused on combining CNNs and transformers to balance performance and efficiency,
+    but existing approaches s
+- title: Design description of Wisdom Computing Persperctive
+  date: 2025-05
+  url: https://arxiv.org/abs/2505.03800
+  agent_type: embodied-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: This course design aims to develop and research a handwriting matrix recognition
+    and step-by-step visual calculation process display system, addressing the issue
+    of abstract formulas and complex calculation steps that students find difficult
+    to understand when learning mathematics. By integrating artificial intelligence
+    with visualization animation technology, the system enhances precise recognition
+    of handwritten matrix content through the introduction of Mamba backbone networks,
+    completes digi
+- title: Augmented Object Intelligence with XR-Objects
+  date: 2024-04
+  url: https://arxiv.org/abs/2404.13274
+  agent_type: planning-agent
+  environment: mixed-reality
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Seamless integration of physical objects as interactive digital entities
+    remains a challenge for spatial computing. This paper explores Augmented Object
+    Intelligence (AOI) in the context of XR, an interaction paradigm that aims to
+    blur the lines between digital and physical by equipping real-world objects with
+    the ability to interact as if they were digital, where every object has the potential
+    to serve as a portal to digital functionalities. Our approach utilizes real-time
+    object segmentation a
+- title: 'PRIMAL: Physically Reactive and Interactive Motor Model for Avatar Learning'
+  date: 2025-03
+  url: https://arxiv.org/abs/2503.17544
+  agent_type: npc-character
+  environment: game-engine
+  capability: generative
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We formulate the motor system of an interactive avatar as a generative
+    motion model that can drive the body to move through 3D space in a perpetual,
+    realistic, controllable, and responsive manner. Although human motion generation
+    has been extensively studied, many existing methods lack the responsiveness and
+    realism of real human movements. Inspired by recent advances in foundation models,
+    we propose PRIMAL, which is learned with a two-stage paradigm. In the pretraining
+    stage, the model learns b
+- title: 'Endo3R: Unified Online Reconstruction from Dynamic Monocular Endoscopic
+    Video'
+  date: 2025-04
+  url: https://arxiv.org/abs/2504.03198
+  agent_type: planning-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Reconstructing 3D scenes from monocular surgical videos can enhance surgeon's
+    perception and therefore plays a vital role in various computer-assisted surgery
+    tasks. However, achieving scale-consistent reconstruction remains an open challenge
+    due to inherent issues in endoscopic videos, such as dynamic deformations and
+    textureless surfaces. Despite recent advances, current methods either rely on
+    calibration or instrument priors to estimate scale, or employ SfM-like multi-stage
+    pipelines, leading
+- title: 'When Text Hijacks Vision: Benchmarking and Mitigating Text Overlay-Induced
+    Hallucination in Vision Language Models'
+  date: 2026-04
+  url: https://arxiv.org/abs/2604.17375
+  agent_type: planning-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Recent advances in Vision-Language Models (VLMs) have substantially enhanced
+    their ability across multimodal video understanding benchmarks spanning temporal,
+    action, object, and spatial understanding. However, we identify a critical yet
+    overlooked issue: when embedded on-screen text contradicts the visual scene, existing
+    VLMs systematically hallucinate, prioritizing overlay textual semantics over the
+    actual visual content. We define this phenomenon as Text Overlay-Induced Hallucination
+    (TOIH). '
+- title: Generating Satellite Imagery Data for Wildfire Detection through Mask-Conditioned
+    Generative AI
+  date: 2026-04
+  url: https://arxiv.org/abs/2604.02479
+  agent_type: planning-agent
+  environment: simulated
+  capability: generative
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: The scarcity of labeled satellite imagery remains a fundamental bottleneck
+    for deep-learning (DL)-based wildfire monitoring systems. This paper investigates
+    whether a diffusion-based foundation model for Earth Observation (EO), EarthSynth,
+    can synthesize realistic post-wildfire Sentinel-2 RGB imagery conditioned on existing
+    burn masks, without task-specific retraining. Using burn masks derived from the
+    CalFireSeg-50 dataset (Martin et al., 2025), we design and evaluate six controlled
+    experimenta
+- title: 'Creating an AI Observer: Generative Semantic Workspaces'
+  date: 2024-06
+  url: https://arxiv.org/abs/2406.04555
+  agent_type: planning-agent
+  environment: mixed-reality
+  capability: dialogue
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'An experienced human Observer reading a document -- such as a crime report
+    -- creates a succinct plot-like $\textit{``Working Memory''''}$ comprising different
+    actors, their prototypical roles and states at any point, their evolution over
+    time based on their interactions, and even a map of missing Semantic parts anticipating
+    them in the future. $\textit{An equivalent AI Observer currently does not exist}$.
+    We introduce the $\textbf{[G]}$enerative $\textbf{[S]}$emantic $\textbf{[W]}$orkspace
+    (GSW) '
+- title: 'TikZilla: Scaling Text-to-TikZ with High-Quality Data and Reinforcement
+    Learning'
+  date: 2026-03
+  url: https://arxiv.org/abs/2603.03072
+  agent_type: planning-agent
+  environment: simulated
+  capability: generative
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Large language models (LLMs) are increasingly used to assist scientists
+    across diverse workflows. A key challenge is generating high-quality figures from
+    textual descriptions, often represented as TikZ programs that can be rendered
+    as scientific images. Prior research has proposed a variety of datasets and modeling
+    approaches for this task. However, existing datasets for Text-to-TikZ are too
+    small and noisy to capture the complexity of TikZ, causing mismatches between
+    text and rendered figures. '
+- title: A versatile machine learning workflow for high-throughput analysis of supported
+    metal catalyst particles
+  date: 2024-10
+  url: https://arxiv.org/abs/2410.01213
+  agent_type: planning-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Accurate and efficient characterization of nanoparticles (NPs), particularly
+    regarding particle size distribution, is essential for advancing our understanding
+    of their structure-property relationships and facilitating their design for various
+    applications. In this study, we introduce a novel two-stage artificial intelligence
+    (AI)-driven workflow for NP analysis that leverages prompt engineering techniques
+    from state-of-the-art single-stage object detection and large-scale vision transformer
+    (Vi
+- title: 'Med-CMR: A Fine-Grained Benchmark Integrating Visual Evidence and Clinical
+    Logic for Medical Complex Multimodal Reasoning'
+  date: 2025-11
+  url: https://arxiv.org/abs/2512.00818
+  agent_type: planning-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'MLLMs MLLMs are beginning to appear in clinical workflows, but their
+    ability to perform complex medical reasoning remains unclear. We present Med-CMR,
+    a fine-grained Medical Complex Multimodal Reasoning benchmark. Med-CMR distinguishes
+    from existing counterparts by three core features: 1) Systematic capability decomposition,
+    splitting medical multimodal reasoning into fine-grained visual understanding
+    and multi-step reasoning to enable targeted evaluation; 2) Challenging task design,
+    with visual'
+- title: 'Flow of Reasoning: Training LLMs for Divergent Reasoning with Minimal Examples'
+  date: 2024-06
+  url: https://arxiv.org/abs/2406.05673
+  agent_type: embodied-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: The ability to generate diverse solutions to a given problem is a hallmark
+    of human creativity. This divergent reasoning is also crucial for machines, enhancing
+    their robustness and enabling them to assist humans in many applications such
+    as scientific discovery. However, existing approaches to multi-step reasoning
+    with large language models (LLMs) have mostly focused only on reasoning accuracy,
+    without further discovering more diverse valid solutions. For example, supervised
+    fine-tuning improve
+- title: Predicting Continuous Locomotion Modes via Multidimensional Feature Learning
+    from sEMG
+  date: 2023-11
+  url: https://arxiv.org/abs/2311.07395
+  agent_type: embodied-agent
+  environment: simulated
+  capability: navigation
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Walking-assistive devices require adaptive control methods to ensure
+    smooth transitions between various modes of locomotion. For this purpose, detecting
+    human locomotion modes (e.g., level walking or stair ascent) in advance is crucial
+    for improving the intelligence and transparency of such robotic systems. This
+    study proposes Deep-STF, a unified end-to-end deep learning model designed for
+    integrated feature extraction in spatial, temporal, and frequency dimensions from
+    surface electromyography '
+- title: Enhancing Human-robot Collaboration by Exploring Intuitive Augmented Reality
+    Design Representations
+  date: 2023-03
+  url: https://arxiv.org/abs/2303.05539
+  agent_type: embodied-agent
+  environment: mixed-reality
+  capability: navigation
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: As the use of Augmented Reality (AR) to enhance interactions between human
+    agents and robotic systems in a work environment continues to grow, robots must
+    communicate their intents in informative yet straightforward ways. This improves
+    the human agent's feeling of trust and safety in the work environment while also
+    reducing task completion time. To this end, we discuss a set of guidelines for
+    the systematic design of AR interfaces for Human-Robot Interaction (HRI) systems.
+    Furthermore, we develo
+- title: 'Flying Together: Human-Guided Immersive Shared Control for Aerial Robot
+    Teams in Unknown Environments'
+  date: 2026-05
+  url: https://arxiv.org/abs/2605.21680
+  agent_type: embodied-agent
+  environment: vr-xr
+  capability: navigation
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: While autonomous multi-robots can achieve safe and coordinated navigation,
+    they often struggle to adapt to unforeseen conditions and to capture operator-driven
+    objectives in unstructured environments. We present a Virtual Reality (VR)-based
+    shared control framework for teams of drones operating in constrained and unknown
+    environments, enabling real-time, user-guided exploration. At the core of our
+    approach is a novel, user-guided motion-primitive-based planner that computes
+    continuous, collision
+- title: A Critical Analysis of Image-based Camera Pose Estimation Techniques
+  date: 2022-01
+  url: https://arxiv.org/abs/2201.05816
+  agent_type: embodied-agent
+  environment: mixed-reality
+  capability: navigation
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Camera, and associated with its objects within the field of view, localization
+    could benefit many computer vision fields, such as autonomous driving, robot navigation,
+    and augmented reality (AR). In this survey, we first introduce specific application
+    areas and the evaluation metrics for camera localization pose according to different
+    sub-tasks (learning-based 2D-2D task, feature-based 2D-3D task, and 3D-3D task).
+    Then, we review common methods for structure-based camera pose estimation approach
+- title: 'MRPoS: Mixed Reality-Based Robot Navigation Interface Using Spatial Pointing
+    and Speech with Large Language Model'
+  date: 2026-03
+  url: https://arxiv.org/abs/2603.13313
+  agent_type: embodied-agent
+  environment: mixed-reality
+  capability: navigation
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Recent advancements have made robot navigation more intuitive by transitioning
+    from traditional 2D displays to spatially aware Mixed Reality (MR) systems. However,
+    current MR interfaces often rely on manual "air tap" gestures for goal placement,
+    which can be repetitive and physically demanding, especially for beginners. This
+    paper proposes the Mixed Reality-Based Robot Navigation Interface using Spatial
+    Pointing and Speech (MRPoS). This novel framework replaces complex hand gestures
+    with a natur
+- title: Efficient Environment Design for Multi-Robot Navigation via Continuous Control
+  date: 2025-08
+  url: https://arxiv.org/abs/2508.14105
+  agent_type: planning-agent
+  environment: simulated
+  capability: navigation
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Multi-robot navigation and path planning in continuous state and action
+    spaces with uncertain environments remains an open challenge. Deep Reinforcement
+    Learning (RL) is one of the most popular paradigms for solving this task, but
+    its real-world application has been limited due to sample inefficiency and long
+    training periods. Moreover, the existing works using RL for multi-robot navigation
+    lack formal guarantees while designing the environment. In this paper, we introduce
+    an efficient and highl
+- title: Deep Reinforcement Learning-Based Semi-Autonomous Control for Magnetic Micro-robot
+    Navigation with Immersive Manipulation
+  date: 2025-03
+  url: https://arxiv.org/abs/2503.06359
+  agent_type: embodied-agent
+  environment: mixed-reality
+  capability: navigation
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Magnetic micro-robots have demonstrated immense potential in biomedical
+    applications, such as in vivo drug delivery, non-invasive diagnostics, and cell-based
+    therapies, owing to their precise maneuverability and small size. However, current
+    micromanipulation techniques often rely solely on a two-dimensional (2D) microscopic
+    view as sensory feedback, while traditional control interfaces do not provide
+    an intuitive manner for operators to manipulate micro-robots. These limitations
+    increase the cog
+- title: Enabling In-Situ Resources Utilisation by leveraging collaborative robotics
+    and astronaut-robot interaction
+  date: 2023-11
+  url: https://arxiv.org/abs/2311.03146
+  agent_type: multi-agent
+  environment: mixed-reality
+  capability: navigation
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Space exploration and establishing human presence on other planets demand
+    advanced technology and effective collaboration between robots and astronauts.
+    Efficient space resource utilization is also vital for extraterrestrial settlements.
+    The Collaborative In-Situ Resources Utilisation (CISRU) project has developed
+    a software suite comprising five key modules. The first module manages multi-agent
+    autonomy, facilitating communication between agents and mission control. The second
+    focuses on enviro
+- title: 'Robo-Cortex: A Self-Evolving Embodied Agent via Dual-Grain Cognitive Memory
+    and Autonomous Knowledge Induction'
+  date: 2026-05
+  url: https://arxiv.org/abs/2605.18729
+  agent_type: embodied-agent
+  environment: simulated
+  capability: navigation
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: The ability to navigate and interact with complex environments is central
+    to real-world embodied agents, yet navigation in unseen environments remains challenging
+    due to "experiential amnesia," where existing trajectory-driven or reactive policies
+    fail to synthesize generalizable strategies from past interactions. We propose
+    Robo-Cortex, a self-evolving framework that enables robots to autonomously induce
+    navigation heuristics and refine cognitive strategies through a continuous reflection-adapt
+- title: Dual-Agent Reinforcement Learning for Adaptive and Cost-Aware Visual-Inertial
+    Odometry
+  date: 2025-11
+  url: https://arxiv.org/abs/2511.21083
+  agent_type: embodied-agent
+  environment: mixed-reality
+  capability: navigation
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Visual-Inertial Odometry (VIO) is a critical component for robust ego-motion
+    estimation, enabling foundational capabilities such as autonomous navigation in
+    robotics and real-time 6-DoF tracking for augmented reality. Existing methods
+    face a well-known trade-off: filter-based approaches are efficient but prone to
+    drift, while optimization-based methods, though accurate, rely on computationally
+    prohibitive Visual-Inertial Bundle Adjustment (VIBA) that is difficult to run
+    on resource-constrained p'
+- title: 'RadarTrack: Enhancing Ego-Vehicle Speed Estimation with Single-chip mmWave
+    Radar'
+  date: 2025-04
+  url: https://arxiv.org/abs/2504.14495
+  agent_type: embodied-agent
+  environment: mixed-reality
+  capability: navigation
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: In this work, we introduce RadarTrack, an innovative ego-speed estimation
+    framework utilizing a single-chip millimeter-wave (mmWave) radar to deliver robust
+    speed estimation for mobile platforms. Unlike previous methods that depend on
+    cross-modal learning and computationally intensive Deep Neural Networks (DNNs),
+    RadarTrack utilizes a novel phase-based speed estimation approach. This method
+    effectively overcomes the limitations of conventional ego-speed estimation approaches
+    which rely on dopple
+- title: 'PI-ARS: Accelerating Evolution-Learned Visual-Locomotion with Predictive
+    Information Representations'
+  date: 2022-07
+  url: https://arxiv.org/abs/2207.13224
+  agent_type: embodied-agent
+  environment: simulated
+  capability: navigation
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Evolution Strategy (ES) algorithms have shown promising results in training
+    complex robotic control policies due to their massive parallelism capability,
+    simple implementation, effective parameter-space exploration, and fast training
+    time. However, a key limitation of ES is its scalability to large capacity models,
+    including modern neural network architectures. In this work, we develop Predictive
+    Information Augmented Random Search (PI-ARS) to mitigate this limitation by leveraging
+    recent advanc
+- title: 'DiffPixelFormer: Differential Pixel-Aware Transformer for RGB-D Indoor Scene
+    Segmentation'
+  date: 2025-11
+  url: https://arxiv.org/abs/2511.13047
+  agent_type: embodied-agent
+  environment: mixed-reality
+  capability: navigation
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Indoor semantic segmentation is fundamental to computer vision and robotics,
+    supporting applications such as autonomous navigation, augmented reality, and
+    smart environments. Although RGB-D fusion leverages complementary appearance and
+    geometric cues, existing methods often depend on computationally intensive cross-attention
+    mechanisms and insufficiently model intra- and inter-modal feature relationships,
+    resulting in imprecise feature alignment and limited discriminative representation.
+    To addr
+- title: 'Beyond Waypoints: Dual-Heatmap Grounding for Cross-Embodiment Semantic Navigation'
+  date: 2026-05
+  url: https://arxiv.org/abs/2605.19420
+  agent_type: embodied-agent
+  environment: simulated
+  capability: navigation
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Grounding open-ended semantic instructions into physically executable
+    local goals is a fundamental challenge in human-robot interaction. While existing
+    navigation frameworks often regress deterministic waypoints, this rigid formulation
+    collapses spatial uncertainty and frequently targets non-traversable object centers,
+    leading to severe execution failures. In this work, we focus on the practical
+    setting of in-FOV semantic navigation, where a robot receives concise, interleaved
+    multimodal (text a
+- title: 'EgoTraj: Real-World Egocentric Human Trajectory Dataset for Multimodal Prediction'
+  date: 2026-05
+  url: https://arxiv.org/abs/2605.19004
+  agent_type: embodied-agent
+  environment: simulated
+  capability: navigation
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Accurately forecasting human trajectories from an egocentric perspective
+    plays a central role in applications such as humanoid robotics, wearable sensing
+    systems, and assistive navigation. However, progress in this direction remains
+    limited due to the scarcity of egocentric trajectory datasets collected in real-world
+    environments. Addressing this need, we introduce EgoTraj, an egocentric multimodal
+    open dataset recorded using Meta Quest Pro (MQPro). EgoTraj contains 75 sequences
+    of human navigat
+- title: 'SLAM in the Dark: Self-Supervised Learning of Pose, Depth and Loop-Closure
+    from Thermal Images'
+  date: 2025-02
+  url: https://arxiv.org/abs/2502.18932
+  agent_type: embodied-agent
+  environment: simulated
+  capability: navigation
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Visual SLAM is essential for mobile robots, drone navigation, and VR/AR,
+    but traditional RGB camera systems struggle in low-light conditions, driving interest
+    in thermal SLAM, which excels in such environments. However, thermal imaging faces
+    challenges like low contrast, high noise, and limited large-scale annotated datasets,
+    restricting the use of deep learning in outdoor scenarios. We present DarkSLAM,
+    a noval deep learning-based monocular thermal SLAM system designed for large-scale
+    localizat
+- title: 'SoccerRef-Agents: Multi-Agent System for Automated Soccer Refereeing'
+  date: 2026-04
+  url: https://arxiv.org/abs/2604.23392
+  agent_type: multi-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Refereeing is vital in sports, where fair, accurate, and explainable decisions
+    are fundamental. While intelligent assistant technologies are being widely adopted
+    in soccer refereeing, current AI-assisted approaches remain preliminary. Existing
+    research mostly focuses on isolated video perception tasks and lacks the ability
+    to understand and reason about foul scenarios. To fill this gap, we propose SoccerRef-Agents,
+    a holistic and explainable multi-agent decision-making framework for soccer refer
+- title: 'Mobile-Agent: Autonomous Multi-Modal Mobile Device Agent with Visual Perception'
+  date: 2024-01
+  url: https://arxiv.org/abs/2401.16158
+  agent_type: planning-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Mobile device agent based on Multimodal Large Language Models (MLLM) is
+    becoming a popular application. In this paper, we introduce Mobile-Agent, an autonomous
+    multi-modal mobile device agent. Mobile-Agent first leverages visual perception
+    tools to accurately identify and locate both the visual and textual elements within
+    the app's front-end interface. Based on the perceived vision context, it then
+    autonomously plans and decomposes the complex operation task, and navigates the
+    mobile Apps throug
+- title: 'XGC-AVis: Towards Audio-Visual Content Understanding with a Multi-Agent
+    Collaborative System'
+  date: 2025-09
+  url: https://arxiv.org/abs/2509.23251
+  agent_type: multi-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'In this paper, we propose XGC-AVis, a multi-agent framework that enhances
+    the audio-video temporal alignment capabilities of multimodal large models (MLLMs)
+    and improves the efficiency of retrieving key video segments through 4 stages:
+    perception, planning, execution, and reflection. We further introduce XGC-AVQuiz,
+    the first benchmark aimed at comprehensively assessing MLLMs''understanding capabilities
+    in both real-world and AI-generated scenarios. XGC-AVQuiz consists of 2,685 question-answer
+    pa'
+- title: 'MARLIN: Multi-Agent Game-Theoretic Reinforcement Learning for Sustainable
+    LLM Inference in Cloud Datacenters'
+  date: 2026-05
+  url: https://arxiv.org/abs/2605.13496
+  agent_type: multi-agent
+  environment: simulated
+  capability: planning
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Large Language Models (LLMs) have become increasingly prevalent in cloud-based
+    platforms, propelled by the introduction of AI-based consumer and enterprise services.
+    LLM inference requests in particular account for up to 90% of total LLM lifecycle
+    energy use, dwarfing training energy costs. The rising volume of LLM inference
+    requests is increasing environmental footprints, particularly carbon emissions
+    and water consumption. To improve sustainability for LLM inference serving in
+    cloud datacenter
+- title: 'Open Challenges in Multi-Agent Security: Towards Secure Systems of Interacting
+    AI Agents'
+  date: 2025-05
+  url: https://arxiv.org/abs/2505.02077
+  agent_type: multi-agent
+  environment: simulated
+  capability: planning
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'AI agents are beginning to interact with each other directly and across
+    internet platforms and physical environments, creating security challenges beyond
+    traditional cybersecurity and AI safety frameworks. Free-form protocols are essential
+    for AI''s task generalization but enable new threats like secret collusion and
+    coordinated swarm attacks. Network effects can rapidly spread privacy breaches,
+    disinformation, jailbreaks, and data poisoning, while multi-agent dispersion and
+    stealth optimization '
+- title: 'AdvGPS: Adversarial GPS for Multi-Agent Perception Attack'
+  date: 2024-01
+  url: https://arxiv.org/abs/2401.17499
+  agent_type: multi-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: The multi-agent perception system collects visual data from sensors located
+    on various agents and leverages their relative poses determined by GPS signals
+    to effectively fuse information, mitigating the limitations of single-agent sensing,
+    such as occlusion. However, the precision of GPS signals can be influenced by
+    a range of factors, including wireless transmission and obstructions like buildings.
+    Given the pivotal role of GPS signals in perception fusion and the potential for
+    various interfer
+- title: 'From Visual Perception to Deep Empathy: An Automated Assessment Framework
+    for House-Tree-Person Drawings Using Multimodal LLMs and Multi-Agent Collaboration'
+  date: 2025-12
+  url: https://arxiv.org/abs/2512.21360
+  agent_type: multi-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Background: The House-Tree-Person (HTP) drawing test, introduced by John
+    Buck in 1948, remains a widely used projective technique in clinical psychology.
+    However, it has long faced challenges such as heterogeneous scoring standards,
+    reliance on examiners subjective experience, and a lack of a unified quantitative
+    coding system. Results: Quantitative experiments showed that the mean semantic
+    similarity between Multimodal Large Language Model (MLLM) interpretations and
+    human expert interpretations'
+- title: Bi-LSTM based Multi-Agent DRL with Computation-aware Pruning for Agent Twins
+    Migration in Vehicular Embodied AI Networks
+  date: 2025-05
+  url: https://arxiv.org/abs/2505.06378
+  agent_type: multi-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: With the advancement of large language models and embodied Artificial
+    Intelligence (AI) in the intelligent transportation scenarios, the combination
+    of them in intelligent transportation spawns the Vehicular Embodied AI Network
+    (VEANs). In VEANs, Autonomous Vehicles (AVs) are typical agents whose local advanced
+    AI applications are defined as vehicular embodied AI agents, enabling capabilities
+    such as environment perception and multi-agent collaboration. Due to computation
+    latency and resource co
+- title: Design and Evaluation of a Multi-Agent Perception System for Autonomous Flying
+    Networks
+  date: 2025-11
+  url: https://arxiv.org/abs/2512.00259
+  agent_type: multi-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Autonomous Flying Networks (FNs) are emerging as a key enabler of on-demand
+    connectivity in dynamic and infrastructure-limited environments. However, current
+    approaches mainly focus on UAV placement, routing, and resource management, neglecting
+    the autonomous perception of users and their service demands-a critical capability
+    for zero-touch network operation. This paper presents the Multi-Agent Perception
+    System (MAPS), a modular and scalable system that leverages multimodal large language
+    model
+- title: 'Simulating Cooperative Prosocial Behavior with Multi-Agent LLMs: Evidence
+    and Mechanisms for AI Agents to Inform Policy Decisions'
+  date: 2025-02
+  url: https://arxiv.org/abs/2502.12504
+  agent_type: multi-agent
+  environment: simulated
+  capability: social
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Human prosocial cooperation is essential for our collective health, education,
+    and welfare. However, designing social systems to maintain or incentivize prosocial
+    behavior is challenging because people can act selfishly to maximize personal
+    gain. This complex and unpredictable aspect of human behavior makes it difficult
+    for policymakers to foresee the implications of their designs. Recently, multi-agent
+    LLM systems have shown remarkable capabilities in simulating human-like behavior,
+    and replica
+- title: 'CODESIM: Multi-Agent Code Generation and Problem Solving through Simulation-Driven
+    Planning and Debugging'
+  date: 2025-02
+  url: https://arxiv.org/abs/2502.05664
+  agent_type: multi-agent
+  environment: simulated
+  capability: generative
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Large Language Models (LLMs) have made significant strides in code generation
+    and problem solving. Current approaches employ external tool-based iterative debuggers
+    that use compiler or other tool-based runtime feedback to refine coarse programs
+    generated by various methods. However, the effectiveness of these approaches heavily
+    relies on the quality of the initial code generation, which remains an open challenge.
+    In this paper, we introduce CodeSim, a novel multi-agent code generation framework
+- title: 'MIRIX: Multi-Agent Memory System for LLM-Based Agents'
+  date: 2025-07
+  url: https://arxiv.org/abs/2507.07957
+  agent_type: multi-agent
+  environment: simulated
+  capability: planning
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Although memory capabilities of AI agents are gaining increasing attention,
+    existing solutions remain fundamentally limited. Most rely on flat, narrowly scoped
+    memory components, constraining their ability to personalize, abstract, and reliably
+    recall user-specific information over time. To this end, we introduce MIRIX, a
+    modular, multi-agent memory system that redefines the future of AI memory by solving
+    the field''s most critical challenge: enabling language models to truly remember.
+    Unlike pri'
+- title: 'VS-Bench: Evaluating VLMs for Strategic Abilities in Multi-Agent Environments'
+  date: 2025-06
+  url: https://arxiv.org/abs/2506.02387
+  agent_type: multi-agent
+  environment: simulated
+  capability: social
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Recent advancements in Vision Language Models (VLMs) have expanded their
+    capabilities to interactive agent tasks, yet existing benchmarks remain limited
+    to single-agent or text-only environments. In contrast, real-world scenarios often
+    involve multiple agents interacting within rich visual and textual contexts, posing
+    challenges with both multimodal observations and strategic interactions. To bridge
+    this gap, we introduce Visual Strategic Bench (VS-Bench), a multimodal benchmark
+    that evaluates V
+- title: Multi-Agent Visual-Language Reasoning for Comprehensive Highway Scene Understanding
+  date: 2025-08
+  url: https://arxiv.org/abs/2508.17205
+  agent_type: multi-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: This paper introduces a multi-agent framework for comprehensive highway
+    scene understanding, designed around a mixture-of-experts strategy. In this framework,
+    a large generic vision-language model (VLM), such as GPT-4o, is contextualized
+    with domain knowledge to generates task-specific chain-of-thought (CoT) prompts.
+    These fine-grained prompts are then used to guide a smaller, efficient VLM (e.g.,
+    Qwen2.5-VL-7B) in reasoning over short videos, along with complementary modalities
+    as applicable. T
+- title: 'Concept-RuleNet: Grounded Multi-Agent Neurosymbolic Reasoning in Vision
+    Language Models'
+  date: 2025-11
+  url: https://arxiv.org/abs/2511.11751
+  agent_type: multi-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Modern vision-language models (VLMs) deliver impressive predictive accuracy
+    yet offer little insight into 'why' a decision is reached, frequently hallucinating
+    facts, particularly when encountering out-of-distribution data. Neurosymbolic
+    frameworks address this by pairing black-box perception with interpretable symbolic
+    reasoning, but current methods extract their symbols solely from task labels,
+    leaving them weakly grounded in the underlying visual data. In this paper, we
+    introduce a multi-agen
+- title: 'Herd''s Eye View: Improving Game AI Agent Learning with Collaborative Perception'
+  date: 2023-06
+  url: https://arxiv.org/abs/2306.06544
+  agent_type: multi-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We present a novel perception model named Herd's Eye View (HEV) that adopts
+    a global perspective derived from multiple agents to boost the decision-making
+    capabilities of reinforcement learning (RL) agents in multi-agent environments,
+    specifically in the context of game AI. The HEV approach utilizes cooperative
+    perception to empower RL agents with a global reasoning ability, enhancing their
+    decision-making. We demonstrate the effectiveness of the HEV within simulated
+    game environments and highli
+- title: 'RingMo-Agent: A Unified Remote Sensing Foundation Model for Multi-Platform
+    and Multi-Modal Reasoning'
+  date: 2025-07
+  url: https://arxiv.org/abs/2507.20776
+  agent_type: planning-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Remote sensing (RS) images from multiple modalities and platforms exhibit
+    diverse details due to differences in sensor characteristics and imaging perspectives.
+    Existing vision-language research in RS largely relies on relatively homogeneous
+    data sources. Moreover, they still remain limited to conventional visual perception
+    tasks such as classification or captioning. As a result, these methods fail to
+    serve as a unified and standalone framework capable of effectively handling RS
+    imagery from div
+- title: Hybrid Agentic AI and Multi-Agent Systems in Smart Manufacturing
+  date: 2025-11
+  url: https://arxiv.org/abs/2511.18258
+  agent_type: multi-agent
+  environment: simulated
+  capability: planning
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: The convergence of Agentic AI and MAS enables a new paradigm for intelligent
+    decision making in SMS. Traditional MAS architectures emphasize distributed coordination
+    and specialized autonomy, while recent advances in agentic AI driven by LLMs introduce
+    higher order reasoning, planning, and tool orchestration capabilities. This paper
+    presents a hybrid agentic AI and multi agent framework for a Prescriptive Maintenance
+    use case, where LLM based agents provide strategic orchestration and adaptive
+    r
+- title: 'Understanding LLM Agent Behaviours via Game Theory: Strategy Recognition,
+    Biases and Multi-Agent Dynamics'
+  date: 2025-12
+  url: https://arxiv.org/abs/2512.07462
+  agent_type: multi-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: As Large Language Models (LLMs) increasingly operate as autonomous decision-makers
+    in interactive and multi-agent systems and human societies, understanding their
+    strategic behaviour has profound implications for safety, coordination, and the
+    design of AI-driven social and economic infrastructures. Assessing such behaviour
+    requires methods that capture not only what LLMs output, but the underlying intentions
+    that guide their decisions. In this work, we extend the FAIRGAME framework to
+    systematic
+- title: 'UI-TARS-2 Technical Report: Advancing GUI Agent with Multi-Turn Reinforcement
+    Learning'
+  date: 2025-09
+  url: https://arxiv.org/abs/2509.02544
+  agent_type: planning-agent
+  environment: simulated
+  capability: perception
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: The development of autonomous agents for graphical user interfaces (GUIs)
+    presents major challenges in artificial intelligence. While recent advances in
+    native agent models have shown promise by unifying perception, reasoning, action,
+    and memory through end-to-end learning, open problems remain in data scalability,
+    multi-turn reinforcement learning (RL), the limitations of GUI-only operation,
+    and environment stability. In this technical report, we present UI-TARS-2, a native
+    GUI-centered agent m
+- title: Mathematics of multi-agent learning systems at the interface of game theory
+    and artificial intelligence
+  date: 2024-03
+  url: https://arxiv.org/abs/2403.07017
+  agent_type: multi-agent
+  environment: simulated
+  capability: social
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Evolutionary Game Theory (EGT) and Artificial Intelligence (AI) are two
+    fields that, at first glance, might seem distinct, but they have notable connections
+    and intersections. The former focuses on the evolution of behaviors (or strategies)
+    in a population, where individuals interact with others and update their strategies
+    based on imitation (or social learning). The more successful a strategy is, the
+    more prevalent it becomes over time. The latter, meanwhile, is centered on machine
+    learning alg
+- title: 'MM-StoryAgent: Immersive Narrated Storybook Video Generation with a Multi-Agent
+    Paradigm across Text, Image and Audio'
+  date: 2025-03
+  url: https://arxiv.org/abs/2503.05242
+  agent_type: multi-agent
+  environment: simulated
+  capability: generative
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: The rapid advancement of large language models (LLMs) and artificial intelligence-generated
+    content (AIGC) has accelerated AI-native applications, such as AI-based storybooks
+    that automate engaging story production for children. However, challenges remain
+    in improving story attractiveness, enriching storytelling expressiveness, and
+    developing open-source evaluation benchmarks and frameworks. Therefore, we propose
+    and opensource MM-StoryAgent, which creates immersive narrated video storybooks
+    wit
+- title: 'StraightTrack: Towards mixed reality navigation system for percutaneous
+    K‐wire insertion'
+  date: 2024-10
+  url: https://arxiv.org/abs/2410.01143
+  agent_type: planning-agent
+  environment: mixed-reality
+  capability: navigation
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Abstract In percutaneous pelvic trauma surgery, accurate placement of
+    Kirschner wires (K‐wires) is crucial to ensure effective fracture fixation and
+    avoid complications due to breaching the cortical bone along an unsuitable trajectory.
+    Surgical navigation via mixed reality (MR) can help achieve precise wire placement
+    in a low‐profile form factor. Current approaches in this domain are as yet unsuitable
+    for real‐world deployment because they fall short of guaranteeing accurate visual
+    feedback due '
+- title: 'ChameleonControl: Teleoperating Real Human Surrogates through Mixed Reality
+    Gestural Guidance for Remote Hands-on Classrooms'
+  date: 2023-02
+  url: https://arxiv.org/abs/2302.11053
+  agent_type: planning-agent
+  environment: mixed-reality
+  capability: navigation
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We present ChameleonControl, a real-human teleoperation system for scalable
+    remote instruction in hands-on classrooms. In contrast to existing video or AR/VR-based
+    remote hands-on education, ChameleonControl uses a real human as a surrogate of
+    a remote instructor. Building on existing human-based telepresence approaches,
+    we contribute a novel method to teleoperate a human surrogate through synchronized
+    mixed reality hand gestural navigation and verbal communication. By overlaying
+    the remote inst
+- title: 'Mixed Reality Guidance of a Surgical Scalpel Using Magic Leap: Evaluation
+    on a 3D-Printed Liver Phantom'
+  date: 2025-10
+  url: https://arxiv.org/abs/2510.03617
+  agent_type: planning-agent
+  environment: mixed-reality
+  capability: planning
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Augmented and mixed reality (MR) systems have the potential to improve
+    surgical precision by overlaying digital guidance directly onto the operative
+    field. This paper presents a novel MR guidance system using the Magic Leap head-mounted
+    display to assist surgeons in executing precise scalpel movements during liver
+    surgery. The system projects holographic cues onto a patient-specific 3D-printed
+    liver phantom, guiding resection along a predetermined path. We describe the system
+    design, including p
+- title: 'IGUANA: Immersive Guidance, Navigation, and Control for Consumer UAV'
+  date: 2025-10
+  url: https://arxiv.org/abs/2510.07609
+  agent_type: planning-agent
+  environment: mixed-reality
+  capability: navigation
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'As the markets for unmanned aerial vehicles (UAVs) and mixed reality
+    (MR) headsets continue to grow, recent research has increasingly explored their
+    integration, which enables more intuitive, immersive, and situationally aware
+    control systems. We present IGUANA, an MR-based immersive guidance, navigation,
+    and control system for consumer UAVs. IGUANA introduces three key elements beyond
+    conventional control interfaces: (1) a 3D terrain map interface with draggable
+    waypoint markers and live camera'
+- title: 'IMAGINE: Intelligent Multi-Agent Godot-based Indoor Networked Exploration'
+  date: 2026-02
+  url: https://arxiv.org/abs/2602.02858
+  agent_type: multi-agent
+  environment: game-engine
+  capability: perception
+  authors:
+  - Tiago Leite
+  - Maria Conceição
+  - António Grilo
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Multi-Agent Reinforcement Learning for exploration in a 2D indoor environment
+    using high-fidelity game-engine simulations (Godot). Each UAV is equipped with
+    a LiDAR sensor and can share data with neighboring agents, addressing challenges
+    in coordination, perception, and decentralized decision-making.
+- title: A Mixed-Reality Testbed for Autonomous Vehicles
+  date: 2026-06
+  url: https://arxiv.org/abs/2606.19267
+  agent_type: multi-agent
+  environment: mixed-reality
+  capability: perception
+  authors:
+  - H. M. Sabbir Ahmad
+  - Ehsan Sabouni
+  - Emrullah Celik
+  - Zean Wan
+  - Damola Ajeyemi
+  - Christos G. Cassandras
+  - Wenchao Li
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: A mixed-reality hardware-in-the-loop testbed for autonomous vehicles integrating
+    physical robots with high-fidelity simulation. Supports multi-agent systems including
+    Connected and Autonomous Vehicles with perception, planning, and control algorithms.
+- title: 'SHARE: Towards Head-Mounted AR with User-Centric SLAM in Shared Human-Robot
+    Workspaces'
+  date: 2026-07
+  url: https://arxiv.org/abs/2607.23901
+  agent_type: multi-agent
+  environment: mixed-reality
+  capability: perception
+  authors:
+  - Tianyuan Du
+  - Tianyi Hu
+  - Hanting Ye
+  - Maria Gorlatova
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: A user-centric SLAM system for head-mounted AR in shared human-robot workspaces.
+    Addresses multi-agent SLAM with heterogeneous agents (robots and AR users), achieving
+    43.3% latency reduction while maintaining sub-2cm tracking accuracy.
+- title: 'SpaceBlender: Creating Context-Rich Collaborative Spaces Through Generative
+    3D Scene Blending'
+  date: 2024-09
+  url: https://arxiv.org/abs/2409.13926
+  agent_type: multi-agent
+  environment: vr-xr
+  capability: generative
+  authors:
+  - Nels Numan
+  - Shwetha Rajaram
+  - Balasaravanan Thoravi Kumaravel
+  - Nicolai Marquardt
+  - Andrew D. Wilson
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: A pipeline using generative AI to blend users physical surroundings into
+    unified virtual spaces for collaborative VR. Transforms user-provided 2D images
+    into context-rich 3D environments for VR telepresence and collaborative tasks.
+- title: 'From remembering to shaping: Narrating Shared Experiences by Co-Designing
+    Cultural Heritage Artifacts in Collaborative VR'
+  date: 2026-04
+  url: https://arxiv.org/abs/2604.15058
+  agent_type: multi-agent
+  environment: vr-xr
+  capability: generative
+  authors:
+  - Yushang Yang
+  - Fanxu Meng
+  - Fiona Fui-Hoon Nah
+  - RAY LC
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: An immersive two-person workflow for collaboratively co-designing 3D artifacts
+    and environments in virtual heritage locations using Generative AI to instantiate
+    intangible memories and shared narratives.
+- title: Integrating Deep Learning and Augmented Reality to Enhance Situational Awareness
+    in Firefighting Environments
+  date: 2021-07
+  url: https://arxiv.org/abs/2107.11043
+  agent_type: npc-character
+  environment: mixed-reality
+  capability: navigation
+  authors:
+  - Manish Bhattarai
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: A deep Q-learning-based agent for navigation decisions in live-fire environments.
+    Integrates augmented reality to create a virtual guide that assists disoriented
+    first responders with path planning and navigation back to safety.
+- title: 'ArK: Augmented Reality with Knowledge Interactive Emergent Ability'
+  date: 2023-05
+  url: https://arxiv.org/abs/2305.00970
+  agent_type: multi-agent
+  environment: mixed-reality
+  capability: generative
+  authors:
+  - Qiuyuan Huang
+  - Jae Sung Park
+  - Abhinav Gupta
+  - Paul Bennett
+  - Ran Gong
+  - Subhojit Som
+  - Baolin Peng
+  - Owais Khan Mohammed
+  - Chris Pal
+  - Yejin Choi
+  - Jianfeng Gao
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: An infinite agent that learns to transfer knowledge memory from foundation
+    models to novel domains for scene understanding and generation in AR/VR. Leverages
+    knowledge-memory to generate scenes in unseen physical and virtual reality environments.
