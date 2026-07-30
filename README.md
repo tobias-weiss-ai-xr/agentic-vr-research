@@ -12,6 +12,8 @@
 [![AMBench](https://img.shields.io/badge/Benchmark-AMBench-004D40.svg?logo=github)](https://github.com/tobias-weiss-ai-xr/agent-memory-bench)
 [![Skill Survey](https://img.shields.io/badge/Skill_Survey-004D40.svg?logo=github)](https://github.com/tobias-weiss-ai-xr/agent-skill-research)
 [![Skill Bench](https://img.shields.io/badge/Skill_Bench-004D40.svg?logo=github)](https://github.com/tobias-weiss-ai-xr/agent-skill-bench)
+[![Learning Survey](https://img.shields.io/badge/Learning_Survey-004D40.svg?logo=github)](https://github.com/tobias-weiss-ai-xr/agent-learning-research)
+[![Learning Research](https://img.shields.io/badge/Learning_Research-004D40.svg?logo=github)](https://github.com/tobias-weiss-ai-xr/learning-research)
 
 </div>
 
@@ -5542,6 +5544,8 @@ Papers are classified along three orthogonal dimensions:
 - **[AMBench](https://github.com/tobias-weiss-ai-xr/agent-memory-bench)** — Unified benchmark for agent memory systems covering all 27 taxonomy cells.
 - **[Skill Survey](https://github.com/tobias-weiss-ai-xr/agent-skill-research)** — Living survey of AI agent skills (tool use, planning, reasoning, code generation, etc.)
 - **[Skill Bench](https://github.com/tobias-weiss-ai-xr/agent-skill-bench)** — Unified benchmark for evaluating AI agent skills.
+- **[Agent Learning Research](https://github.com/tobias-weiss-ai-xr/agent-learning-research)** — Survey of learning in AI agents
+- **[Learning Research](https://github.com/tobias-weiss-ai-xr/learning-research)** — Interdisciplinary survey of learning across all disciplines
 
 ## 📖 Citation
 
