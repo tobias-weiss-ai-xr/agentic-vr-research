@@ -1,0 +1,348 @@
+{
+  "metadata": {
+    "total_papers": 5130,
+    "generated_date": "2026-07",
+    "taxonomy": {
+      "categories": 1,
+      "subcategories": 1,
+      "total_cells": 1,
+      "filled_cells": 1,
+      "saturation": 100.0,
+      "empty_cells": 0
+    },
+    "analysis_window": {
+      "last_12m_start": "2025-08"
+    }
+  },
+  "by_category": {
+    "unknown": 5130
+  },
+  "by_subcategory": {
+    "unknown": 5130
+  },
+  "by_year": {
+    "2017": 1,
+    "2018": 1,
+    "2021": 6,
+    "2022": 125,
+    "2023": 504,
+    "2024": 1096,
+    "2025": 1850,
+    "2026": 1547
+  },
+  "by_cell": {
+    "unknown/unknown": 5130
+  },
+  "emerging_themes_12m": [
+    {
+      "keyword": "agentic",
+      "papers": 164
+    },
+    {
+      "keyword": "retrieval",
+      "papers": 83
+    },
+    {
+      "keyword": "opponent",
+      "papers": 8
+    },
+    {
+      "keyword": "federated",
+      "papers": 4
+    },
+    {
+      "keyword": "memory",
+      "papers": 162
+    },
+    {
+      "keyword": "world model",
+      "papers": 143
+    },
+    {
+      "keyword": "scalable",
+      "papers": 105
+    },
+    {
+      "keyword": "tool",
+      "papers": 188
+    },
+    {
+      "keyword": "benchmark",
+      "papers": 323
+    },
+    {
+      "keyword": "causal",
+      "papers": 39
+    }
+  ],
+  "momentum": [
+    {
+      "id": "unknown",
+      "name": "Unknown",
+      "total": 5130,
+      "recent": 2447,
+      "prior": 0,
+      "growth_pct": null,
+      "recent_share": 0.477,
+      "papers_per_month": 203.9,
+      "score": 47.7
+    }
+  ],
+  "category_trajectory": {
+    "unknown": {
+      "2017": 1,
+      "2018": 1,
+      "2021": 6,
+      "2022": 125,
+      "2023": 504,
+      "2024": 1096,
+      "2025": 1850,
+      "2026": 1547
+    }
+  },
+  "keyword_bursts": [
+    {
+      "keyword": "agentic",
+      "recent": 164,
+      "total": 197,
+      "burst_score": 1.75,
+      "recent_share": 0.067
+    },
+    {
+      "keyword": "retrieval",
+      "recent": 83,
+      "total": 122,
+      "burst_score": 1.43,
+      "recent_share": 0.0339
+    },
+    {
+      "keyword": "opponent",
+      "recent": 8,
+      "total": 12,
+      "burst_score": 1.4,
+      "recent_share": 0.0033
+    },
+    {
+      "keyword": "federated",
+      "recent": 4,
+      "total": 6,
+      "burst_score": 1.4,
+      "recent_share": 0.0016
+    },
+    {
+      "keyword": "memory",
+      "recent": 162,
+      "total": 244,
+      "burst_score": 1.39,
+      "recent_share": 0.0662
+    },
+    {
+      "keyword": "world model",
+      "recent": 143,
+      "total": 222,
+      "burst_score": 1.35,
+      "recent_share": 0.0584
+    },
+    {
+      "keyword": "scalable",
+      "recent": 105,
+      "total": 163,
+      "burst_score": 1.35,
+      "recent_share": 0.0429
+    },
+    {
+      "keyword": "tool",
+      "recent": 188,
+      "total": 306,
+      "burst_score": 1.29,
+      "recent_share": 0.0768
+    },
+    {
+      "keyword": "benchmark",
+      "recent": 323,
+      "total": 533,
+      "burst_score": 1.27,
+      "recent_share": 0.132
+    },
+    {
+      "keyword": "causal",
+      "recent": 39,
+      "total": 65,
+      "burst_score": 1.26,
+      "recent_share": 0.0159
+    },
+    {
+      "keyword": "multimodal",
+      "recent": 322,
+      "total": 552,
+      "burst_score": 1.22,
+      "recent_share": 0.1316
+    },
+    {
+      "keyword": "policy",
+      "recent": 142,
+      "total": 251,
+      "burst_score": 1.19,
+      "recent_share": 0.058
+    },
+    {
+      "keyword": "simulation",
+      "recent": 258,
+      "total": 459,
+      "burst_score": 1.18,
+      "recent_share": 0.1054
+    },
+    {
+      "keyword": "embodied",
+      "recent": 450,
+      "total": 852,
+      "burst_score": 1.11,
+      "recent_share": 0.1839
+    },
+    {
+      "keyword": "decision",
+      "recent": 202,
+      "total": 386,
+      "burst_score": 1.1,
+      "recent_share": 0.0826
+    }
+  ],
+  "source_breakdown": {
+    "arxiv": 5130,
+    "doi": 0,
+    "other": 0
+  },
+  "venues": [
+    {
+      "name": "arXiv 2024",
+      "papers": 20
+    },
+    {
+      "name": "NeurIPS 2023",
+      "papers": 4
+    },
+    {
+      "name": "arXiv 2023",
+      "papers": 4
+    },
+    {
+      "name": "RSS 2024",
+      "papers": 3
+    },
+    {
+      "name": "EMNLP 2023",
+      "papers": 2
+    },
+    {
+      "name": "ICLR 2024",
+      "papers": 2
+    },
+    {
+      "name": "UIST 2023",
+      "papers": 1
+    },
+    {
+      "name": "AAMAS 2024",
+      "papers": 1
+    },
+    {
+      "name": "NeurIPS 2021",
+      "papers": 1
+    },
+    {
+      "name": "ICCV 2017",
+      "papers": 1
+    },
+    {
+      "name": "CVPR 2022",
+      "papers": 1
+    },
+    {
+      "name": "ICLR 2023",
+      "papers": 1
+    },
+    {
+      "name": "CVPR 2018",
+      "papers": 1
+    },
+    {
+      "name": "CoRL 2022 (Preliminary), arXiv 2024",
+      "papers": 1
+    },
+    {
+      "name": "ICML 2024",
+      "papers": 1
+    }
+  ],
+  "gaps": {
+    "thinnest_cells": [
+      {
+        "cell": "unknown/unknown",
+        "papers": 5130
+      }
+    ],
+    "white_space": []
+  },
+  "top_authors": [
+    {
+      "name": "Yuke Zhu",
+      "papers": 3
+    },
+    {
+      "name": "Zhiyuan Liu",
+      "papers": 3
+    },
+    {
+      "name": "Rui Chen",
+      "papers": 3
+    },
+    {
+      "name": "Hao Su",
+      "papers": 3
+    },
+    {
+      "name": "Chengshu Li",
+      "papers": 3
+    },
+    {
+      "name": "Ruohan Zhang",
+      "papers": 3
+    },
+    {
+      "name": "Jiajun Wu",
+      "papers": 3
+    },
+    {
+      "name": "Yu-Xiong Wang",
+      "papers": 3
+    },
+    {
+      "name": "Joon Sung Park",
+      "papers": 2
+    },
+    {
+      "name": "Ajay Mandlekar",
+      "papers": 2
+    },
+    {
+      "name": "Yaodong Yang",
+      "papers": 2
+    },
+    {
+      "name": "Jimmy Ba",
+      "papers": 2
+    },
+    {
+      "name": "Wei Liu",
+      "papers": 2
+    },
+    {
+      "name": "Xinyue Wei",
+      "papers": 2
+    },
+    {
+      "name": "Rui Zhao",
+      "papers": 2
+    }
+  ]
+}
