@@ -1,0 +1,50 @@
+# Multi-source queries for agentic VR research
+# Focus: VR/XR agent interaction, spatial computing, embodiment in VR
+
+# ── VR agent interaction ──
+- source: dblp
+  query: virtual reality agent interaction
+  category: agentic-vr
+  subcategory_hint: application
+- source: crossref
+  query: VR AI agent survey
+  category: agentic-vr
+  subcategory_hint: review
+- source: dblp
+  query: embodied agent virtual environment
+  category: agentic-vr
+  subcategory_hint: application
+- source: europepmc
+  query: virtual agent human interaction
+  category: agentic-vr
+  subcategory_hint: application
+
+# ── Spatial computing ──
+- source: dblp
+  query: spatial computing mixed reality
+  category: agentic-vr
+  subcategory_hint: systems
+- source: crossref
+  query: augmented reality agent
+  category: agentic-vr
+  subcategory_hint: development
+
+# ── VR simulation/training ──
+- source: dblp
+  query: VR training simulation AI
+  category: agentic-vr
+  subcategory_hint: application
+- source: crossref
+  query: virtual reality simulation agent
+  category: agentic-vr
+  subcategory_hint: systems
+
+# ── HCI in VR ──
+- source: dblp
+  query: virtual reality human computer interaction
+  category: agentic-vr
+  subcategory_hint: theory
+- source: europepmc
+  query: virtual reality presence immersion
+  category: agentic-vr
+  subcategory_hint: theory
