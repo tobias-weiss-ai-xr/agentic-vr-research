@@ -1,12 +1,12 @@
 {
   "metadata": {
-    "total_papers": 5130,
-    "generated_date": "2026-07",
+    "total_papers": 5425,
+    "generated_date": "2026-08",
     "taxonomy": {
       "categories": 1,
-      "subcategories": 1,
-      "total_cells": 1,
-      "filled_cells": 1,
+      "subcategories": 2,
+      "total_cells": 2,
+      "filled_cells": 2,
       "saturation": 100.0,
       "empty_cells": 0
     },
@@ -15,207 +15,223 @@
     }
   },
   "by_category": {
-    "unknown": 5130
+    "": 185
   },
   "by_subcategory": {
-    "unknown": 5130
+    "": 185,
+    "unknown": 5240
   },
   "by_year": {
-    "2017": 1,
-    "2018": 1,
-    "2021": 6,
-    "2022": 125,
-    "2023": 504,
-    "2024": 1096,
-    "2025": 1850,
-    "2026": 1547
+    "1993": 1,
+    "2000": 2,
+    "2004": 2,
+    "2005": 1,
+    "2006": 1,
+    "2008": 1,
+    "2010": 2,
+    "2011": 1,
+    "2013": 1,
+    "2014": 2,
+    "2015": 2,
+    "2017": 2,
+    "2018": 4,
+    "2019": 5,
+    "2020": 6,
+    "2021": 13,
+    "2022": 129,
+    "2023": 510,
+    "2024": 1107,
+    "2025": 1864,
+    "2026": 1763
   },
   "by_cell": {
-    "unknown/unknown": 5130
+    "unknown/unknown": 5240,
+    "/": 185
   },
   "emerging_themes_12m": [
     {
       "keyword": "agentic",
-      "papers": 164
-    },
-    {
-      "keyword": "retrieval",
-      "papers": 83
+      "papers": 184
     },
     {
       "keyword": "opponent",
-      "papers": 8
+      "papers": 19
     },
     {
       "keyword": "federated",
-      "papers": 4
+      "papers": 7
+    },
+    {
+      "keyword": "retrieval",
+      "papers": 96
     },
     {
       "keyword": "memory",
-      "papers": 162
-    },
-    {
-      "keyword": "world model",
-      "papers": 143
+      "papers": 178
     },
     {
       "keyword": "scalable",
-      "papers": 105
+      "papers": 116
     },
     {
-      "keyword": "tool",
-      "papers": 188
+      "keyword": "world model",
+      "papers": 155
     },
     {
       "keyword": "benchmark",
-      "papers": 323
+      "papers": 384
     },
     {
       "keyword": "causal",
-      "papers": 39
+      "papers": 47
+    },
+    {
+      "keyword": "tool",
+      "papers": 205
     }
   ],
   "momentum": [
     {
-      "id": "unknown",
-      "name": "Unknown",
-      "total": 5130,
-      "recent": 2447,
+      "id": "",
+      "name": "",
+      "total": 185,
+      "recent": 185,
       "prior": 0,
       "growth_pct": null,
-      "recent_share": 0.477,
-      "papers_per_month": 203.9,
-      "score": 47.7
+      "recent_share": 1.0,
+      "papers_per_month": 15.4,
+      "score": 100.0
     }
   ],
   "category_trajectory": {
-    "unknown": {
-      "2017": 1,
-      "2018": 1,
-      "2021": 6,
-      "2022": 125,
-      "2023": 504,
-      "2024": 1096,
-      "2025": 1850,
-      "2026": 1547
+    "": {
+      "2026": 185
     }
   },
   "keyword_bursts": [
     {
       "keyword": "agentic",
-      "recent": 164,
-      "total": 197,
-      "burst_score": 1.75,
-      "recent_share": 0.067
-    },
-    {
-      "keyword": "retrieval",
-      "recent": 83,
-      "total": 122,
-      "burst_score": 1.43,
-      "recent_share": 0.0339
+      "recent": 184,
+      "total": 217,
+      "burst_score": 1.73,
+      "recent_share": 0.0691
     },
     {
       "keyword": "opponent",
-      "recent": 8,
-      "total": 12,
-      "burst_score": 1.4,
-      "recent_share": 0.0033
+      "recent": 19,
+      "total": 23,
+      "burst_score": 1.68,
+      "recent_share": 0.0071
     },
     {
       "keyword": "federated",
-      "recent": 4,
-      "total": 6,
-      "burst_score": 1.4,
-      "recent_share": 0.0016
+      "recent": 7,
+      "total": 9,
+      "burst_score": 1.58,
+      "recent_share": 0.0026
+    },
+    {
+      "keyword": "retrieval",
+      "recent": 96,
+      "total": 135,
+      "burst_score": 1.45,
+      "recent_share": 0.036
     },
     {
       "keyword": "memory",
-      "recent": 162,
-      "total": 244,
+      "recent": 178,
+      "total": 260,
       "burst_score": 1.39,
-      "recent_share": 0.0662
-    },
-    {
-      "keyword": "world model",
-      "recent": 143,
-      "total": 222,
-      "burst_score": 1.35,
-      "recent_share": 0.0584
+      "recent_share": 0.0668
     },
     {
       "keyword": "scalable",
-      "recent": 105,
-      "total": 163,
-      "burst_score": 1.35,
-      "recent_share": 0.0429
+      "recent": 116,
+      "total": 174,
+      "burst_score": 1.36,
+      "recent_share": 0.0435
     },
     {
-      "keyword": "tool",
-      "recent": 188,
-      "total": 306,
-      "burst_score": 1.29,
-      "recent_share": 0.0768
+      "keyword": "world model",
+      "recent": 155,
+      "total": 234,
+      "burst_score": 1.35,
+      "recent_share": 0.0582
     },
     {
       "keyword": "benchmark",
-      "recent": 323,
-      "total": 533,
-      "burst_score": 1.27,
-      "recent_share": 0.132
+      "recent": 384,
+      "total": 594,
+      "burst_score": 1.32,
+      "recent_share": 0.1441
     },
     {
       "keyword": "causal",
-      "recent": 39,
-      "total": 65,
-      "burst_score": 1.26,
-      "recent_share": 0.0159
+      "recent": 47,
+      "total": 73,
+      "burst_score": 1.31,
+      "recent_share": 0.0176
     },
     {
-      "keyword": "multimodal",
-      "recent": 322,
-      "total": 552,
-      "burst_score": 1.22,
-      "recent_share": 0.1316
+      "keyword": "tool",
+      "recent": 205,
+      "total": 324,
+      "burst_score": 1.29,
+      "recent_share": 0.077
     },
     {
       "keyword": "policy",
-      "recent": 142,
-      "total": 251,
-      "burst_score": 1.19,
-      "recent_share": 0.058
+      "recent": 179,
+      "total": 288,
+      "burst_score": 1.27,
+      "recent_share": 0.0672
+    },
+    {
+      "keyword": "multi-agent",
+      "recent": 282,
+      "total": 463,
+      "burst_score": 1.24,
+      "recent_share": 0.1059
+    },
+    {
+      "keyword": "uncertainty",
+      "recent": 51,
+      "total": 85,
+      "burst_score": 1.22,
+      "recent_share": 0.0191
+    },
+    {
+      "keyword": "multimodal",
+      "recent": 336,
+      "total": 567,
+      "burst_score": 1.21,
+      "recent_share": 0.1261
     },
     {
       "keyword": "simulation",
-      "recent": 258,
-      "total": 459,
-      "burst_score": 1.18,
-      "recent_share": 0.1054
-    },
-    {
-      "keyword": "embodied",
-      "recent": 450,
-      "total": 852,
-      "burst_score": 1.11,
-      "recent_share": 0.1839
-    },
-    {
-      "keyword": "decision",
-      "recent": 202,
-      "total": 386,
-      "burst_score": 1.1,
-      "recent_share": 0.0826
+      "recent": 307,
+      "total": 522,
+      "burst_score": 1.2,
+      "recent_share": 0.1152
     }
   ],
   "source_breakdown": {
-    "arxiv": 5130,
-    "doi": 0,
-    "other": 0
+    "arxiv": 5315,
+    "doi": 46,
+    "other": 64
   },
   "venues": [
     {
       "name": "arXiv 2024",
       "papers": 20
+    },
+    {
+      "name": "MED",
+      "papers": 15
+    },
+    {
+      "name": "VR Workshops",
+      "papers": 5
     },
     {
       "name": "NeurIPS 2023",
@@ -226,7 +242,15 @@
       "papers": 4
     },
     {
+      "name": "PPR",
+      "papers": 4
+    },
+    {
       "name": "RSS 2024",
+      "papers": 3
+    },
+    {
+      "name": "Virtual Reality",
       "papers": 3
     },
     {
@@ -238,47 +262,35 @@
       "papers": 2
     },
     {
-      "name": "UIST 2023",
-      "papers": 1
+      "name": "Frontiers Virtual Real.",
+      "papers": 2
     },
     {
-      "name": "AAMAS 2024",
-      "papers": 1
+      "name": "Virtual Real.",
+      "papers": 2
     },
     {
-      "name": "NeurIPS 2021",
-      "papers": 1
+      "name": "CHI Extended Abstracts",
+      "papers": 2
     },
     {
-      "name": "ICCV 2017",
-      "papers": 1
+      "name": "CHI",
+      "papers": 2
     },
     {
-      "name": "CVPR 2022",
-      "papers": 1
-    },
-    {
-      "name": "ICLR 2023",
-      "papers": 1
-    },
-    {
-      "name": "CVPR 2018",
-      "papers": 1
-    },
-    {
-      "name": "CoRL 2022 (Preliminary), arXiv 2024",
-      "papers": 1
-    },
-    {
-      "name": "ICML 2024",
-      "papers": 1
+      "name": "IVA",
+      "papers": 2
     }
   ],
   "gaps": {
     "thinnest_cells": [
       {
+        "cell": "/",
+        "papers": 185
+      },
+      {
         "cell": "unknown/unknown",
-        "papers": 5130
+        "papers": 5240
       }
     ],
     "white_space": []

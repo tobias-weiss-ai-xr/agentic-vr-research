@@ -1,62 +1,77 @@
 # Paper Landscape Report
 
-**Generated:** 2026-08-07  
-**Corpus:** 5,130 papers (2017-2026) | 5,130 arXiv preprints · 0 journal/publisher records
+**Generated:** 2026-08-11  
+**Corpus:** 5,425 papers (1993-2026) | 5,315 arXiv preprints · 110 journal/publisher records
 
 ## Category Landscape
 
 | Category | Total | Prev Yr | This Yr | YoY | 12m Share |
 |----------|------:|--------:|--------:|----:|----------:|
-| Unknown | 5130 | 1850 | 1547 | -16% | 100% |
+| Unknown | 5240 | 1864 | 1578 | -15% | 93% |
+|  | 185 | 0 | 185 | +0% | 7% |
 
 ## Research Aspects
 
-- **Unknown**: 5130 papers (100%) ##################################################
+- ****: 185 papers (3%) #
+- **Unknown**: 5240 papers (97%) ################################################
 
 ## Year Trend
 
 | Year | Papers |
 |------|-------:|
-| 2017 | 1 |
-| 2018 | 1 |
-| 2021 | 6 |
-| 2022 | 125 |
-| 2023 | 504 |
-| 2024 | 1096 |
-| 2025 | 1850 |
-| 2026 | 1547 |
+| 1993 | 1 |
+| 2000 | 2 |
+| 2004 | 2 |
+| 2005 | 1 |
+| 2006 | 1 |
+| 2008 | 1 |
+| 2010 | 2 |
+| 2011 | 1 |
+| 2013 | 1 |
+| 2014 | 2 |
+| 2015 | 2 |
+| 2017 | 2 |
+| 2018 | 4 |
+| 2019 | 5 |
+| 2020 | 6 |
+| 2021 | 13 |
+| 2022 | 129 |
+| 2023 | 510 |
+| 2024 | 1107 |
+| 2025 | 1864 |
+| 2026 | 1763 |
 
 ## Emerging Themes (12-Month Bursts)
 
 | Keyword | Recent | Total | Burst |
 |---------|-------:|------:|------:|
-| agentic | 164 | 197 | 1.75× |
-| retrieval | 83 | 122 | 1.43× |
-| federated | 4 | 6 | 1.4× |
-| memory | 162 | 244 | 1.39× |
-| world model | 143 | 222 | 1.35× |
-| scalable | 105 | 163 | 1.35× |
-| tool | 188 | 306 | 1.29× |
-| benchmark | 323 | 533 | 1.27× |
-| causal | 39 | 65 | 1.26× |
-| multimodal | 322 | 552 | 1.22× |
-| simulation | 258 | 459 | 1.18× |
-| embodied | 450 | 852 | 1.11× |
+| agentic | 184 | 217 | 1.73× |
+| federated | 7 | 9 | 1.58× |
+| retrieval | 96 | 135 | 1.45× |
+| memory | 178 | 260 | 1.39× |
+| scalable | 116 | 174 | 1.36× |
+| world model | 155 | 234 | 1.35× |
+| benchmark | 384 | 594 | 1.32× |
+| causal | 47 | 73 | 1.31× |
+| tool | 205 | 324 | 1.29× |
+| multi-agent | 282 | 463 | 1.24× |
+| uncertainty | 51 | 85 | 1.22× |
+| multimodal | 336 | 567 | 1.21× |
 
 ## Top Venues
 
 | Venue | Papers |
 |-------|-------:|
 | arXiv 2024 | 20 |
+| MED | 15 |
+| VR Workshops | 5 |
 | NeurIPS 2023 | 4 |
 | arXiv 2023 | 4 |
+| PPR | 4 |
 | RSS 2024 | 3 |
+| Virtual Reality | 3 |
 | EMNLP 2023 | 2 |
 | ICLR 2024 | 2 |
-| UIST 2023 | 1 |
-| AAMAS 2024 | 1 |
-| NeurIPS 2021 | 1 |
-| ICCV 2017 | 1 |
 
 ## Top Authors
 
@@ -75,8 +90,10 @@
 
 ## Hottest Cells
 
-- `?/?` — 5130
+- `?/?` — 5240
+- `/` — 185
 
 ## Thin Cells (White Space)
 
-- `?/?` — 5130
+- `/` — 185
+- `?/?` — 5240

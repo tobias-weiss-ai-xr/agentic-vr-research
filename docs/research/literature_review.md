@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-08-10  
-**Corpus:** 5,240 papers across 1 categories
+**Generated:** 2026-08-11  
+**Corpus:** 5,425 papers across 2 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -12,9 +12,10 @@
 | Rank | Category | Papers |
 |------|----------|--------|
 | 1 | Unknown | 5240 |
+| 2 |  | 185 |
 
 **Time span:** 1993–2026 (median year 2015)
-**Dominant aspects:** Unknown (5240)
+**Dominant aspects:** Unknown (5240),  (185)
 
 ---
 
@@ -22,7 +23,7 @@
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
-| Unknown | 5130 | 2447 | 0 | — | 48% | 203.9 |
+|  | 185 | 185 | 0 | — | 100% | 15.4 |
 
 ---
 
@@ -30,7 +31,8 @@
 
 | Cell | Papers |
 |------|--------:|
-| `unknown/unknown` | 5130 |
+| `/` | 185 |
+| `unknown/unknown` | 5240 |
 
 ---
 
@@ -40,6 +42,18 @@
 ### Unknown (`unknown`)
 
 **Corpus size:** 5240 papers
+
+---
+
+###  (``)
+
+**Corpus size:** 185 papers
+
+**Recent papers:**
+
+- [2026-08] Multi-Agent Transformer for Queue-Level XR Traffic Scheduling in TSN Networks — https://arxiv.org/abs/2608.05340v1
+- [2026-08] Multi-Agent Reinforcement Learning for Online Traffic Scheduling in Time-Sensitive Application — https://arxiv.org/abs/2608.05346v1
+- [2026-08] The Effect of Perceived Race and Gender on Police Language Use: Experimental Evidence from VR S — https://arxiv.org/abs/2608.05050v1
 
 ---
 
