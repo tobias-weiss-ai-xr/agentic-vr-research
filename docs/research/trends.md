@@ -1,33 +1,33 @@
 # Trends (12-Month View)
 
 **Generated:** 2026-08-11  
-**Window:** since 2025-08 — 2664 of 5425 papers
+**Window:** since 2025-08 — 2678 of 5439 papers
 
 ## 🔥 Keyword Bursts
 
 | Keyword | Recent | Total | Burst |
 |---------|--------|-------|-------|
-| agentic | 184 | 217 | 1.7× |
+| agentic | 185 | 218 | 1.7× |
 | opponent | 19 | 23 | 1.7× |
 | federated | 7 | 9 | 1.6× |
 | stochastic | 19 | 25 | 1.5× |
-| memory | 178 | 260 | 1.4× |
-| scalable | 116 | 174 | 1.4× |
-| retrieval | 96 | 135 | 1.4× |
-| benchmark | 384 | 594 | 1.3× |
-| tool | 205 | 324 | 1.3× |
-| policy | 179 | 288 | 1.3× |
-| world model | 155 | 234 | 1.3× |
-| causal | 47 | 73 | 1.3× |
-| multimodal | 336 | 567 | 1.2× |
-| simulation | 307 | 522 | 1.2× |
-| multi-agent | 282 | 463 | 1.2× |
+| memory | 179 | 261 | 1.4× |
+| world model | 157 | 236 | 1.4× |
+| scalable | 119 | 177 | 1.4× |
+| retrieval | 97 | 136 | 1.4× |
+| benchmark | 390 | 600 | 1.3× |
+| tool | 207 | 326 | 1.3× |
+| policy | 184 | 293 | 1.3× |
+| causal | 49 | 75 | 1.3× |
+| multimodal | 339 | 570 | 1.2× |
+| simulation | 309 | 524 | 1.2× |
+| multi-agent | 285 | 466 | 1.2× |
 
 ## 📈 Fastest-Growing Cells
 
 | Cell | Recent | Total | Recent Share |
 |------|--------|-------|--------------|
-| `/` | 185 | 185 | 100% |
+| `/` | 199 | 199 | 100% |
 | `?/?` | 2479 | 5240 | 47% |
 
 Regenerate with `python3 tools/trend_scanner.py --months 12`.

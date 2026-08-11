@@ -3,19 +3,19 @@
   {
    "id": "",
    "name": "",
-   "count": 185,
+   "count": 199,
    "trajectory": {
-    "2026": 185
+    "2026": 199
    },
    "momentum": {
     "id": "",
     "name": "",
-    "total": 185,
-    "recent": 185,
+    "total": 199,
+    "recent": 199,
     "prior": 0,
     "growth_pct": null,
     "recent_share": 1.0,
-    "papers_per_month": 15.4,
+    "papers_per_month": 16.6,
     "score": 100.0
    }
   }
@@ -24,7 +24,7 @@
   {
    "id": "",
    "name": "",
-   "count": 185
+   "count": 199
   },
   {
    "id": "unknown",
@@ -27079,6 +27079,76 @@
    ""
   ],
   [
+   "2026-07",
+   "",
+   ""
+  ],
+  [
+   "2026-07",
+   "",
+   ""
+  ],
+  [
+   "2026-08",
+   "",
+   ""
+  ],
+  [
+   "2026-08",
+   "",
+   ""
+  ],
+  [
+   "2026-08",
+   "",
+   ""
+  ],
+  [
+   "2026-08",
+   "",
+   ""
+  ],
+  [
+   "2026-08",
+   "",
+   ""
+  ],
+  [
+   "2026-08",
+   "",
+   ""
+  ],
+  [
+   "2026-08",
+   "",
+   ""
+  ],
+  [
+   "2026-08",
+   "",
+   ""
+  ],
+  [
+   "2026-08",
+   "",
+   ""
+  ],
+  [
+   "2026-08",
+   "",
+   ""
+  ],
+  [
+   "2026-08",
+   "",
+   ""
+  ],
+  [
+   "2026-08",
+   "",
+   ""
+  ],
+  [
    "2026-08",
    "",
    ""
@@ -27194,9 +27264,9 @@
  "keyword_bursts": [
   {
    "keyword": "agentic",
-   "recent": 184,
-   "total": 217,
-   "burst_score": 1.73,
+   "recent": 185,
+   "total": 218,
+   "burst_score": 1.72,
    "recent_share": 0.0691
   },
   {
@@ -27215,87 +27285,87 @@
   },
   {
    "keyword": "retrieval",
-   "recent": 96,
-   "total": 135,
+   "recent": 97,
+   "total": 136,
    "burst_score": 1.45,
-   "recent_share": 0.036
+   "recent_share": 0.0362
   },
   {
    "keyword": "memory",
-   "recent": 178,
-   "total": 260,
+   "recent": 179,
+   "total": 261,
    "burst_score": 1.39,
    "recent_share": 0.0668
   },
   {
    "keyword": "scalable",
-   "recent": 116,
-   "total": 174,
-   "burst_score": 1.36,
-   "recent_share": 0.0435
+   "recent": 119,
+   "total": 177,
+   "burst_score": 1.37,
+   "recent_share": 0.0444
   },
   {
    "keyword": "world model",
-   "recent": 155,
-   "total": 234,
+   "recent": 157,
+   "total": 236,
    "burst_score": 1.35,
-   "recent_share": 0.0582
-  },
-  {
-   "keyword": "benchmark",
-   "recent": 384,
-   "total": 594,
-   "burst_score": 1.32,
-   "recent_share": 0.1441
+   "recent_share": 0.0586
   },
   {
    "keyword": "causal",
-   "recent": 47,
-   "total": 73,
-   "burst_score": 1.31,
-   "recent_share": 0.0176
+   "recent": 49,
+   "total": 75,
+   "burst_score": 1.33,
+   "recent_share": 0.0183
+  },
+  {
+   "keyword": "benchmark",
+   "recent": 390,
+   "total": 600,
+   "burst_score": 1.32,
+   "recent_share": 0.1456
   },
   {
    "keyword": "tool",
-   "recent": 205,
-   "total": 324,
+   "recent": 207,
+   "total": 326,
    "burst_score": 1.29,
-   "recent_share": 0.077
+   "recent_share": 0.0773
   },
   {
    "keyword": "policy",
-   "recent": 179,
-   "total": 288,
-   "burst_score": 1.27,
-   "recent_share": 0.0672
+   "recent": 184,
+   "total": 293,
+   "burst_score": 1.28,
+   "recent_share": 0.0687
   },
   {
    "keyword": "multi-agent",
-   "recent": 282,
-   "total": 463,
+   "recent": 285,
+   "total": 466,
    "burst_score": 1.24,
-   "recent_share": 0.1059
+   "recent_share": 0.1064
   },
   {
    "keyword": "uncertainty",
    "recent": 51,
    "total": 85,
    "burst_score": 1.22,
-   "recent_share": 0.0191
+   "recent_share": 0.019
   },
   {
    "keyword": "multimodal",
-   "recent": 336,
-   "total": 567,
+   "recent": 339,
+   "total": 570,
    "burst_score": 1.21,
-   "recent_share": 0.1261
+   "recent_share": 0.1266
   },
   {
    "keyword": "simulation",
-   "recent": 307,
-   "total": 522,
+   "recent": 309,
+   "total": 524,
    "burst_score": 1.2,
-   "recent_share": 0.1152
+   "recent_share": 0.1154
   }
  ]
 }

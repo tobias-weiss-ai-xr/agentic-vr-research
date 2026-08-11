@@ -1,19 +1,19 @@
 # Paper Landscape Report
 
 **Generated:** 2026-08-11  
-**Corpus:** 5,425 papers (1993-2026) | 5,315 arXiv preprints · 110 journal/publisher records
+**Corpus:** 5,439 papers (1993-2026) | 5,329 arXiv preprints · 110 journal/publisher records
 
 ## Category Landscape
 
 | Category | Total | Prev Yr | This Yr | YoY | 12m Share |
 |----------|------:|--------:|--------:|----:|----------:|
 | Unknown | 5240 | 1864 | 1578 | -15% | 93% |
-|  | 185 | 0 | 185 | +0% | 7% |
+|  | 199 | 0 | 199 | +0% | 7% |
 
 ## Research Aspects
 
-- ****: 185 papers (3%) #
-- **Unknown**: 5240 papers (97%) ################################################
+- ****: 199 papers (4%) #
+- **Unknown**: 5240 papers (96%) ################################################
 
 ## Year Trend
 
@@ -39,24 +39,24 @@
 | 2023 | 510 |
 | 2024 | 1107 |
 | 2025 | 1864 |
-| 2026 | 1763 |
+| 2026 | 1777 |
 
 ## Emerging Themes (12-Month Bursts)
 
 | Keyword | Recent | Total | Burst |
 |---------|-------:|------:|------:|
-| agentic | 184 | 217 | 1.73× |
+| agentic | 185 | 218 | 1.72× |
 | federated | 7 | 9 | 1.58× |
-| retrieval | 96 | 135 | 1.45× |
-| memory | 178 | 260 | 1.39× |
-| scalable | 116 | 174 | 1.36× |
-| world model | 155 | 234 | 1.35× |
-| benchmark | 384 | 594 | 1.32× |
-| causal | 47 | 73 | 1.31× |
-| tool | 205 | 324 | 1.29× |
-| multi-agent | 282 | 463 | 1.24× |
+| retrieval | 97 | 136 | 1.45× |
+| memory | 179 | 261 | 1.39× |
+| scalable | 119 | 177 | 1.37× |
+| world model | 157 | 236 | 1.35× |
+| causal | 49 | 75 | 1.33× |
+| benchmark | 390 | 600 | 1.32× |
+| tool | 207 | 326 | 1.29× |
+| multi-agent | 285 | 466 | 1.24× |
 | uncertainty | 51 | 85 | 1.22× |
-| multimodal | 336 | 567 | 1.21× |
+| multimodal | 339 | 570 | 1.21× |
 
 ## Top Venues
 
@@ -91,9 +91,9 @@
 ## Hottest Cells
 
 - `?/?` — 5240
-- `/` — 185
+- `/` — 199
 
 ## Thin Cells (White Space)
 
-- `/` — 185
+- `/` — 199
 - `?/?` — 5240
