@@ -1,19 +1,19 @@
 # Paper Landscape Report
 
 **Generated:** 2026-08-11  
-**Corpus:** 5,439 papers (1993-2026) | 5,329 arXiv preprints · 110 journal/publisher records
+**Corpus:** 5,586 papers (1993-2026) | 5,476 arXiv preprints · 110 journal/publisher records
 
 ## Category Landscape
 
 | Category | Total | Prev Yr | This Yr | YoY | 12m Share |
 |----------|------:|--------:|--------:|----:|----------:|
-| Unknown | 5240 | 1864 | 1578 | -15% | 93% |
-|  | 199 | 0 | 199 | +0% | 7% |
+| Unknown | 5304 | 1883 | 1601 | -15% | 90% |
+|  | 282 | 61 | 221 | +262% | 10% |
 
 ## Research Aspects
 
-- ****: 199 papers (4%) #
-- **Unknown**: 5240 papers (96%) ################################################
+- ****: 282 papers (5%) ##
+- **Unknown**: 5304 papers (95%) ###############################################
 
 ## Year Trend
 
@@ -34,29 +34,29 @@
 | 2018 | 4 |
 | 2019 | 5 |
 | 2020 | 6 |
-| 2021 | 13 |
-| 2022 | 129 |
-| 2023 | 510 |
-| 2024 | 1107 |
-| 2025 | 1864 |
-| 2026 | 1777 |
+| 2021 | 14 |
+| 2022 | 134 |
+| 2023 | 517 |
+| 2024 | 1116 |
+| 2025 | 1944 |
+| 2026 | 1822 |
 
 ## Emerging Themes (12-Month Bursts)
 
 | Keyword | Recent | Total | Burst |
 |---------|-------:|------:|------:|
-| agentic | 185 | 218 | 1.72× |
-| federated | 7 | 9 | 1.58× |
-| retrieval | 97 | 136 | 1.45× |
-| memory | 179 | 261 | 1.39× |
-| scalable | 119 | 177 | 1.37× |
-| world model | 157 | 236 | 1.35× |
-| causal | 49 | 75 | 1.33× |
-| benchmark | 390 | 600 | 1.32× |
-| tool | 207 | 326 | 1.29× |
-| multi-agent | 285 | 466 | 1.24× |
-| uncertainty | 51 | 85 | 1.22× |
-| multimodal | 339 | 570 | 1.21× |
+| agentic | 189 | 222 | 1.7× |
+| retrieval | 103 | 142 | 1.45× |
+| federated | 7 | 10 | 1.4× |
+| memory | 187 | 269 | 1.39× |
+| scalable | 135 | 194 | 1.39× |
+| world model | 162 | 241 | 1.34× |
+| causal | 53 | 80 | 1.33× |
+| benchmark | 412 | 623 | 1.32× |
+| tool | 219 | 340 | 1.29× |
+| multi-agent | 336 | 526 | 1.28× |
+| uncertainty | 56 | 91 | 1.23× |
+| simulation | 330 | 546 | 1.21× |
 
 ## Top Venues
 
@@ -90,10 +90,10 @@
 
 ## Hottest Cells
 
-- `?/?` — 5240
-- `/` — 199
+- `?/?` — 5304
+- `/` — 282
 
 ## Thin Cells (White Space)
 
-- `/` — 199
-- `?/?` — 5240
+- `/` — 282
+- `?/?` — 5304

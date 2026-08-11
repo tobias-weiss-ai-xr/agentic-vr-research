@@ -659,7 +659,11 @@ def main():
     # Final stats
     final_cell_counts = {}
     for p in papers:
-        key = (p["agent_type"], p["environment"], p["capability"])
+        key = (
+            p.get("agent_type", ""),
+            p.get("environment", ""),
+            p.get("capability", ""),
+        )
         final_cell_counts[key] = final_cell_counts.get(key, 0) + 1
 
     still_empty = []

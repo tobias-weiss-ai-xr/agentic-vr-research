@@ -3,9 +3,9 @@
 
 ## Unknown
 
-Evidence-based topic: 5240 curated papers, 3442 in the last 12 months.
+Evidence-based topic: 5304 curated papers, 3484 in the last 12 months.
 
 
 ## 
 
-Evidence-based topic: 199 curated papers, 199 in the last 12 months.
+Evidence-based topic: 282 curated papers, 282 in the last 12 months.

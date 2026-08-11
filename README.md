@@ -52,17 +52,17 @@ Papers are classified along three orthogonal dimensions:
 
 ### Browse by Agent Type
 
-- [NPC Characters](#npc-characters) (373 papers)
-- [Embodied Agents](#embodied-agents) (2357 papers)
-- [Planning Agents](#planning-agents) (1793 papers)
-- [Multi-Agent Systems](#multi-agent-systems) (607 papers)
+- [NPC Characters](#npc-characters) (380 papers)
+- [Embodied Agents](#embodied-agents) (2362 papers)
+- [Planning Agents](#planning-agents) (1806 papers)
+- [Multi-Agent Systems](#multi-agent-systems) (646 papers)
 
 ### Browse by Environment
 
-- [VR / XR](#vr--xr) (195 papers)
-- [Game Engine](#game-engine) (432 papers)
-- [Simulated](#simulated) (4363 papers)
-- [Mixed Reality](#mixed-reality) (140 papers)
+- [VR / XR](#vr--xr) (220 papers)
+- [Game Engine](#game-engine) (446 papers)
+- [Simulated](#simulated) (4383 papers)
+- [Mixed Reality](#mixed-reality) (145 papers)
 
 ### NPC Characters
 
@@ -89,6 +89,7 @@ Papers are classified along three orthogonal dimensions:
 - [2026/03] **Who Explains Privacy Policies to Me? Embodied and Textual LLM-Powered Privacy Assistants in Virtual Reality** [[paper](https://arxiv.org/abs/2603.01638)] `#npc-character` `#vr-xr` `#dialogue`
 - [2026/03] **Is it Me? Toward Self-Extension to AI Avatars in Virtual Reality** [[paper](https://arxiv.org/abs/2603.06030)] `#npc-character` `#vr-xr` `#dialogue`
 - [2025/12] **Exploring User Acceptance and Concerns toward LLM-powered Conversational Agents in Immersive Extended Reality** [[paper](https://arxiv.org/abs/2512.15343)] `#npc-character` `#vr-xr` `#dialogue`
+- [2025/11] **Towards Human-AI-Robot Collaboration and AI-Agent based Digital Twins for Parkinson's Disease Management: Review and Outlook** [[paper](https://arxiv.org/abs/2511.06036)] `#npc-character` `#vr-xr` `#dialogue`
 - [2025/10] **CLiVR: Conversational Learning System in Virtual Reality with AI-Powered Patients** [[paper](https://arxiv.org/abs/2510.19031)] `#npc-character` `#vr-xr` `#dialogue`
 - [2025/09] **PGSTalker: Real-Time Audio-Driven Talking Head Generation via 3D Gaussian Splatting with Pixel-Aware Density Control** [[paper](https://arxiv.org/abs/2509.16922)] `#npc-character` `#vr-xr` `#dialogue`
 - [2025/08] **Behavioral and Symbolic Fillers as Delay Mitigation for Embodied Conversational Agents in Virtual Reality** [[paper](https://arxiv.org/abs/2508.11781)] `#npc-character` `#vr-xr` `#dialogue`
@@ -113,6 +114,7 @@ Papers are classified along three orthogonal dimensions:
 - [2025/08] **How LLMs are Shaping the Future of Virtual Reality** [[paper](https://arxiv.org/abs/2508.00737)] `#npc-character` `#vr-xr` `#social`
 - [2025/08] **I Can't Join, But I Will Send My Agent: Stand-in Enhanced Asynchronous Meetings (SEAM)** [[paper](https://arxiv.org/abs/2508.17676)] `#npc-character` `#vr-xr` `#social`
 - [2025/08] **VRSight: An AI-Driven Scene Description System to Improve Virtual Reality Accessibility for Blind People** [[paper](https://arxiv.org/abs/2508.02958)] `#npc-character` `#vr-xr` `#social`
+- [2025/08] **Towards Immersive Human-X Interaction: A Real-Time Framework for Physically Plausible Motion Synthesis** [[paper](https://arxiv.org/abs/2508.02106)] `#npc-character` `#vr-xr` `#social`
 - [2025/07] **An Empirical Evaluation of AI-Powered Non-Player Characters' Perceived Realism and Performance in Virtual Reality Environments** [[paper](https://arxiv.org/abs/2507.10469)] `#npc-character` `#vr-xr` `#social`
 - [2025/07] **Evaluating Social Acceptance of eXtended Reality (XR) Agent Technology: A User Study (Extended Version)** [[paper](https://arxiv.org/abs/2507.16562)] `#npc-character` `#vr-xr` `#social`
 - [2025/03] **Since U Been Gone: Augmenting Context-Aware Transcriptions for Re-engaging in Immersive VR Meetings** [[paper](https://arxiv.org/abs/2503.16739)] `#npc-character` `#vr-xr` `#social`
@@ -124,6 +126,7 @@ Papers are classified along three orthogonal dimensions:
 - [2024/11] **Adaptive Gen-AI Guidance in Virtual Reality: A Multimodal Exploration of Engagement in Neapolitan Pizza-Making** [[paper](https://arxiv.org/abs/2411.18438)] `#npc-character` `#vr-xr` `#social`
 - [2024/09] **Safe Guard: an LLM-agent for Real-time Voice-based Hate Speech Detection in Social Virtual Reality** [[paper](https://arxiv.org/abs/2409.15623)] `#npc-character` `#vr-xr` `#social`
 - [2023/08] **Metaverse: A Vision, Architectural Elements, and Future Directions for Scalable and Realtime Virtual Worlds** [[paper](https://arxiv.org/abs/2308.10559)] `#npc-character` `#vr-xr` `#social`
+- [2022/09] **Neural3Points: Learning to Generate Physically Realistic Full-body Motion for Virtual Reality Users** [[paper](https://arxiv.org/abs/2209.05753)] `#npc-character` `#vr-xr` `#social`
 
 ##### Generative
 
@@ -131,6 +134,7 @@ Papers are classified along three orthogonal dimensions:
 - [2025/10] **GenLARP: Enabling Immersive Live Action Role-Play through LLM-Generated Worlds and Characters** [[paper](https://arxiv.org/abs/2510.14277)] `#npc-character` `#vr-xr` `#generative`
 - [2025/10] **Storycaster: An AI System for Immersive Room-Based Storytelling** [[paper](https://arxiv.org/abs/2510.22857)] `#npc-character` `#vr-xr` `#generative`
 - [2025/06] **Enter: Graduated Realism: A Pedagogical Framework for AI-Powered Avatars in Virtual Reality Teacher Training** [[paper](https://arxiv.org/abs/2506.11890)] `#npc-character` `#vr-xr` `#generative`
+- [2025/04] **Personalizing Exposure Therapy via Reinforcement Learning** [[paper](https://arxiv.org/abs/2504.14095)] `#npc-character` `#vr-xr` `#generative`
 - [2024/04] **HFNeRF: Learning Human Biomechanic Features with Neural Radiance Fields** [[paper](https://arxiv.org/abs/2404.06152)] `#npc-character` `#vr-xr` `#generative`
 - [2024/01] **EgoGen: An Egocentric Synthetic Data Generator** [[paper](https://arxiv.org/abs/2401.08739)] `#npc-character` `#vr-xr` `#generative`
 - [2022/10] **KP-RNN: A Deep Learning Pipeline for Human Motion Prediction and Synthesis of Performance Art** [[paper](https://arxiv.org/abs/2210.04366)] `#npc-character` `#vr-xr` `#generative`
@@ -235,6 +239,7 @@ Papers are classified along three orthogonal dimensions:
 - [2025/07] **Adaptive Framework for Ambient Intelligence in Rehabilitation Assistance** [[paper](https://arxiv.org/abs/2507.08624)] `#npc-character` `#simulated` `#navigation`
 - [2025/03] **LLM-Guided Indoor Navigation with Multimodal Map Understanding** [[paper](https://arxiv.org/abs/2503.11702)] `#npc-character` `#simulated` `#navigation`
 - [2025/03] **HA-VLN 2.0: An Open Benchmark and Leaderboard for Human-Aware Navigation in Discrete and Continuous Environments with Dynamic Multi-Human Interactions** [[paper](https://arxiv.org/abs/2503.14229)] `#npc-character` `#simulated` `#navigation`
+- [2024/11] **AerialGo: Walking-through City View Generation from Aerial Perspectives** [[paper](https://arxiv.org/abs/2412.00157)] `#npc-character` `#simulated` `#navigation`
 - [2024/10] **Guide-LLM: An Embodied LLM Agent and Text-Based Topological Map for Robotic Guidance of People with Visual Impairments** [[paper](https://arxiv.org/abs/2410.20666)] `#npc-character` `#simulated` `#navigation`
 - [2024/09] **From Cognition to Precognition: A Future-Aware Framework for Social Navigation** [[paper](https://arxiv.org/abs/2409.13244)] `#npc-character` `#simulated` `#navigation`
 - [2024/07] **GRUtopia: Dream General Robots in a City at Scale** [[paper](https://arxiv.org/abs/2407.10943)] `#npc-character` `#simulated` `#navigation`
@@ -484,6 +489,7 @@ Papers are classified along three orthogonal dimensions:
 
 ##### Perception
 
+- [2025/04] **Exploring Collaborative GenAI Agents in Synchronous Group Settings: Eliciting Team Perceptions and Design Considerations for the Future of Work** [[paper](https://arxiv.org/abs/2504.14779)] `#npc-character` `#mixed-reality` `#perception`
 - [2024/01] **Real-and-Present: Investigating the Use of Life-Size 2D Video Avatars in HMD-Based AR Teleconferencing** [[paper](https://arxiv.org/abs/2401.02171)] `#npc-character` `#mixed-reality` `#perception`
 
 ##### Navigation
@@ -495,6 +501,7 @@ Papers are classified along three orthogonal dimensions:
 - [2025/12] **V-Rex: Real-Time Streaming Video LLM Acceleration via Dynamic KV Cache Retrieval** [[paper](https://arxiv.org/abs/2512.12284)] `#npc-character` `#mixed-reality` `#dialogue`
 - [2025/05] **ConversAR: Exploring Embodied LLM-Powered Group Conversations in Augmented Reality for Second Language Learners** [[paper](https://arxiv.org/abs/2505.24000)] `#npc-character` `#mixed-reality` `#dialogue`
 - [2024/08] **ARCADE: An Augmented Reality Display Environment for Multimodal Interaction with Conversational Agents** [[paper](https://arxiv.org/abs/2408.06222)] `#npc-character` `#mixed-reality` `#dialogue`
+- [2024/04] **Moderating Embodied Cyber Threats Using Generative AI** [[paper](https://arxiv.org/abs/2405.05928)] `#npc-character` `#mixed-reality` `#dialogue`
 - [2024/03] **Influence of Personality and Communication Behavior of a Conversational Agent on User Experience and Social Presence in Augmented Reality** [[paper](https://arxiv.org/abs/2403.09883)] `#npc-character` `#mixed-reality` `#dialogue`
 
 ##### Social
@@ -533,6 +540,7 @@ Papers are classified along three orthogonal dimensions:
 - [2025/08] **Large Language Models as Visualization Agents for Immersive Binary Reverse Engineering** [[paper](https://arxiv.org/abs/2508.13413)] `#embodied-agent` `#vr-xr` `#perception`
 - [2025/02] **AIvaluateXR: An Evaluation Framework for on-Device AI in XR with Benchmarking Results** [[paper](https://arxiv.org/abs/2502.15761)] `#embodied-agent` `#vr-xr` `#perception`
 - [2024/04] **Spatial Intelligence for VR Agents: Scene Graph Generation and Reasoning** *arXiv 2024* [[paper](https://arxiv.org/abs/2404.05811)] `#embodied-agent` `#vr-xr` `#perception`
+- [2023/07] **Systematic Adaptation of Communication-focused Machine Learning Models from Real to Virtual Environments for Human-Robot Collaboration** [[paper](https://arxiv.org/abs/2307.11327)] `#embodied-agent` `#vr-xr` `#perception`
 - [2022/10] **Virtual Reality via Object Pose Estimation and Active Learning: Realizing Telepresence Robots with Aerial Manipulation Capabilities** [[paper](https://arxiv.org/abs/2210.09678)] `#embodied-agent` `#vr-xr` `#perception`
 
 ##### Navigation
@@ -573,9 +581,11 @@ Papers are classified along three orthogonal dimensions:
 - [2024/11] **Digitizing Touch with an Artificial Multimodal Fingertip** [[paper](https://arxiv.org/abs/2411.02479)] `#embodied-agent` `#vr-xr` `#social`
 - [2024/08] **VRCopilot: Authoring 3D Layouts with Generative AI Models in VR** [[paper](https://arxiv.org/abs/2408.09382)] `#embodied-agent` `#vr-xr` `#social`
 - [2024/03] **From Virtual Reality to the Emerging Discipline of Perception Engineering** [[paper](https://arxiv.org/abs/2403.18588)] `#embodied-agent` `#vr-xr` `#social`
+- [2024/03] **Ergonomic Optimization in Worker-Robot Bimanual Object Handover: Implementing REBA Using Reinforcement Learning in Virtual Reality** [[paper](https://arxiv.org/abs/2403.12149)] `#embodied-agent` `#vr-xr` `#social`
 - [2024/01] **Agent AI: Surveying the Horizons of Multimodal Interaction** [[paper](https://arxiv.org/abs/2401.03568)] `#embodied-agent` `#vr-xr` `#social`
 - [2023/09] **Voice2Action: Language Models as Agent for Efficient Real-Time Interaction in Virtual Reality** [[paper](https://arxiv.org/abs/2310.00092)] `#embodied-agent` `#vr-xr` `#social`
 - [2023/01] **A Reconfigurable Data Glove for Reconstructing Physical and Virtual Grasps** [[paper](https://arxiv.org/abs/2301.05821)] `#embodied-agent` `#vr-xr` `#social`
+- [2022/06] **Learn to Predict How Humans Manipulate Large-sized Objects from Interactive Motions** [[paper](https://arxiv.org/abs/2206.12612)] `#embodied-agent` `#vr-xr` `#social`
 
 ##### Generative
 
@@ -591,6 +601,7 @@ Papers are classified along three orthogonal dimensions:
 - [2025/01] **MetaDecorator: Generating Immersive Virtual Tours through Multimodality** [[paper](https://arxiv.org/abs/2501.16164)] `#embodied-agent` `#vr-xr` `#generative`
 - [2024/10] **CXPMRG-Bench: Pre-training and Benchmarking for X-ray Medical Report Generation on CheXpert Plus Dataset** [[paper](https://arxiv.org/abs/2410.00379)] `#embodied-agent` `#vr-xr` `#generative`
 - [2024/05] **A Survey On Text-to-3D Contents Generation In The Wild** [[paper](https://arxiv.org/abs/2405.09431)] `#embodied-agent` `#vr-xr` `#generative`
+- [2023/12] **Exploring Large Language Models to Facilitate Variable Autonomy for Human-Robot Teaming** [[paper](https://arxiv.org/abs/2312.07214)] `#embodied-agent` `#vr-xr` `#generative`
 
 ##### Planning
 
@@ -1455,6 +1466,7 @@ Papers are classified along three orthogonal dimensions:
 - [2026/07] **Worldscape-MoE: A Unified Mixture-of-Experts World Model for Scalable Heterogeneous Action Control** [[paper](https://arxiv.org/abs/2607.03964)] `#embodied-agent` `#simulated` `#social`
 - [2026/07] **From World Action Models to Embodied Brains: A Roadmap for Open-World Physical Intelligence** [[paper](https://arxiv.org/abs/2607.11689)] `#embodied-agent` `#simulated` `#social`
 - [2026/07] **Xiaomi-Robotics-U0: Unified Embodied Synthesis with World Foundation Model** [[paper](https://arxiv.org/abs/2607.11643)] `#embodied-agent` `#simulated` `#social`
+- [2026/07] **Ego-Human Motion Prediction with 3D-Aware LLM** [[paper](https://arxiv.org/abs/2607.07001)] `#embodied-agent` `#simulated` `#social`
 - [2026/06] **OP3DSG: Open-Vocabulary Part-Aware 3D Scene Graph Generation for Real-World Environments** [[paper](https://arxiv.org/abs/2606.29786)] `#embodied-agent` `#simulated` `#social`
 - [2026/06] **CLASP: Language-Driven Robot Skill Selection and Composition using Task-Parameterized Learning** [[paper](https://arxiv.org/abs/2606.08169)] `#embodied-agent` `#simulated` `#social`
 - [2026/06] **SEVRA-BENCH: Social Engineering of Vulnerabilities in Review Agents** [[paper](https://arxiv.org/abs/2606.13757)] `#embodied-agent` `#simulated` `#social`
@@ -2972,12 +2984,14 @@ Papers are classified along three orthogonal dimensions:
 - [2025/07] **InsightX Agent: An LMM-based Agentic Framework with Integrated Tools for Reliable X-ray NDT Analysis** [[paper](https://arxiv.org/abs/2507.14899)] `#planning-agent` `#vr-xr` `#perception`
 - [2025/04] **Ascribe New Dimensions to Scientific Data Visualization with VR** [[paper](https://arxiv.org/abs/2504.13448)] `#planning-agent` `#vr-xr` `#perception`
 - [2024/09] **Grounded GUI Understanding for Vision-Based Spatial Intelligent Agent: Exemplified by Extended Reality Apps** [[paper](https://arxiv.org/abs/2409.10811)] `#planning-agent` `#vr-xr` `#perception`
+- [2024/07] **HeadsetOff: Enabling Photorealistic Video Conferencing on Economical VR Headsets** [[paper](https://arxiv.org/abs/2407.19988)] `#planning-agent` `#vr-xr` `#perception`
 - [2022/10] **Self-Supervised 3D Human Pose Estimation in Static Video Via Neural Rendering** [[paper](https://arxiv.org/abs/2210.04514)] `#planning-agent` `#vr-xr` `#perception`
 
 ##### Navigation
 
 - [2025/11] **Progress-Think: Semantic Progress Reasoning for Vision-Language Navigation** [[paper](https://arxiv.org/abs/2511.17097)] `#planning-agent` `#vr-xr` `#navigation`
 - [2024/07] **Affordances-Oriented Planning using Foundation Models for Continuous Vision-Language Navigation** [[paper](https://arxiv.org/abs/2407.05890)] `#planning-agent` `#vr-xr` `#navigation`
+- [2024/06] **Leveraging Hyperscanning EEG and VR Omnidirectional Treadmill to Explore Inter-Brain Synchrony in Collaborative Spatial Navigation** [[paper](https://arxiv.org/abs/2406.06327)] `#planning-agent` `#vr-xr` `#navigation`
 - [2024/05] **Correctable Landmark Discovery via Large Models for Vision-Language Navigation** [[paper](https://arxiv.org/abs/2405.18721)] `#planning-agent` `#vr-xr` `#navigation`
 
 ##### Dialogue
@@ -3002,11 +3016,13 @@ Papers are classified along three orthogonal dimensions:
 - [2026/02] **ObjChangeVR: Object State Change Reasoning from Continuous Egocentric Views in VR Environments** [[paper](https://arxiv.org/abs/2603.06648)] `#planning-agent` `#vr-xr` `#social`
 - [2025/11] **SigmaCollab: An Application-Driven Dataset for Physically Situated Collaboration** [[paper](https://arxiv.org/abs/2511.02560)] `#planning-agent` `#vr-xr` `#social`
 - [2025/08] **Choosing the Right Engine in the Virtual Reality Landscape** [[paper](https://arxiv.org/abs/2508.13116)] `#planning-agent` `#vr-xr` `#social`
+- [2025/02] **Coupling Agent-Based Simulations and VR universes: the case of GAMA and Unity** [[paper](https://arxiv.org/abs/2502.07405)] `#planning-agent` `#vr-xr` `#social`
 - [2024/12] **LIVE-GS: LLM Powers Interactive VR Experience with Physics-Aware Gaussian Splatting** [[paper](https://arxiv.org/abs/2412.09176)] `#planning-agent` `#vr-xr` `#social`
 - [2024/09] **1st Place Solution of Multiview Egocentric Hand Tracking Challenge ECCV2024** [[paper](https://arxiv.org/abs/2409.19362)] `#planning-agent` `#vr-xr` `#social`
 - [2024/06] **Compositional 4D Dynamic Scenes Understanding with Physics Priors for Video Question Answering** [[paper](https://arxiv.org/abs/2406.00622)] `#planning-agent` `#vr-xr` `#social`
 - [2023/11] **AtomXR: Streamlined XR Prototyping with Natural Language and Immersive Physical Interaction** [[paper](https://arxiv.org/abs/2311.11238)] `#planning-agent` `#vr-xr` `#social`
 - [2023/10] **Evaluating a VR System for Collecting Safety-Critical Vehicle-Pedestrian Interactions** [[paper](https://arxiv.org/abs/2310.05882)] `#planning-agent` `#vr-xr` `#social`
+- [2023/04] **Tangible Web: An Interactive Immersion Virtual RealityCreativity System that Travels Across Reality** [[paper](https://arxiv.org/abs/2304.02274)] `#planning-agent` `#vr-xr` `#social`
 
 ##### Generative
 
@@ -3019,9 +3035,11 @@ Papers are classified along three orthogonal dimensions:
 - [2026/01] **CURE: Curriculum-guided Multi-task Training for Reliable Anatomy Grounded Report Generation** [[paper](https://arxiv.org/abs/2601.15408)] `#planning-agent` `#vr-xr` `#generative`
 - [2025/08] **HOLODECK 2.0: Vision-Language-Guided 3D World Generation with Editing** [[paper](https://arxiv.org/abs/2508.05899)] `#planning-agent` `#vr-xr` `#generative`
 - [2025/08] **Attention is also needed for form design** [[paper](https://arxiv.org/abs/2508.19708)] `#planning-agent` `#vr-xr` `#generative`
+- [2025/05] **Semantic Compression of 3D Objects for Open and Collaborative Virtual Worlds** [[paper](https://arxiv.org/abs/2505.16679)] `#planning-agent` `#vr-xr` `#generative`
 - [2025/03] **A Recipe for Generating 3D Worlds From a Single Image** [[paper](https://arxiv.org/abs/2503.16611)] `#planning-agent` `#vr-xr` `#generative`
 - [2025/01] **TexAVi: Generating Stereoscopic VR Video Clips from Text Descriptions** [[paper](https://arxiv.org/abs/2501.01156)] `#planning-agent` `#vr-xr` `#generative`
 - [2025/01] **Skip Mamba Diffusion for Monocular 3D Semantic Scene Completion** [[paper](https://arxiv.org/abs/2501.07260)] `#planning-agent` `#vr-xr` `#generative`
+- [2024/11] **Enhancing Well-Being Through Positive Technology: VR Forest Bathing** [[paper](https://arxiv.org/abs/2411.06293)] `#planning-agent` `#vr-xr` `#generative`
 - [2024/10] **FlexGen: Flexible Multi-View Generation from Text and Image Inputs** [[paper](https://arxiv.org/abs/2410.10745)] `#planning-agent` `#vr-xr` `#generative`
 - [2024/08] **Sampling for View Synthesis: From Local Light Field Fusion to Neural Radiance Fields and Beyond** [[paper](https://arxiv.org/abs/2408.04586)] `#planning-agent` `#vr-xr` `#generative`
 - [2024/05] **ComboStoc: Combinatorial Stochasticity for Diffusion Generative Models** [[paper](https://arxiv.org/abs/2405.13729)] `#planning-agent` `#vr-xr` `#generative`
@@ -3031,6 +3049,7 @@ Papers are classified along three orthogonal dimensions:
 ##### Planning
 
 - [2026/06] **Learning Geometric Representations from Videos for Spatial Intelligent Multimodal Large Language Models** [[paper](https://arxiv.org/abs/2606.05833)] `#planning-agent` `#vr-xr` `#planning`
+- [2025/11] **Human-AI Teaming Under Deception: An Implicit BCI Safeguards Drone Team Performance in Virtual Reality** [[paper](https://arxiv.org/abs/2511.19312)] `#planning-agent` `#vr-xr` `#planning`
 - [2025/10] **Spatial-SSRL: Enhancing Spatial Understanding via Self-Supervised Reinforcement Learning** [[paper](https://arxiv.org/abs/2510.27606)] `#planning-agent` `#vr-xr` `#planning`
 - [2025/05] **Interactive authoring of outcome-oriented lesson plans for immersive Virtual Reality training** [[paper](https://arxiv.org/abs/2505.01886)] `#planning-agent` `#vr-xr` `#planning`
 - [2025/04] **Scene2Hap: Generating Scene-Wide Haptics for VR from Scene Context with Multimodal LLMs** [[paper](https://arxiv.org/abs/2504.19611)] `#planning-agent` `#vr-xr` `#planning`
@@ -3069,6 +3088,7 @@ Papers are classified along three orthogonal dimensions:
 ##### Dialogue
 
 - [2026/07] **Clarify Before Executing: A Self-Evolving Agent for Resolving Intent Asymmetry in 3D Tool Orchestration** [[paper](https://arxiv.org/abs/2607.16352)] `#planning-agent` `#game-engine` `#dialogue`
+- [2026/04] **Bounded Autonomy: Controlling LLM Characters in Live Multiplayer Games** [[paper](https://arxiv.org/abs/2604.04703)] `#planning-agent` `#game-engine` `#dialogue`
 - [2026/02] **A Mathematical Theory of Agency and Intelligence** [[paper](https://arxiv.org/abs/2602.22519)] `#planning-agent` `#game-engine` `#dialogue`
 - [2025/11] **Referring Expressions as a Lens into Spatial Language Grounding in Vision-Language Models** [[paper](https://arxiv.org/abs/2511.06146)] `#planning-agent` `#game-engine` `#dialogue`
 - [2025/10] **Designing and Evaluating an AI-enhanced Immersive Multidisciplinary Simulation (AIMS) for Interprofessional Education** [[paper](https://arxiv.org/abs/2510.08891)] `#planning-agent` `#game-engine` `#dialogue`
@@ -3091,6 +3111,7 @@ Papers are classified along three orthogonal dimensions:
 - [2026/06] **Bridging Local Observation and Global Simulation in Closed-Loop Traffic Modeling** [[paper](https://arxiv.org/abs/2606.31844)] `#planning-agent` `#game-engine` `#social`
 - [2026/06] **Humans' ALMANAC: A Human Collaboration Dataset of Action-Level Mental Model Annotations for Agent Collaboration** [[paper](https://arxiv.org/abs/2606.06388)] `#planning-agent` `#game-engine` `#social`
 - [2026/06] **An Exploratory Case Study of LLM-Assisted Refactoring and Gameplay Feature Generation in an Endless Runner Game** [[paper](https://arxiv.org/abs/2606.21171)] `#planning-agent` `#game-engine` `#social`
+- [2026/06] **The Morality Game: An online multiplayer platform to standardize, expedite, and expand research on cooperation** [[paper](https://arxiv.org/abs/2606.24037)] `#planning-agent` `#game-engine` `#social`
 - [2026/05] **WorldString: Actionable World Representation** [[paper](https://arxiv.org/abs/2605.18743)] `#planning-agent` `#game-engine` `#social`
 - [2026/04] **Experience Compression Spectrum: Unifying Memory, Skills, and Rules in LLM Agents** [[paper](https://arxiv.org/abs/2604.15877)] `#planning-agent` `#game-engine` `#social`
 - [2026/03] **GameVerse: Can Vision-Language Models Learn from Video-based Reflection?** [[paper](https://arxiv.org/abs/2603.06656)] `#planning-agent` `#game-engine` `#social`
@@ -3193,6 +3214,7 @@ Papers are classified along three orthogonal dimensions:
 - [2026/06] **Self-Paced Curriculum Reinforcement Learning for Autonomous Superbike Racing in Simulation** [[paper](https://arxiv.org/abs/2606.09236)] `#planning-agent` `#game-engine` `#planning`
 - [2026/06] **Composing Verifiable Conceptual Models via Building Blocks: Towards Design-Time Verification of Agentic AI Workflows** [[paper](https://arxiv.org/abs/2606.21565)] `#planning-agent` `#game-engine` `#planning`
 - [2026/05] **Agent Security is a Systems Problem** [[paper](https://arxiv.org/abs/2605.18991)] `#planning-agent` `#game-engine` `#planning`
+- [2026/05] **Equilibria in Multiplayer Graph Games: An Algorithmic Study** [[paper](https://arxiv.org/abs/2605.19954)] `#planning-agent` `#game-engine` `#planning`
 - [2026/04] **Can Current Agents Close the Discovery-to-Application Gap? A Case Study in Minecraft** [[paper](https://arxiv.org/abs/2604.24697)] `#planning-agent` `#game-engine` `#planning`
 - [2026/04] **Towards Secure Agent Skills: Architecture, Threat Taxonomy, and Security Analysis** [[paper](https://arxiv.org/abs/2604.02837)] `#planning-agent` `#game-engine` `#planning`
 - [2026/04] **TrafficClaw: A Generalizable LLM Agent in the Unified Physical Environment for Urban Traffic Control** [[paper](https://arxiv.org/abs/2604.17456)] `#planning-agent` `#game-engine` `#planning`
@@ -3254,6 +3276,7 @@ Papers are classified along three orthogonal dimensions:
 - [2023/05] **Lucy-SKG: Learning to Play Rocket League Efficiently Using Deep Reinforcement Learning** [[paper](https://arxiv.org/abs/2305.15801)] `#planning-agent` `#game-engine` `#planning`
 - [2023/01] **Open-World Multi-Task Control Through Goal-Aware Representation Learning and Adaptive Horizon Prediction** [[paper](https://arxiv.org/abs/2301.10034)] `#planning-agent` `#game-engine` `#planning`
 - [2023/01] **Planning for Learning Object Properties** [[paper](https://arxiv.org/abs/2301.06054)] `#planning-agent` `#game-engine` `#planning`
+- [2022/12] **Crowdsourcing Controller -- Utilizing Reliable Agents in a Multiplayer Game** [[paper](https://arxiv.org/abs/2212.02256)] `#planning-agent` `#game-engine` `#planning`
 - [2021/11] **Expert Human-Level Driving in Gran Turismo Sport Using Deep Reinforcement Learning with Image-based Representation** [[paper](https://arxiv.org/abs/2111.06449)] `#planning-agent` `#game-engine` `#planning`
 - [2021/10] **CORA: Benchmarks, Baselines, and Metrics as a Platform for Continual Reinforcement Learning Agents** [[paper](https://arxiv.org/abs/2110.10067)] `#planning-agent` `#game-engine` `#planning`
 - [2021/10] **GrowSpace: Learning How to Shape Plants** [[paper](https://arxiv.org/abs/2110.08307)] `#planning-agent` `#game-engine` `#planning`
@@ -3496,6 +3519,7 @@ Papers are classified along three orthogonal dimensions:
 - [2025/08] **Cognitive Duality for Adaptive Web Agents** [[paper](https://arxiv.org/abs/2508.05081)] `#planning-agent` `#simulated` `#navigation`
 - [2025/08] **Efficient Environment Design for Multi-Robot Navigation via Continuous Control** [[paper](https://arxiv.org/abs/2508.14105)] `#planning-agent` `#simulated` `#navigation`
 - [2025/07] **StreamVLN: Streaming Vision-and-Language Navigation via SlowFast Context Modeling** [[paper](https://arxiv.org/abs/2507.05240)] `#planning-agent` `#simulated` `#navigation`
+- [2025/07] **A Multimodal Architecture for Endpoint Position Prediction in Team-based Multiplayer Games** [[paper](https://arxiv.org/abs/2507.20670)] `#planning-agent` `#simulated` `#navigation`
 - [2025/05] **Disrupting Vision-Language Model-Driven Navigation Services via Adversarial Object Fusion** [[paper](https://arxiv.org/abs/2505.23266)] `#planning-agent` `#simulated` `#navigation`
 - [2025/05] **Can LLMs Learn to Map the World from Local Descriptions?** [[paper](https://arxiv.org/abs/2505.20874)] `#planning-agent` `#simulated` `#navigation`
 - [2025/05] **Visual Planning: Let's Think Only with Images** [[paper](https://arxiv.org/abs/2505.11409)] `#planning-agent` `#simulated` `#navigation`
@@ -4763,6 +4787,7 @@ Papers are classified along three orthogonal dimensions:
 
 - [2025/01] **Advancing the Understanding and Evaluation of AR-Generated Scenes: When Vision-Language Models Shine and Stumble** [[paper](https://arxiv.org/abs/2501.13964)] `#planning-agent` `#mixed-reality` `#perception`
 - [2024/09] **AI-Powered Augmented Reality for Satellite Assembly, Integration and Test** [[paper](https://arxiv.org/abs/2409.18101)] `#planning-agent` `#mixed-reality` `#perception`
+- [2024/09] **SituationAdapt: Contextual UI Optimization in Mixed Reality with Situation Awareness via LLM Reasoning** [[paper](https://arxiv.org/abs/2409.12836)] `#planning-agent` `#mixed-reality` `#perception`
 - [2024/04] **Augmented Object Intelligence with XR-Objects** [[paper](https://arxiv.org/abs/2404.13274)] `#planning-agent` `#mixed-reality` `#perception`
 - [2023/12] **OCTOPUS: Open-vocabulary Content Tracking and Object Placement Using Semantic Understanding in Mixed Reality** [[paper](https://arxiv.org/abs/2312.12815)] `#planning-agent` `#mixed-reality` `#perception`
 - [2023/11] **DSR-Diff: Depth Map Super-Resolution with Diffusion Model** [[paper](https://arxiv.org/abs/2311.09919)] `#planning-agent` `#mixed-reality` `#perception`
@@ -4843,12 +4868,19 @@ Papers are classified along three orthogonal dimensions:
 
 #### VR / XR
 
+##### Perception
+
+- [2025/06] **Causal-Aware Intelligent QoE Optimization for VR Interaction with Adaptive Keyframe Extraction** [[paper](https://arxiv.org/abs/2506.19890)] `#multi-agent` `#vr-xr` `#perception`
+- [2023/01] **Distributed Machine Learning for UAV Swarms: Computing, Sensing, and Semantics** [[paper](https://arxiv.org/abs/2301.00912)] `#multi-agent` `#vr-xr` `#perception`
+
 ##### Navigation
 
 - [2024/05] **Advancing Behavior Generation in Mobile Robotics through High-Fidelity Procedural Simulations** [[paper](https://arxiv.org/abs/2405.16818)] `#multi-agent` `#vr-xr` `#navigation`
 
 ##### Dialogue
 
+- [2026/08] **Agents Catching Agents: Shortcut Cascades and Benchmark Gaming in Clinical Multi-Agent Systems** [[paper](https://arxiv.org/abs/2608.03744)] `#multi-agent` `#vr-xr` `#dialogue`
+- [2026/06] **LLM-Based Synthetic Ground Truth Generation for Audio-Based Emotion Classification via In-Context Learning** [[paper](https://arxiv.org/abs/2606.14784)] `#multi-agent` `#vr-xr` `#dialogue`
 - [2026/05] **How Personas Can Influence Agents to Play Split or Steal** [[paper](https://arxiv.org/abs/2607.05398)] `#multi-agent` `#vr-xr` `#dialogue`
 - [2026/01] **Integrating Virtual Reality and Large Language Models for Team-Based Non-Technical Skills Training and Evaluation in the Operating Room** [[paper](https://arxiv.org/abs/2601.13406)] `#multi-agent` `#vr-xr` `#dialogue`
 - [2024/04] **Integrating Large Language Models with Multimodal Virtual Reality Interfaces to Support Collaborative Human-Robot Construction Work** [[paper](https://arxiv.org/abs/2404.03498)] `#multi-agent` `#vr-xr` `#dialogue`
@@ -4856,9 +4888,11 @@ Papers are classified along three orthogonal dimensions:
 ##### Social
 
 - [2026/06] **fARfetch: Enabling Collocated AR-HRC in Large Visually Diverse Environments with VLM-Driven AR Content Adaptation** [[paper](https://arxiv.org/abs/2606.25162)] `#multi-agent` `#vr-xr` `#social`
+- [2026/02] **PRISM-XR: Empowering Privacy-Aware XR Collaboration with Multimodal Large Language Models** [[paper](https://arxiv.org/abs/2602.10154)] `#multi-agent` `#vr-xr` `#social`
 - [2026/01] **Advancing Improvisation in Human-Robot Construction Collaboration: Taxonomy and Research Roadmap** [[paper](https://arxiv.org/abs/2601.17219)] `#multi-agent` `#vr-xr` `#social`
 - [2025/12] **Persona-based Multi-Agent Collaboration for Brainstorming** [[paper](https://arxiv.org/abs/2512.04488)] `#multi-agent` `#vr-xr` `#social`
 - [2025/08] **EchoLadder: Progressive AI-Assisted Design of Immersive VR Scenes** [[paper](https://arxiv.org/abs/2508.02173)] `#multi-agent` `#vr-xr` `#social`
+- [2025/08] **How Does a Virtual Agent Decide Where to Look? Symbolic Cognitive Reasoning for Embodied Head Rotation** [[paper](https://arxiv.org/abs/2508.08930)] `#multi-agent` `#vr-xr` `#social`
 - [2025/05] **Integrating Field of View in Human-Aware Collaborative Planning** [[paper](https://arxiv.org/abs/2505.14805)] `#multi-agent` `#vr-xr` `#social`
 - [2025/01] **Perception of an AI Teammate in an Embodied Control Task Affects Team Performance, Reflected in Human Teammates' Behaviors and Physiological Responses** [[paper](https://arxiv.org/abs/2501.15332)] `#multi-agent` `#vr-xr` `#social`
 - [2024/07] **Strategy and Skill Learning for Physics-based Table Tennis Animation** [[paper](https://arxiv.org/abs/2407.16210)] `#multi-agent` `#vr-xr` `#social`
@@ -4872,14 +4906,25 @@ Papers are classified along three orthogonal dimensions:
 - [2026/04] **From remembering to shaping: Narrating Shared Experiences by Co-Designing Cultural Heritage Artifacts in Collaborative VR** [[paper](https://arxiv.org/abs/2604.15058)] `#multi-agent` `#vr-xr` `#generative`
 - [2024/09] **SpaceBlender: Creating Context-Rich Collaborative Spaces Through Generative 3D Scene Blending** [[paper](https://arxiv.org/abs/2409.13926)] `#multi-agent` `#vr-xr` `#generative`
 
+##### Planning
+
+- [2026/06] **BRAVR: An AP-Assisted Online DRL Mechanism for Interactive VR Bitrate Adaptation over Wi-Fi** [[paper](https://arxiv.org/abs/2606.24389)] `#multi-agent` `#vr-xr` `#planning`
+- [2025/12] **ElasticVR: Elastic Task Computing in Multi-User Multi-Connectivity Wireless Virtual Reality (VR) Systems** [[paper](https://arxiv.org/abs/2512.12366)] `#multi-agent` `#vr-xr` `#planning`
+- [2024/07] **Wireless Multi-User Interactive Virtual Reality in Metaverse with Edge-Device Collaborative Computing** [[paper](https://arxiv.org/abs/2407.20523)] `#multi-agent` `#vr-xr` `#planning`
+- [2021/10] **On games and simulators as a platform for development of artificial intelligence for command and control** [[paper](https://arxiv.org/abs/2110.11305)] `#multi-agent` `#vr-xr` `#planning`
+
 #### Game Engine
 
 ##### Perception
 
+- [2026/05] **MineExplorer: Evaluating Open-World Exploration of MLLM Agents in Minecraft** [[paper](https://arxiv.org/abs/2605.30931)] `#multi-agent` `#game-engine` `#perception`
 - [2026/02] **IMAGINE: Intelligent Multi-Agent Godot-based Indoor Networked Exploration** [[paper](https://arxiv.org/abs/2602.02858)] `#multi-agent` `#game-engine` `#perception`
+- [2023/12] **Scalable Decentralized Cooperative Platoon using Multi-Agent Deep Reinforcement Learning** [[paper](https://arxiv.org/abs/2312.06858)] `#multi-agent` `#game-engine` `#perception`
 
 ##### Navigation
 
+- [2026/02] **Cross-View World Models** [[paper](https://arxiv.org/abs/2602.07277)] `#multi-agent` `#game-engine` `#navigation`
+- [2025/06] **GamerAstra: Supporting 2D Non-Twitch Video Games for Blind and Low-Vision Players through a Multi-Agent Framework** [[paper](https://arxiv.org/abs/2506.22937)] `#multi-agent` `#game-engine` `#navigation`
 - [2024/07] **Craftium: Bridging Flexibility and Efficiency for Rich 3D Single- and Multi-Agent Environments** [[paper](https://arxiv.org/abs/2407.03969)] `#multi-agent` `#game-engine` `#navigation`
 
 ##### Dialogue
@@ -4895,8 +4940,10 @@ Papers are classified along three orthogonal dimensions:
 - [2026/07] **From Blueprint to Reality: Modeling and Applying Putnam's Social Capital Theory with LLM-based Multi-agent Simulations** [[paper](https://arxiv.org/abs/2607.06080)] `#multi-agent` `#game-engine` `#social`
 - [2026/07] **OrchestrXR: A Multi-Agent System for Idea-to-Prototype XR Study Authoring** [[paper](https://arxiv.org/abs/2607.01588)] `#multi-agent` `#game-engine` `#social`
 - [2026/05] **Evaluating Generative Models as Interactive Emergent Representations of Human-Like Collaborative Behavior** [[paper](https://arxiv.org/abs/2605.03855)] `#multi-agent` `#game-engine` `#social`
+- [2026/04] **MultiWorld: Scalable Multi-Agent Multi-View Video World Models** [[paper](https://arxiv.org/abs/2604.18564)] `#multi-agent` `#game-engine` `#social`
 - [2026/03] **How Clued up are LLMs? Evaluating Multi-Step Deductive Reasoning in a Text-Based Game Environment** [[paper](https://arxiv.org/abs/2603.17169)] `#multi-agent` `#game-engine` `#social`
 - [2026/02] **Requesting Expert Reasoning: Augmenting LLM Agents with Learned Collaborative Intervention** [[paper](https://arxiv.org/abs/2602.22546)] `#multi-agent` `#game-engine` `#social`
+- [2026/02] **Solaris: Building a Multiplayer Video World Model in Minecraft** [[paper](https://arxiv.org/abs/2602.22208)] `#multi-agent` `#game-engine` `#social`
 - [2026/01] **MeepleLM: A Virtual Playtester Simulating Diverse Subjective Experiences** [[paper](https://arxiv.org/abs/2601.07251)] `#multi-agent` `#game-engine` `#social`
 - [2025/12] **Beyond Playtesting: A Generative Multi-Agent Simulation System for Massively Multiplayer Online Games** [[paper](https://arxiv.org/abs/2512.02358)] `#multi-agent` `#game-engine` `#social`
 - [2025/11] **Multi-agent Undercover Gaming: Hallucination Removal via Counterfactual Test for Multimodal Reasoning** [[paper](https://arxiv.org/abs/2511.11182)] `#multi-agent` `#game-engine` `#social`
@@ -4908,6 +4955,7 @@ Papers are classified along three orthogonal dimensions:
 - [2025/08] **ASIC-Agent: An Autonomous Multi-Agent System for ASIC Design with Benchmark Evaluation** [[paper](https://arxiv.org/abs/2508.15940)] `#multi-agent` `#game-engine` `#social`
 - [2025/07] **Dynamic Strategy Adaptation in Multi-Agent Environments with Large Language Models** [[paper](https://arxiv.org/abs/2507.02002)] `#multi-agent` `#game-engine` `#social`
 - [2025/06] **Reply to "Emergent LLM behaviors are observationally equivalent to data leakage"** [[paper](https://arxiv.org/abs/2506.18600)] `#multi-agent` `#game-engine` `#social`
+- [2025/06] **PSALM-V: Automating Symbolic Planning in Interactive Visual Environments with Large Language Models** [[paper](https://arxiv.org/abs/2506.20097)] `#multi-agent` `#game-engine` `#social`
 - [2025/04] **Evolution of Cooperation in LLM-Agent Societies: A Preliminary Study Using Different Punishment Strategies** [[paper](https://arxiv.org/abs/2504.19487)] `#multi-agent` `#game-engine` `#social`
 - [2025/03] **Enabling Rapid Shared Human-AI Mental Model Alignment via the After-Action Review** [[paper](https://arxiv.org/abs/2503.19607)] `#multi-agent` `#game-engine` `#social`
 - [2025/02] **Approximating Human Strategic Reasoning with LLM-Enhanced Recursive Reasoners Leveraging Multi-agent Hypergames** [[paper](https://arxiv.org/abs/2502.07443)] `#multi-agent` `#game-engine` `#social`
@@ -4930,9 +4978,11 @@ Papers are classified along three orthogonal dimensions:
 ##### Generative
 
 - [2026/07] **AI Native Games: A Survey and Roadmap** [[paper](https://arxiv.org/abs/2607.00527)] `#multi-agent` `#game-engine` `#generative`
+- [2025/11] **Coherent Multi-Agent Trajectory Forecasting in Team Sports with CausalTraj** [[paper](https://arxiv.org/abs/2511.18248)] `#multi-agent` `#game-engine` `#generative`
 - [2025/08] **Multi-Agent Game Generation and Evaluation via Audio-Visual Recordings** [[paper](https://arxiv.org/abs/2508.00632)] `#multi-agent` `#game-engine` `#generative`
 - [2025/02] **Amorphous Fortress Online: Collaboratively Designing Open-Ended Multi-Agent AI and Game Environments** [[paper](https://arxiv.org/abs/2502.05632)] `#multi-agent` `#game-engine` `#generative`
 - [2024/04] **Measuring Diversity of Game Scenarios** [[paper](https://arxiv.org/abs/2404.15192)] `#multi-agent` `#game-engine` `#generative`
+- [2022/12] **On Realization of Intelligent Decision-Making in the Real World: A Foundation Decision Model Perspective** [[paper](https://arxiv.org/abs/2212.12669)] `#multi-agent` `#game-engine` `#generative`
 
 ##### Planning
 
@@ -4941,6 +4991,7 @@ Papers are classified along three orthogonal dimensions:
 - [2026/06] **SkillVetBench: LLM-as-Judge for Multi-Dimensional Security Risk Evaluation in Open-Source LLM Agent Skills** [[paper](https://arxiv.org/abs/2606.15899)] `#multi-agent` `#game-engine` `#planning`
 - [2026/02] **RuleSmith: Multi-Agent LLMs for Automated Game Balancing** [[paper](https://arxiv.org/abs/2602.06232)] `#multi-agent` `#game-engine` `#planning`
 - [2026/02] **pixelLOG: Logging of Online Gameplay for Cognitive Research** [[paper](https://arxiv.org/abs/2602.08941)] `#multi-agent` `#game-engine` `#planning`
+- [2026/01] **Reimagining Peer Review Process Through Multi-Agent Mechanism Design** [[paper](https://arxiv.org/abs/2601.19778)] `#multi-agent` `#game-engine` `#planning`
 - [2025/12] **MARL Warehouse Robots** [[paper](https://arxiv.org/abs/2512.04463)] `#multi-agent` `#game-engine` `#planning`
 - [2025/10] **Multi-Agent Evolve: LLM Self-Improve through Co-evolution** [[paper](https://arxiv.org/abs/2510.23595)] `#multi-agent` `#game-engine` `#planning`
 - [2025/09] **A Data-Driven Discretized CS:GO Simulation Environment to Facilitate Strategic Multi-Agent Planning Research** [[paper](https://arxiv.org/abs/2509.06355)] `#multi-agent` `#game-engine` `#planning`
@@ -4965,8 +5016,12 @@ Papers are classified along three orthogonal dimensions:
 ##### Perception
 
 - [2026/07] **A Dynamic Scene Interaction Reasoning Framework for Scene-level Lane-Change Intention and Trajectory Prediction of Multiple Interacting Vehicles** [[paper](https://arxiv.org/abs/2607.09740)] `#multi-agent` `#simulated` `#perception`
+- [2026/05] **Integrated Sensing, Communication, and Computing for NR-V2X: A Cross-Layer Resource Allocation Framework Using Multi-Agent Reinforcement Learning** [[paper](https://arxiv.org/abs/2605.24972)] `#multi-agent` `#simulated` `#perception`
+- [2026/05] **SVI-Bench: A Dynamic Microworld for Strategic Video Intelligence** [[paper](https://arxiv.org/abs/2605.31529)] `#multi-agent` `#simulated` `#perception`
 - [2026/04] **SoccerRef-Agents: Multi-Agent System for Automated Soccer Refereeing** [[paper](https://arxiv.org/abs/2604.23392)] `#multi-agent` `#simulated` `#perception`
+- [2026/04] **Digital Twin-Assisted In-Network and Edge Collaboration for Joint User Association, Task Offloading, and Resource Allocation in the Metaverse** [[paper](https://arxiv.org/abs/2604.02938)] `#multi-agent` `#simulated` `#perception`
 - [2026/02] **MA3DSG: Multi-Agent 3D Scene Graph Generation for Large-Scale Indoor Environments** [[paper](https://arxiv.org/abs/2602.04152)] `#multi-agent` `#simulated` `#perception`
+- [2026/02] **Modeling Trust and Liquidity Under Payment System Stress: A Multi-Agent Approach** [[paper](https://arxiv.org/abs/2602.16186)] `#multi-agent` `#simulated` `#perception`
 - [2026/01] **3D-Agent: Tri-Modal Multi-Agent Collaboration for Scalable 3D Object Annotation** [[paper](https://arxiv.org/abs/2601.04404)] `#multi-agent` `#simulated` `#perception`
 - [2025/12] **From Visual Perception to Deep Empathy: An Automated Assessment Framework for House-Tree-Person Drawings Using Multimodal LLMs and Multi-Agent Collaboration** [[paper](https://arxiv.org/abs/2512.21360)] `#multi-agent` `#simulated` `#perception`
 - [2025/12] **Understanding LLM Agent Behaviours via Game Theory: Strategy Recognition, Biases and Multi-Agent Dynamics** [[paper](https://arxiv.org/abs/2512.07462)] `#multi-agent` `#simulated` `#perception`
@@ -4975,6 +5030,7 @@ Papers are classified along three orthogonal dimensions:
 - [2025/09] **XGC-AVis: Towards Audio-Visual Content Understanding with a Multi-Agent Collaborative System** [[paper](https://arxiv.org/abs/2509.23251)] `#multi-agent` `#simulated` `#perception`
 - [2025/08] **Multi-Agent Visual-Language Reasoning for Comprehensive Highway Scene Understanding** [[paper](https://arxiv.org/abs/2508.17205)] `#multi-agent` `#simulated` `#perception`
 - [2025/05] **Bi-LSTM based Multi-Agent DRL with Computation-aware Pruning for Agent Twins Migration in Vehicular Embodied AI Networks** [[paper](https://arxiv.org/abs/2505.06378)] `#multi-agent` `#simulated` `#perception`
+- [2025/04] **TinyMA-IEI-PPO: Exploration Incentive-Driven Multi-Agent DRL with Self-Adaptive Pruning for Vehicular Embodied AI Agent Twins Migration** [[paper](https://arxiv.org/abs/2505.00055)] `#multi-agent` `#simulated` `#perception`
 - [2024/01] **AdvGPS: Adversarial GPS for Multi-Agent Perception Attack** [[paper](https://arxiv.org/abs/2401.17499)] `#multi-agent` `#simulated` `#perception`
 - [2023/06] **Herd's Eye View: Improving Game AI Agent Learning with Collaborative Perception** [[paper](https://arxiv.org/abs/2306.06544)] `#multi-agent` `#simulated` `#perception`
 - [2022/11] **Discrete Control in Real-World Driving Environments using Deep Reinforcement Learning** [[paper](https://arxiv.org/abs/2211.15920)] `#multi-agent` `#simulated` `#perception`
@@ -4991,11 +5047,13 @@ Papers are classified along three orthogonal dimensions:
 - [2026/04] **ROSClaw: A Hierarchical Semantic-Physical Framework for Heterogeneous Multi-Agent Collaboration** [[paper](https://arxiv.org/abs/2604.04664)] `#multi-agent` `#simulated` `#navigation`
 - [2026/04] **SocialGrid: A Benchmark for Planning and Social Reasoning in Embodied Multi-Agent Systems** [[paper](https://arxiv.org/abs/2604.16022)] `#multi-agent` `#simulated` `#navigation`
 - [2026/04] **LLM-Guided Agentic Floor Plan Parsing for Accessible Indoor Navigation of Blind and Low-Vision People** [[paper](https://arxiv.org/abs/2604.23970)] `#multi-agent` `#simulated` `#navigation`
+- [2026/04] **Communication Gain and Delay Cost Under Cross-Timestep Delays in Cooperative Multi-Agent Reinforcement Learning** [[paper](https://arxiv.org/abs/2604.03785)] `#multi-agent` `#simulated` `#navigation`
 - [2026/03] **A Multimodal Framework for Human-Multi-Agent Interaction** [[paper](https://arxiv.org/abs/2603.23271)] `#multi-agent` `#simulated` `#navigation`
 - [2026/03] **SFCo-Nav: Efficient Zero-Shot Visual Language Navigation via Collaboration of Slow LLM and Fast Attributed Graph Alignment** [[paper](https://arxiv.org/abs/2603.01477)] `#multi-agent` `#simulated` `#navigation`
 - [2026/03] **Meanings and Measurements: Multi-Agent Probabilistic Grounding for Vision-Language Navigation** [[paper](https://arxiv.org/abs/2603.19166)] `#multi-agent` `#simulated` `#navigation`
 - [2026/03] **Adaptive Theory of Mind for LLM-based Multi-Agent Coordination** [[paper](https://arxiv.org/abs/2603.16264)] `#multi-agent` `#simulated` `#navigation`
 - [2026/03] **MA-CoNav: A Master-Slave Multi-Agent Framework with Hierarchical Collaboration and Dual-Level Reflection for Long-Horizon Embodied VLN** [[paper](https://arxiv.org/abs/2603.03024)] `#multi-agent` `#simulated` `#navigation`
+- [2026/03] **Learning Multi-Agent Local Collision-Avoidance for Collaborative Carrying tasks with Coupled Quadrupedal Robots** [[paper](https://arxiv.org/abs/2603.23278)] `#multi-agent` `#simulated` `#navigation`
 - [2026/01] **Residual Cross-Modal Fusion Networks for Audio-Visual Navigation** [[paper](https://arxiv.org/abs/2601.08868)] `#multi-agent` `#simulated` `#navigation`
 - [2026/01] **Improving Behavioral Alignment in LLM Social Simulations via Context Formation and Navigation** [[paper](https://arxiv.org/abs/2601.01546)] `#multi-agent` `#simulated` `#navigation`
 - [2026/01] **DSCD-Nav: Dual-Stance Cooperative Debate for Object Navigation** [[paper](https://arxiv.org/abs/2601.21409)] `#multi-agent` `#simulated` `#navigation`
@@ -5196,6 +5254,7 @@ Papers are classified along three orthogonal dimensions:
 - [2026/01] **ALL-FEM: Agentic Large Language models Fine-tuned for Finite Element Methods** [[paper](https://arxiv.org/abs/2603.21011)] `#multi-agent` `#simulated` `#social`
 - [2026/01] **The AI Hippocampus: How Far are We From Human Memory?** [[paper](https://arxiv.org/abs/2601.09113)] `#multi-agent` `#simulated` `#social`
 - [2026/01] **Emotion-LLaMAv2 and MMEVerse: A New Framework and Benchmark for Multimodal Emotion Understanding** [[paper](https://arxiv.org/abs/2601.16449)] `#multi-agent` `#simulated` `#social`
+- [2026/01] **SCSimulator: An Exploratory Visual Analytics Framework for Partner Selection in Supply Chains through LLM-driven Multi-Agent Simulation** [[paper](https://arxiv.org/abs/2601.14566)] `#multi-agent` `#simulated` `#social`
 - [2025/12] **Emergence: Overcoming Privileged Information Bias in Asymmetric Embodied Agents via Active Querying** [[paper](https://arxiv.org/abs/2512.15776)] `#multi-agent` `#simulated` `#social`
 - [2025/12] **ReCollab: Retrieval-Augmented LLMs for Cooperative Ad-hoc Teammate Modeling** [[paper](https://arxiv.org/abs/2512.22129)] `#multi-agent` `#simulated` `#social`
 - [2025/12] **CrowdLLM: Building LLM-Based Digital Populations Augmented with Generative Models** [[paper](https://arxiv.org/abs/2512.07890)] `#multi-agent` `#simulated` `#social`
@@ -5230,6 +5289,8 @@ Papers are classified along three orthogonal dimensions:
 - [2025/10] **Helmsman: Autonomous Synthesis of Federated Learning Systems via Collaborative LLM Agents** [[paper](https://arxiv.org/abs/2510.14512)] `#multi-agent` `#simulated` `#social`
 - [2025/10] **Beyond Pipelines: A Survey of the Paradigm Shift toward Model-Native Agentic AI** [[paper](https://arxiv.org/abs/2510.16720)] `#multi-agent` `#simulated` `#social`
 - [2025/10] **AI for Service: Proactive Assistance with AI Glasses** [[paper](https://arxiv.org/abs/2510.14359)] `#multi-agent` `#simulated` `#social`
+- [2025/10] **Realistic pedestrian-driver interaction modelling using multi-agent RL with human perceptual-motor constraints** [[paper](https://arxiv.org/abs/2510.27383)] `#multi-agent` `#simulated` `#social`
+- [2025/10] **Orchestrating Human-AI Teams: The Manager Agent as a Unifying Research Challenge** [[paper](https://arxiv.org/abs/2510.02557)] `#multi-agent` `#simulated` `#social`
 - [2025/09] **PhysiAgent: An Embodied Agent Framework in Physical World** [[paper](https://arxiv.org/abs/2509.24524)] `#multi-agent` `#simulated` `#social`
 - [2025/09] **Generative World Models of Tasks: LLM-Driven Hierarchical Scaffolding for Embodied Agents** [[paper](https://arxiv.org/abs/2509.04731)] `#multi-agent` `#simulated` `#social`
 - [2025/09] **Co-Evolving Complexity: An Adversarial Framework for Automatic MARL Curricula** [[paper](https://arxiv.org/abs/2509.03771)] `#multi-agent` `#simulated` `#social`
@@ -5353,6 +5414,7 @@ Papers are classified along three orthogonal dimensions:
 - [2024/05] **A Large Language Model-based multi-agent manufacturing system for intelligent shopfloor** [[paper](https://arxiv.org/abs/2405.16887)] `#multi-agent` `#simulated` `#social`
 - [2024/05] **GameVLM: A Decision-making Framework for Robotic Task Planning Based on Visual Language Models and Zero-sum Games** [[paper](https://arxiv.org/abs/2405.13751)] `#multi-agent` `#simulated` `#social`
 - [2024/05] **Learning Robot Soccer from Egocentric Vision with Deep Reinforcement Learning** [[paper](https://arxiv.org/abs/2405.02425)] `#multi-agent` `#simulated` `#social`
+- [2024/05] **Sports-Traj: A Unified Trajectory Generation Model for Multi-Agent Movement in Sports** [[paper](https://arxiv.org/abs/2405.17680)] `#multi-agent` `#simulated` `#social`
 - [2024/04] **Helmsman of the Masses? Evaluate the Opinion Leadership of Large Language Models in the Werewolf Game** [[paper](https://arxiv.org/abs/2404.01602)] `#multi-agent` `#simulated` `#social`
 - [2024/04] **Anticipate &amp; Collab: Data-driven Task Anticipation and Knowledge-driven Planning for Human-robot Collaboration** [[paper](https://arxiv.org/abs/2404.03587)] `#multi-agent` `#simulated` `#social`
 - [2024/04] **Open-Ended Wargames with Large Language Models** [[paper](https://arxiv.org/abs/2404.11446)] `#multi-agent` `#simulated` `#social`
@@ -5388,12 +5450,14 @@ Papers are classified along three orthogonal dimensions:
 - [2023/03] **DroNeRF: Real-time Multi-agent Drone Pose Optimization for Computing Neural Radiance Fields** [[paper](https://arxiv.org/abs/2303.04322)] `#multi-agent` `#simulated` `#social`
 - [2023/02] **DeepCPG Policies for Robot Locomotion** [[paper](https://arxiv.org/abs/2302.13191)] `#multi-agent` `#simulated` `#social`
 - [2023/02] **Hierarchical Needs-driven Agent Learning Systems: From Deep Reinforcement Learning To Diverse Strategies** [[paper](https://arxiv.org/abs/2302.13132)] `#multi-agent` `#simulated` `#social`
+- [2022/12] **Emergent Behaviors in Multi-Agent Target Acquisition** [[paper](https://arxiv.org/abs/2212.07891)] `#multi-agent` `#simulated` `#social`
 - [2022/10] **Harfang3D Dog-Fight Sandbox: A Reinforcement Learning Research Platform for the Customized Control Tasks of Fighter Aircrafts** [[paper](https://arxiv.org/abs/2210.07282)] `#multi-agent` `#simulated` `#social`
 - [2022/09] **Developing, Evaluating and Scaling Learning Agents in Multi-Agent Environments** [[paper](https://arxiv.org/abs/2209.10958)] `#multi-agent` `#simulated` `#social`
 - [2022/09] **End-to-End Affordance Learning for Robotic Manipulation** [[paper](https://arxiv.org/abs/2209.12941)] `#multi-agent` `#simulated` `#social`
 
 ##### Generative
 
+- [2026/08] **MASS: Multiplayer World Models with Authoritative Shared State** [[paper](https://arxiv.org/abs/2608.06257)] `#multi-agent` `#simulated` `#generative`
 - [2026/07] **Multi-LLM Collaborative MRI Report Generation for Visual Instruction Tuning in Brain Oncology** [[paper](https://arxiv.org/abs/2607.14581)] `#multi-agent` `#simulated` `#generative`
 - [2026/07] **ReasFlow: Assisting Reasoning-Centric Scientific Discovery in Applied Mathematics via a Knowledge-Based Multi-Agent System** [[paper](https://arxiv.org/abs/2607.14178)] `#multi-agent` `#simulated` `#generative`
 - [2026/06] **PhysAgent: Automating Physics-Based 4D Synthesis via Trajectory-Grounded Multi-Agent Feedback** [[paper](https://arxiv.org/abs/2606.08688)] `#multi-agent` `#simulated` `#generative`
@@ -5424,6 +5488,7 @@ Papers are classified along three orthogonal dimensions:
 - [2025/07] **Prescriptive Agents based on RAG for Automated Maintenance (PARAM)** [[paper](https://arxiv.org/abs/2508.04714)] `#multi-agent` `#simulated` `#generative`
 - [2025/06] **Ego-centric Learning of Communicative World Models for Autonomous Driving** [[paper](https://arxiv.org/abs/2506.08149)] `#multi-agent` `#simulated` `#generative`
 - [2025/06] **LAMARL: LLM-Aided Multi-Agent Reinforcement Learning for Cooperative Policy Generation** [[paper](https://arxiv.org/abs/2506.01538)] `#multi-agent` `#simulated` `#generative`
+- [2025/05] **Adversarial Coevolutionary Illumination with Generational Adversarial MAP-Elites** [[paper](https://arxiv.org/abs/2505.06617)] `#multi-agent` `#simulated` `#generative`
 - [2025/03] **MM-StoryAgent: Immersive Narrated Storybook Video Generation with a Multi-Agent Paradigm across Text, Image and Audio** [[paper](https://arxiv.org/abs/2503.05242)] `#multi-agent` `#simulated` `#generative`
 - [2025/02] **CODESIM: Multi-Agent Code Generation and Problem Solving through Simulation-Driven Planning and Debugging** [[paper](https://arxiv.org/abs/2502.05664)] `#multi-agent` `#simulated` `#generative`
 - [2024/12] **A Survey on LLM-based Multi-Agent System: Recent Advances and New Frontiers in Application** [[paper](https://arxiv.org/abs/2412.17481)] `#multi-agent` `#simulated` `#generative`
@@ -5436,6 +5501,7 @@ Papers are classified along three orthogonal dimensions:
 ##### Planning
 
 - [2026/06] **Agentic Collaborative Cognition for Zero-Shot 3D Understanding** [[paper](https://arxiv.org/abs/2606.24649)] `#multi-agent` `#simulated` `#planning`
+- [2026/06] **Multiplayer Reach-Avoid Differential Games with Defender-Side Information Delay** [[paper](https://arxiv.org/abs/2606.24542)] `#multi-agent` `#simulated` `#planning`
 - [2026/05] **EnactToM: An Evolving Benchmark for Functional Theory of Mind in Embodied Agents** [[paper](https://arxiv.org/abs/2605.09826)] `#multi-agent` `#simulated` `#planning`
 - [2026/05] **Code as Agent Harness** [[paper](https://arxiv.org/abs/2605.18747)] `#multi-agent` `#simulated` `#planning`
 - [2026/05] **MARLIN: Multi-Agent Game-Theoretic Reinforcement Learning for Sustainable LLM Inference in Cloud Datacenters** [[paper](https://arxiv.org/abs/2605.13496)] `#multi-agent` `#simulated` `#planning`
@@ -5446,6 +5512,7 @@ Papers are classified along three orthogonal dimensions:
 - [2026/03] **Learning Rollout from Sampling:An R1-Style Tokenized Traffic Simulation Model** [[paper](https://arxiv.org/abs/2603.24989)] `#multi-agent` `#simulated` `#planning`
 - [2026/03] **MA-VLCM: A Vision Language Critic Model for Value Estimation of Policies in Multi-Agent Team Settings** [[paper](https://arxiv.org/abs/2603.15418)] `#multi-agent` `#simulated` `#planning`
 - [2026/03] **GISclaw: A Comprehensive Open-Source LLM Agent System for Realistic Multi-Step Geospatial Analysis** [[paper](https://arxiv.org/abs/2603.26845)] `#multi-agent` `#simulated` `#planning`
+- [2026/03] **Learning Visuomotor Policy for Multi-Robot Laser Tag Game** [[paper](https://arxiv.org/abs/2603.11980)] `#multi-agent` `#simulated` `#planning`
 - [2026/02] **ActionReasoning: Robot Action Reasoning in 3D Space with LLM for Robotic Brick Stacking** [[paper](https://arxiv.org/abs/2602.21161)] `#multi-agent` `#simulated` `#planning`
 - [2026/02] **From Assumptions to Actions: Turning LLM Reasoning into Uncertainty-Aware Planning for Embodied Agents** [[paper](https://arxiv.org/abs/2602.04326)] `#multi-agent` `#simulated` `#planning`
 - [2026/02] **CommCP: Efficient Multi-Agent Coordination via LLM-Based Communication with Conformal Prediction** [[paper](https://arxiv.org/abs/2602.06038)] `#multi-agent` `#simulated` `#planning`
@@ -5485,6 +5552,7 @@ Papers are classified along three orthogonal dimensions:
 - [2024/04] **Learn to Disguise: Avoid Refusal Responses in LLM's Defense via a Multi-agent Attacker-Disguiser Game** [[paper](https://arxiv.org/abs/2404.02532)] `#multi-agent` `#simulated` `#planning`
 - [2024/04] **Multi-Agent eXperimenter (MAX)** [[paper](https://arxiv.org/abs/2404.08398)] `#multi-agent` `#simulated` `#planning`
 - [2024/01] **StarCraftImage: A Dataset For Prototyping Spatial Reasoning Methods For Multi-Agent Environments** [[paper](https://arxiv.org/abs/2401.04290)] `#multi-agent` `#simulated` `#planning`
+- [2023/12] **Coordination and Machine Learning in Multi-Robot Systems: Applications in Robotic Soccer** [[paper](https://arxiv.org/abs/2312.16273)] `#multi-agent` `#simulated` `#planning`
 - [2023/09] **SMART-LLM: Smart Multi-Agent Robot Task Planning using Large Language Models** [[paper](https://arxiv.org/abs/2309.10062)] `#multi-agent` `#simulated` `#planning`
 - [2023/08] **MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework** *ICLR 2024* [[paper](https://arxiv.org/abs/2308.00352)] [[code](https://github.com/geekan/MetaGPT)] `#multi-agent` `#simulated` `#planning`
 - [2023/07] **ChatDev: Communicative Agents for Software Development** *ACL 2024* [[paper](https://arxiv.org/abs/2307.07924)] [[code](https://github.com/OpenBMB/ChatDev)] `#multi-agent` `#simulated` `#planning`
@@ -5499,6 +5567,7 @@ Papers are classified along three orthogonal dimensions:
 ##### Navigation
 
 - [2025/11] **Modeling multi-agent motion dynamics in immersive rooms** [[paper](https://arxiv.org/abs/2511.08763)] `#multi-agent` `#mixed-reality` `#navigation`
+- [2025/03] **Efficient Twin Migration in Vehicular Metaverses: Multi-Agent Split Deep Reinforcement Learning with Spatio-Temporal Trajectory Generation** [[paper](https://arxiv.org/abs/2503.23290)] `#multi-agent` `#mixed-reality` `#navigation`
 - [2023/11] **Enabling In-Situ Resources Utilisation by leveraging collaborative robotics and astronaut-robot interaction** [[paper](https://arxiv.org/abs/2311.03146)] `#multi-agent` `#mixed-reality` `#navigation`
 - [2023/06] **Multi-Agent Deep Reinforcement Learning for Dynamic Avatar Migration in AIoT-enabled Vehicular Metaverses with Trajectory Prediction** [[paper](https://arxiv.org/abs/2306.14683)] `#multi-agent` `#mixed-reality` `#navigation`
 
@@ -5521,6 +5590,7 @@ Papers are classified along three orthogonal dimensions:
 ##### Planning
 
 - [2026/01] **Beyond Static Instruction: A Multi-agent AI Framework for Adaptive Augmented Reality Robot Training** [[paper](https://arxiv.org/abs/2603.00016)] `#multi-agent` `#mixed-reality` `#planning`
+- [2023/08] **Energy-Efficient Deadline-Aware Edge Computing: Bandit Learning with Partial Observations in Multi-Channel Systems** [[paper](https://arxiv.org/abs/2308.06647)] `#multi-agent` `#mixed-reality` `#planning`
 
 [⬆ Back to top](#paper-list)
 
