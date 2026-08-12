@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "total_papers": 5586,
+    "total_papers": 6095,
     "generated_date": "2026-08",
     "taxonomy": {
       "categories": 1,
@@ -15,11 +15,11 @@
     }
   },
   "by_category": {
-    "": 282
+    "": 283
   },
   "by_subcategory": {
-    "": 282,
-    "unknown": 5304
+    "": 283,
+    "unknown": 5812
   },
   "by_year": {
     "1993": 1,
@@ -37,25 +37,25 @@
     "2018": 4,
     "2019": 5,
     "2020": 6,
-    "2021": 14,
-    "2022": 134,
-    "2023": 517,
-    "2024": 1116,
-    "2025": 1944,
-    "2026": 1822
+    "2021": 27,
+    "2022": 198,
+    "2023": 602,
+    "2024": 1218,
+    "2025": 2079,
+    "2026": 1932
   },
   "by_cell": {
-    "unknown/unknown": 5304,
-    "/": 282
+    "unknown/unknown": 5812,
+    "/": 283
   },
   "emerging_themes_12m": [
     {
-      "keyword": "agentic",
-      "papers": 189
+      "keyword": "opponent",
+      "papers": 24
     },
     {
-      "keyword": "opponent",
-      "papers": 22
+      "keyword": "agentic",
+      "papers": 195
     },
     {
       "keyword": "retrieval",
@@ -67,15 +67,15 @@
     },
     {
       "keyword": "memory",
-      "papers": 187
+      "papers": 189
     },
     {
       "keyword": "scalable",
-      "papers": 135
+      "papers": 137
     },
     {
       "keyword": "world model",
-      "papers": 162
+      "papers": 163
     },
     {
       "keyword": "causal",
@@ -83,152 +83,188 @@
     },
     {
       "keyword": "benchmark",
-      "papers": 412
+      "papers": 415
     },
     {
-      "keyword": "tool",
-      "papers": 219
+      "keyword": "multi-agent",
+      "papers": 340
     }
   ],
   "momentum": [
     {
       "id": "",
       "name": "",
-      "total": 282,
-      "recent": 282,
+      "total": 283,
+      "recent": 283,
       "prior": 0,
       "growth_pct": null,
       "recent_share": 1.0,
-      "papers_per_month": 23.5,
+      "papers_per_month": 23.6,
       "score": 100.0
     }
   ],
   "category_trajectory": {
     "": {
-      "2025": 61,
-      "2026": 221
+      "2025": 63,
+      "2026": 220
     }
   },
   "keyword_bursts": [
     {
-      "keyword": "agentic",
-      "recent": 189,
-      "total": 222,
-      "burst_score": 1.7,
-      "recent_share": 0.0677
+      "keyword": "opponent",
+      "recent": 24,
+      "total": 28,
+      "burst_score": 1.77,
+      "recent_share": 0.0081
     },
     {
-      "keyword": "opponent",
-      "recent": 22,
-      "total": 26,
-      "burst_score": 1.69,
-      "recent_share": 0.0079
+      "keyword": "agentic",
+      "recent": 195,
+      "total": 228,
+      "burst_score": 1.76,
+      "recent_share": 0.0659
     },
     {
       "keyword": "retrieval",
       "recent": 103,
       "total": 142,
-      "burst_score": 1.45,
-      "recent_share": 0.0369
+      "burst_score": 1.49,
+      "recent_share": 0.0348
     },
     {
       "keyword": "federated",
       "recent": 7,
       "total": 10,
-      "burst_score": 1.4,
-      "recent_share": 0.0025
+      "burst_score": 1.44,
+      "recent_share": 0.0024
     },
     {
       "keyword": "memory",
-      "recent": 187,
-      "total": 269,
-      "burst_score": 1.39,
-      "recent_share": 0.067
+      "recent": 189,
+      "total": 273,
+      "burst_score": 1.43,
+      "recent_share": 0.0639
     },
     {
       "keyword": "scalable",
-      "recent": 135,
-      "total": 194,
-      "burst_score": 1.39,
-      "recent_share": 0.0484
+      "recent": 137,
+      "total": 198,
+      "burst_score": 1.43,
+      "recent_share": 0.0463
     },
     {
       "keyword": "world model",
-      "recent": 162,
-      "total": 241,
-      "burst_score": 1.34,
-      "recent_share": 0.058
+      "recent": 163,
+      "total": 244,
+      "burst_score": 1.38,
+      "recent_share": 0.0551
     },
     {
       "keyword": "causal",
       "recent": 53,
       "total": 80,
-      "burst_score": 1.33,
-      "recent_share": 0.019
+      "burst_score": 1.37,
+      "recent_share": 0.0179
     },
     {
       "keyword": "benchmark",
-      "recent": 412,
-      "total": 623,
-      "burst_score": 1.32,
-      "recent_share": 0.1476
+      "recent": 415,
+      "total": 628,
+      "burst_score": 1.36,
+      "recent_share": 0.1403
     },
     {
-      "keyword": "tool",
-      "recent": 219,
-      "total": 340,
-      "burst_score": 1.29,
-      "recent_share": 0.0784
+      "keyword": "multi-agent",
+      "recent": 340,
+      "total": 533,
+      "burst_score": 1.31,
+      "recent_share": 0.1149
     },
     {
       "keyword": "policy",
       "recent": 196,
-      "total": 305,
-      "burst_score": 1.29,
-      "recent_share": 0.0702
+      "total": 309,
+      "burst_score": 1.31,
+      "recent_share": 0.0663
     },
     {
-      "keyword": "multi-agent",
-      "recent": 336,
-      "total": 526,
+      "keyword": "tool",
+      "recent": 223,
+      "total": 359,
       "burst_score": 1.28,
-      "recent_share": 0.1203
+      "recent_share": 0.0754
     },
     {
       "keyword": "uncertainty",
       "recent": 56,
       "total": 91,
-      "burst_score": 1.23,
-      "recent_share": 0.0201
+      "burst_score": 1.27,
+      "recent_share": 0.0189
     },
     {
-      "keyword": "simulation",
-      "recent": 330,
-      "total": 546,
-      "burst_score": 1.21,
-      "recent_share": 0.1182
+      "keyword": "bayesian",
+      "recent": 14,
+      "total": 23,
+      "burst_score": 1.25,
+      "recent_share": 0.0047
     },
     {
       "keyword": "multimodal",
-      "recent": 346,
-      "total": 579,
-      "burst_score": 1.2,
-      "recent_share": 0.1239
+      "recent": 354,
+      "total": 599,
+      "burst_score": 1.22,
+      "recent_share": 0.1197
     }
   ],
   "source_breakdown": {
-    "arxiv": 5476,
-    "doi": 46,
-    "other": 64
+    "arxiv": 5507,
+    "doi": 486,
+    "other": 102
   },
   "venues": [
+    {
+      "name": "arXiv (Cornell University)",
+      "papers": 22
+    },
+    {
+      "name": "Lecture notes in computer science",
+      "papers": 21
+    },
     {
       "name": "arXiv 2024",
       "papers": 20
     },
     {
+      "name": "Frontiers in Virtual Reality",
+      "papers": 17
+    },
+    {
       "name": "MED",
       "papers": 15
+    },
+    {
+      "name": "Open MIND",
+      "papers": 11
+    },
+    {
+      "name": "IEEE Transactions on Visualization and Computer Graphics",
+      "papers": 10
+    },
+    {
+      "name": "SSRN Electronic Journal",
+      "papers": 10
+    },
+    {
+      "name": "Virtual Reality",
+      "papers": 9
+    },
+    {
+      "name": "Figshare",
+      "papers": 8
+    },
+    {
+      "name": "Communications in computer and information science",
+      "papers": 7
     },
     {
       "name": "VR Workshops",
@@ -245,58 +281,50 @@
     {
       "name": "PPR",
       "papers": 4
-    },
-    {
-      "name": "RSS 2024",
-      "papers": 3
-    },
-    {
-      "name": "Virtual Reality",
-      "papers": 3
-    },
-    {
-      "name": "EMNLP 2023",
-      "papers": 2
-    },
-    {
-      "name": "ICLR 2024",
-      "papers": 2
-    },
-    {
-      "name": "Frontiers Virtual Real.",
-      "papers": 2
-    },
-    {
-      "name": "Virtual Real.",
-      "papers": 2
-    },
-    {
-      "name": "CHI Extended Abstracts",
-      "papers": 2
-    },
-    {
-      "name": "CHI",
-      "papers": 2
-    },
-    {
-      "name": "IVA",
-      "papers": 2
     }
   ],
   "gaps": {
     "thinnest_cells": [
       {
         "cell": "/",
-        "papers": 282
+        "papers": 283
       },
       {
         "cell": "unknown/unknown",
-        "papers": 5304
+        "papers": 5812
       }
     ],
     "white_space": []
   },
   "top_authors": [
+    {
+      "name": "Jeremy Gordon (17708630)",
+      "papers": 7
+    },
+    {
+      "name": "John Chuang (24176941)",
+      "papers": 7
+    },
+    {
+      "name": "Giovanni Pezzulo (324940)",
+      "papers": 7
+    },
+    {
+      "name": "Leon O. H. Kroczek",
+      "papers": 5
+    },
+    {
+      "name": "Francesco Vona",
+      "papers": 5
+    },
+    {
+      "name": "Zeyu Zhang",
+      "papers": 4
+    },
+    {
+      "name": "Mattia Gianotti",
+      "papers": 4
+    },
     {
       "name": "Yuke Zhu",
       "papers": 3
@@ -328,34 +356,6 @@
     {
       "name": "Yu-Xiong Wang",
       "papers": 3
-    },
-    {
-      "name": "Joon Sung Park",
-      "papers": 2
-    },
-    {
-      "name": "Ajay Mandlekar",
-      "papers": 2
-    },
-    {
-      "name": "Yaodong Yang",
-      "papers": 2
-    },
-    {
-      "name": "Jimmy Ba",
-      "papers": 2
-    },
-    {
-      "name": "Wei Liu",
-      "papers": 2
-    },
-    {
-      "name": "Xinyue Wei",
-      "papers": 2
-    },
-    {
-      "name": "Rui Zhao",
-      "papers": 2
     }
   ]
 }
