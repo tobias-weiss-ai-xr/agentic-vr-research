@@ -1,7 +1,7 @@
 # Literature Review
 
 **Generated:** 2026-08-13  
-**Corpus:** 6,095 papers across 2 categories
+**Corpus:** 6,108 papers across 2 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,11 +11,11 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Unknown | 5812 |
+| 1 | Unknown | 5825 |
 | 2 |  | 283 |
 
 **Time span:** 1993–2026 (median year 2015)
-**Dominant aspects:** Unknown (5812),  (283)
+**Dominant aspects:** Unknown (5825),  (283)
 
 ---
 
@@ -32,7 +32,7 @@
 | Cell | Papers |
 |------|--------:|
 | `/` | 283 |
-| `unknown/unknown` | 5812 |
+| `unknown/unknown` | 5825 |
 
 ---
 
@@ -41,7 +41,7 @@
 
 ### Unknown (`unknown`)
 
-**Corpus size:** 5812 papers
+**Corpus size:** 5825 papers
 
 ---
 

@@ -30,7 +30,7 @@
   {
    "id": "unknown",
    "name": "Unknown",
-   "count": 5812
+   "count": 5825
   }
  ],
  "timeline": [
@@ -9855,6 +9855,11 @@
    ""
   ],
   [
+   "2024-11",
+   "",
+   ""
+  ],
+  [
    "2024-12",
    "",
    ""
@@ -10421,6 +10426,26 @@
   ],
   [
    "2024-12",
+   "",
+   ""
+  ],
+  [
+   "2025-01",
+   "",
+   ""
+  ],
+  [
+   "2025-01",
+   "",
+   ""
+  ],
+  [
+   "2025-01",
+   "",
+   ""
+  ],
+  [
+   "2025-01",
    "",
    ""
   ],
@@ -12421,6 +12446,11 @@
   ],
   [
    "2025-03",
+   "",
+   ""
+  ],
+  [
+   "2025-04",
    "",
    ""
   ],
@@ -12986,6 +13016,11 @@
   ],
   [
    "2025-04",
+   "",
+   ""
+  ],
+  [
+   "2025-05",
    "",
    ""
   ],
@@ -13966,6 +14001,11 @@
   ],
   [
    "2025-05",
+   "",
+   ""
+  ],
+  [
+   "2025-06",
    "",
    ""
   ],
@@ -16615,6 +16655,11 @@
    ""
   ],
   [
+   "2025-08",
+   "",
+   ""
+  ],
+  [
    "2025-09",
    "",
    ""
@@ -19841,6 +19886,11 @@
   ],
   [
    "2025-11",
+   "",
+   ""
+  ],
+  [
+   "2025-12",
    "",
    ""
   ],
@@ -20816,6 +20866,16 @@
   ],
   [
    "2025-12",
+   "",
+   ""
+  ],
+  [
+   "2026-01",
+   "",
+   ""
+  ],
+  [
+   "2026-01",
    "",
    ""
   ],
@@ -27716,6 +27776,11 @@
   ],
   [
    "2026-05",
+   "",
+   ""
+  ],
+  [
+   "2026-06",
    "",
    ""
   ],
@@ -30523,7 +30588,7 @@
   },
   {
    "name": "Communications in computer and information science",
-   "papers": 7
+   "papers": 8
   },
   {
    "name": "VR Workshops",
@@ -30555,13 +30620,13 @@
    "recent": 195,
    "total": 228,
    "burst_score": 1.76,
-   "recent_share": 0.0659
+   "recent_share": 0.0658
   },
   {
    "keyword": "retrieval",
    "recent": 103,
    "total": 142,
-   "burst_score": 1.49,
+   "burst_score": 1.5,
    "recent_share": 0.0348
   },
   {
@@ -30576,21 +30641,21 @@
    "recent": 189,
    "total": 273,
    "burst_score": 1.43,
-   "recent_share": 0.0639
+   "recent_share": 0.0638
   },
   {
    "keyword": "scalable",
    "recent": 137,
    "total": 198,
    "burst_score": 1.43,
-   "recent_share": 0.0463
+   "recent_share": 0.0462
   },
   {
    "keyword": "world model",
    "recent": 163,
    "total": 244,
    "burst_score": 1.38,
-   "recent_share": 0.0551
+   "recent_share": 0.055
   },
   {
    "keyword": "causal",
@@ -30604,28 +30669,28 @@
    "recent": 415,
    "total": 628,
    "burst_score": 1.36,
-   "recent_share": 0.1403
+   "recent_share": 0.1401
   },
   {
    "keyword": "multi-agent",
    "recent": 340,
    "total": 533,
    "burst_score": 1.31,
-   "recent_share": 0.1149
+   "recent_share": 0.1147
   },
   {
    "keyword": "policy",
    "recent": 196,
    "total": 309,
    "burst_score": 1.31,
-   "recent_share": 0.0663
+   "recent_share": 0.0661
   },
   {
    "keyword": "tool",
    "recent": 223,
    "total": 359,
    "burst_score": 1.28,
-   "recent_share": 0.0754
+   "recent_share": 0.0753
   },
   {
    "keyword": "uncertainty",
@@ -30646,7 +30711,7 @@
    "recent": 354,
    "total": 599,
    "burst_score": 1.22,
-   "recent_share": 0.1197
+   "recent_share": 0.1195
   }
  ]
 }

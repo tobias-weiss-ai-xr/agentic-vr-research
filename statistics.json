@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "total_papers": 6095,
+    "total_papers": 6108,
     "generated_date": "2026-08",
     "taxonomy": {
       "categories": 1,
@@ -19,7 +19,7 @@
   },
   "by_subcategory": {
     "": 283,
-    "unknown": 5812
+    "unknown": 5825
   },
   "by_year": {
     "1993": 1,
@@ -40,12 +40,12 @@
     "2021": 27,
     "2022": 198,
     "2023": 602,
-    "2024": 1218,
-    "2025": 2079,
-    "2026": 1932
+    "2024": 1219,
+    "2025": 2088,
+    "2026": 1935
   },
   "by_cell": {
-    "unknown/unknown": 5812,
+    "unknown/unknown": 5825,
     "/": 283
   },
   "emerging_themes_12m": [
@@ -122,13 +122,13 @@
       "recent": 195,
       "total": 228,
       "burst_score": 1.76,
-      "recent_share": 0.0659
+      "recent_share": 0.0658
     },
     {
       "keyword": "retrieval",
       "recent": 103,
       "total": 142,
-      "burst_score": 1.49,
+      "burst_score": 1.5,
       "recent_share": 0.0348
     },
     {
@@ -143,21 +143,21 @@
       "recent": 189,
       "total": 273,
       "burst_score": 1.43,
-      "recent_share": 0.0639
+      "recent_share": 0.0638
     },
     {
       "keyword": "scalable",
       "recent": 137,
       "total": 198,
       "burst_score": 1.43,
-      "recent_share": 0.0463
+      "recent_share": 0.0462
     },
     {
       "keyword": "world model",
       "recent": 163,
       "total": 244,
       "burst_score": 1.38,
-      "recent_share": 0.0551
+      "recent_share": 0.055
     },
     {
       "keyword": "causal",
@@ -171,28 +171,28 @@
       "recent": 415,
       "total": 628,
       "burst_score": 1.36,
-      "recent_share": 0.1403
+      "recent_share": 0.1401
     },
     {
       "keyword": "multi-agent",
       "recent": 340,
       "total": 533,
       "burst_score": 1.31,
-      "recent_share": 0.1149
+      "recent_share": 0.1147
     },
     {
       "keyword": "policy",
       "recent": 196,
       "total": 309,
       "burst_score": 1.31,
-      "recent_share": 0.0663
+      "recent_share": 0.0661
     },
     {
       "keyword": "tool",
       "recent": 223,
       "total": 359,
       "burst_score": 1.28,
-      "recent_share": 0.0754
+      "recent_share": 0.0753
     },
     {
       "keyword": "uncertainty",
@@ -213,13 +213,13 @@
       "recent": 354,
       "total": 599,
       "burst_score": 1.22,
-      "recent_share": 0.1197
+      "recent_share": 0.1195
     }
   ],
   "source_breakdown": {
     "arxiv": 5507,
-    "doi": 486,
-    "other": 102
+    "doi": 498,
+    "other": 103
   },
   "venues": [
     {
@@ -264,7 +264,7 @@
     },
     {
       "name": "Communications in computer and information science",
-      "papers": 7
+      "papers": 8
     },
     {
       "name": "VR Workshops",
@@ -291,7 +291,7 @@
       },
       {
         "cell": "unknown/unknown",
-        "papers": 5812
+        "papers": 5825
       }
     ],
     "white_space": []

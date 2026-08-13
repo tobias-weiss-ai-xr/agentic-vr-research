@@ -1,7 +1,7 @@
 # Trends (12-Month View)
 
 **Generated:** 2026-08-13  
-**Window:** since 2025-08 — 2958 of 6095 papers
+**Window:** since 2025-08 — 2963 of 6108 papers
 
 ## 🔥 Keyword Bursts
 
@@ -28,6 +28,6 @@
 | Cell | Recent | Total | Recent Share |
 |------|--------|-------|--------------|
 | `/` | 283 | 283 | 100% |
-| `?/?` | 2675 | 5812 | 46% |
+| `?/?` | 2680 | 5825 | 46% |
 
 Regenerate with `python3 tools/trend_scanner.py --months 12`.

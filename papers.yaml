@@ -115613,3 +115613,179 @@ papers:
     with reinforcement learning optimization provides a robust solution for developing
     game AI agents in complex multi-agent environments where pure exploration proves
     insufficient.
+- title: Brazilian Psychiatric Association guidelines for the treatment of social
+    anxiety disorder
+  date: 2024-11
+  url: https://doi.org/10.47626/1516-4446-2024-3878
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Leonardo Baldaçara
+  - Thales Marcon Almeida
+  - Diogo Cesar Dos Santos
+  abstract: Social anxiety disorder (SAD), one of the most prevalent anxiety disorders,
+    is not well recognized. In most cases, SAD follows an unremitted and chronic course,
+    affecting individual functioning in rel
+  venue: Brazilian Journal of Psychiatry
+- title: Experience-dependent modulation of collective behavior in larval zebrafish
+  date: 2026-06
+  url: https://doi.org/10.1038/s41467-026-74872-6
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Roy Harpaz
+  - M. E. Phillips
+  - Ronan Goel
+  abstract: Complex group behavior can emerge from simple inter-individual interactions.
+    Commonly, these interactions are considered static and hardwired and little is
+    known about how experience and learning affe
+  venue: Nature Communications
+- title: 'Open Horizons, Colliding Bodies: Adaptive Lure Agents in a Glass Maze'
+  date: 2025-12
+  url: https://doi.org/10.1145/3757369.3767600
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Baoyang Chen
+  - Xian Xu
+  - Huamin Qu
+  abstract: 'Why build yet another virtual reality artwork when VR already promises
+    boundless exploration? We began with a blunt provocation: make the body feel the
+    gap between virtual promise and material fact. O'
+  venue: ''
+- title: 'Emotion Recognition Using Affective Touch: A Survey'
+  date: 2025-08
+  url: https://doi.org/10.1109/taffc.2025.3592197
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Emma Yann Zhang
+  - Zhigeng Pan
+  - Adrian David Cheok
+  abstract: Touch Emotion Recognition (TER) is an emerging field in affective computing
+    that focuses on interpreting human emotions through touch interactions. This survey
+    provides a comprehensive review of the h
+  venue: IEEE Transactions on Affective Computing
+- title: 'Chasing Digital Perfection in a Filtered World: The Role of Dermatologists
+    in Addressing Social Media Dysmorphia'
+  date: 2026-01
+  url: https://doi.org/10.1111/jocd.70672
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Kelly Frasier
+  - Nicole Werpachowski
+  - Mary Grace Hash
+  abstract: The rise of visually driven platforms like TikTok, Instagram, and Snapchat
+    has reshaped how people perceive and present themselves, making appearance central
+    to digital identity. Filters and editing t
+  venue: Journal of Cosmetic Dermatology
+- title: 'The Concept of a Metaverse-Based Tribrid Model of Learning: Examples of
+    Successful Use in Higher Education'
+  date: 2025-01
+  url: https://doi.org/10.28925/2312-5829/2025.1.1
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Viacheslav Osadchyi
+  - Kateryna Osadchа
+  abstract: In the study, the authors, based on the progress of virtual reality and
+    Metaverse technologies and the growing interest of scientists in the topic of
+    their implementation in higher education, presente
+  venue: Educological discourse
+- title: How artificial intelligence may affect our mental wellbeing
+  date: 2025-06
+  url: https://doi.org/10.1080/0144929x.2025.2520593
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Raymond R. Bond
+  - Edel Ennis
+  - Maurice Mulvenna
+  abstract: This editorial introduces a special issue in digital mental health and
+    wellbeing and includes topics such as digital wellbeing, chatbots, virtual reality
+    and youth mental health. This editorial also d
+  venue: Behaviour and Information Technology
+- title: QoE-Oriented Cooperative VR Rendering and Dynamic Resource Leasing in Metaverse
+  date: 2025-05
+  url: https://doi.org/10.1109/tmc.2025.3569695
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Nan Liu
+  - Tom H. Luan
+  - Yuntao Wang
+  abstract: The rise of the Metaverse has ushered in a new era of social networking,
+    offering users deeply engaging spaces to connect and participate in social activities.
+    However, rendering these virtual environ
+  venue: IEEE Transactions on Mobile Computing
+- title: 'The cognitive paradox of AI in education: between enhancement and erosion'
+  date: 2025-04
+  url: https://doi.org/10.3389/fpsyg.2025.1550621
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Binny Jose
+  - Jaya Cherian
+  - Alie Molly Verghis
+  abstract: problems in student retention and critical thinking in 206 vocational
+    education students in the Akwa Ibom State, Nigeria. The results showed that AI
+    posed significant threats to the male students show
+  venue: Frontiers in Psychology
+- title: Autonomous Agent Crowd Simulation in Immersive Virtual Reality
+  date: 2025-01
+  url: https://hdl.handle.net/11390/1321786
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Massimiliano Pascoli
+  abstract: In the last decade, the simulation of credible and convincing crowd behavior
+    has become increasingly important across a wide range of domains, including video
+    games, social networks and the Metaverse,
+  venue: Institutional Research Information System (University of Udine)
+- title: 'AI and VR Converge: The Future of Language Learning in an Emerging Metaverse'
+  date: 2025-01
+  url: https://doi.org/10.1007/978-981-95-0245-5_11
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Robert Godwin‐Jones
+  abstract: ''
+  venue: Chinese language learning sciences
+- title: Do generative <scp>AI</scp> chatbots increase psychosis risk?
+  date: 2026-01
+  url: https://doi.org/10.1002/wps.70017
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Matcheri Keshavan
+  - John Torous
+  - Walid Yassin
+  abstract: A growing body of clinical trials and meta-analyses shows that generative
+    artificial intelligence (AI) chatbots can reduce psychiatric symptoms, confirming
+    their therapeutic potential. The vast majori
+  venue: World Psychiatry
+- title: Computer Animation and Social Agents
+  date: 2025-01
+  url: https://doi.org/10.1007/978-981-96-2684-7
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Nadia Magnenat Thalmann
+  - Xinrong Hu
+  - Bin Sheng
+  abstract: ''
+  venue: Communications in computer and information science
