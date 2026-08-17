@@ -4,10 +4,10 @@
 <h3 align="center">A data-driven survey of Agentic AI in Virtual Reality, XR, and 3D Environments</h3>
 
 <div align="center">
-  [![GitHub](https://img.shields.io/badge/GitHub-tobias-weiss-ai-xr/agentic--vr--research-181717.svg?logo=github)](https://github.com/tobias-weiss-ai-xr/agentic-vr-research)
-  [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-  [![CI](https://img.shields.io/github/actions/workflow/status/tobias-weiss-ai-xr/agentic--vr--research/validate.yml?label=CI&logo=github)](https://github.com/tobias-weiss-ai-xr/agentic-vr-research/actions/workflows/validate.yml)
-  [![Agent Learning](https://img.shields.io/badge/Agent Learning-agent--learning--research-blue.svg?logo=github)](https://github.com/tobias-weiss-ai-xr/agent-learning-research) [![Agent Memory](https://img.shields.io/badge/Agent Memory-agent--memory--research-b31b1b.svg?logo=github)](https://github.com/tobias-weiss-ai-xr/agent-memory-research) [![Agent Skill](https://img.shields.io/badge/Agent Skill-agent--skill--research-004D40.svg?logo=github)](https://github.com/tobias-weiss-ai-xr/agent-skill-research)
+  [**GitHub**](https://github.com/tobias-weiss-ai-xr/agentic-vr-research)
+  [**License**](LICENSE)
+  [**CI**](https://github.com/tobias-weiss-ai-xr/agentic-vr-research/actions/workflows/validate.yml)
+  [**Agent Learning**](https://github.com/tobias-weiss-ai-xr/agent-learning-research) [**Agent Memory**](https://github.com/tobias-weiss-ai-xr/agent-memory-research) [**Agent Skill**](https://github.com/tobias-weiss-ai-xr/agent-skill-research)
 </div>
 
 > 🥽 **Agentic VR research corpus:** agentic AI in virtual reality, extended reality,
