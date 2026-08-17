@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Generate README.md and docs/papers.json from papers.yaml."""
 
+STATS_ONLY = False  # Set True to skip full paper list generation
 import argparse
 import json
 import sys
