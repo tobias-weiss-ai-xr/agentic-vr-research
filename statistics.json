@@ -3,23 +3,29 @@
     "total_papers": 6108,
     "generated_date": "2026-08",
     "taxonomy": {
-      "categories": 1,
+      "categories": 7,
       "subcategories": 2,
-      "total_cells": 2,
-      "filled_cells": 2,
-      "saturation": 100.0,
-      "empty_cells": 0
+      "total_cells": 14,
+      "filled_cells": 8,
+      "saturation": 57.1,
+      "empty_cells": 6
     },
     "analysis_window": {
       "last_12m_start": "2025-08"
     }
   },
   "by_category": {
-    "": 283
+    "": 6,
+    "dialogue": 140,
+    "generative": 637,
+    "navigation": 727,
+    "perception": 1410,
+    "planning": 1809,
+    "social": 357
   },
   "by_subcategory": {
-    "": 283,
-    "unknown": 5825
+    "": 5086,
+    "unknown": 1022
   },
   "by_year": {
     "1993": 1,
@@ -45,8 +51,14 @@
     "2026": 1935
   },
   "by_cell": {
-    "unknown/unknown": 5825,
-    "/": 283
+    "planning/": 1809,
+    "perception/": 1410,
+    "unknown/unknown": 1022,
+    "navigation/": 727,
+    "generative/": 637,
+    "social/": 357,
+    "dialogue/": 140,
+    "/": 6
   },
   "emerging_themes_12m": [
     {
@@ -92,21 +104,154 @@
   ],
   "momentum": [
     {
+      "id": "perception",
+      "name": "Perception",
+      "total": 1410,
+      "recent": 732,
+      "prior": 336,
+      "growth_pct": 117.9,
+      "recent_share": 0.519,
+      "papers_per_month": 61.0,
+      "score": 169.8
+    },
+    {
+      "id": "navigation",
+      "name": "Navigation",
+      "total": 727,
+      "recent": 382,
+      "prior": 187,
+      "growth_pct": 104.3,
+      "recent_share": 0.525,
+      "papers_per_month": 31.8,
+      "score": 156.8
+    },
+    {
+      "id": "planning",
+      "name": "Planning",
+      "total": 1809,
+      "recent": 883,
+      "prior": 500,
+      "growth_pct": 76.6,
+      "recent_share": 0.488,
+      "papers_per_month": 73.6,
+      "score": 125.4
+    },
+    {
+      "id": "generative",
+      "name": "Generative",
+      "total": 637,
+      "recent": 300,
+      "prior": 171,
+      "growth_pct": 75.4,
+      "recent_share": 0.471,
+      "papers_per_month": 25.0,
+      "score": 122.5
+    },
+    {
       "id": "",
       "name": "",
-      "total": 283,
-      "recent": 283,
+      "total": 6,
+      "recent": 6,
       "prior": 0,
       "growth_pct": null,
       "recent_share": 1.0,
-      "papers_per_month": 23.6,
+      "papers_per_month": 0.5,
       "score": 100.0
+    },
+    {
+      "id": "dialogue",
+      "name": "Dialogue",
+      "total": 140,
+      "recent": 59,
+      "prior": 39,
+      "growth_pct": 51.3,
+      "recent_share": 0.421,
+      "papers_per_month": 4.9,
+      "score": 93.4
+    },
+    {
+      "id": "social",
+      "name": "Social",
+      "total": 357,
+      "recent": 136,
+      "prior": 106,
+      "growth_pct": 28.3,
+      "recent_share": 0.381,
+      "papers_per_month": 11.3,
+      "score": 66.4
     }
   ],
   "category_trajectory": {
     "": {
-      "2025": 63,
-      "2026": 220
+      "2025": 2,
+      "2026": 4
+    },
+    "dialogue": {
+      "2021": 2,
+      "2022": 7,
+      "2023": 9,
+      "2024": 38,
+      "2025": 45,
+      "2026": 39
+    },
+    "generative": {
+      "2021": 1,
+      "2022": 16,
+      "2023": 70,
+      "2024": 155,
+      "2025": 186,
+      "2026": 209
+    },
+    "navigation": {
+      "2004": 1,
+      "2005": 1,
+      "2014": 2,
+      "2017": 1,
+      "2019": 1,
+      "2020": 2,
+      "2021": 5,
+      "2022": 19,
+      "2023": 64,
+      "2024": 134,
+      "2025": 248,
+      "2026": 249
+    },
+    "perception": {
+      "1993": 1,
+      "2000": 2,
+      "2006": 1,
+      "2008": 1,
+      "2010": 2,
+      "2011": 1,
+      "2013": 1,
+      "2015": 2,
+      "2018": 4,
+      "2019": 4,
+      "2020": 3,
+      "2021": 10,
+      "2022": 59,
+      "2023": 121,
+      "2024": 237,
+      "2025": 479,
+      "2026": 477
+    },
+    "planning": {
+      "2004": 1,
+      "2017": 1,
+      "2021": 2,
+      "2022": 42,
+      "2023": 183,
+      "2024": 363,
+      "2025": 639,
+      "2026": 578
+    },
+    "social": {
+      "2021": 6,
+      "2022": 21,
+      "2023": 40,
+      "2024": 75,
+      "2025": 130,
+      "2026": 85
     }
   },
   "keyword_bursts": [
@@ -287,14 +432,45 @@
     "thinnest_cells": [
       {
         "cell": "/",
-        "papers": 283
+        "papers": 6
+      },
+      {
+        "cell": "dialogue/",
+        "papers": 140
+      },
+      {
+        "cell": "social/",
+        "papers": 357
+      },
+      {
+        "cell": "generative/",
+        "papers": 637
+      },
+      {
+        "cell": "navigation/",
+        "papers": 727
       },
       {
         "cell": "unknown/unknown",
-        "papers": 5825
+        "papers": 1022
+      },
+      {
+        "cell": "perception/",
+        "papers": 1410
+      },
+      {
+        "cell": "planning/",
+        "papers": 1809
       }
     ],
-    "white_space": []
+    "white_space": [
+      {
+        "cell": "/",
+        "total": 6,
+        "recent": 471,
+        "recent_share": 78.5
+      }
+    ]
   },
   "top_authors": [
     {

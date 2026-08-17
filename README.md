@@ -3,12 +3,15 @@
 </h1>
 <h3 align="center">A data-driven survey of Agentic AI in Virtual Reality, XR, and 3D Environments</h3>
 
-<div align="center">
-  [**GitHub**](https://github.com/tobias-weiss-ai-xr/agentic-vr-research)
-  [**License**](LICENSE)
-  [**CI**](https://github.com/tobias-weiss-ai-xr/agentic-vr-research/actions/workflows/validate.yml)
-  [**Agent Learning**](https://github.com/tobias-weiss-ai-xr/agent-learning-research) [**Agent Memory**](https://github.com/tobias-weiss-ai-xr/agent-memory-research) [**Agent Skill**](https://github.com/tobias-weiss-ai-xr/agent-skill-research)
-</div>
+### 🔗 Links
+
+- **GitHub**: https://github.com/tobias-weiss-ai-xr/agentic-vr-research
+- **License**: https://github.com/tobias-weiss-ai-xr/agentic-vr-research/blob/main/LICENSE
+- **CI**: https://github.com/tobias-weiss-ai-xr/agentic-vr-research/actions/workflows/validate.yml
+- **Agent Learning**: https://github.com/tobias-weiss-ai-xr/agent-learning-research
+- **Agent Memory**: https://github.com/tobias-weiss-ai-xr/agent-memory-research
+- **Agent Skill**: https://github.com/tobias-weiss-ai-xr/agent-skill-research
+
 
 > 🥽 **Agentic VR research corpus:** agentic AI in virtual reality, extended reality,
 > and 3D environments — analyzed with the same taxonomy → momentum → burst → gap
@@ -53,7 +56,7 @@ Papers are classified along three orthogonal dimensions:
 
 ## 📊 Corpus Statistics
 
-**6,108 papers** across **1 categories**.  
+**6,108 papers** across **7 categories**.  
 Sources: **arXiv** 5,507 (90%) · **DOI** 498 (8%) · **Other** 103 (1%).  
 Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/agentic-vr-research).
 
@@ -61,7 +64,13 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/agenti
 
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
-|  | **283** | 0 | ████████████ |
+| planning | **1,809** | 0 | ████████████ |
+| perception | **1,410** | 0 | █████████░░░ |
+| navigation | **727** | 0 | ████░░░░░░░░ |
+| generative | **637** | 0 | ████░░░░░░░░ |
+| social | **357** | 0 | ██░░░░░░░░░░ |
+| dialogue | **140** | 0 | ░░░░░░░░░░░░ |
+|  | **6** | 0 | ░░░░░░░░░░░░ |
 
 
 ### By year
@@ -77,7 +86,11 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/agenti
 
 | Category | Total | Rate | Recent | Score |
 |----------|-------|------|--------|-------|
-|  | 283 | 23.6/mo | 100% | 100 |
+| Perception | 1,410 | 61.0/mo | 52% | 170 |
+| Navigation | 727 | 31.8/mo | 52% | 157 |
+| Planning | 1,809 | 73.6/mo | 49% | 125 |
+| Generative | 637 | 25.0/mo | 47% | 122 |
+|  | 6 | 0.5/mo | 100% | 100 |
 
 
 ### Trending keywords
@@ -112,14 +125,16 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/agenti
 
 | Cell | Papers |
 |------|--------|
-| `/` | 283 |
-| `unknown/unknown` | 5825 |
+| `/` | 6 |
+| `dialogue/` | 140 |
+| `social/` | 357 |
+| `generative/` | 637 |
+| `navigation/` | 727 |
 
 
 
 *Generated 2026-08 by `scripts/standard_stats.py`.*
 
-<!-- PAPER_LIST_END -->
 
 ## 🔗 Related Projects
 
