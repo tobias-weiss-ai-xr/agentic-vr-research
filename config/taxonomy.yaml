@@ -1,0 +1,224 @@
+topic:
+  name: Agentic Vr
+  short: agentic-vr
+  description: '- GitHub: https://github.com/tobias-weiss-ai-xr/agentic-vr-research'
+  openalex_mailto: research@tobias-weiss-ai-xr.de
+taxonomy:
+  categories:
+  - id: agentic-vr
+    display: Agentic Vr
+  - id: survey
+    display: Survey
+  - id: method
+    display: Method
+  subcategories:
+  - id: method
+    display: Method
+  - id: theory
+    display: Theory
+  - id: application
+    display: Application
+  - id: survey
+    display: Survey
+  - id: experiment
+    display: Experiment
+  - id: systems
+    display: Systems
+  - id: development
+    display: Development
+arxiv_queries:
+- query: abs:"virtual reality agent interaction"
+  category: agentic-vr
+  subcategory_hint: application
+- query: abs:"VR AI agent survey"
+  category: agentic-vr
+  subcategory_hint: review
+- query: abs:"embodied agent virtual environment"
+  category: agentic-vr
+  subcategory_hint: application
+- query: abs:"virtual agent human interaction"
+  category: agentic-vr
+  subcategory_hint: application
+- query: abs:"spatial computing mixed reality"
+  category: agentic-vr
+  subcategory_hint: systems
+- query: abs:"augmented reality agent"
+  category: agentic-vr
+  subcategory_hint: development
+- query: abs:"VR training simulation AI"
+  category: agentic-vr
+  subcategory_hint: application
+- query: abs:"virtual reality simulation agent"
+  category: agentic-vr
+  subcategory_hint: systems
+- query: abs:"virtual reality human computer interaction"
+  category: agentic-vr
+  subcategory_hint: theory
+- query: abs:"virtual reality presence immersion"
+  category: agentic-vr
+  subcategory_hint: theory
+other_sources_queries:
+- source: dblp
+  query: virtual reality agent interaction
+  category: agentic-vr
+  subcategory_hint: application
+- source: crossref
+  query: VR AI agent survey
+  category: agentic-vr
+  subcategory_hint: review
+- source: dblp
+  query: embodied agent virtual environment
+  category: agentic-vr
+  subcategory_hint: application
+- source: europepmc
+  query: virtual agent human interaction
+  category: agentic-vr
+  subcategory_hint: application
+- source: dblp
+  query: spatial computing mixed reality
+  category: agentic-vr
+  subcategory_hint: systems
+- source: crossref
+  query: augmented reality agent
+  category: agentic-vr
+  subcategory_hint: development
+- source: dblp
+  query: VR training simulation AI
+  category: agentic-vr
+  subcategory_hint: application
+- source: crossref
+  query: virtual reality simulation agent
+  category: agentic-vr
+  subcategory_hint: systems
+- source: dblp
+  query: virtual reality human computer interaction
+  category: agentic-vr
+  subcategory_hint: theory
+- source: europepmc
+  query: virtual reality presence immersion
+  category: agentic-vr
+  subcategory_hint: theory
+openalex_queries:
+- category: agentic-vr
+  query: virtual reality agent interaction
+- category: agentic-vr
+  query: VR AI agent survey
+- category: agentic-vr
+  query: embodied agent virtual environment
+- category: agentic-vr
+  query: virtual agent human interaction
+- category: agentic-vr
+  query: spatial computing mixed reality
+- category: agentic-vr
+  query: augmented reality agent
+- category: agentic-vr
+  query: VR training simulation AI
+- category: agentic-vr
+  query: virtual reality simulation agent
+- category: agentic-vr
+  query: virtual reality human computer interaction
+- category: agentic-vr
+  query: virtual reality presence immersion
+subcategory_keywords:
+- id: theory
+  keywords:
+  - theory
+  - theoretical
+  - proof
+  - convergence
+  - bound
+  - consistency
+  - asymptotic
+- id: method
+  keywords:
+  - method
+  - algorithm
+  - approach
+  - technique
+  - framework
+  - novel
+  - scheme
+- id: application
+  keywords:
+  - application
+  - applied
+  - real-world
+  - case study
+  - empirical
+- id: evaluation
+  keywords:
+  - benchmark
+  - evaluation
+  - comparison
+  - baseline
+  - empirical study
+- id: development
+  keywords:
+  - implementation
+  - software
+  - package
+  - library
+  - toolkit
+  - open-source
+- id: systems
+  keywords:
+  - system
+  - framework
+  - platform
+  - scalable
+  - distributed
+  - GPU
+  - parallel
+- id: survey
+  keywords:
+  - survey
+  - review
+  - literature
+  - tutorial
+  - overview
+  - taxonomy
+- id: experiment
+  keywords:
+  - experiment
+  - experimental
+  - simulation study
+  - numerical study
+  - synthetic
+relevance_keywords:
+- agent
+- agentic vr
+- augmented
+- computer
+- computing
+- embodied
+- environment
+- human
+- immersion
+- interaction
+- mixed
+- presence
+- reality
+- simulation
+- spatial
+- survey
+- training
+- virtual
+trend_keywords:
+- agent
+- agentic vr
+- augmented
+- computer
+- computing
+- embodied
+- environment
+- human
+- immersion
+- interaction
+- mixed
+- presence
+- reality
+- simulation
+- spatial
+- survey
+- training
+- virtual
