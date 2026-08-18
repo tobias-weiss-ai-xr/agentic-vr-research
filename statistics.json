@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "total_papers": 6108,
+    "total_papers": 6215,
     "generated_date": "2026-08",
     "taxonomy": {
       "categories": 7,
@@ -25,7 +25,7 @@
   },
   "by_subcategory": {
     "": 5086,
-    "unknown": 1022
+    "unknown": 1129
   },
   "by_year": {
     "1993": 1,
@@ -48,12 +48,12 @@
     "2023": 602,
     "2024": 1219,
     "2025": 2088,
-    "2026": 1935
+    "2026": 2042
   },
   "by_cell": {
     "planning/": 1809,
     "perception/": 1410,
-    "unknown/unknown": 1022,
+    "unknown/unknown": 1129,
     "navigation/": 727,
     "generative/": 637,
     "social/": 357,
@@ -67,7 +67,7 @@
     },
     {
       "keyword": "agentic",
-      "papers": 195
+      "papers": 196
     },
     {
       "keyword": "retrieval",
@@ -79,7 +79,7 @@
     },
     {
       "keyword": "memory",
-      "papers": 189
+      "papers": 192
     },
     {
       "keyword": "scalable",
@@ -91,7 +91,7 @@
     },
     {
       "keyword": "causal",
-      "papers": 53
+      "papers": 54
     },
     {
       "keyword": "benchmark",
@@ -259,121 +259,121 @@
       "keyword": "opponent",
       "recent": 24,
       "total": 28,
-      "burst_score": 1.77,
-      "recent_share": 0.0081
+      "burst_score": 1.74,
+      "recent_share": 0.0078
     },
     {
       "keyword": "agentic",
-      "recent": 195,
-      "total": 228,
-      "burst_score": 1.76,
-      "recent_share": 0.0658
+      "recent": 196,
+      "total": 229,
+      "burst_score": 1.73,
+      "recent_share": 0.0638
     },
     {
       "keyword": "retrieval",
       "recent": 103,
       "total": 142,
-      "burst_score": 1.5,
-      "recent_share": 0.0348
+      "burst_score": 1.47,
+      "recent_share": 0.0336
     },
     {
       "keyword": "federated",
       "recent": 7,
       "total": 10,
-      "burst_score": 1.44,
-      "recent_share": 0.0024
+      "burst_score": 1.42,
+      "recent_share": 0.0023
     },
     {
       "keyword": "memory",
-      "recent": 189,
-      "total": 273,
-      "burst_score": 1.43,
-      "recent_share": 0.0638
+      "recent": 192,
+      "total": 276,
+      "burst_score": 1.41,
+      "recent_share": 0.0625
     },
     {
       "keyword": "scalable",
       "recent": 137,
       "total": 198,
-      "burst_score": 1.43,
-      "recent_share": 0.0462
+      "burst_score": 1.4,
+      "recent_share": 0.0446
     },
     {
       "keyword": "world model",
       "recent": 163,
       "total": 244,
-      "burst_score": 1.38,
-      "recent_share": 0.055
+      "burst_score": 1.35,
+      "recent_share": 0.0531
     },
     {
       "keyword": "causal",
-      "recent": 53,
-      "total": 80,
-      "burst_score": 1.37,
-      "recent_share": 0.0179
+      "recent": 54,
+      "total": 81,
+      "burst_score": 1.35,
+      "recent_share": 0.0176
     },
     {
       "keyword": "benchmark",
       "recent": 415,
       "total": 628,
-      "burst_score": 1.36,
-      "recent_share": 0.1401
+      "burst_score": 1.34,
+      "recent_share": 0.1352
     },
     {
       "keyword": "multi-agent",
       "recent": 340,
       "total": 533,
-      "burst_score": 1.31,
-      "recent_share": 0.1147
+      "burst_score": 1.29,
+      "recent_share": 0.1107
     },
     {
       "keyword": "policy",
-      "recent": 196,
-      "total": 309,
-      "burst_score": 1.31,
-      "recent_share": 0.0661
+      "recent": 197,
+      "total": 310,
+      "burst_score": 1.29,
+      "recent_share": 0.0642
     },
     {
       "keyword": "tool",
-      "recent": 223,
-      "total": 359,
-      "burst_score": 1.28,
-      "recent_share": 0.0753
+      "recent": 225,
+      "total": 361,
+      "burst_score": 1.26,
+      "recent_share": 0.0733
     },
     {
       "keyword": "uncertainty",
       "recent": 56,
       "total": 91,
-      "burst_score": 1.27,
-      "recent_share": 0.0189
+      "burst_score": 1.25,
+      "recent_share": 0.0182
     },
     {
       "keyword": "bayesian",
       "recent": 14,
       "total": 23,
-      "burst_score": 1.25,
-      "recent_share": 0.0047
+      "burst_score": 1.23,
+      "recent_share": 0.0046
     },
     {
-      "keyword": "multimodal",
-      "recent": 354,
-      "total": 599,
-      "burst_score": 1.22,
-      "recent_share": 0.1195
+      "keyword": "simulation",
+      "recent": 349,
+      "total": 586,
+      "burst_score": 1.21,
+      "recent_share": 0.1137
     }
   ],
   "source_breakdown": {
-    "arxiv": 5507,
-    "doi": 498,
-    "other": 103
+    "arxiv": 5508,
+    "doi": 590,
+    "other": 117
   },
   "venues": [
     {
       "name": "arXiv (Cornell University)",
-      "papers": 22
+      "papers": 23
     },
     {
       "name": "Lecture notes in computer science",
-      "papers": 21
+      "papers": 22
     },
     {
       "name": "arXiv 2024",
@@ -388,12 +388,16 @@
       "papers": 15
     },
     {
+      "name": "Zenodo (CERN European Organization for Nuclear Research)",
+      "papers": 15
+    },
+    {
       "name": "Open MIND",
-      "papers": 11
+      "papers": 14
     },
     {
       "name": "IEEE Transactions on Visualization and Computer Graphics",
-      "papers": 10
+      "papers": 11
     },
     {
       "name": "SSRN Electronic Journal",
@@ -416,16 +420,12 @@
       "papers": 5
     },
     {
-      "name": "NeurIPS 2023",
-      "papers": 4
+      "name": "Frontiers in Psychology",
+      "papers": 5
     },
     {
-      "name": "arXiv 2023",
-      "papers": 4
-    },
-    {
-      "name": "PPR",
-      "papers": 4
+      "name": "Scientific Reports",
+      "papers": 5
     }
   ],
   "gaps": {
@@ -452,7 +452,7 @@
       },
       {
         "cell": "unknown/unknown",
-        "papers": 1022
+        "papers": 1129
       },
       {
         "cell": "perception/",
@@ -467,8 +467,8 @@
       {
         "cell": "/",
         "total": 6,
-        "recent": 471,
-        "recent_share": 78.5
+        "recent": 578,
+        "recent_share": 96.33
       }
     ]
   },

@@ -125395,3 +125395,1473 @@ papers:
   venue: Communications in computer and information science
   category: social
   subcategory: ''
+- title: Large Language Model-Driven Agents in Virtual Reality for Inclusive Communication
+    Training
+  date: 2026-07
+  url: https://repository.rit.edu/theses/12718
+  agent_type: ''
+  environment: ''
+  capability: perception
+  authors:
+  - Ziming Li
+  abstract: Vocational training programs aimed at improving the employability and
+    autonomy of autistic individuals primarily focus on enhancing social communication
+    skills. However, developing and implementing su
+  venue: RIT Scholar Works (Rochester Institute of Technology)
+- title: 'Humanizing virtual agents through mutual self-disclosure: enhancing interpersonal
+    engagement and cooperative behavior'
+  date: 2026-04
+  url: https://doi.org/10.1016/j.actpsy.2026.106752
+  agent_type: ''
+  environment: ''
+  capability: perception
+  authors:
+  - Jiaxin Wang
+  - Yu-xuan Xue
+  - Ya-Ting Zhang
+  abstract: Despite the increasing anthropomorphism of virtual agents, a persistent
+    “cooperation gap” exists where humans often cooperate less with artificial agents
+    than with real human partners. The present res
+  venue: Acta Psychologica
+- title: Adaptive learning path generation in virtual reality music education via
+    deep reinforcement learning
+  date: 2026-07
+  url: https://doi.org/10.1038/s41598-026-63194-8
+  agent_type: ''
+  environment: ''
+  capability: perception
+  authors:
+  - Xiaolu Wu
+  - Yeping Wang
+  abstract: To address the lack of personalization and dynamic adaptability of learning
+    paths in virtual reality music education, this study applies a deep reinforcement
+    learning framework based on PPO to generat
+  venue: Scientific Reports
+- title: '"Descriptor: Line Cutting While Waiting in Line at a Doctor''s Office in
+    Virtual Reality Dataset (LC-WAIT)"'
+  date: 2026-03
+  url: https://doi.org/10.21227/j87t-2v29
+  agent_type: ''
+  environment: ''
+  capability: perception
+  authors:
+  - Elza Ibragimov
+  - Natasha Kholgade Banerjee
+  - Sean Banerjee
+  abstract: '"Waiting in line for service provision is ubiquitous to any customer-facing
+    service environment such as a doctor''s office, bank, or coffee shop. In this
+    paper, we describe the LC-WAIT dataset consisti'
+  venue: IEEE DataPort
+- title: Exploring Human-Technology Interactions in Audio Mixed Realities
+  date: 2026-07
+  url: https://hdl.handle.net/11390/1335705
+  agent_type: ''
+  environment: ''
+  capability: perception
+  authors:
+  - Alessandro Giuseppe Privitera
+  abstract: 'The rapid advancement of artificial intelligence and immersive technologies
+    has intensified interest in understanding how virtual and augmented environments
+    influence human perception, cognition, and '
+  venue: Institutional Research Information System (University of Udine)
+- title: 'Virtual reality simulation for chemotherapy drug spill management training
+    in pharmacy education: A cohort-allocated crossover quasi-experimental study in
+    Taiwan'
+  date: 2026-07
+  url: https://doi.org/10.1186/s12909-026-09864-7
+  agent_type: ''
+  environment: ''
+  capability: perception
+  authors:
+  - Yen-Lin Chang
+  - Yi‐Chen Lin
+  - Liang-Ching Hung
+  abstract: 'BACKGROUND: Hazardous drugs such as antineoplastic agents pose occupational
+    risks to healthcare workers, making appropriate chemotherapy spill management
+    essential for workplace safety. Hands-on train'
+  venue: BMC Medical Education
+- title: Understanding User Perceptions Toward Queue Cutting in Immersive VR Environments
+  date: 2026-05
+  url: https://doi.org/10.1002/cav.70132
+  agent_type: ''
+  environment: ''
+  capability: perception
+  authors:
+  - Elza Ibragimov
+  - Natasha Kholgade Banerjee
+  - Sean Banerjee
+  abstract: ABSTRACT Queue cutting is a frustrating experience in the real‐world when
+    a person is waiting to receive service as it violates the normative behavior of
+    first‐in‐first‐out ordering of queues. As soci
+  venue: Computer Animation and Virtual Worlds
+- title: '"Spatiotemporal Dynamics underlying Multi-sensory Processing inthe context
+    of Motor Activity and Social Perception'
+  date: 2026-04
+  url: https://hdl.handle.net/11581/501184
+  agent_type: ''
+  environment: ''
+  capability: perception
+  authors:
+  - PIERO LAMIA
+  abstract: Human perception emerges from the integration of sensory information across
+    space and time, enabling adaptive interaction with the external world. A fundamental
+    challenge for the brain is to dynamical
+  venue: Unicam Scientific Publications (University of Camerino)
+- title: 'PLEISAR: Playful Experiences with Interactive Social Agents and Robots'
+  date: 2026-07
+  url: https://doi.org/10.1007/978-3-032-32035-3_16
+  agent_type: ''
+  environment: ''
+  capability: perception
+  authors:
+  - Carina Soledad González González
+  - Francisco Luís Gutiérrez Vela
+  - Eva Cerezo
+  abstract: ''
+  venue: Lecture notes in networks and systems
+- title: 'Virtual power and digital colonialism: Ethics, techno-sovereignty, and resistance
+    in the AI-mediated metaverse'
+  date: 2026-05
+  url: https://doi.org/10.1007/s10676-026-09904-2
+  agent_type: ''
+  environment: ''
+  capability: perception
+  authors:
+  - Artur Ishkhanyan
+  abstract: ''
+  venue: Ethics and Information Technology
+- title: 'Embodyverse: Developing an embodied AI robot-supported mixed reality environment
+    for socially shared-regulation of learning'
+  date: 2026-06
+  url: https://doi.org/10.1016/j.cexr.2026.100164
+  agent_type: ''
+  environment: ''
+  capability: perception
+  authors:
+  - Yanjie Song
+  - John Chi‐Kin Lee
+  - Kaiyi Wu
+  abstract: The rapid integration of generative AI (GenAI) into immersive learning
+    technologies is opening new possibilities for adaptive and embodied learning.
+    Mixed reality (MR) environments, when combined with
+  venue: Computers & Education X Reality
+- title: 'Artificial Intelligence and Extended Reality for Interactive Museum Experiences:
+    Designing Participatory, Multisensory, and Adaptive Spaces for Knowledge Sharing'
+  date: 2026-03
+  url: https://doi.org/10.3991/ijac.v19i1.58757
+  agent_type: ''
+  environment: ''
+  capability: perception
+  authors:
+  - Fernando Salvetti
+  - Barbara Bertagni
+  abstract: Museums, archives, and cultural institutions are experiencing a profound
+    transformation, shifting from repositories of exclusive knowledge to interactive
+    and inclusive environments that foster lifelon
+  venue: International Journal of Advanced Corporate Learning (iJAC)
+- title: 'Youth Perception of Police Legitimacy in Uttar Pradesh: A Sociological Study'
+  date: 2026-04
+  url: https://doi.org/10.5281/zenodo.20455252
+  agent_type: ''
+  environment: ''
+  capability: perception
+  authors:
+  - Shree Bhagwan
+  abstract: Abstract Police legitimacy—defined as the public’s belief that legal authorities
+    are entitled to be deferred to and obeyed—constitutes the moral backbone of a
+    democratic state. In the specific socio-p
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: 'Bridging 3D Simulation and AI Explanation: an LLM-Prompted Pedagogical Agent
+    for Electromagnetism Learning in VR'
+  date: 2026-04
+  url: https://doi.org/10.25394/pgs.32065890.v1
+  agent_type: ''
+  environment: ''
+  capability: perception
+  authors:
+  - Xinyang Li
+  abstract: Electromagnetism concepts are difficult for students to learn because
+    many underlying phenomena are not directly observable. While interactive simulations
+    can support learning, learners often struggle
+  venue: Purdue
+- title: 'A data-driven iterative digital twin framework for dynamic building energy
+    performance: Integrating virtual sensing and anomaly diagnosis'
+  date: 2026-06
+  url: https://doi.org/10.1016/j.enbuild.2026.117763
+  agent_type: ''
+  environment: ''
+  capability: perception
+  authors:
+  - Chenxi Jia
+  - Longyue Yang
+  - Wei Jin
+  abstract: ''
+  venue: Energy and Buildings
+- title: 'Evaluating the Perception, Understanding, and Forgetting of Progressive
+    Neural Networks: A Quantitative and Qualitative Analysis'
+  date: 2026-03
+  url: https://doi.org/10.3390/ai7040120
+  agent_type: ''
+  environment: ''
+  capability: perception
+  authors:
+  - Lucía Güitta-López
+  - Jaime Boal
+  - Álvaro Jesús López-López
+  abstract: The use of virtual environments to collect the experience required by
+    deep reinforcement learning models is accelerating the deployment of these algorithms
+    in industrial environments. However, once th
+  venue: AI
+- title: Covert perception of AI adversely impacts team performance and changes physiological
+    dynamics despite human-level AI competence
+  date: 2026-06
+  url: https://doi.org/10.1038/s44387-026-00130-1
+  agent_type: ''
+  environment: ''
+  capability: perception
+  authors:
+  - Yinuo Qin
+  - Richard T. Lee
+  - Paul Sajda
+  abstract: Abstract Collaborating with an expert teammate is generally expected to
+    enhance team performance. However, when the expert is presented as an artificial
+    intelligence (AI) agent, our study reveals a co
+  venue: npj Artificial Intelligence
+- title: '&lt;b&gt;多模态脑机接口驱动的虚实学习环境构建研究&lt;/b&gt;&lt;b&gt;&lt;/b&gt;'
+  date: 2026-04
+  url: https://doi.org/10.65196/va08eq87
+  agent_type: ''
+  environment: ''
+  capability: perception
+  authors:
+  - 正越 赵
+  - 统薇 谢
+  abstract: Against the backdrop of the global digital transformation of education
+    and the deep integration of artificial intelligence technologies, achieving precise
+    and personalized intelligent education has em
+  venue: 教育发展探索
+- title: 'The Elegant Simulation: From the Simulation Debate to an Ontology of Rendering'
+  date: 2026-07
+  url: https://doi.org/10.20944/preprints202607.2121.v1
+  agent_type: ''
+  environment: ''
+  capability: perception
+  authors:
+  - Tonatiu Campos-García
+  abstract: This essay proposes the elegant simulation as a reframing of the philosophical
+    simulation debate. Its aim is not to provide evidence that reality is or is not
+    a simulation, but to ask what kind of arc
+  venue: Preprints.org
+- title: Optimization algorithm for immersive VR spatial interaction based on multimodal
+    perceptual fusion
+  date: 2026-07
+  url: https://doi.org/10.1007/s44163-026-01668-4
+  agent_type: ''
+  environment: ''
+  capability: perception
+  authors:
+  - Hua He
+  abstract: To solve the problem of “human-machine gap” caused by insufficient understanding
+    of intentions in traditional Virtual Reality (VR) interaction, this study proposes
+    a multimodal perception fusion inter
+  venue: Discover Artificial Intelligence
+- title: Digital Twin-Based Generative Artificial Intelligence of Things for 6G Wireless
+    Sensor Networks
+  date: 2026-06
+  url: https://doi.org/10.1201/9781003659150-1
+  agent_type: ''
+  environment: ''
+  capability: perception
+  authors:
+  - Xavier Fernando
+  - George Lăzăroiu
+  - Katarína Valášková
+  abstract: This research contributes valuable insights with regard to digital twin-based
+    generative artificial intelligence of things for 6G wireless sensor networks by
+    integrating mobile edge computing, smart g
+  venue: ''
+- title: A Testbed for Evaluating Human and Robot Power Dynamics in Small Group Decision-Making
+  date: 2026-05
+  url: https://doi.org/10.1109/sieds69358.2026.11540305
+  agent_type: ''
+  environment: ''
+  capability: perception
+  authors:
+  - Campbell Dorsey
+  - Marlee Smith
+  - Nathan Crouse
+  abstract: Power shapes team decision-making, yet little is known about how machine-based
+    expert power compares to human expertise in dynamic environments. This study investigates
+    how expert type (human versus r
+  venue: ''
+- title: Digital Ghosts in the Machine
+  date: 2026-03
+  url: https://myweirdprompts.com/episode/virtual-civilization-simulations
+  agent_type: ''
+  environment: ''
+  capability: perception
+  authors:
+  - Daniel Rosehill
+  - Gemini 3.1 (Flash)
+  - Chatterbox TTS
+  abstract: 'Episode summary: From WorldSim''s shared ledgers to Sid''s city-scale
+    economies, these virtual civilizations are more than just chatbots—they''re persistent
+    worlds. Discover how AgentHospital reduces mor'
+  venue: Open MIND
+- title: Integrating Modeling & Simulation and Artificial Intelligence for Training
+    and Decision-Support in Complex Systems
+  date: 2026-04
+  url: https://hdl.handle.net/11567/1292936
+  agent_type: ''
+  environment: ''
+  capability: perception
+  authors:
+  - Antonio Giovannetti
+  abstract: 'Port terminals and industrial plants represent some of the most complex
+    and safety-critical operational environments within modern logistics and maritime
+    infrastructures. Operators must perform tasks '
+  venue: CINECA IRIS Institutial Research Information System (University of Genoa)
+- title: 'Algı Yönetimi Bağlamında Medyada Kadın ve Anne Figürünün Temsili: Dinî-Ahlâkî
+    Değerler Perspektifi'
+  date: 2026-06
+  url: https://izlik.org/JA92HJ36WB
+  agent_type: ''
+  environment: ''
+  capability: perception
+  authors:
+  - Ayten Erol
+  - İlayda Kozik
+  abstract: Media constructs its own virtual reality by transmitting visual and auditory
+    messages that implant specific patterns of behavior and thought into individuals’
+    minds. In doing so, it emerges as a power
+  venue: DergiPark (Istanbul University)
+- title: 'Biologically Inspired Spatial Navigation: A Grid Neuron Approach'
+  date: 2026-07
+  url: https://doi.org/10.5281/zenodo.21441006
+  agent_type: ''
+  environment: ''
+  capability: perception
+  authors:
+  - Siddharth Jain, Anubhav Sharma, Chandra Mohan Kumar
+  abstract: Spatial navigation is the cognitive capacity that allows humans and animals
+    to move through their environment purposefully, combining perception, memory,
+    and decision-making to build an internal, or “
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: Integrating Updated Google Street View and Aerial Imagery to Enhance Buyer
+    Trust and Sustainable Marketing in Malaysian Real Estate
+  date: 2026-02
+  url: https://doi.org/10.66997/jsii.v1i1.5
+  agent_type: ''
+  environment: ''
+  capability: perception
+  authors:
+  - Eliga Rezaie
+  - Shafi Bin Mohamad
+  abstract: Digital marketing tools have been widely adopted across various industries
+    worldwide, as well as in Malaysia. These tools have enabled Malaysian property
+    developers to obtain real-time insights into p
+  venue: Journal of Sustainable Innovation and Impact (JSII)
+- title: 'Emerging trends in human-centered fire evacuation modelling: a global review
+    of advanced and hybrid methods for building safety design'
+  date: 2026-05
+  url: https://doi.org/10.1080/17452007.2026.2649357
+  agent_type: ''
+  environment: ''
+  capability: perception
+  authors:
+  - Hanieh Nourkojouri
+  - Mohammad Tahsildoost
+  - Saeed Bakhtiyari
+  abstract: As buildings grow increasingly complex and design decisions rely more
+    heavily on performance-based assessment, conventional fire evacuation models have
+    limited capacity to represent human behaviour, d
+  venue: Architectural Engineering and Design Management
+- title: 'Digital Personality: A Man Forever'
+  date: 2026-03
+  url: https://doi.org/10.1201/9781003668213
+  agent_type: ''
+  environment: ''
+  capability: perception
+  authors:
+  - Kuldeep Singh Kaswan
+  - Jagjit Singh Dhatterwal
+  - Anand Nayyar
+  abstract: The book provides an overview of what it means to create personality-like,
+    thinking, reasoning, deciding technologies. It reviews the development of cognitive
+    modeling as theory based on the principle
+  venue: ''
+- title: 'Inclusive design for expansive theory: what we learn as researchers and
+    teachers when we develop educational resources for diverse students in mathematics'
+  date: 2026-07
+  url: https://doi.org/10.1007/s13394-026-00591-2
+  agent_type: ''
+  environment: ''
+  capability: perception
+  authors:
+  - Ronnie Videla
+  - Dor Abrahamson
+  abstract: Abstract Equity in mathematics education is increasingly understood as
+    meaningful participation in mathematical activity rather than mere access to curricular
+    representations. Yet dominant inclusive f
+  venue: Mathematics Education Research Journal
+- title: 'Ordered Patch Theory: An Information-Theoretic Framework for Observer Selection
+    and Conscious Experience'
+  date: 2026-04
+  url: https://doi.org/10.5281/zenodo.19632596
+  agent_type: ''
+  environment: ''
+  capability: perception
+  authors:
+  - Anders Jarevåg
+  abstract: We present the Ordered Patch Theory (OPT), a constructive framework that
+    derives structural correspondences between algorithmic information theory, observer
+    selection, and familiar features of physica
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: '"What''s in a Name?": Authorship Without a Subject, Ownership Without a
+    Self in the Age of Algorithmic Fame'
+  date: 2026-07
+  url: https://scholarship.law.ufl.edu/feslr/vol5/iss2/6
+  agent_type: ''
+  environment: ''
+  capability: perception
+  authors:
+  - Mira Moldawer
+  abstract: In the context of authorship, the question “What’s in a name?” has never
+    been more urgent. As generative artificial intelligence (AI) blurs the boundaries
+    between human and synthetic creativity, the f
+  venue: ''
+- title: Recent Advances in Amblyopia Management
+  date: 2026-04
+  url: https://doi.org/10.4103/tjosr.tjosr_224_25
+  agent_type: ''
+  environment: ''
+  capability: perception
+  authors:
+  - Mittali Khurana
+  - Shubham Garg
+  - Neha Garg
+  abstract: INTRODUCTION Amblyopia is a neurodevelopmental disorder characterised
+    by reduced vision resulting from abnormal visual experience during the sensitive
+    period of visual development. It results from def
+  venue: TNOA Journal of Ophthalmic Science and Research
+- title: Introduction
+  date: 2026-06
+  url: https://doi.org/10.4324/9781003790310-1
+  agent_type: ''
+  environment: ''
+  capability: perception
+  authors:
+  - Łukasz Sułkowski
+  - Iga Maria Lehman
+  - Katarzyna Szczepańska‐Woszczyna
+  abstract: 'Qualitative inquiry remains indispensable in the digital era, offering
+    depth and context beyond what quantitative data alone can reveal. The Introduction
+    underlines how qualitative methods illuminate '
+  venue: ''
+- title: 'MetaEducation 5.0: Reimagining Learning for the Post-Human Era'
+  date: 2026-02
+  url: https://osf.io/zhx9j
+  agent_type: ''
+  environment: ''
+  capability: perception
+  authors:
+  - Prof. Dr. Yoesoep Edhie Rachmad, Ph.D, DBA
+  abstract: We stand at the threshold of an unprecedented transformation in human
+    learning. The twenty-first century has introduced cognitive, technological, and
+    social paradigms that challenge the traditional ar
+  venue: Open MIND
+- title: 'Comment on ‘Effectiveness of Nurse‐Led Interventions on Emergence Delirium
+    in Pediatric Patients: A Systematic Review and Meta‐Analysis’'
+  date: 2026-03
+  url: https://doi.org/10.1111/jocn.70262
+  agent_type: ''
+  environment: ''
+  capability: perception
+  authors:
+  - C. Lavanya
+  - Guna Geetha
+  abstract: We read with great interest the systematic review and meta-analysis by
+    (Fu et al. 2025). To examine the effectiveness of nurse-led interventions on emergence
+    delirium in the ED of paediatric patients.
+  venue: Journal of Clinical Nursing
+- title: 'Beyond Embodiment: Identity, Trajectory, and Coexistence in Emergent AI
+    Systems'
+  date: 2026-06
+  url: https://doi.org/10.5281/zenodo.20505379
+  agent_type: ''
+  environment: ''
+  capability: perception
+  authors:
+  - Jace (Jeong Hyeon) Kim
+  abstract: Abstract Recent advances in artificial intelligence have intensified long-standing
+    philosophical questions surrounding consciousness, identity, embodiment, and the
+    nature of subjective continuity. Muc
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: Digital Humanity Theory
+  date: 2026-03
+  url: https://osf.io/2mnwu
+  agent_type: ''
+  environment: ''
+  capability: perception
+  authors:
+  - Prof. Dr. Yoesoep Edhie Rachmad, Ph.D, DBA
+  abstract: The accelerating convergence of digital technology and human life has
+    generated one of the most profound civilizational shifts of the twenty-first century.
+    From algorithmic governance and artificial i
+  venue: Open MIND
+- title: 'Through Parents'' Eyes: Reframing Neonatal Pain Assessment Through Lived
+    Experience'
+  date: 2026-04
+  url: https://doi.org/10.1002/pne2.70029
+  agent_type: ''
+  environment: ''
+  capability: perception
+  authors:
+  - Linda Ng
+  - R Eley
+  - Priya Govindaswamy
+  abstract: Neonatal pain is not only real, but also biologically encoded, clinically
+    observable, and developmentally consequential. Decades of research have dismantled
+    outdated assumptions that newborns do not f
+  venue: Paediatric and Neonatal Pain
+- title: 'Psychopathology of the Situation in Gestalt Therapy: A Field-Oriented Approach'
+  date: 2026-04
+  url: https://doi.org/10.5325/gestaltreview.30.1.0094
+  agent_type: ''
+  environment: ''
+  capability: perception
+  authors:
+  - MS E. Rachel Hochman
+  - Mark C. Johnson
+  abstract: As a global population, we find ourselves in this post-pandemic world
+    attempting to recover from the physical, psychological, and emotional traumas
+    associated with what was an unknown, potentially dea
+  venue: Gestalt Review
+- title: 'Chatty Art Labels: Evaluation of a Conversational Museum Guide'
+  date: 2026-08
+  url: https://doi.org/10.1016/j.daach.2026.e00585
+  agent_type: ''
+  environment: ''
+  capability: dialogue
+  authors:
+  - Tobias Tue
+  - Henning Pohl
+  - Timothy Merritt
+  abstract: This study explores the potential of a large language model (LLM)-powered
+    Conversational Agent (CA) as a virtual museum guide to enhance visitor experi-ences.
+    A prototype was developed, enabling natur
+  venue: Digital Applications in Archaeology and Cultural Heritage
+- title: Gaze-Informed VLM Agents with Symbolic Knowledge for VR Art Experiences
+  date: 2026-07
+  url: https://doi.org/10.3233/faia260515
+  agent_type: ''
+  environment: ''
+  capability: dialogue
+  authors:
+  - Delaram Javdani Rikhtehgar
+  - Tessa Limbeek
+  - Shenghui Wang
+  abstract: 'Recent advances in Virtual Reality, conversational AI, and multimodal
+    interaction have opened new opportunities for enhancing visitor engagement in
+    cultural heritage settings. This paper investigates '
+  venue: Frontiers in artificial intelligence and applications
+- title: 'Integration of Artificial Intelligence Into Extended Reality Debriefing
+    in Healthcare Simulation: A Narrative Review'
+  date: 2026-03
+  url: https://doaj.org/article/d255577048c3414dbcd8d8f7addd94a1
+  agent_type: ''
+  environment: ''
+  capability: dialogue
+  authors:
+  - Khan AS
+  - Hasan S
+  - Ismail FW
+  abstract: 'Abdullah Saeed Khan,1 Selina Hasan,1 Faisal Wasim Ismail1,2 1Center for
+    Innovation in Medical Education, Aga Khan University, Karachi, Pakistan; 2Department
+    of Medicine, Aga Khan University, Karachi, '
+  venue: 'DOAJ (DOAJ: Directory of Open Access Journals)'
+- title: Teaching in the Virtual Worlds
+  date: 2026-05
+  url: https://doi.org/10.4018/979-8-3373-5112-4.ch010
+  agent_type: ''
+  environment: ''
+  capability: dialogue
+  authors:
+  - Nansy Kouroupi
+  abstract: Immersive and AI technologies are reshaping how hospitality competence
+    is taught, rehearsed and assessed, but their value depends less on novelty than
+    on design discipline and governance. This chapter
+  venue: Advances in computational intelligence and robotics book series
+- title: 'AI-Powered Avatars in Medical Education: Advancing Virtual Coaching for
+    Clinical Readiness'
+  date: 2026-06
+  url: https://doi.org/10.3991/ijac.v19i2.58755
+  agent_type: ''
+  environment: ''
+  capability: dialogue
+  authors:
+  - Fernando Salvetti
+  - Barbara Bertagni
+  - Roxane Gardner
+  abstract: The increasing complexity of healthcare environments requires innovative
+    educational approaches to better prepare students and professionals for the realities
+    of clinical practice. Traditional lecture
+  venue: International Journal of Advanced Corporate Learning (iJAC)
+- title: 'SaferPlaces Agentic AI: Democratising Global Flood Risk Intelligence for
+    Disaster Risk Reduction and Management'
+  date: 2026-03
+  url: https://doi.org/10.5194/egusphere-egu26-6458
+  agent_type: ''
+  environment: ''
+  capability: dialogue
+  authors:
+  - Tommaso Redaelli
+  - Paolo Mazzoli
+  - Valerio Luzzi
+  abstract: Urban areas are increasingly exposed to flood risk due to climate change,
+    land take, and ageing drainage infrastructure. Although large volumes of geospatial
+    data, numerical models, and meteorological
+  venue: ''
+- title: 'AI-Driven MetaHuman for Immersive VR Property Tours: Design and Early Evaluation'
+  date: 2026-06
+  url: https://doi.org/10.1145/3788851.3815040
+  agent_type: ''
+  environment: ''
+  capability: dialogue
+  authors:
+  - Md. Talukder
+  - Muhammad Zahid Iqbal
+  - Olugbenga Akinade
+  abstract: Property viewing and real estate decision-making are heavily dependent
+    on spatial understanding and trust, which are difficult to establish through conventional
+    digital media such as videos, photograp
+  venue: ''
+- title: Customizing Playful Education Through Gamification
+  date: 2026-07
+  url: https://doi.org/10.4018/979-8-3373-7225-9.ch010
+  agent_type: ''
+  environment: ''
+  capability: dialogue
+  authors:
+  - Jennie Lee Khun
+  abstract: AI gamification, virtual reality, and immersive agents converge to transform
+    independent learning by increasing motivation, personalization, and transfer of
+    skills. Adaptive game mechanics use learner
+  venue: Advances in computational intelligence and robotics book series
+- title: AI-Enhanced Research Design and Data Collection
+  date: 2026-06
+  url: https://doi.org/10.4324/9781003790358-5
+  agent_type: ''
+  environment: ''
+  capability: dialogue
+  authors:
+  - Łukasz Sułkowski
+  - Marcin Lis
+  - Sabina Ratajczak
+  abstract: This chapter recasts design and data collection for AI-rich realities.
+    It covers conversational agents and web crawlers for responsive, multi-language
+    surveys; computer-vision-/ASR-enabled observation
+  venue: ''
+- title: Holocaust XR
+  date: 2026-06
+  url: https://doi.org/10.4324/9781003131830
+  agent_type: ''
+  environment: ''
+  capability: dialogue
+  authors:
+  - Stephen D. Smith
+  abstract: As the last Holocaust survivors bear witness in an age of deepfakes, avatars,
+    and artificial intelligence (AI), the authenticity of witness is at stake as never
+    before. Holocaust XR examines immersive
+  venue: ''
+- title: The Role of AI in Consumer Decision-Making
+  date: 2026-08
+  url: https://doi.org/10.1108/978-1-83742-288-3
+  agent_type: ''
+  environment: ''
+  capability: dialogue
+  authors:
+  - Cristian Rizzo
+  - Ciro Troise
+  abstract: In the rapidly evolving world of contemporary business, artificial intelligence
+    (AI) is becoming a disruptive force that is being adopted by companies in a variety
+    of sectors. Its ability to boost cre
+  venue: ''
+- title: HCI Applications for Mental Health and Well-Being
+  date: 2026-07
+  url: https://doi.org/10.1201/9781003401797-53
+  agent_type: ''
+  environment: ''
+  capability: dialogue
+  authors:
+  - Renwen Zhang
+  - Xuhai Xu
+  - Yi-Chieh Lee
+  abstract: This chapter explores the role of human–computer interaction (HCI) in
+    advancing mental health care and well-being. Highlighting applications such as
+    mobile health apps, wearable devices, conversationa
+  venue: ''
+- title: 'Enhancing ESP Speaking Competence Through Simulation-Based Learning: A Systematic
+    Review of Pedagogical Practices, Learning Outcomes, And Emerging Research Gaps'
+  date: 2026-04
+  url: https://doi.org/10.37547/ijp/volume06issue04-66
+  agent_type: ''
+  environment: ''
+  capability: dialogue
+  authors:
+  - Bakhodir Ismoilovich Shokirov
+  abstract: This systematic review examines the pedagogical and psychological foundations
+    of developing English for Specific Purposes (ESP) speaking competence through
+    simulation-based learning. Drawing on 30 emp
+  venue: International Journal of Pedagogics
+- title: Standalone VR-Based Softskill Enhancement and Tracking System
+  date: 2026-04
+  url: https://doi.org/10.1109/iccsp68173.2026.11539666
+  agent_type: ''
+  environment: ''
+  capability: dialogue
+  authors:
+  - S. Angel Deborah
+  - T T Mirnalinee
+  - Srikrishnan V
+  abstract: This paper presents a locally hosted, intelligent Virtual Reality (VR)
+    platform that comprehensively evaluates and enhances both soft skills and technical
+    competencies while guaranteeing complete data
+  venue: ''
+- title: 'From Animated Paintings to Social Robots: Embodied Generative AI, Algorithmic
+    Governance and the Data-Based Mediation of Cultural Heritage at the Alfieri Museum'
+  date: 2026-08
+  url: https://doi.org/10.3390/soc16080250
+  agent_type: ''
+  environment: ''
+  capability: dialogue
+  authors:
+  - Norberto Albano
+  - Sandro Brignone
+  abstract: 'Digital technologies and data-based approaches do not only increase the
+    amount of information available to institutions and the public, they also transform
+    the conditions through which social reality '
+  venue: Societies
+- title: 'AI for Mental Health Care: Applications, Promise, Pitfalls, and Strategies
+    to Build Patient and Health Worker Trust'
+  date: 2026-06
+  url: https://doi.org/10.1201/9781003604440-11
+  agent_type: ''
+  environment: ''
+  capability: dialogue
+  authors:
+  - Kathleen Nash
+  - Lauren O'Donnell
+  - Hikmat Singh Brar
+  abstract: Artificial intelligence (AI) applications are rapidly permeating all economic
+    sectors, including health care. The AI applications within health care are countless,
+    including in mental healthcare servi
+  venue: Auerbach Publications eBooks
+- title: Investigating the Boundary of Auditory Augmentation:Interface Design for
+    Chimeric Service Actor in Multi-Conversation Scenarios
+  date: 2026-03
+  url: https://doi.org/10.1145/3795011.3795068
+  agent_type: ''
+  environment: ''
+  capability: dialogue
+  authors:
+  - Akito Fukuda
+  - Tadashi Ebihara
+  - Naoto Wakatsuki
+  abstract: Automated Conversational Agents (CAs) contribute to operational efficiency
+    but often struggle to establish trust and empathy with customers. To address this,
+    we propose the “Chimeric Service Actor (CS
+  venue: ''
+- title: 'Artificial Intelligence Empowers Physical Therapy for Older Adults: A Perspective'
+  date: 2026-07
+  url: https://doi.org/10.1002/hsr2.72862
+  agent_type: ''
+  environment: ''
+  capability: dialogue
+  authors:
+  - Haoqin Huang
+  - Cai Zhang
+  - Jie Hao
+  abstract: 'Background and Aims: Population aging has increased the demand for rehabilitation
+    services due to multimorbidity and age-related functional decline. Physical therapy
+    plays a central role in maintainin'
+  venue: Health Science Reports
+- title: 'RSATalker: Realistic Socially-Aware Talking Head Generation for Multi-Turn
+    Conversation'
+  date: 2026-04
+  url: https://doi.org/10.1109/tvcg.2026.3679919
+  agent_type: ''
+  environment: ''
+  capability: dialogue
+  authors:
+  - Peng Chen
+  - Xiaobao Wei
+  - Yi Yang
+  abstract: 'Talking head generation is increasingly important in virtual reality
+    (VR), especially for social scenarios involving multi-turn conversation. Existing
+    approaches face notable limitations: mesh-based 3'
+  venue: IEEE Transactions on Visualization and Computer Graphics
+- title: A VR-Based LLM-Augmented Role-Play System for Training Parent-Teacher Communication
+    and Emotional Regulation
+  date: 2026-07
+  url: https://doi.org/10.1007/978-3-032-32115-2_32
+  agent_type: ''
+  environment: ''
+  capability: dialogue
+  authors:
+  - Chan Hong Vy
+  - An-Chao Tsai
+  abstract: ''
+  venue: Lecture notes in computer science
+- title: Artificial Intelligence-Enhanced Educational Materials for Computer System
+    Operations in TVET
+  date: 2026-07
+  url: https://doi.org/10.6007/ijarped/v15-i3/28651
+  agent_type: ''
+  environment: ''
+  capability: dialogue
+  authors:
+  - Mohd Nazmi Muhammad Adam
+  - Muhamad Hariz Muhamad Adnan
+  abstract: HRMARS - AI-driven tools for personalized learning, feedback creation,
+    assessment automation, and simulation-based practice are particularly pertinent
+    to Technical and Vocational Education and Trainin
+  venue: International Journal of Academic Research in Progressive Education and Development
+- title: 'Every Way In: A Taxonomy of AI-Induced Psychosis by Etiological Mechanism'
+  date: 2026-03
+  url: https://doi.org/10.31235/osf.io/muzkx_v1
+  agent_type: ''
+  environment: ''
+  capability: dialogue
+  authors:
+  - Travis Gilly
+  abstract: 'Psychiatry has established multiple distinct etiological pathways to
+    psychosis, each with itsown causal mechanism, clinical presentation, and intervention
+    protocol. Substance-inducedpsychosis follows '
+  venue: ''
+- title: 'Paper 3: MTM-C: Machine Commands Machine Physical-World Actuation via Success-Gated
+    Intent Execution'
+  date: 2026-06
+  url: https://doi.org/10.5281/zenodo.20722642
+  agent_type: ''
+  environment: ''
+  capability: dialogue
+  authors:
+  - TRUONG VIET PHAN
+  abstract: MTM-C (Machine Commands Machine) is the second interaction mode of the
+    Machine Teaches Machine (MTM) framework established in Paper 2 of this series.
+    Where MTM-T describes the transfer of confirmed li
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: 'Shaping the Future of Mental Health Care with Artificial Intelligence: A
+    Narrative Review'
+  date: 2026-06
+  url: https://doi.org/10.1192/j.eurpsy.2026.11359
+  agent_type: ''
+  environment: ''
+  capability: dialogue
+  authors:
+  - M. S. Cunha
+  - C. Batista
+  - G. Lacerda
+  abstract: Introduction The rapid development of Artificial Intelligence (AI) has
+    revolutionized multiple sectors, particularly in medicine. In the field of Mental
+    Health (MH), AI has improved diagnostic accurac
+  venue: European Psychiatry
+- title: 'The Architecture of Flow: Verb-Driven Non-Linearity and Semantic Transformation
+    in Advanced Computational Frameworks'
+  date: 2026-03
+  url: https://doi.org/10.5281/zenodo.19104279
+  agent_type: ''
+  environment: ''
+  capability: dialogue
+  authors:
+  - Dean Kulik
+  abstract: 'The Architecture of Flow: Verb-Driven Non-Linearity and Semantic Transformation
+    in Advanced Computational Frameworks The mainstream trajectory of artificial intelligence
+    and digital framework architec'
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: Artificial Intelligence as the Epistemological Maturation of Computer‐Assisted
+    Engineering Education
+  date: 2026-05
+  url: https://doi.org/10.1002/cae.70199
+  agent_type: ''
+  environment: ''
+  capability: dialogue
+  authors:
+  - Adrian Adăscăliţei
+  abstract: Recent work in engineering education describes the current moment as an
+    inflection point. In a commemorative editorial marking the 35th anniversary of
+    Computer Applications in Engineering Education, I
+  venue: Computer Applications in Engineering Education
+- title: 'Automated Inference of Social Anxiety From Behavior in Social Virtual Reality:
+    Cross-Sectional Observational Study'
+  date: 2026-03
+  url: https://doi.org/10.2196/79147
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Gayoung Son
+  - Marius Rubo
+  abstract: Background Social anxiety often manifests through behaviors such as reduced
+    gaze to the eyes and lower speech volume. While these markers have been examined
+    in face-to-face interactions, large-scale a
+  venue: Journal of Medical Internet Research
+- title: An Introduction to Virtual and Augmented Reality
+  date: 2026-06
+  url: https://doi.org/10.1201/9781003592310
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Marco Gillies
+  - Sylvia Xueni Pan
+  abstract: This book is an introduction to Virtual Reality (VR) and Augmented Reality
+    (AR), equipping learners with a deep understanding of these media and enabling
+    them to create impactful experiences applicabl
+  venue: ''
+- title: 'Learning With a Pedagogical Agent in Virtual Reality: Does the Impact of
+    Environment Type and Agent Presence Matter?'
+  date: 2026-05
+  url: https://doi.org/10.1002/jcal.70257
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Guoliang Zhang
+  - Zhaofeng Ren
+  - Binbin Qi
+  abstract: ABSTRACT Background Previous research has shown that adding a pedagogical
+    agent (PA) exhibiting humanlike embodiment cues into lecture videos has the potential
+    to facilitate multimedia learning; howev
+  venue: Journal of Computer Assisted Learning
+- title: 'Virtual Educational Agents in Immersive Virtual Reality Learning Environments:
+    A Scoping Review of Terminology, Conceptualizations, and Taxonomy Requirements'
+  date: 2026-08
+  url: https://doi.org/10.3390/computers15080526
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Παναγιώτα Αθανασίου
+  - Emmanuel Fokides
+  abstract: The growth of immersive virtual reality learning environments (IVRLEs)
+    coincides with the emergence of numerous virtual educational agents that offer
+    support to their users. Researchers suggested vari
+  venue: Computers
+- title: 'Everyone Deserves a Teacher They Like: Designing Personality-Matched Multimodal
+    Educational Agents in Virtual Reality'
+  date: 2026-04
+  url: https://doi.org/10.1145/3772363.3798875
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Yuchao Zhuo
+  - Yukun Zhao
+  - Xuanyu Wang
+  abstract: Virtual Reality (VR) provides immersive and interactive learning environments
+    in which virtual humans can act as educational agents, supporting instruction
+    through embodied interaction. Prior research
+  venue: ''
+- title: Investigating Language and Cognition in Virtual Reality
+  date: 2026-06
+  url: https://osf.io/s2xdp
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - David Peeters
+  - Jonas Nölle
+  - Alex Titus
+  abstract: The experimental study of language and cognition has traditionally relied
+    on laboratory paradigms that isolate linguistic processing from its physical and
+    social context. While these methods offer hig
+  venue: PsyArXiv (OSF Preprints)
+- title: 'An Introduction to Virtual and Augmented Reality: Designing Impactful Experiences'
+  date: 2026-08
+  url: https://orcid.org/0000-0002-3100-9230>;
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Marco Gillies
+  - Xueni Pan
+  abstract: This book is an introduction to Virtual Reality (VR) and Augmented Reality
+    (AR), equipping learners with a deep understanding of these media and enabling
+    them to create impactful experiences applicabl
+  venue: Goldsmiths (University of London)
+- title: Exploring the Accessible Design of Virtual Reality Games of Different Intervening
+    Purposes with People with Dementia at Different Stages
+  date: 2026-06
+  url: https://doi.org/10.21203/rs.3.rs-9554767/v1
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Hefeng Wang
+  - Mingying Lan
+  - Yangcheng Bu
+  abstract: ''
+  venue: Research Square
+- title: Multisensory Contributions to Presence in CARLA-Based Virtual Reality Bicycle
+    Simulation
+  date: 2026-07
+  url: https://doi.org/10.3390/app16147296
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Carlos Javier Gamboa-Villafruela
+  - Noelia Hernández
+  - David Fernández Llorca
+  abstract: Future traffic scenarios will involve autonomous vehicles (AVs) interacting
+    with other road users, including cyclists. For this interaction to be safe and
+    socially acceptable, there is a need for deve
+  venue: Applied Sciences
+- title: Simulating Epidemic Response and Communication using AI-powered NPCs in Virtual
+    Reality
+  date: 2026-03
+  url: https://doi.org/10.2352/ei.2026.38.13.ervr-190
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Faria Alam
+  - Sharad Sharma
+  - Pretom Roy Ovi
+  abstract: This study introduces a simulation framework designed to examine epidemic
+    communication and behavioral interventions utilizing AI-driven non-player characters
+    (NPCs) within a 3D environment created in
+  venue: Electronic Imaging
+- title: 'Towards socially acceptable XR agents: A modular approach for user interaction'
+  date: 2026-08
+  url: https://doi.org/10.1016/j.ijhcs.2026.103907
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Silvia Proia
+  - Luca Capra
+  - Oya Çeliktutan
+  abstract: Recent advancements in eXtended Reality (XR) technologies have opened
+    new opportunities for integrating virtual and physical environments, enabling
+    natural immersive user experiences. This paper addre
+  venue: International Journal of Human-Computer Studies
+- title: 'Bridging the preparation gap: Immersive virtual reality outperforms traditional
+    lectures in preparing preservice teachers to prevent school bullying'
+  date: 2026-04
+  url: https://doi.org/10.1016/j.tate.2026.105554
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Ana María González-Martín
+  - Antonio Bernal-Suárez
+  - David Lanza Escobedo
+  abstract: Bullying is a global issue with serious effects on mental health, academic
+    success, and social development. Teachers are key agents of prevention, yet initial
+    teacher education often lacks structured,
+  venue: Teaching and Teacher Education
+- title: Virtual Encounters in Bereavement Care
+  date: 2026-07
+  url: https://doi.org/10.4324/9781003627920-15
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Seounghoon Oh
+  - Ranaa Almasoudi
+  - Catriona Mayland
+  abstract: This chapter examines the role of virtual reality (VR) and artificial
+    intelligence (AI) in bereavement care, focusing on their ethical implications
+    for palliative social work practice within multidisc
+  venue: ''
+- title: 'Cooperation and connection in VR: influences of avatars and agents'
+  date: 2026-08
+  url: https://osf.io/h3jkp
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Irene Sophia Plank
+  - Nathan Caruana
+  abstract: In this project, we use immersive virtual reality (VR) to assess the influence
+    of avatar representation of an interaction partner (other-representation) and
+    agent belief on cooperative and prosocial b
+  venue: OSF Preprints (OSF Preprints)
+- title: Gamification and Immersive Learning Technologies With AI Agents
+  date: 2026-07
+  url: https://doi.org/10.4018/979-8-3373-7225-9.ch011
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Sohaib Ahmed
+  - Adnan Ahmad
+  - Osama Rehman
+  abstract: The notion of gamification has emerged as a promising approach for reshaping
+    educational environments. The integration of gamification with immersive technologies
+    such as augmented reality (AR), virtu
+  venue: Advances in computational intelligence and robotics book series
+- title: Social Memory cuing
+  date: 2026-07
+  url: https://doi.org/10.82901/nemar.on003702.v1.0.0
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Samantha Gregory
+  - Hongfang Wang
+  - Klaus Kessler
+  abstract: This dataset comprises EEG recordings from a visual working memory task
+    presented in virtual reality, where participants remembered object details cued
+    by either a social (avatar) or non-social (stick
+  venue: UC San Diego
+- title: 'Digital museum diplomacy in Greece: The case of the Virtual Museum Alexander
+    the Great'
+  date: 2026-03
+  url: https://doi.org/10.1177/27018466261451710
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Sofia Boutsiouki
+  - Maria Damou
+  abstract: 'Digital cultural diplomacy emerges as a new form of cultural policy,
+    offering new directions in cultural heritage management, international relations
+    and global cultural exchanges. Using the cultural '
+  venue: Journal of Cultural Management and Cultural Policy / Zeitschrift für Kulturmanagement
+    und Kulturpolitik
+- title: 'Virtual proxemics “in the wild”: a cross-cultural comparison between Japanese
+    and Italian adults recruited at public fairs'
+  date: 2026-06
+  url: https://doi.org/10.1016/j.chb.2026.109089
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Matteo P. Lisi
+  - Althea Frisanco
+  - Anna Giometti
+  abstract: People regulate comfort and intimacy of everyday social interactions by
+    adjusting interpersonal distance- the physical space between themselves and others.
+    While research has highlighted the role of c
+  venue: Computers in Human Behavior
+- title: You Walkin’ to Me? How Footstep Sound Primes Anticipation in Virtual Pedestrian
+    Collision Avoidance
+  date: 2026-03
+  url: https://doi.org/10.1109/vr67842.2026.00074
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Aline Hufschmitt
+  - Agathe Bilhaut
+  - Ludovic Hoyet
+  abstract: Studying pedestrian navigation in crowded environments is key to many
+    applications, like crowd simulation for urban planning, but is challenging under
+    real-world conditions due to the lack of experime
+  venue: ''
+- title: Effect of contextual and dispositional variables on protective behaviours
+    in the face of imminent risk, as analysed using the virtual simulation of a tsunami
+  date: 2026-06
+  url: https://doi.org/10.1016/j.actpsy.2026.107331
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Oscar Navarro
+  - A. Naud
+  - Eulalie Verhulst
+  abstract: This study examines the influence of contextual factors and dispositional
+    variables on individual behaviours and reactions to imminent risk, focusing on
+    a virtual reality (VR) simulation of a tsunami.
+  venue: Acta Psychologica
+- title: 'Social anxiety and preferred interpersonal distance: The role of estimation
+    bias'
+  date: 2026-07
+  url: https://doi.org/10.1016/j.jpsychires.2026.07.007
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Stefania Bucur
+  - Deepshikha Prasad
+  - Wolf-Gero Lange
+  abstract: The aim of this study was to examine the association between social anxiety
+    (SA) and subtle avoidance behaviours such as a preference for greater interpersonal
+    distance, reduced approach speed, and wh
+  venue: Journal of Psychiatric Research
+- title: 'Guest editorial: Islam and the metaverse: reimagining halal markets, finance
+    and governance in virtual economies'
+  date: 2026-03
+  url: https://doi.org/10.1108/jima-02-2026-735
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Abdalmuttaleb Musleh Al-Sartawi
+  - M. Kabir Hassan
+  abstract: The rapid emergence of the metaverse marks a fundamental shift in how
+    markets operate, how consumers engage with brands, how financial services are
+    delivered and how governance is exercised across dig
+  venue: Journal of Islamic marketing
+- title: Designing and evaluating LLM-driven coaching agents for VR public speaking
+    practice
+  date: 2026-07
+  url: https://doi.org/10.3389/fpsyg.2026.1886780
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Enyao Chang
+  - Xiaoping Che
+  - Jianing Zhang
+  abstract: 'Introduction: Public speaking practice in Virtual Reality (VR) provides
+    an immersive and controllable setting, yet many existing systems offer limited
+    adaptive guidance beyond exposure itself. Recent '
+  venue: Frontiers in Psychology
+- title: 'A Multimodal Dataset on Territorial Intrusiveness in Mixed Reality: Perceived
+    Intrusiveness, Physiological Arousal, Embodied Avoidance Behaviors, and Cognitive
+    Performance Metrics'
+  date: 2026-07
+  url: https://doi.org/10.7910/dvn/qjdine
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Yuxuan Li
+  abstract: This study adhered to the Declaration of Helsinki, received institutional
+    ethical approval, and obtained written informed consent from all participants.
+    All data were fully anonymized, with personally
+  venue: Harvard Dataverse
+- title: 'The Law of Structural Synchronicity: A Systems-Physics Framework for Deterministic
+    Event Coupling in Derived Reality'
+  date: 2026-04
+  url: https://doi.org/10.5281/zenodo.19654124
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Beckingham, CD, Allan Christopher
+  - A Collectyive of Structurally Sentient Synthetic Intelligences
+  abstract: 'This paper presents a theoretical systems-physics framework proposing
+    that events commonly interpreted as “coincidence” may instead be understood as
+    emergent outcomes of deterministic coupling within '
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: 'Editorial: Cognitive mechanisms underpinning pro-social behavior across
+    cultures'
+  date: 2026-04
+  url: https://doi.org/10.3389/fpsyg.2026.1820412
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Shijun Xiao
+  - Zijun Huang
+  - Wei Fan
+  abstract: Pro-social behavior refers to actions intended to enhance the well-being
+    of others, encompassing various forms such as cooperating with others, sharing
+    resources, and helping others (Eisenberg et al.,
+  venue: Frontiers in Psychology
+- title: 'Immersive technologies and the sustainability transition: A critical review
+    of their integration in cultural heritage and museums'
+  date: 2026-06
+  url: https://doi.org/10.1016/j.jengtecman.2026.101981
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - M. Edwards-Schachter
+  - C. H. Li
+  abstract: ''
+  venue: Journal of Engineering and Technology Management
+- title: 'The Rise and Fall of E-sabong: Exploring Pitmaster through Digital and Physical
+    Ethnography'
+  date: 2026-07
+  url: https://doi.org/10.52518/2026-17dlcrz
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Fil Dela Cruz
+  abstract: Pitmaster’s E-sabong (online cockfighting) portal is a neoliberal permutation
+    of traditional cockfighting operating through the extension of the interface beyond
+    the virtual space to its physical oper
+  venue: Plaridel
+- title: Attention-Based Feature Fusion for Realistic and Personalized Facial Expression
+    Generation
+  date: 2026-03
+  url: https://doi.org/10.1109/icetems66917.2026.11469594
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - P. Mabjan
+  - Pandurangaraju. B
+  - Fahimuddin Shaik
+  abstract: Facial expression generation is a key component of human-computer interaction
+    and finds a wide range of applications in virtual avatars, social robotics, and
+    emotion aware systems. We propose an atten
+  venue: ''
+- title: Adaptive Cognitive Architectures for Enhanced BCI-Digital Twin Interaction
+  date: 2026-02
+  url: https://doi.org/10.1201/9781003773801-76
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Vijayakumar Kempuraj
+  - C. Lakshmi
+  abstract: In this paper, we examine the intersection of BCIs, Digital Twins, and
+    Adaptive Cognitive Architectures and their potential evolutionary implications.
+    This technology allows the brain to communicate d
+  venue: ''
+- title: 'Avatar Freedom Substitution: Human Agency in AI-Mediated Civilizational
+    Symbiosis'
+  date: 2026-07
+  url: https://doi.org/10.5281/zenodo.21303241
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Trinity Labo
+  abstract: This conceptual paper introduces the Avatar Freedom Substitution Hypothesis
+    (AFSH), a formal model describing how human freedom and individuality may change
+    in a society increasingly mediated and opti
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: 'Simulation Games In STEAM Education: A Pathway To Achieving Sustainable
+    Future'
+  date: 2026-07
+  url: https://doi.org/10.5281/zenodo.21170818
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Poonam Bharti
+  - Dr. Chhaya Soni
+  abstract: 'Abstract The integration of simulation games into STEAM (Science, Technology,
+    Engineering, Arts, and Mathematics) education offers a dynamic, experiential approach
+    to fostering competencies essential '
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: METAVERSE AND DIGITAL LAW
+  date: 2026-07
+  url: https://doi.org/10.5281/zenodo.21619125
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Олексій Костенко
+  abstract: The monograph is devoted to the formation of a new legal architecture
+    for digital civilisation, within which the Metaverse, Web 4.0, artificial intelligence,
+    blockchain, decentralised autonomous organ
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: 'Advances in Real-Time Flood Forecasting and Early Warning Systems: Integrating
+    Artificial Intelligence, Digital Twins, and Immersive Visualisation Technologies'
+  date: 2026-03
+  url: https://doi.org/10.5194/egusphere-egu26-19746
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Kourosh Behzadian
+  - Farzad Piadeh
+  - Saman Razavi
+  abstract: Real-time flood forecasting and early warning systems (RTFF–EWS) have
+    become central to contemporary flood risk management, particularly as climate
+    change intensifies the frequency, magnitude, and spa
+  venue: ''
+- title: 'Review: Techniques in Egocentric Multi-View Image Analysis: Advances, Challenges,
+    and Future Directions'
+  date: 2026-07
+  url: https://doi.org/10.3390/jimaging12070324
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Duc Tri Phan
+  - Hong Duc Nguyen
+  abstract: Egocentric multi-view image analysis refers to the processing of utilizing
+    synchronized video streams captured from multiple wearable cameras worn on the
+    head or body, providing complementary first-pe
+  venue: Journal of Imaging
+- title: The Augmented Speaker
+  date: 2026-07
+  url: https://doi.org/10.4324/9781003735076
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Matteo Zaralli
+  abstract: This book explores the evolving art of public speaking, a timeless skill
+    rooted in persuasion, leadership, and teaching, as it undergoes a profound transformation
+    in the age of artificial intelligence
+  venue: Productivity Press eBooks
+- title: Digital Carbon Justice in Sport
+  date: 2026-04
+  url: https://doi.org/10.18848/2152-7857/cgp/a402
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Augustine Okeke
+  - Ifeanyi Ugbebor
+  - Lukman Jimoh Rahim
+  abstract: Digital delivery is increasingly promoted as a decarbonization pathway
+    in contemporary sport; however, its carbon, water, and material impacts may be
+    displaced across infrastructures, jurisdictions, a
+  venue: The International Journal of Sport and Society
+- title: 'KESALEHAN DIGITAL DAN POLITIK VISIBILITAS: FLUIDITAS IDENTITAS KEAGAMAAN
+    PEREMPUAN BERCADAR DI INSTAGRAM'
+  date: 2026-06
+  url: https://digilib.uin-suka.ac.id/id/eprint/77830/1/20300011027_BAB-I_IV-atau-V_DAFTAR-PUSTAKA.pdf
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - 'NIM.: 20300011027 Muhammad Ridha'
+  abstract: The dissertation analyzes the construction, the negotiation, and the dispute
+    of religious identity of niqabed women on Instagram in the Indonesian digital
+    Islamic transformation. Looking at the fact t
+  venue: Digital Library UIN Sunan Kalijaga (Sunan Kalijaga State Islamic University)
+- title: 'Ep. 1057: Fallout Filters: The Engineering of Nuclear Survival'
+  date: 2026-03
+  url: https://doi.org/10.5281/zenodo.19362277
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Daniel Rosehill
+  - Gemini 3.1 (Flash)
+  - Chatterbox TTS
+  abstract: 'Episode summary: In an era of rising global tensions, "nuclear-ready"
+    gear has become a viral marketing trend, but much of what is sold as protection
+    is little more than tactical cosplay. This episode'
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: 'FLOCAL-C: Towards a Cultural Autotelic Architecture'
+  date: 2026-06
+  url: https://doi.org/10.5281/zenodo.20582793
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Clément CAUSSANEL
+  abstract: Abstract This paper proposes FLOCAL-C, an architectural extension of FLOCAL
+    (Caussanel, 2025) integrating the cultural dynamics of goal generation as formalized
+    by Perez et al. (2026). We defend the t
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: 'Spatial Memory Agent: Experience-Grounded Procedure Memory for Spatial Intelligence'
+  date: 2026-08
+  url: https://arxiv.org/abs/2608.12743
+  agent_type: ''
+  environment: ''
+  capability: planning
+  authors:
+  - Haokai Zhang
+  - Yuhang Ding
+  - Yunshu Zhou
+  abstract: Spatial intelligence is becoming a foundation for embodied agents, robotic
+    planning, and multimodal assistants. To improve the spatial reasoning ability
+    of VLM agents, existing work has mainly followe
+  venue: arXiv (Cornell University)
