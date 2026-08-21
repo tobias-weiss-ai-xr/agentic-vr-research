@@ -126865,3 +126865,58 @@ papers:
     planning, and multimodal assistants. To improve the spatial reasoning ability
     of VLM agents, existing work has mainly followe
   venue: arXiv (Cornell University)
+- title: The effects of personality congruence and conversational stance on human–agent
+    interaction in virtual reality
+  date: 2026-08
+  url: https://doi.org/10.1007/s10055-026-01463-7
+  agent_type: ''
+  environment: ''
+  capability: perception
+  authors:
+  - Gayun Suh
+  - Gun A. Lee
+  - Hyung-Jeong Yang
+  abstract: Abstract As Embodied Conversational Agents (ECAs) become central to fostering
+    social interactions in immersive environments, personalization has emerged as
+    a key factor in their effectiveness. Since i
+  venue: Virtual Reality
+- title: 'OPPORTUNITIES OF THE DIGITAL ENVIRONMENT: MODELING INTERCULTURAL CONTEXT
+    USING SOCIAL MEDIA, PODCASTS, VIRTUAL REALITY, AND ARTIFICIAL INTELLIGENCE TOOLS'
+  date: 2026-08
+  url: https://doi.org/10.5281/zenodo.21982307
+  agent_type: ''
+  environment: ''
+  capability: dialogue
+  authors:
+  - Eshmuratova Jamila
+  abstract: The article explores ways of creating an environment of real intercultural
+    communication in English classes using digital tools – social media, podcasts,
+    virtual reality and AI-based conversational ag
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: The Development and Application of Virtual Reality
+  date: 2026-08
+  url: https://doi.org/10.1201/9781003514480-1
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Chen Zhou
+  - Yuxin Zhang
+  abstract: Virtual Reality (VR) has dramatically reshaped the landscape of scientific
+    research in both cognitive science and engineering over the past decade, by offering
+    immersive, interactive, and precisely co
+  venue: ''
+- title: 'THRIVE: Therapeutic Humanoid Robot In Virtual Environment'
+  date: 2026-08
+  url: https://arxiv.org/abs/2608.14462
+  agent_type: ''
+  environment: ''
+  capability: social
+  authors:
+  - Jin Xu
+  - Yuping Chen
+  - Ayanna Howard
+  abstract: This paper presents THRIVE (Therapeutic Humanoid Robot In Virtual Environment),
+    an at-home rehabilitation platform that integrates a suite of virtual-reality
+    upper-body rehabilitation games, a real-ti
+  venue: arXiv (Cornell University)

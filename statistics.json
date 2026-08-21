@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "total_papers": 6215,
+    "total_papers": 6219,
     "generated_date": "2026-08",
     "taxonomy": {
       "categories": 7,
@@ -25,7 +25,7 @@
   },
   "by_subcategory": {
     "": 5086,
-    "unknown": 1129
+    "unknown": 1133
   },
   "by_year": {
     "1993": 1,
@@ -48,12 +48,12 @@
     "2023": 602,
     "2024": 1219,
     "2025": 2088,
-    "2026": 2042
+    "2026": 2046
   },
   "by_cell": {
     "planning/": 1809,
     "perception/": 1410,
-    "unknown/unknown": 1129,
+    "unknown/unknown": 1133,
     "navigation/": 727,
     "generative/": 637,
     "social/": 357,
@@ -62,12 +62,12 @@
   },
   "emerging_themes_12m": [
     {
-      "keyword": "opponent",
-      "papers": 24
-    },
-    {
       "keyword": "agentic",
       "papers": 196
+    },
+    {
+      "keyword": "opponent",
+      "papers": 24
     },
     {
       "keyword": "retrieval",
@@ -256,13 +256,6 @@
   },
   "keyword_bursts": [
     {
-      "keyword": "opponent",
-      "recent": 24,
-      "total": 28,
-      "burst_score": 1.74,
-      "recent_share": 0.0078
-    },
-    {
       "keyword": "agentic",
       "recent": 196,
       "total": 229,
@@ -270,11 +263,18 @@
       "recent_share": 0.0638
     },
     {
+      "keyword": "opponent",
+      "recent": 24,
+      "total": 28,
+      "burst_score": 1.73,
+      "recent_share": 0.0078
+    },
+    {
       "keyword": "retrieval",
       "recent": 103,
       "total": 142,
       "burst_score": 1.47,
-      "recent_share": 0.0336
+      "recent_share": 0.0335
     },
     {
       "keyword": "federated",
@@ -302,7 +302,7 @@
       "recent": 163,
       "total": 244,
       "burst_score": 1.35,
-      "recent_share": 0.0531
+      "recent_share": 0.053
     },
     {
       "keyword": "causal",
@@ -316,34 +316,34 @@
       "recent": 415,
       "total": 628,
       "burst_score": 1.34,
-      "recent_share": 0.1352
+      "recent_share": 0.135
     },
     {
       "keyword": "multi-agent",
       "recent": 340,
       "total": 533,
       "burst_score": 1.29,
-      "recent_share": 0.1107
+      "recent_share": 0.1106
     },
     {
       "keyword": "policy",
       "recent": 197,
       "total": 310,
       "burst_score": 1.29,
-      "recent_share": 0.0642
+      "recent_share": 0.0641
     },
     {
       "keyword": "tool",
-      "recent": 225,
-      "total": 361,
+      "recent": 226,
+      "total": 362,
       "burst_score": 1.26,
-      "recent_share": 0.0733
+      "recent_share": 0.0735
     },
     {
       "keyword": "uncertainty",
       "recent": 56,
       "total": 91,
-      "burst_score": 1.25,
+      "burst_score": 1.24,
       "recent_share": 0.0182
     },
     {
@@ -354,22 +354,22 @@
       "recent_share": 0.0046
     },
     {
-      "keyword": "simulation",
-      "recent": 349,
-      "total": 586,
-      "burst_score": 1.21,
-      "recent_share": 0.1137
+      "keyword": "multimodal",
+      "recent": 359,
+      "total": 604,
+      "burst_score": 1.2,
+      "recent_share": 0.1168
     }
   ],
   "source_breakdown": {
-    "arxiv": 5508,
-    "doi": 590,
+    "arxiv": 5509,
+    "doi": 593,
     "other": 117
   },
   "venues": [
     {
       "name": "arXiv (Cornell University)",
-      "papers": 23
+      "papers": 24
     },
     {
       "name": "Lecture notes in computer science",
@@ -384,11 +384,11 @@
       "papers": 17
     },
     {
-      "name": "MED",
-      "papers": 15
+      "name": "Zenodo (CERN European Organization for Nuclear Research)",
+      "papers": 16
     },
     {
-      "name": "Zenodo (CERN European Organization for Nuclear Research)",
+      "name": "MED",
       "papers": 15
     },
     {
@@ -400,12 +400,12 @@
       "papers": 11
     },
     {
-      "name": "SSRN Electronic Journal",
+      "name": "Virtual Reality",
       "papers": 10
     },
     {
-      "name": "Virtual Reality",
-      "papers": 9
+      "name": "SSRN Electronic Journal",
+      "papers": 10
     },
     {
       "name": "Figshare",
@@ -452,7 +452,7 @@
       },
       {
         "cell": "unknown/unknown",
-        "papers": 1129
+        "papers": 1133
       },
       {
         "cell": "perception/",
@@ -467,8 +467,8 @@
       {
         "cell": "/",
         "total": 6,
-        "recent": 578,
-        "recent_share": 96.33
+        "recent": 582,
+        "recent_share": 97.0
       }
     ]
   },
@@ -533,5 +533,6 @@
       "name": "Yu-Xiong Wang",
       "papers": 3
     }
-  ]
+  ],
+  "last_openalex_fetch": "2026-08-21T15:18:47.792868"
 }
