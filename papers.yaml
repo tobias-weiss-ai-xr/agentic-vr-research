@@ -126920,3 +126920,253 @@ papers:
     an at-home rehabilitation platform that integrates a suite of virtual-reality
     upper-body rehabilitation games, a real-ti
   venue: arXiv (Cornell University)
+- title: 'Inverse Theory of Mind Modeling for Content Recommendation: From Web Browsing
+    to Dynamic Intelligent Interfaces'
+  date: 2026-08
+  url: https://arxiv.org/abs/2608.11354v1
+  category: ''
+  subcategory: ''
+  abstract: 'Modern recommender systems treat observed actions as reliable proxies
+    for user preferences, yet interactions often reflect exploration or comparison
+    rather than stable preference expression. As interfaces evolve from static layouts
+    toward generative UIs and immersive extended reality (XR), the need for deeper,
+    modality-agnostic user understanding grows: these adaptive environments must decide
+    not only what to present but where, when, how prominently, and most importantly
+    why a user acts. We propose an Inverse Theory of Mind (IToM) pipeline that reasons
+    backward from observed interactions to infer the beliefs, preferences, and decision-making
+    traits that explain behavior. The pipeline reconstructs each user''s decision
+    context, including what was chosen and what alternatives were available, applies
+    LLM-driven counterfactual reasoning to produce evidence-grounded natural-language
+    belief statements, and synthesizes these beliefs through multi-hypothesis abductive
+    inference into a structured user persona. We evaluate on the OPeRA dataset against
+    ground-truth personality assessments, attitudinal surveys, and interview-based
+    personas across four tasks: next action prediction, shopping attitude alignment,
+    Big Five personality inference, and held-out category prediction. Results show
+    that inferred personas match or exceed ground-truth personas and that multi-hypothesis
+    reasoning is essential for accurate personality prediction. We further demonstrate
+    cross-modal transferability with a persona-driven spatial banking application
+    on VisionOS.'
+- title: 'From Agent Behaviour to Agent-Friendly Documentation: An Empirical Study
+    of How Coding Agents Discover, Read, and Write Technical Documentation'
+  date: 2026-08
+  url: https://arxiv.org/abs/2608.20195v1
+  category: ''
+  subcategory: ''
+  abstract: 'Technical documentation is written for human developers, but an increasing
+    share of software changes is now authored by autonomous coding agents. Which documents
+    they consult, when, and what follows remain unknown. We conduct a behaviour-grounded
+    study of agent-documentation interaction across two public datasets: 557 agentic
+    coding sessions from SWE-chat, yielding 94,813 development events including 3,033
+    documentation interactions; and 33,097 agentic pull requests from AIDev, with
+    690,260 classified file-level change records. Four findings challenge current
+    documentation practice. First, agents'' documentation work is dominated by agent-facing
+    artefacts: instruction files and working notes account for 60.5% of all documentation
+    interactions, versus 10.6% for classical technical documentation and 1.3% for
+    API references. Second, the link between consultation and code editing is unresolved:
+    the adjacent transition probability is 0.002 and the unadjusted three-event lift
+    1.05, whereas a stage-adjusted model places it above unity (OR 1.33 [1.09, 1.62]);
+    documentation creation is elevated unadjusted (lift 1.67) but its adjusted interval
+    includes unity. Third, no explicit documentation-based validation sequence was
+    observed, and consultation is associated with less immediate testing (lift 0.23,
+    cluster CI 0.08-0.45; adjusted OR 0.39 [0.25, 0.60]). Fourth, consultation is
+    self-initiated (70.2%) far more often than failure-driven (7.5%), and documentation
+    trails code: among multi-commit pull requests changing both, code is touched first
+    4.7x more often. From these traces we derive a descriptive model of agent-documentation
+    interaction as a two-lobed cycle rather than a linear journey, and show that two
+    widely assumed properties of "agent-friendly" documentation - actionability and
+    verifiability - lack consistent behavioural support. We release our pipeline,
+    coding scheme, and event-level data.'
+- title: Simulation-Aware In-Context Policy Improvement for LLM-Aided Analog Layout
+    Refinement
+  date: 2026-08
+  url: https://arxiv.org/abs/2608.13767v1
+  category: ''
+  subcategory: ''
+  abstract: Analog IC layout design remains a labor-intensive iterative process dominated
+    by simulation-driven refinement. Although end-to-end layout generators accelerate
+    initial placement and routing, they still require experts to manually tune layout
+    optimization parameters with repeated post-layout simulations for stringent design
+    specifications. While Bayesian Optimization (BO) is widely adopted for parameter
+    tuning in analog IC design, at the layout level it typically requires hundreds
+    to thousands of evaluations, each involving costly parasitic extraction and post-layout
+    simulation, which makes it impractical. Recently, Large Language Models (LLMs)
+    have demonstrated potential in improving the sample efficiency of such simulation-driven
+    tuning. However, their restricted access to geometric layout context and design-specific
+    heuristics limits their ability to manipulate the layout optimization process.
+    In this paper, we propose a simulation-aware LLM multi-agent framework that performs
+    in-context policy improvement (ICPI) by iteratively updating layout optimization
+    parameters exposed by an analog layout generator through an act-observe-reflect
+    loop on compact structured layout representations. Experiments on real-world analog
+    circuits show that, with only tens of post-layout simulations, our approach improves
+    post-layout performance over the generator's built-in heuristics and BO-based
+    tuning method.
+- title: 'GAPL: Grounded Action-effect Policy Learning for LLM-Based Trajectory Planning'
+  date: 2026-08
+  url: https://arxiv.org/abs/2608.18254v1
+  category: ''
+  subcategory: ''
+  abstract: 'Trajectory planning for autonomous driving requires both high-level reasoning
+    and precise low-level control. Large Language Models (LLMs) offer semantic-rich
+    planning capabilities, however, their application is limited by hallucinated reasoning,
+    poor grounding in environment dynamics, and limited numerical precision in control.
+    We propose GAPL (Grounded Action-effect Policy Learning), a unified framework
+    that integrates LLM-based effect estimation, simulation-based effect grounding,
+    and policy optimization into a closed-loop system. GAPL consists of three modules:
+    (1) an LLM-based Effect Evaluator for structured multi-dimensional action-effect
+    estimation; (2) a Simulation-based Effect Grounder that predicts dynamics-consistent
+    effects from simulator rollouts; and (3) an Effect-Aware Decision Maker that grounds
+    LLM effect estimates against simulation via a distiller to guide Proximal Policy
+    Optimization (PPO)-based policy learning. Experiments on four Highway-env scenarios
+    demonstrate that GAPL consistently outperforms baselines, achieving average reductions
+    of {0.76, 0.86, 2.00} in collision rate, average displacement error (ADE), and
+    final displacement error (FDE), and an average reward gain of 1.44.'
+- title: Revisiting the "Push-T" Robot Manipulation Task with Agentic Robotics
+  date: 2026-08
+  url: https://arxiv.org/abs/2608.18227v1
+  category: ''
+  subcategory: ''
+  abstract: Push-T is an iconic benchmark for learning manipulation policies from
+    human demonstrations. The robot must use a single point of contact to push a T-shaped
+    block into a target pose. In this short paper, we revisit the Push-T task in the
+    context of emerging advances in Agentic Robotics where an LLM coding agent --
+    Claude Code with Fable 5 -- is prompted to create an algorithmic solution that
+    does not require any demonstration data. We study how effective the agentic coding
+    loop can solve the Push-T task, and compare the resulting code as policy with
+    the visuomotor imitation learning policy. Results suggest that the agent found
+    the 2D gym simulation online, and used sim experiments to learn push mechanics,
+    iteratively optimizing to achieve 100% success rate using 46% fewer steps than
+    the best diffusion policy trained with 200 human demonstrations. The coding agent
+    also solve extensions from T to the full alphabet (Push-A to Push-Z) using a self
+    generated curriculum and generated simulation code for the Franka and UR5 robot
+    arms in 3D cross-embodiment simulations with visual feedback. Videos, policies
+    and details will be posted online.
+- title: 'PROBE: Manipulation-Grounded Visual Question Answering with VLM Agents'
+  date: 2026-08
+  url: https://arxiv.org/abs/2608.17129v1
+  category: ''
+  subcategory: ''
+  abstract: 'Vision-language Models (VLMs) excel at 2D grounding, spatial reasoning
+    and agentic tool-based planning in static scenes. However, consider asking a home
+    robot "Is my medication still in the cabinet?" The answer may be physically hidden
+    behind a row of containers that must first be moved aside. Answering such questions
+    in real-world cluttered environments requires reasoning in dynamic scenes: distractors
+    must be manipulated to reveal occluded objects, and each action changes the scene
+    the model must reason over. We formalize this setting as Manipulation-Grounded
+    Visual Question Answering (MG-VQA) and introduce PROBE, a framework for benchmarking
+    and finetuning VLM agents on such tasks. We first develop PROBE-Sim, a high-fidelity
+    tabletop simulator with everyday objects and a robot manipulator equipped with
+    grasping and pushing tools. PROBE-Sim is used to create PROBE-Bench: an evaluation
+    suite of 150 tasks across 6 question types on cluttered tabletop scenes, where
+    a VLM perceives, picks up or pushes objects before answering. We observe consistent
+    trend across all frontier VLMs: agentic tool-based methods outperform their perception-only
+    baselines (8.0% on average) across all task types. We further design PROBE-Agent,
+    a finetuning recipe to distill successful trajectories from a powerful teacher
+    foundation model to a smaller open-weight model using a mixed data recipe that
+    encourages manipulation-efficient question answering. PROBE Agent finetuned models
+    outperform their off-the-shelf agent baseline (11.5% on average) and demonstrate
+    positive transfer to unseen objects and a held-out task. We validate sim-to-real
+    transfer by deploying PROBE-Agent finetuned policies in real-world tabletop environments.'
+- title: 'SkillComposer: Learning Reusable Skills for Natural-Language Robot Programming'
+  date: 2026-08
+  url: https://arxiv.org/abs/2608.14944v1
+  category: ''
+  subcategory: ''
+  abstract: Natural-language interfaces can lower the barrier to programming robots,
+    but existing systems struggle when users request complex tasks. While large language
+    models (LLMs) perform well with simple commands, they often struggle to generate
+    code for multi-step tasks, decompose high-level instructions, or reuse prior solutions.
+    We present SkillComposer, an interactive natural-language robot programming system
+    for simulation environments that continually learns reusable program abstractions.
+    SkillComposer uses a generate-test architecture in which an LLM iteratively generates
+    and revises robot programs before execution. Successful programs are stored and
+    processed by an online library-learning algorithm that compresses recurring function
+    sequences into reusable macro skills for future tasks. We evaluate SkillComposer
+    through ablation experiments and a user study with 12 participants to determine
+    its effectiveness on manipulation and robot caregiving tasks. The results show
+    that evaluator-guided generation and learned abstractions improve success rates
+    and usability while reducing user effort in natural-language robot programming.
+- title: 'DecoVLN: Decoupling Observation, Reasoning, and Correction for Vision-and-Language
+    Navigation'
+  date: 2026-03
+  url: https://arxiv.org/abs/2603.13133v3
+  category: ''
+  subcategory: ''
+  abstract: 'Vision-and-Language Navigation (VLN) requires agents to follow long-horizon
+    instructions and navigate complex 3D environments. However, existing approaches
+    face two major challenges: constructing an effective long-term memory bank and
+    overcoming the compounding errors problem. To address these issues, we propose
+    DecoVLN, an effective framework designed for robust streaming perception and closed-loop
+    control in long-horizon navigation. First, we formulate long-term memory construction
+    as an optimization problem and introduce adaptive refinement mechanism that selects
+    frames from a historical candidate pool by iteratively optimizing a unified scoring
+    function. This function jointly balances three key criteria: semantic relevance
+    to the instruction, visual diversity from the selected memory, and temporal coverage
+    of the historical trajectory. Second, to alleviate compounding errors, we introduce
+    a state-action pair-level corrective finetuning strategy. By leveraging geodesic
+    distance between states to precisely quantify deviation from the expert trajectory,
+    the agent collects high-quality state-action pairs in the trusted region while
+    filtering out the polluted data with low relevance. This improves both the efficiency
+    and stability of error correction. Extensive experiments demonstrate the effectiveness
+    of DecoVLN, and we have deployed it in real-world environments.'
+- title: 'SecMate: Multi-Agent Adaptive Cybersecurity Troubleshooting with Tri-Context
+    Personalization'
+  date: 2026-04
+  url: https://arxiv.org/abs/2604.26394v1
+  category: ''
+  subcategory: ''
+  abstract: Recent advances in large language models and agentic frameworks have enabled
+    virtual customer assistants (VCAs) for complex support. We present SecMate, a
+    multi-agent VCA for cybersecurity troubleshooting that integrates device, user,
+    and service specificity from conversational and device-level signals. Device specificity
+    is provided by a lightweight local diagnostic utility, while user specificity
+    relies on implicit proficiency inference and profile-aware troubleshooting. Service
+    specificity is achieved through a proactive, context-aware recommender. We evaluate
+    SecMate in a controlled study with 144 participants and 711 conversations. Device-level
+    evidence increased correct resolutions from about 50% to over 90% relative to
+    an LLM-only baseline, while step-by-step guidance improved pleasantness and reduced
+    user burden. The recommender achieved high relevance (MRR@1=0.75), and participants
+    showed strong willingness to substitute human IT support at costs well below human
+    benchmarks. We release the full code base and a richly annotated dataset to support
+    reproducible research on adaptive VCAs.
+- title: 'Talk is Cheap, Communication is Hard: Dynamic Grounding Failures and Repair
+    in Multi-Agent Negotiation'
+  date: 2026-05
+  url: https://arxiv.org/abs/2605.01750v2
+  category: ''
+  subcategory: ''
+  abstract: 'Grounding is the collaborative process of establishing mutual belief
+    sufficient for a communicative goal. While static grounding maps language to a
+    shared context, dynamic grounding requires agents to negotiate meaning across
+    turns. Current multi-agent Large Language Model (LLM) benchmarks largely emphasize
+    static, one-shot tasks, overlooking whether agents can repair grounding breakdowns
+    through interaction. We introduce an iterated multi-turn negotiation game where
+    two agents allocate shared resources to private projects with verifiable jointly
+    optimal outcomes. Although individual agents can identify Pareto-optimal allocations
+    in isolation, agent dyads consistently fail to reach them across models. We identify
+    four failure modes: (1) loss of shared interaction history, (2) stubborn anchoring
+    to early proposals, (3) defaulting to equal splits over reward-maximizing coordination,
+    and (4) referential binding errors across turns. Our baselines show that the coordination
+    gap is not explained by individual reasoning limits or insufficient information
+    exchange alone. Instead, the bottleneck lies in dynamic grounding: joint plan
+    formation, commitment, and execution.'
+- title: 'From Flat Logs to Causal Graphs: Hierarchical Failure Attribution for LLM-based
+    Multi-Agent Systems'
+  date: 2026-02
+  url: https://arxiv.org/abs/2602.23701v1
+  category: ''
+  subcategory: ''
+  abstract: LLM-powered Multi-Agent Systems (MAS) have demonstrated remarkable capabilities
+    in complex domains but suffer from inherent fragility and opaque failure mechanisms.
+    Existing failure attribution methods, whether relying on direct prompting, costly
+    replays, or supervised fine-tuning, typically treat execution logs as flat sequences.
+    This linear perspective fails to disentangle the intricate causal links inherent
+    to MAS, leading to weak observability and ambiguous responsibility boundaries.
+    To address these challenges, we propose CHIEF, a novel framework that transforms
+    chaotic trajectories into a structured hierarchical causal graph. It then employs
+    hierarchical oracle-guided backtracking to efficiently prune the search space
+    via sybthesized virtual oracles. Finally, it implements counterfactual attribution
+    via a progressive causal screening strategy to rigorously distinguish true root
+    causes from propagated symptoms. Experiments on Who&amp;When benchmark show that
+    CHIEF outperforms eight strong and state-of-the-art baselines on both agent- and
+    step-level accuracy. Ablation studies further confirm the critical role of each
+    proposed module.

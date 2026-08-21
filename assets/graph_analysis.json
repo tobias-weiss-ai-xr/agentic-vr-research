@@ -3,20 +3,20 @@
   {
    "id": "",
    "name": "",
-   "count": 6,
+   "count": 17,
    "trajectory": {
     "2025": 2,
-    "2026": 4
+    "2026": 15
    },
    "momentum": {
     "id": "",
     "name": "",
-    "total": 6,
-    "recent": 6,
+    "total": 17,
+    "recent": 17,
     "prior": 0,
     "growth_pct": null,
     "recent_share": 1.0,
-    "papers_per_month": 0.5,
+    "papers_per_month": 1.4,
     "score": 100.0
    }
   },
@@ -188,7 +188,7 @@
   {
    "id": "",
    "name": "",
-   "count": 5086
+   "count": 5097
   },
   {
    "id": "unknown",
@@ -22594,7 +22594,7 @@
   ],
   [
    "2026-02",
-   "dialogue",
+   "",
    ""
   ],
   [
@@ -22609,6 +22609,11 @@
   ],
   [
    "2026-02",
+   "dialogue",
+   ""
+  ],
+  [
+   "2026-02",
    "generative",
    ""
   ],
@@ -23475,6 +23480,11 @@
   [
    "2026-02",
    "social",
+   ""
+  ],
+  [
+   "2026-03",
+   "",
    ""
   ],
   [
@@ -25289,6 +25299,11 @@
   ],
   [
    "2026-04",
+   "",
+   ""
+  ],
+  [
+   "2026-04",
    "dialogue",
    ""
   ],
@@ -26669,27 +26684,7 @@
   ],
   [
    "2026-05",
-   "dialogue",
-   ""
-  ],
-  [
-   "2026-05",
-   "dialogue",
-   ""
-  ],
-  [
-   "2026-05",
-   "dialogue",
-   ""
-  ],
-  [
-   "2026-05",
-   "dialogue",
-   ""
-  ],
-  [
-   "2026-05",
-   "dialogue",
+   "",
    ""
   ],
   [
@@ -26714,6 +26709,31 @@
   ],
   [
    "2026-05",
+   "dialogue",
+   ""
+  ],
+  [
+   "2026-05",
+   "dialogue",
+   ""
+  ],
+  [
+   "2026-05",
+   "dialogue",
+   ""
+  ],
+  [
+   "2026-05",
+   "dialogue",
+   ""
+  ],
+  [
+   "2026-05",
+   "dialogue",
+   ""
+  ],
+  [
+   "2026-05",
    "generative",
    ""
   ],
@@ -31060,6 +31080,41 @@
   [
    "2026-07",
    "social",
+   ""
+  ],
+  [
+   "2026-08",
+   "",
+   ""
+  ],
+  [
+   "2026-08",
+   "",
+   ""
+  ],
+  [
+   "2026-08",
+   "",
+   ""
+  ],
+  [
+   "2026-08",
+   "",
+   ""
+  ],
+  [
+   "2026-08",
+   "",
+   ""
+  ],
+  [
+   "2026-08",
+   "",
+   ""
+  ],
+  [
+   "2026-08",
+   "",
    ""
   ],
   [
@@ -31328,10 +31383,10 @@
  "keyword_bursts": [
   {
    "keyword": "agentic",
-   "recent": 196,
-   "total": 229,
+   "recent": 200,
+   "total": 233,
    "burst_score": 1.73,
-   "recent_share": 0.0638
+   "recent_share": 0.0648
   },
   {
    "keyword": "opponent",
@@ -31344,71 +31399,78 @@
    "keyword": "retrieval",
    "recent": 103,
    "total": 142,
-   "burst_score": 1.47,
-   "recent_share": 0.0335
+   "burst_score": 1.46,
+   "recent_share": 0.0334
+  },
+  {
+   "keyword": "memory",
+   "recent": 193,
+   "total": 277,
+   "burst_score": 1.41,
+   "recent_share": 0.0626
   },
   {
    "keyword": "federated",
    "recent": 7,
    "total": 10,
-   "burst_score": 1.42,
-   "recent_share": 0.0023
-  },
-  {
-   "keyword": "memory",
-   "recent": 192,
-   "total": 276,
    "burst_score": 1.41,
-   "recent_share": 0.0625
+   "recent_share": 0.0023
   },
   {
    "keyword": "scalable",
    "recent": 137,
    "total": 198,
    "burst_score": 1.4,
-   "recent_share": 0.0446
+   "recent_share": 0.0444
   },
   {
    "keyword": "world model",
    "recent": 163,
    "total": 244,
    "burst_score": 1.35,
-   "recent_share": 0.053
+   "recent_share": 0.0528
   },
   {
    "keyword": "causal",
-   "recent": 54,
-   "total": 81,
+   "recent": 55,
+   "total": 82,
    "burst_score": 1.35,
-   "recent_share": 0.0176
+   "recent_share": 0.0178
   },
   {
    "keyword": "benchmark",
-   "recent": 415,
-   "total": 628,
+   "recent": 420,
+   "total": 633,
    "burst_score": 1.34,
-   "recent_share": 0.135
+   "recent_share": 0.1361
   },
   {
    "keyword": "multi-agent",
-   "recent": 340,
-   "total": 533,
+   "recent": 344,
+   "total": 537,
    "burst_score": 1.29,
-   "recent_share": 0.1106
+   "recent_share": 0.1115
   },
   {
    "keyword": "policy",
-   "recent": 197,
-   "total": 310,
+   "recent": 200,
+   "total": 313,
    "burst_score": 1.29,
-   "recent_share": 0.0641
+   "recent_share": 0.0648
   },
   {
    "keyword": "tool",
-   "recent": 226,
-   "total": 362,
+   "recent": 227,
+   "total": 363,
    "burst_score": 1.26,
-   "recent_share": 0.0735
+   "recent_share": 0.0736
+  },
+  {
+   "keyword": "bayesian",
+   "recent": 15,
+   "total": 24,
+   "burst_score": 1.26,
+   "recent_share": 0.0049
   },
   {
    "keyword": "uncertainty",
@@ -31418,18 +31480,11 @@
    "recent_share": 0.0182
   },
   {
-   "keyword": "bayesian",
-   "recent": 14,
-   "total": 23,
-   "burst_score": 1.23,
-   "recent_share": 0.0046
-  },
-  {
-   "keyword": "multimodal",
-   "recent": 359,
-   "total": 604,
-   "burst_score": 1.2,
-   "recent_share": 0.1168
+   "keyword": "simulation",
+   "recent": 353,
+   "total": 590,
+   "burst_score": 1.21,
+   "recent_share": 0.1144
   }
  ]
 }
