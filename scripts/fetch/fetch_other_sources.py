@@ -309,8 +309,8 @@ def append_to_yaml(yaml_path, new_papers):
             "title": e["title"],
             "date": clamp_future_date(e.get("date", "")),
             "url": e["url"],
-            "agent_type": e.get("agent_type", "planning-agent"),
-            "environment": e.get("environment", "simulated"),
+            "category": e["category"],
+            "subcategory": e["subcategory"],
             "authors": e.get("authors", []),
         }
         if e.get("abstract"):
@@ -350,9 +350,15 @@ def main():
     with open(config_path) as f:
         queries = yaml.safe_load(f) or []
 
-    # agentic-vr doesn't use category/subcategory — uses agent_type/environment
-    # Skip repo-specific classify_subcategory
-    print("Using built-in classify_subcategory (agentic-vr mode)", flush=True)
+    # Try to import repo-specific classify_subcategory if available
+    repo_fetch = BASE / "scripts" / "fetch" / "fetch_new_papers.py"
+    try:
+        sys.path.insert(0, str(repo_fetch.parent))
+        from fetch_new_papers import classify_subcategory as _repo_cls  # noqa
+        classify_subcategory = _repo_cls
+        print("Using repo-specific classify_subcategory", flush=True)
+    except ImportError:
+        print("Using built-in classify_subcategory", flush=True)
 
     # Use local papers.yaml if --local flag is set
     if args.local:
@@ -384,10 +390,9 @@ def main():
                 continue
             if is_dup(e, by_id, titles_lower):
                 continue
-            # agentic-vr: map to agent_type instead of category
-            if category:
-                e["agent_type"] = category
-            e["environment"] = hint or "simulated"
+            e["category"] = category
+            e["subcategory"] = (hint or classify_subcategory(
+                e["title"], e.get("abstract", "")))
             all_new.append(e)
             doi = e.get("doi", "")
             if doi:
@@ -412,7 +417,7 @@ def main():
             print("No new papers to add.", flush=True)
 
     from collections import Counter
-    cats = Counter(e.get("agent_type", "?") for e in all_new)
+    cats = Counter(e["category"] for e in all_new)
     for c, n in cats.most_common():
         print(f"  {c}: +{n}")
 
