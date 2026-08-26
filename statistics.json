@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "total_papers": 7006,
+    "total_papers": 7019,
     "generated_date": "2026-08",
     "taxonomy": {
       "categories": 8,
@@ -16,7 +16,7 @@
   },
   "by_category": {
     "": 17,
-    "agentic-vr": 776,
+    "agentic-vr": 789,
     "dialogue": 140,
     "generative": 637,
     "navigation": 727,
@@ -30,10 +30,10 @@
     "development": 9,
     "evaluation": 26,
     "experiment": 4,
-    "method": 366,
+    "method": 371,
     "survey": 3,
     "systems": 32,
-    "theory": 270,
+    "theory": 278,
     "unknown": 1133
   },
   "by_year": {
@@ -57,7 +57,7 @@
     "2023": 602,
     "2024": 1219,
     "2025": 2088,
-    "2026": 2833
+    "2026": 2846
   },
   "by_cell": {
     "planning/": 1809,
@@ -65,9 +65,9 @@
     "unknown/unknown": 1133,
     "navigation/": 727,
     "generative/": 637,
-    "agentic-vr/method": 366,
+    "agentic-vr/method": 371,
     "social/": 357,
-    "agentic-vr/theory": 270,
+    "agentic-vr/theory": 278,
     "dialogue/": 140,
     "agentic-vr/application": 66,
     "agentic-vr/systems": 32,
@@ -80,11 +80,11 @@
   "emerging_themes_12m": [
     {
       "keyword": "immersion",
-      "papers": 180
+      "papers": 183
     },
     {
       "keyword": "presence",
-      "papers": 222
+      "papers": 225
     },
     {
       "keyword": "mixed",
@@ -96,15 +96,19 @@
     },
     {
       "keyword": "simulation",
-      "papers": 579
+      "papers": 582
     },
     {
       "keyword": "augmented",
-      "papers": 346
+      "papers": 354
     },
     {
       "keyword": "computer",
-      "papers": 278
+      "papers": 280
+    },
+    {
+      "keyword": "reality",
+      "papers": 827
     },
     {
       "keyword": "spatial",
@@ -112,11 +116,7 @@
     },
     {
       "keyword": "virtual",
-      "papers": 917
-    },
-    {
-      "keyword": "reality",
-      "papers": 815
+      "papers": 924
     }
   ],
   "momentum": [
@@ -178,12 +178,12 @@
     {
       "id": "agentic-vr",
       "name": "Agentic Vr",
-      "total": 776,
-      "recent": 776,
+      "total": 789,
+      "recent": 789,
       "prior": 0,
       "growth_pct": null,
       "recent_share": 1.0,
-      "papers_per_month": 64.7,
+      "papers_per_month": 65.8,
       "score": 100.0
     },
     {
@@ -215,7 +215,7 @@
       "2026": 15
     },
     "agentic-vr": {
-      "2026": 776
+      "2026": 789
     },
     "dialogue": {
       "2021": 2,
@@ -288,119 +288,119 @@
   "keyword_bursts": [
     {
       "keyword": "immersion",
-      "recent": 180,
-      "total": 190,
+      "recent": 183,
+      "total": 193,
       "burst_score": 1.72,
-      "recent_share": 0.0466
+      "recent_share": 0.0472
     },
     {
       "keyword": "presence",
-      "recent": 222,
-      "total": 264,
+      "recent": 225,
+      "total": 267,
       "burst_score": 1.53,
-      "recent_share": 0.0575
+      "recent_share": 0.0581
     },
     {
       "keyword": "mixed",
       "recent": 153,
       "total": 201,
       "burst_score": 1.38,
-      "recent_share": 0.0396
+      "recent_share": 0.0395
     },
     {
       "keyword": "computing",
       "recent": 100,
       "total": 139,
-      "burst_score": 1.31,
-      "recent_share": 0.0259
+      "burst_score": 1.3,
+      "recent_share": 0.0258
     },
     {
       "keyword": "simulation",
-      "recent": 579,
-      "total": 816,
+      "recent": 582,
+      "total": 819,
       "burst_score": 1.29,
-      "recent_share": 0.15
+      "recent_share": 0.1502
     },
     {
       "keyword": "augmented",
-      "recent": 346,
-      "total": 493,
-      "burst_score": 1.27,
-      "recent_share": 0.0896
+      "recent": 354,
+      "total": 501,
+      "burst_score": 1.28,
+      "recent_share": 0.0914
     },
     {
       "keyword": "computer",
-      "recent": 278,
-      "total": 409,
+      "recent": 280,
+      "total": 411,
       "burst_score": 1.23,
-      "recent_share": 0.072
+      "recent_share": 0.0723
+    },
+    {
+      "keyword": "reality",
+      "recent": 827,
+      "total": 1233,
+      "burst_score": 1.22,
+      "recent_share": 0.2135
     },
     {
       "keyword": "spatial",
       "recent": 590,
       "total": 875,
       "burst_score": 1.22,
-      "recent_share": 0.1528
+      "recent_share": 0.1523
     },
     {
       "keyword": "virtual",
-      "recent": 917,
-      "total": 1372,
+      "recent": 924,
+      "total": 1379,
       "burst_score": 1.21,
-      "recent_share": 0.2375
-    },
-    {
-      "keyword": "reality",
-      "recent": 815,
-      "total": 1221,
-      "burst_score": 1.21,
-      "recent_share": 0.2111
+      "recent_share": 0.2385
     },
     {
       "keyword": "interaction",
-      "recent": 865,
-      "total": 1330,
+      "recent": 871,
+      "total": 1336,
       "burst_score": 1.18,
-      "recent_share": 0.224
+      "recent_share": 0.2248
     },
     {
       "keyword": "training",
-      "recent": 653,
-      "total": 1042,
+      "recent": 655,
+      "total": 1044,
       "burst_score": 1.14,
       "recent_share": 0.1691
     },
     {
       "keyword": "environment",
-      "recent": 1250,
-      "total": 2081,
+      "recent": 1254,
+      "total": 2085,
       "burst_score": 1.09,
-      "recent_share": 0.3238
+      "recent_share": 0.3237
     },
     {
       "keyword": "embodied",
       "recent": 672,
       "total": 1137,
       "burst_score": 1.07,
-      "recent_share": 0.174
+      "recent_share": 0.1735
     },
     {
       "keyword": "agent",
-      "recent": 1709,
-      "total": 2917,
+      "recent": 1718,
+      "total": 2926,
       "burst_score": 1.06,
-      "recent_share": 0.4426
+      "recent_share": 0.4435
     }
   ],
   "source_breakdown": {
     "arxiv": 5569,
-    "doi": 1243,
-    "other": 194
+    "doi": 1255,
+    "other": 195
   },
   "venues": [
     {
       "name": "Zenodo (CERN European Organization for Nuclear Research)",
-      "papers": 80
+      "papers": 82
     },
     {
       "name": "arXiv (Cornell University)",
@@ -420,7 +420,7 @@
     },
     {
       "name": "Figshare",
-      "papers": 21
+      "papers": 25
     },
     {
       "name": "arXiv 2024",
@@ -439,12 +439,12 @@
       "papers": 15
     },
     {
-      "name": "Research Square",
+      "name": "Scientific Reports",
       "papers": 13
     },
     {
-      "name": "Scientific Reports",
-      "papers": 12
+      "name": "Research Square",
+      "papers": 13
     },
     {
       "name": "Frontiers in Psychology",
@@ -495,7 +495,7 @@
       },
       {
         "cell": "agentic-vr/theory",
-        "papers": 270
+        "papers": 278
       },
       {
         "cell": "social/",
@@ -571,6 +571,10 @@
       "papers": 5
     },
     {
+      "name": "A. Jacobs",
+      "papers": 5
+    },
+    {
       "name": "Mattia Gianotti",
       "papers": 4
     },
@@ -584,10 +588,6 @@
     },
     {
       "name": "Yuke Zhu",
-      "papers": 3
-    },
-    {
-      "name": "Zhiyuan Liu",
       "papers": 3
     }
   ]
