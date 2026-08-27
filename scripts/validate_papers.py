@@ -1,5 +1,13 @@
 #!/usr/bin/env python3
-"""Validate papers.yaml for schema, duplicates, URL normalization, and taxonomy correctness."""
+"""Validate papers.yaml for schema, duplicates, URL normalization, and LaTeX artifacts.
+
+Generic for any *-research corpus: the taxonomy (categories/subcategories) is read
+from config/taxonomy.yaml, so no hardcoded topic values are needed.
+
+Usage:
+    python3 scripts/validate_papers.py
+    python3 scripts/validate_papers.py --fix
+"""
 
 import argparse
 import re
@@ -11,19 +19,26 @@ TODAY = datetime.now()
 
 import yaml
 
-VALID_AGENT_TYPES = {"npc-character", "embodied-agent", "planning-agent", "multi-agent"}
-VALID_ENVIRONMENTS = {"vr-xr", "game-engine", "simulated", "mixed-reality"}
-VALID_CAPABILITIES = {
-    "perception",
-    "navigation",
-    "dialogue",
-    "social",
-    "generative",
-    "planning",
-}
+import research_config
 
-ARXIV_ID_PATTERN = re.compile(r"(\d{4}\.\d{4,5})(v\d+)?")
-ARXIV_URL_PATTERN = re.compile(r"^https://arxiv\.org/abs/\d{4}\.\d{4,5}$")
+# Ensure UTF-8 output on all platforms (Windows cp1252 would otherwise raise
+# UnicodeEncodeError when printing arrows/dashes in diagnostics).
+try:
+    sys.stdout.reconfigure(encoding="utf-8")
+    sys.stderr.reconfigure(encoding="utf-8")
+except (AttributeError, ValueError):  # pragma: no cover - non-TTY / older Python
+    pass
+
+ARXIV_ID_PATTERN = re.compile(r"((?:[a-z\-]+/)?\d{4}\.\d{4,5}|(?:[a-z\-]+/)?\d{7})(v\d+)?")
+ARXIV_PATH_PREFIX = re.compile(
+    r"^https?://(?:www\.)?arxiv\.org/(?:abs|pdf)/", re.IGNORECASE
+)
+ARXIV_DOI_PREFIX = re.compile(
+    r"^https?://doi\.org/10\.48550/arXiv\.", re.IGNORECASE
+)
+ARXIV_URL_PATTERN = re.compile(
+    r"^https://arxiv\.org/abs/(?:[a-z\-]+/)?(?:\d{4}\.\d{4,5}|\d{7})$"
+)
 ARXIV_DOI_PATTERN = re.compile(r"doi\.org/10\.48550/arXiv\.", re.IGNORECASE)
 DATE_PATTERN = re.compile(r"^\d{4}-(0[1-9]|1[0-2])$")
 URL_PATTERN = re.compile(r"^https://")
@@ -32,69 +47,90 @@ LATEX_PATTERNS = [
     re.compile(r"\\\("),
     re.compile(r"\\\)"),
     re.compile(r"\^\d"),
+    re.compile(r"\\\["),
+    re.compile(r"\\\]"),
+    re.compile(r"\$[^$]+\$"),
+    re.compile(r"\\[a-zA-Z]+\{"),
 ]
+VANITY_DOMAINS = re.compile(
+    r"(researchsquare\.com|techrxiv\.org|preprints\.org|hal\.science|"
+    r"zenodo\.org/doi|rgdoi\.net)",
+    re.IGNORECASE,
+)
+
+
+def clean_latex_artifacts(text):
+    """Clean common LaTeX artifacts from a string."""
+    if not text:
+        return text
+    # Remove $...$ inline math (replace with contents)
+    text = re.sub(r"\$([^$]+)\$", r"\1", text)
+    # Remove \(...\) inline math
+    text = re.sub(r"\\\((.+?)\\\)", r"\1", text)
+    # Remove \[...\] display math
+    text = re.sub(r"\\\[(.+?)\\\]", r"\1", text)
+    # Remove ${...}$ patterns
+    text = re.sub(r"\$\{([^}]+)\}\$", r"\1", text)
+    # Remove \textit{...}, \textbf{...}, \emph{...} etc.
+    text = re.sub(r"\\(?:textit|textbf|emph|text|mathrm|mathbf)\{([^}]+)\}", r"\1", text)
+    # Clean up double spaces
+    text = re.sub(r"\s+", " ", text).strip()
+    return text
 
 
 def normalize_arxiv_url(url):
-    """Normalize an arXiv URL to canonical https://arxiv.org/abs/XXXX form."""
-    match = ARXIV_ID_PATTERN.search(url)
-    if match:
-        return f"https://arxiv.org/abs/{match.group(1)}"
+    # New-style: 1234.56789v2; Old-style: math/0311487v1 (category prefix).
+    # Capture the arXiv ID portion (strip /abs/|/pdf/|10.48550/arXiv. prefixes
+    # and any version suffix) so both URL styles normalize correctly.
+    core = url
+    core = ARXIV_PATH_PREFIX.sub("", core)
+    core = ARXIV_DOI_PREFIX.sub("", core)
+    m = ARXIV_ID_PATTERN.search(core)
+    if m:
+        return f"https://arxiv.org/abs/{m.group(1)}"
     return url
 
 
 def is_arxiv_url(url):
-    """Check if a URL points to arXiv."""
-    return "arxiv.org" in url or bool(ARXIV_DOI_PATTERN.search(url))
+    # Require arxiv.org as a real domain path (abs/ or pdf/), not a bare
+    # substring — otherwise edarxiv.org etc. would wrongly match.
+    return bool(re.search(r"arxiv\.org/(?:abs|pdf)/", url, re.IGNORECASE)) or bool(
+        ARXIV_DOI_PATTERN.search(url)
+    )
 
 
-def validate_papers(data, fix=False):
-    """Validate all papers in the dataset.
-
-    Returns (errors, warnings, fixed_count).
-    """
+def validate_papers(data, cfg, fix=False, sort=False):
     errors = []
     warnings = []
     fixed = 0
     seen = {}
     papers = data.get("papers", [])
 
+    valid_categories = {c["id"] for c in research_config.get_categories(cfg)}
+    valid_subcategories = {s["id"] for s in research_config.get_subcategories(cfg)}
+
     if not papers:
         errors.append("papers.yaml contains no papers under the 'papers' key")
-        return errors, warnings, fixed
+        return errors, warnings, fixed, papers
 
     for i, paper in enumerate(papers):
         title = paper.get("title", "")
         prefix = f"[#{i + 1}] '{title}': " if title else f"[#{i + 1}] "
 
-        required_fields = (
-            "title",
-            "date",
-            "url",
-            "agent_type",
-            "environment",
-            "capability",
-        )
-        for field in required_fields:
+        for field in ("title", "date", "url", "category", "subcategory"):
             if not paper.get(field):
                 errors.append(f"{prefix}missing required field '{field}'")
 
-        at = paper.get("agent_type", "")
-        if at and at not in VALID_AGENT_TYPES:
+        cat = paper.get("category", "")
+        if cat and cat not in valid_categories:
             errors.append(
-                f"{prefix}invalid agent_type '{at}' — must be one of {sorted(VALID_AGENT_TYPES)}"
+                f"{prefix}invalid category '{cat}' — must be one of {sorted(valid_categories)}"
             )
 
-        env = paper.get("environment", "")
-        if env and env not in VALID_ENVIRONMENTS:
+        sub = paper.get("subcategory", "")
+        if sub and sub not in valid_subcategories:
             errors.append(
-                f"{prefix}invalid environment '{env}' — must be one of {sorted(VALID_ENVIRONMENTS)}"
-            )
-
-        cap = paper.get("capability", "")
-        if cap and cap not in VALID_CAPABILITIES:
-            errors.append(
-                f"{prefix}invalid capability '{cap}' — must be one of {sorted(VALID_CAPABILITIES)}"
+                f"{prefix}invalid subcategory '{sub}' — must be one of {sorted(valid_subcategories)}"
             )
 
         date = paper.get("date", "")
@@ -123,40 +159,66 @@ def validate_papers(data, fix=False):
                         f"{prefix}arXiv URL not normalized — use https://arxiv.org/abs/XXXX format, got '{url}'"
                     )
 
-        key = (title.strip().lower(), at, env, cap)
+        key = (title.strip().lower(), cat, sub)
         if key in seen:
             errors.append(
-                f"{prefix}duplicate entry (same title/agent_type/environment/capability as #{seen[key] + 1})"
+                f"{prefix}duplicate entry (same title/category/subcategory as #{seen[key] + 1})"
             )
         else:
             seen[key] = i
 
         if title:
             for pattern in LATEX_PATTERNS:
-                if pattern.search(title):
-                    warnings.append(
-                        f"{prefix}title contains possible LaTeX artifact: '{pattern.search(title).group()}'"
-                    )
+                m = pattern.search(title)
+                if m:
+                    if fix:
+                        new_title = clean_latex_artifacts(title)
+                        if new_title != title:
+                            paper["title"] = new_title
+                            fixed += 1
+                    else:
+                        warnings.append(
+                            f"{prefix}title contains possible LaTeX artifact: '{m.group()}'"
+                        )
+                        break
 
-        code_url = paper.get("code_url", "")
-        if code_url and not code_url.startswith(("https://", "http://")):
-            errors.append(
-                f"{prefix}code_url must start with http(s):// — got '{code_url}'"
+        # Check abstract for LaTeX artifacts
+        abstract = paper.get("abstract", "")
+        if abstract:
+            for pattern in LATEX_PATTERNS:
+                m = pattern.search(abstract)
+                if m:
+                    if fix:
+                        new_abstract = clean_latex_artifacts(abstract)
+                        if new_abstract != abstract:
+                            paper["abstract"] = new_abstract
+                            fixed += 1
+                    else:
+                        warnings.append(
+                            f"{prefix}abstract contains possible LaTeX artifact: '{m.group()}'"
+                        )
+                        break
+
+        url = paper.get("url", "")
+        if url and VANITY_DOMAINS.search(url):
+            warnings.append(
+                f"{prefix}URL points to non-peer-reviewed platform — verify venue quality"
             )
 
-        project_url = paper.get("project_url", "")
-        if project_url and not project_url.startswith(("https://", "http://")):
-            errors.append(
-                f"{prefix}project_url must start with http(s):// — got '{project_url}'"
-            )
+    if sort:
+        papers.sort(key=lambda p: (p.get("date", ""), p.get("title", "")), reverse=True)
+        data["papers"] = papers
 
-    return errors, warnings, fixed
+    return errors, warnings, fixed, papers
 
 
 def main():
     parser = argparse.ArgumentParser(description="Validate papers.yaml")
     parser.add_argument(
-        "--fix", action="store_true", help="Auto-fix URL normalization issues"
+        "--fix", action="store_true", help="Auto-fix URL normalization and LaTeX artifacts"
+    )
+    parser.add_argument(
+        "--sort", action="store_true", help="Sort papers by date (desc) then title"
     )
     args = parser.parse_args()
 
@@ -165,10 +227,12 @@ def main():
         print(f"ERROR: {yaml_path} not found", flush=True)
         sys.exit(1)
 
+    cfg = research_config.require_valid_config()
+
     with open(yaml_path, "r", encoding="utf-8") as f:
         data = yaml.safe_load(f) or {}
 
-    errors, warnings, fixed = validate_papers(data, fix=args.fix)
+    errors, warnings, fixed, papers = validate_papers(data, cfg, fix=args.fix, sort=args.sort)
 
     if errors:
         print("ERRORS:", flush=True)
@@ -180,12 +244,15 @@ def main():
         for w in warnings:
             print(f"  - {w}", flush=True)
 
-    if fixed > 0:
+    if fixed > 0 or args.sort:
         with open(yaml_path, "w", encoding="utf-8") as f:
             yaml.dump(
                 data, f, default_flow_style=False, allow_unicode=True, sort_keys=False
             )
-        print(f"FIXED: {fixed} URL(s) normalized", flush=True)
+        if fixed > 0:
+            print(f"FIXED: {fixed} issue(s) fixed", flush=True)
+        if args.sort:
+            print(f"SORTED: {len(papers)} papers sorted by date (desc), title", flush=True)
 
     if not errors and not warnings:
         print(

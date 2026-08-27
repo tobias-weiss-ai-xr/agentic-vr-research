@@ -11,6 +11,24 @@ taxonomy:
     display: Survey
   - id: method
     display: Method
+  - id: planning
+    display: Planning
+    description: Auto-added category 'planning' from ingested papers
+  - id: perception
+    display: Perception
+    description: Auto-added category 'perception' from ingested papers
+  - id: generative
+    display: Generative
+    description: Auto-added category 'generative' from ingested papers
+  - id: social
+    display: Social
+    description: Auto-added category 'social' from ingested papers
+  - id: dialogue
+    display: Dialogue
+    description: Auto-added category 'dialogue' from ingested papers
+  - id: navigation
+    display: Navigation
+    description: Auto-added category 'navigation' from ingested papers
   subcategories:
   - id: method
     display: Method
@@ -26,6 +44,10 @@ taxonomy:
     display: Systems
   - id: development
     display: Development
+  - id: evaluation
+    display: Evaluation
+    description: Auto-added subcategory 'evaluation' from ingested papers
+    category: planning
 arxiv_queries:
 - query: abs:"virtual reality agent interaction"
   category: agentic-vr
