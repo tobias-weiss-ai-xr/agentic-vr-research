@@ -14,7 +14,6 @@ papers:
   - Michael Bernstein
   venue: UIST 2023
   code_url: ''
-  project_url: https://reverie.herokuapp.com/generative-agents
   abstract: Introduces generative agents that simulate believable human behavior by
     extending LLMs with memory, reflection, and planning. Populates a sandbox town
     of 25 agents that autonomously form relationships, plan events, and coordinate
@@ -80,7 +79,6 @@ papers:
   - Mehul Bhatt
   - Stefano Cascarano
   venue: AAMAS 2024
-  code_url: https://github.com/emergent-mind/mindcraft
   project_url: ''
   abstract: Presents a framework for collaborative multi-agent interactions in Minecraft
     where LLM-powered agents work alongside humans. Agents can build, explore, and
@@ -136,7 +134,6 @@ papers:
   - Yitao Liang
   venue: ICLR 2024
   code_url: ''
-  project_url: https://craftjarvis.org/JARVIS-1
   abstract: An open-world agent for Minecraft that perceives multimodal input, generates
     sophisticated plans using pre-trained multimodal LLMs, and performs embodied control.
     Completes over 200 tasks using multimodal memory for planning.
@@ -689,7 +686,6 @@ papers:
   - Rui Chen
   - Hao Su
   venue: ICML 2024
-  code_url: https://github.com/ucd-dream/diamond
   project_url: ''
   abstract: A diffusion-based world model for reinforcement learning that learns to
     imagine environment dynamics for policy training. Achieves strong performance
@@ -1178,7 +1174,6 @@ papers:
   - Anurag Arnal
   - Oliver Kroemer
   venue: CoRL 2024
-  code_url: https://github.com/roboplanet/roboagent
   project_url: ''
   abstract: Leverages large language models to create robotic agents that generalize
     across tasks, environments, and objects. Uses LLMs for task decomposition, code
@@ -121623,7 +121618,6 @@ papers:
 - title: Natural language processing and question answering techniques for communication
     with conversational agents in virtual reality environments
   date: 2022-07
-  url: https://hdl.handle.net/10889/16576
   agent_type: ''
   environment: ''
   capability: dialogue
@@ -123554,7 +123548,6 @@ papers:
   subcategory: evaluation
 - title: '644 - Cook and Clean Together: Teaching 3D Agents for Parallel Task Execution'
   date: 2026-01
-  url: https://doi.org/10.48448/1c0w-ym75
   agent_type: ''
   environment: ''
   capability: planning
@@ -124600,7 +124593,6 @@ papers:
 - title: IDENTIFYING AND DIAGNOSING THE GAP IN APPLYING ARTIFICIAL INTELLIGENCETECHNIQUES
     SCALE IN MANAGING HIGH-PERFORMANCE SPORTS ORGANIZATIONS
   date: 2023-12
-  url: https://doi.org/10.51558/1840-4561.2023.20.2.27
   agent_type: ''
   environment: ''
   capability: perception
@@ -124665,7 +124657,6 @@ papers:
   subcategory: method
 - title: 'VIEWER IN THE VIRTUAL REALITY SPACE: PLANETARY OPTICS’ FORMATION'
   date: 2022-05
-  url: https://doi.org/10.23951/2312-7899-2022-3-73-96
   agent_type: ''
   environment: ''
   capability: perception
@@ -128521,7 +128512,7 @@ papers:
   subcategory: evaluation
 - title: 'An Introduction to Virtual and Augmented Reality: Designing Impactful Experiences'
   date: 2026-08
-  url: https://orcid.org/0000-0002-3100-9230>;
+  url: https://orcid.org/0000-0002-3100-9230
   agent_type: ''
   environment: ''
   capability: social
@@ -132766,7 +132757,6 @@ papers:
   venue: Open MIND
 - title: 'The Virtual UN: AI Diplomats in a Digital Chamber'
   date: 2026-03
-  url: https://myweirdprompts.com/episode/virtual-un-ai-diplomats
   category: agentic-vr
   subcategory: method
   authors:
@@ -142200,7 +142190,6 @@ papers:
     University Series pedagogy
 - title: 'The State of the Union: How We Build My Weird Prompts'
   date: 2026-03
-  url: https://myweirdprompts.com/episode/ai-podcast-production-mechanics
   category: agentic-vr
   subcategory: method
   authors:
@@ -143023,7 +143012,7 @@ papers:
 - title: 'User Experience in VR-Based Laboratory Induction: Balancing Simulation Sickness
     and Enjoyment'
   date: 2026-04
-  url: https://eprints.gla.ac.uk/view/author/76274.html>,
+  url: https://eprints.gla.ac.uk/view/author/76274.html
   category: agentic-vr
   subcategory: method
   authors:
@@ -147905,7 +147894,7 @@ papers:
   venue: INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT
 - title: 'GAVUNIA: virtual reality, game design e human computer interaction'
   date: 2026-03
-  url: https://amslaurea.unibo.it/view/cds/CDS5826/>
+  url: https://amslaurea.unibo.it/view/cds/CDS5826/
   category: agentic-vr
   subcategory: theory
   authors:
@@ -148062,7 +148051,6 @@ papers:
   venue: Computer Animation and Virtual Worlds
 - title: 'Engaging photorealistic VR: An aesthetic process of interaction.'
   date: 2026-06
-  url: https://uilis.unsyiah.ac.id/opentheses/items/show/25341
   category: agentic-vr
   subcategory: method
   authors:
@@ -149196,7 +149184,6 @@ papers:
   venue: Frontiers in Robotics and AI
 - title: Gesture-based exploration of 3D medical images in virtual reality
   date: 2026-02
-  url: https://espace.etsmtl.ca/id/eprint/4055/1/TITOV_Andrey.pdf
   category: agentic-vr
   subcategory: method
   authors:
@@ -167210,7 +167197,6 @@ papers:
   venue: ''
 - title: Επαυξημένη πραγματικότητα με ψφιακά δίδυμα για διαδραστική πλοήγηση σε αποθήκες
   date: 2025-09
-  url: https://hdl.handle.net/10889/30427
   category: agentic-vr
   subcategory: application
   authors:
@@ -191804,7 +191790,6 @@ papers:
   venue: Frontiers in Environmental Science
 - title: Augmented reality-based radiation visualization for nuclear-facility decommissioning
   date: 2025-10
-  url: https://espace2.etsmtl.ca/id/eprint/31972/1/497%20-%20Augmented%20reality-based%20radiation%20.pdf
   category: agentic-vr
   subcategory: theory
   authors:
@@ -196032,7 +196017,6 @@ papers:
 - title: 'Technology as an Ally: Renewed Resilience and Spirituality Through the Impact
     of Augmented Reality (AR) in the Context of Dementia and Cognitive Impairment'
   date: 2024-03
-  url: https://doi.org/10.12775/spi.2024.1.007
   category: agentic-vr
   subcategory: application
   authors:
@@ -196744,7 +196728,6 @@ papers:
 - title: 'Dynamic InfoGraphics (DIG) Capstone: A Concept for Transparency of Intelligent
     Agent Systems Using Augmented Reality'
   date: 2024-01
-  url: https://doi.org/10.54941/ahfe1005677
   category: agentic-vr
   subcategory: systems
   authors:
@@ -197369,7 +197352,6 @@ papers:
 - title: 'Voice Classification in AI: Harnessing Machine Learning for Enhanced Speech
     Recognition'
   date: 2023-12
-  url: https://doi.org/10.70179/grdjev09i110003
   category: agentic-vr
   subcategory: application
   authors:
@@ -197928,7 +197910,6 @@ papers:
 - title: 'Integrating UVCeed Technology into Operating Rooms: A Narrative Review of
     Its Applications and Efficacy'
   date: 2025-06
-  url: https://doi.org/10.52198/25.sti.45.so1862
   category: agentic-vr
   subcategory: method
   authors:
@@ -205346,7 +205327,6 @@ papers:
 - title: 'Artificial Intelligence (AI) and Extended Reality (XR): A Biomedical Engineering
     Perspective Investigation Analysis'
   date: 2024-08
-  url: https://doi.org/10.35882/ijeeemi.v6.i3.4
   category: agentic-vr
   subcategory: theory
   authors:
@@ -218083,7 +218063,6 @@ papers:
   venue: Open MIND
 - title: 'Augmented Reality and Virtual Reality: Transforming Digital Experiences'
   date: 2025-02
-  url: https://doi.org/10.62872/c9wb0f81
   category: agentic-vr
   subcategory: method
   authors:
@@ -218767,7 +218746,6 @@ papers:
   venue: Journal of medical imaging and radiation sciences
 - title: Komunikasi yang Canggih di Era Society Industri 5.0
   date: 2024-01
-  url: https://doi.org/10.47467/dawatuna.v4i2.6257
   category: agentic-vr
   subcategory: systems
   authors:
@@ -232623,7 +232601,6 @@ papers:
 - title: Exploration of Visual Communication Design Methods Combining Virtual Reality
     Technology
   date: 2024-01
-  url: https://doi.org/10.2478/amns-2024-1339
   category: agentic-vr
   subcategory: method
   authors:
@@ -232943,7 +232920,6 @@ papers:
 - title: Designing Virtual Reality-integrated Immersive Learning Experiences for Art
     Education
   date: 2024-01
-  url: https://doi.org/10.2478/amns-2024-3675
   category: agentic-vr
   subcategory: theory
   authors:
@@ -233672,7 +233648,6 @@ papers:
 - title: Deep Learning-Driven Real-Time Facial Expression Tracking and Analysis in
     Virtual Reality
   date: 2024-01
-  url: https://dx.doi.org/10.2478/amns-2024-2283
   category: agentic-vr
   subcategory: method
   authors:
@@ -233700,7 +233675,6 @@ papers:
 - title: Construction of a platform for displaying dialectalized graphic design based
     on virtual reality technology
   date: 2023-10
-  url: https://doi.org/10.2478/amns.2023.2.00797
   category: agentic-vr
   subcategory: method
   authors:
@@ -233722,7 +233696,6 @@ papers:
 - title: Application of Deep Neural Network and Human-Computer Interaction Technology
     Based on Multimodal Perception in Art Design
   date: 2023-12
-  url: https://doi.org/10.2478/amns.2023.2.01447
   category: agentic-vr
   subcategory: application
   authors:
@@ -234147,7 +234120,6 @@ papers:
 - title: Research on Innovative Design of Interactive Learning Environment for Architectural
     Education Integrating Artificial Intelligence and Virtual Reality Technology
   date: 2024-01
-  url: https://doi.org/10.2478/amns-2024-3001
   category: agentic-vr
   subcategory: application
   authors:
@@ -238076,7 +238048,6 @@ papers:
 - title: A Study on the Innovation of University English Teaching Mode by Integrating
     OBE and Mixed Reality Technology
   date: 2024-01
-  url: https://doi.org/10.2478/amns-2024-2671
   category: agentic-vr
   subcategory: evaluation
   authors:
@@ -243532,7 +243503,6 @@ papers:
 - title: 'Understanding the Impact of Animation Technology in Virtual Reality: A Systematic
     Literature Review'
   date: 2024-04
-  url: https://doi.org/10.37934/ctds.1.1.5365
   category: agentic-vr
   subcategory: method
   authors:
@@ -245201,7 +245171,6 @@ papers:
 - title: A Comprehensive Study to Build Immersive Virtual Reality-Powered Language
     Learning
   date: 2024-04
-  url: https://doi.org/10.59256/ijrtmr.20240402013
   category: agentic-vr
   subcategory: method
   authors:
