@@ -348,7 +348,7 @@
  {
   "title": "An Introduction to Virtual and Augmented Reality: Designing Impactful Experiences",
   "date": "2026-08",
-  "url": "https://orcid.org/0000-0002-3100-9230>;",
+  "url": "https://orcid.org/0000-0002-3100-9230",
   "category": "planning",
   "subcategory": "evaluation",
   "authors": [
@@ -2041,6 +2041,33 @@
   ],
   "abstract": "1. Review title From Florence Nightingale to Artificial Intelligence: Mapping the Evolution of Technologies in Nursing Education \u2014 A Scoping Review. 2. Background and rationale Nursing education has continually incorporated the communication media, devices, and knowledge systems available in each historical period. Demonstration materials, printed diagrams, lantern slides, film, radio, and television were followed by computer-assisted instruction, multimedia, learning-management systems, online learning, high- and low-fidelity simulation, serious games, mobile learning, virtual and augmented reality, intelligent tutoring, conversational agents, and generative artificial intelligence. These developments have affected not only how educational content is delivered but also how learners practise, receive feedback, collaborate, make decisions, and construct professional knowledge. [1\u20139] The historical importance of this transformation cannot be understood by listing technologies alone. A new device may reproduce a teacher-centred model, whereas an older medium may support active, collaborative, or reflective learning. A historical mapping must therefore examine technological change together with pedagogical purpose, educational design, learner and educator roles, assessed outcomes, implementation conditions, and the social or institutional context in which adoption occurred. [2\u20139] Recent evidence syntheses have examined individual domains such as e-learning, simulation, virtual reality, artificial intelligence, digital competence, or post-COVID-19 digital transformation. Hernon et al. mapped educational technologies in undergraduate and postgraduate nursing and midwifery education but limited inclusion to 2016\u20132020. Barbosa et al. examined the evolution of information and communication technologies used by educators in undergraduate nursing programmes, with searches completed in 2020; the review included 29 studies and focused primarily on contemporary ICT tools. Other syntheses have concentrated on virtual reality, AI-enhanced simulation, AI integration, or sustainable digitalisation. These reviews are valuable but do not provide a longitudinal account across successive technological families, education levels, and historical periods, nor do they consistently examine transitions in the roles of learners and educators. [2\u20139] A preliminary search of PubMed, Scopus, Web of Science, Google Scholar, and OSF-related web records was conducted in August 2026 using combinations of \u201cnursing education\u201d, technology, evolution, history, scoping review, simulation, virtual reality, and artificial intelligence. No review was identified that simultaneously: (1) used no publication-date restriction; (2) mapped the full sequence from early audiovisual and computer-assisted approaches to generative AI; (3) included pre-registration, postgraduate, clinical, and continuing nursing education; and (4) treated pedagogical and role transitions as central analytical dimensions. This combination is the principal gap the proposed review addresses. [2\u20139] 3. Review objective To map the historical evolution of technology-based approaches in nursing education, identify major technological and pedagogical transitions, and examine how successive technologies\u2014including artificial intelligence and generative AI\u2014have reshaped teaching and learning practices, educational outcomes, and the roles of learners and educators. 4. Review questions Primary question: \u2022 How has the use of technology in nursing education evolved over time, and what major technological and pedagogical transitions can be identified in the scientific and professional literature? Secondary questions: 1. Which technologies have been used in nursing education, in which countries, periods, educational levels, and settings? 2. What educational purposes and pedagogical approaches have accompanied each technological family? 3. Which learner, educator, implementation, and educational outcomes have been evaluated? 4. How have technologies changed the roles, agency, interaction, and responsibilities of learners and educators? 5. What benefits, limitations, ethical concerns, access issues, and implementation barriers have been reported? 6. Which historical turning points, continuities, discontinuities, and evidence gaps can be identified? 5. Methodological framework The review will be conducted according to JBI guidance for scoping reviews and the best-practice guidance for scoping review protocols. The completed review will be reported using the PRISMA Extension for Scoping Reviews (PRISMA-ScR), and search reporting will be informed by PRISMA-S. The protocol will be registered prospectively on OSF before the final database searches and before screening begins. [10\u201314] 6. Eligibility criteria 6.1 PCC framework PCC element Operational definition Eligibility implications Population Nursing students, licensed/registered nurses undertaking structured professional education, nurse educators, and nursing faculty. Includes pre-registration, undergraduate, postgraduate, specialty, clinical-placement, faculty-development, and continuing professional education. Mixed health-profession samples are eligible only when nursing-specific data can be extracted. Concept A technology deliberately used to support, deliver, mediate, simulate, assess, personalise, or analyse nursing teaching and learning, together with its temporal and pedagogical development. Includes analogue audiovisual media, computer-assisted instruction, e-learning, simulation technologies, virtual patients, serious games, mobile learning, extended reality, intelligent tutoring, AI, generative AI, and future technology families identified during screening. Context Formal or structured nursing education in academic, clinical, simulation, workplace, distance, blended, or continuing-professional-development settings worldwide. Includes universities, nursing schools, hospitals, simulation centres, community settings, online platforms, and professional training. Technology used solely for patient care or public education is excluded unless it directly mediates nursing education. 6.2 Inclusion criteria \u2022 Reports describing, developing, implementing, evaluating, or historically analysing a technology used in nursing teaching, learning, practice preparation, feedback, assessment, supervision, or continuing education. \u2022 Primary quantitative, qualitative, and mixed-methods research; educational design and development studies; programme evaluations; case studies; historical studies based on identifiable sources; and sufficiently detailed contemporaneous descriptions of educational innovations. \u2022 Peer-reviewed journal articles, full conference papers, books or book chapters containing original evidence, dissertations and theses, and relevant archival or institutional reports. \u2022 All geographical regions, educational settings, and publication years, from database inception to the final search date. \u2022 No language restriction at the search stage. The team will assess reports in Portuguese, English, Spanish, and French. For other languages, translation support or reliable machine-assisted translation followed by verification will be sought; any exclusion due solely to inability to translate will be documented. 6.3 Exclusion criteria \u2022 Studies in medicine, dentistry, allied health, or interprofessional education without separately extractable nursing data. \u2022 Technology used only in clinical care, administration, recruitment, research, or patient/public education without a defined nursing teaching or learning function. \u2022 Studies that teach students how to use a clinical technology but do not use technology to mediate the educational process, unless the educational technology itself is the object of evaluation. \u2022 Generic surveys of digital literacy, attitudes, readiness, or technology acceptance without an identifiable educational technology, learning activity, curriculum, or implementation context. \u2022 Purely non-technological teaching strategies. \u2022 Editorials, letters, opinion pieces, promotional material, abstracts without sufficient data, and protocols without results. Review articles will not be included as evidence units but will be retained for backward and forward citation searching. \u2022 Reports for which the full text cannot be obtained after reasonable attempts through libraries, author contact, or interlibrary services. 6.4 Operational definition and provisional technology taxonomy Educational technology will be defined broadly as a material, digital, computational, or simulation-based resource intentionally integrated into a nursing educational process. The following categories are provisional sensitising categories rather than fixed eras. They will be revised inductively and may overlap: Provisional family Examples Early representational and audiovisual media models, charts, photographs, slides, film, radio, television, recorded audio/video Computer-assisted and multimedia learning computer-assisted instruction, programmed learning, CD-ROM, multimedia tutorials Networked and distance learning internet, web-based learning, virtual learning environments, learning-management systems, videoconferencing, MOOCs, blended learning Simulation technologies task trainers, manikins, high-fidelity simulation, virtual patients, screen-based simulation, tele-simulation Games and mobile learning serious games, gamification, handheld devices, personal digital assistants, smartphones, tablets, mobile applications Extended reality and haptics virtual, augmented, mixed, and extended reality; immersive environments; haptic systems Intelligent and data-driven learning adaptive learning, learning analytics, intelligent tutoring, machine learning, conversational agents, AI-supported assessment Generative artificial intelligence large language models, generative chatbots, synthetic cases/media, automated feedback and co-creation tools 7. Information sources The following bibl",
   "venue": "Open Science Framework"
+ },
+ {
+  "title": "Procedural Learning through VR-Based Embodied Conversational Agents for Construction Safety Education",
+  "date": "2026-08",
+  "url": "https://doi.org/10.1061/9780784486962.078",
+  "category": "agentic-vr",
+  "subcategory": "method",
+  "authors": [
+   "Rahat Hussain",
+   "Chukwuma Nnaji",
+   "Yewande S. Abraham"
+  ],
+  "abstract": "Construction sites are among the most hazardous work environments, highlighting the critical need for effective procedural skill development. Traditional training predominantly focuses on delivering declarative knowledge while largely neglecting procedural learning to perform tasks effectively under real-world conditions. Virtual Reality (VR) has emerged as a promising medium by enabling experiential learning in controlled environments, while recent advances in Large Language Models (LLMs) have introduced new possibilities for intelligent, language-driven instruction within immersive settings. Existing VR-conversational systems lack the capability to deliver physical demonstrations that are precisely driven by verbal context, which is essential for procedural learning in construction safety, where workers must develop integrated motor-cognitive skills. This paper presents a novel integration of Embodied Conversational Agents (ECAs) with VR environments to enable systematic procedural learning for construction safety education. The framework combines LLM-driven dialogue with physically embodied demonstrations, allowing avatars to guide learners while performing context-sensitive safety procedures. A welding safety case study demonstrates the system\u2019s practical application, where ECAs provide real-time, adaptive instruction and physically interact with the environment. Preliminary expert evaluation indicates that this approach enhances responsiveness, interactivity, and procedural knowledge acquisition. The study contributes a scalable methodology for context-aware safety training in high-risk construction domains.",
+  "venue": ""
+ },
+ {
+  "title": "The Future of Embodied AI in Smart Cities and IoT",
+  "date": "2026-08",
+  "url": "https://doi.org/10.1002/9781394404384.ch15",
+  "category": "agentic-vr",
+  "subcategory": "method",
+  "authors": [
+   "Manas Kumar Yogi",
+   "Subhasri Telkar"
+  ],
+  "abstract": "Embodied artificial intelligence proves beneficial in smart city advancement because it allows intelligent agents to perform different urban functions. The need to develop robust flexible agents for operating in complicated urban environments demanding innovation in perception technology and localization techniques and machine learning abilities is quite urgent. Create certified dialogue systems between humans and robots which integrate spoken commands with motion interpretation for developing an adequate understanding of artificial intelligence's social effects. Standardized development platforms with virtual avatars address both scalability and cost-efficient challenges during implementation. The security of data and algorithmic disparities along with verification protocols need immediate attention from researchers through a development of proper ethical standards. Using a multidisciplinary approach this work aggregates simulation studies along with high degree of field experiments to deduce the development of resilient smart cities.",
+  "venue": ""
  },
  {
   "title": "VRExplorer: A Model-based Approach for Semi-Automated Testing of Virtual Reality Scenes",
@@ -10751,7 +10778,7 @@
  {
   "title": "Engaging photorealistic VR: An aesthetic process of interaction.",
   "date": "2026-06",
-  "url": "https://uilis.unsyiah.ac.id/opentheses/items/show/25341",
+  "url": "",
   "category": "agentic-vr",
   "subcategory": "method",
   "authors": [
@@ -20335,7 +20362,7 @@
  {
   "title": "User Experience in VR-Based Laboratory Induction: Balancing Simulation Sickness and Enjoyment",
   "date": "2026-04",
-  "url": "https://eprints.gla.ac.uk/view/author/76274.html>,",
+  "url": "https://eprints.gla.ac.uk/view/author/76274.html",
   "category": "agentic-vr",
   "subcategory": "method",
   "authors": [
@@ -24677,7 +24704,7 @@
  {
   "title": "The Virtual UN: AI Diplomats in a Digital Chamber",
   "date": "2026-03",
-  "url": "https://myweirdprompts.com/episode/virtual-un-ai-diplomats",
+  "url": "",
   "category": "agentic-vr",
   "subcategory": "method",
   "authors": [
@@ -25422,7 +25449,7 @@
  {
   "title": "The State of the Union: How We Build My Weird Prompts",
   "date": "2026-03",
-  "url": "https://myweirdprompts.com/episode/ai-podcast-production-mechanics",
+  "url": "",
   "category": "agentic-vr",
   "subcategory": "method",
   "authors": [
@@ -25844,7 +25871,7 @@
  {
   "title": "GAVUNIA: virtual reality, game design e human computer interaction",
   "date": "2026-03",
-  "url": "https://amslaurea.unibo.it/view/cds/CDS5826/>",
+  "url": "https://amslaurea.unibo.it/view/cds/CDS5826/",
   "category": "agentic-vr",
   "subcategory": "theory",
   "authors": [
@@ -28914,7 +28941,7 @@
  {
   "title": "Gesture-based exploration of 3D medical images in virtual reality",
   "date": "2026-02",
-  "url": "https://espace.etsmtl.ca/id/eprint/4055/1/TITOV_Andrey.pdf",
+  "url": "",
   "category": "agentic-vr",
   "subcategory": "method",
   "authors": [
@@ -29614,6 +29641,20 @@
   ],
   "abstract": "Haptic guidance changes how humans interact with computers by using touch-based feedback to support learning, control, and decision-making. This review presents an overview of recent progress in haptic guidance systems, focusing on how different types of feedback, such as force, vibration, and movement, can be combined to create more natural and effective experiences. These technologies are now widely used in fields such as robotic surgery, rehabilitation, virtual and augmented reality, teleoperation, assistive devices, and education. The paper outlines the core components of haptic systems, including sensors, actuators, and control methods, and explains how they work together to simulate the sense of touch. It also explores different feedback strategies and how they help users perform complex tasks more safely and accurately. Despite these advancements, several challenges remain. These include delays in system response, limited portability, high cost, and difficulty adapting to different users. There are also important ethical concerns, such as privacy, accessibility, and over-reliance on technology. The review highlights current trends, such as the use of artificial intelligence, soft materials, and wearable devices, which are helping to make haptic systems smarter, smaller, and more personalized. Future work should focus on making these systems more affordable, inclusive and reliable, especially for long-term and real-world use. With continued progress, haptic guidance has the potential to greatly enhance how people learn, work, and interact across digital and physical environments.",
   "venue": "Proceedings of the Institution of Mechanical Engineers Part C Journal of Mechanical Engineering Science"
+ },
+ {
+  "title": "IVAs to Study Gender Bias in Negotiation",
+  "date": "2026-02",
+  "url": "https://doi.org/10.1007/s12193-026-00476-5",
+  "category": "agentic-vr",
+  "subcategory": "theory",
+  "authors": [
+   "James Hale",
+   "Emmanuel J. Dorley",
+   "Peter H. Kim"
+  ],
+  "abstract": "Abstract Virtual agents offer a powerful and underutilized methodology for studying social interaction, particularly how bias and stereotypes operate. Drawing on theoretical frameworks such as the Media Equation and supported by empirical studies, we demonstrate how virtual agents can serve as controlled proxies for human social actors to study social bias. Through two empirical studies in the negotiation domain, we show how gender cues can be studied in negotiation contexts. Study 1 examines the effects of gendered job descriptions on negotiation behavior \u2014 finding that gendered language and gender interact to affect participants\u2019 minimally acceptable salary. Study 2 explores how agent embodiment and emotional tone influence user perceptions across gender lines \u2014 finding that agent embodiment and one\u2019s gender interact to affect participants\u2019 subjective feelings about the dispute. Together, these findings imply the need for greater use of virtual agents in research, as they help inform the development of more inclusive and equitable AI systems.",
+  "venue": "Journal on Multimodal User Interfaces"
  },
  {
   "title": "Beyond Static Instruction: A Multi-agent AI Framework for Adaptive Augmented Reality Robot Training",
@@ -32294,7 +32335,7 @@
  {
   "title": "644 - Cook and Clean Together: Teaching 3D Agents for Parallel Task Execution",
   "date": "2026-01",
-  "url": "https://doi.org/10.48448/1c0w-ym75",
+  "url": "",
   "category": "planning",
   "subcategory": "evaluation",
   "authors": [
@@ -35546,6 +35587,20 @@
   ],
   "abstract": "",
   "venue": "Research Square"
+ },
+ {
+  "title": "XR Technologie \u2013 Ein Universum neuer M\u00f6glichkeiten",
+  "date": "2026-01",
+  "url": "https://doi.org/10.1007/978-3-658-52429-6_1",
+  "category": "agentic-vr",
+  "subcategory": "theory",
+  "authors": [
+   "Susanne Haspinger",
+   "Sascha Sch\u00f6n",
+   "Horst Speichert"
+  ],
+  "abstract": "",
+  "venue": ""
  },
  {
   "title": "Exploring User Acceptance and Concerns toward LLM-powered Conversational Agents in Immersive Extended Reality",
@@ -44889,7 +44944,7 @@
  {
   "title": "Augmented reality-based radiation visualization for nuclear-facility decommissioning",
   "date": "2025-10",
-  "url": "https://espace2.etsmtl.ca/id/eprint/31972/1/497%20-%20Augmented%20reality-based%20radiation%20.pdf",
+  "url": "",
   "category": "agentic-vr",
   "subcategory": "theory",
   "authors": [
@@ -47868,7 +47923,7 @@
  {
   "title": "\u0395\u03c0\u03b1\u03c5\u03be\u03b7\u03bc\u03ad\u03bd\u03b7 \u03c0\u03c1\u03b1\u03b3\u03bc\u03b1\u03c4\u03b9\u03ba\u03cc\u03c4\u03b7\u03c4\u03b1 \u03bc\u03b5 \u03c8\u03c6\u03b9\u03b1\u03ba\u03ac \u03b4\u03af\u03b4\u03c5\u03bc\u03b1 \u03b3\u03b9\u03b1 \u03b4\u03b9\u03b1\u03b4\u03c1\u03b1\u03c3\u03c4\u03b9\u03ba\u03ae \u03c0\u03bb\u03bf\u03ae\u03b3\u03b7\u03c3\u03b7 \u03c3\u03b5 \u03b1\u03c0\u03bf\u03b8\u03ae\u03ba\u03b5\u03c2",
   "date": "2025-09",
-  "url": "https://hdl.handle.net/10889/30427",
+  "url": "",
   "category": "agentic-vr",
   "subcategory": "application",
   "authors": [
@@ -56724,7 +56779,7 @@
  {
   "title": "Integrating UVCeed Technology into Operating Rooms: A Narrative Review of Its Applications and Efficacy",
   "date": "2025-06",
-  "url": "https://doi.org/10.52198/25.sti.45.so1862",
+  "url": "",
   "category": "agentic-vr",
   "subcategory": "method",
   "authors": [
@@ -60458,6 +60513,20 @@
   ],
   "abstract": "Purpose Given the significant changes that immersive technologies have brought about in services marketing, new research output emphasizes the necessity of thoroughly examining the customer experience in extended reality (XR) service landscapes. The study aims to bridges the gap in understanding customer journey stages in XR environments by using a multi-method literature review approach. Design/methodology/approach The present study combines a systematic review with a bibliometric analysis of 892 Scopus-indexed publications retrieved by following the PRISMA protocol. The study performs analysis using ATLAS.ti (content analysis), Biblioshiny (performance analysis and strategy map) and VOS viewer (network analysis) to effectively analyze and synthesize the extensive body of literature. Findings An integrated conceptual model of customer experience in XR was developed, mapping its consequences across six customer journey stages, with antecedents encompassing dimensions of system quality and usability, immersion and presence, experiential engagement and value, trust and authenticity. The bibliometric analysis offered a panoramic view by illuminating the nine clusters (i.e. virtual community, value co-creation, AI trust and quality, digital infrastructure, experiential marketing, customer journey, enjoyment, experience management and interactivity) that make up the field\u2019s intellectual structure. Originality/value This study presents a pioneering and comprehensive review that enriches the existing literature and contributes to service marketing theory and practice. The study highlights fundamental research gaps in XR customer experience and proposes a future research agenda and implications. Theoretically, the findings add insights into the context-specific domain of XR-driven consumer behavior by uncovering its antecedents and consequences.",
   "venue": "Journal of Services Marketing"
+ },
+ {
+  "title": "Consensus virtual screening to propose antivirals from Myrtus communis L. against human papillomavirus: Machine learning and docking",
+  "date": "2025-05",
+  "url": "https://doi.org/10.1016/j.molliq.2025.127734",
+  "category": "agentic-vr",
+  "subcategory": "theory",
+  "authors": [
+   "Mina Maddah",
+   "Mahdi Pourfath",
+   "Angila Ataei\u2010Pirkooh"
+  ],
+  "abstract": "",
+  "venue": "Journal of Molecular Liquids"
  },
  {
   "title": "On the Feasibility of Using MultiModal LLMs to Execute AR Social Engineering Attacks",
@@ -66865,7 +66934,7 @@
  {
   "title": "Augmented Reality and Virtual Reality: Transforming Digital Experiences",
   "date": "2025-02",
-  "url": "https://doi.org/10.62872/c9wb0f81",
+  "url": "",
   "category": "agentic-vr",
   "subcategory": "method",
   "authors": [
@@ -71135,6 +71204,33 @@
   ],
   "abstract": "",
   "venue": "Lecture notes in computer science"
+ },
+ {
+  "title": "An LLM-Based Virtual Assistant for Tele-operation of Industrial Electrical Systems",
+  "date": "2025-01",
+  "url": "https://doi.org/10.1016/j.ifacol.2025.12.100",
+  "category": "agentic-vr",
+  "subcategory": "method",
+  "authors": [
+   "Ary H. da Luz Sanchez",
+   "Iuri C. Figueir\u00f3",
+   "Daniel H. Pohren"
+  ],
+  "abstract": "Industrial Internet of Things (IIoT) and Artificial Intelligence (AI) approaches, when combined, represent an innovative way of remote asset operation and maintenance. This paper proposes a novel virtual assistant based on an AI agent for interaction between humans and industrial machines. The system can understand natural human language as input values for tasks such as controlling and monitoring electrical systems, based on a system that allows the parametrization of commands via standardized communication protocols, such as CANopen and Modbus. A generative artificial intelligence model is applied, and refined with persona characteristics and specific settings for standardizing responses to trigger the desired electrical system commands. The evaluation is performed by integrating the AI assistant with an IoT device connected to the CFW-11 frequency inverter, as a case study. The preliminary results show the effectiveness of sending control commands and also the conversion and communication with the device, in test scenarios of control and data acquisition.",
+  "venue": "IFAC-PapersOnLine"
+ },
+ {
+  "title": "Beyond the Response: How Timing and Context Shape Empathy, Responsiveness, and Social Presence in AI Conversations",
+  "date": "2025-01",
+  "url": "https://doi.org/10.54941/ahfe1006242",
+  "category": "agentic-vr",
+  "subcategory": "theory",
+  "authors": [
+   "Haya Elbadawy",
+   "Wi\u2010Suk Kwon"
+  ],
+  "abstract": "This study investigates how conversational artificial intelligence (CAI) agents\u2019 response delay and context awareness influence users\u2019 perceptions of social presence, empathy, and responsiveness, and engagement, in the context of stress management and wellness for college students. Grounded in social response theory and social presence theory, this research focuses on the conceptual mechanisms through which these design features shape human-like interactions in CAI. Response delay refers to the intentional pause between a user\u2019s input and the agent\u2019s reply. Social response theory suggests that pauses reflect \u201cthoughtfulness,\u201d which aligns with human expectations of social interaction and thus foster trust and engagement. A short delay (e.g., 2 seconds, accompanied by a visual indicator) may signal CAI\u2019s humanlike cognitive effort and deliberation, enhancing users\u2019 perceptions of social presence or sense of being with an intelligent, socially engaging entity. Context awareness refers to CAI\u2019s ability to recall and integrate conversational history. A context-aware CAI references prior user interactions, ensuring coherence, personalization, and emotional resonance in its interaction with users. Social presence theory suggests that the ability to build on prior interactions enhances social presence. The increased social presence through CAI\u2019s thoughtful delay and personalized responses based on context awareness may create a relationally engaging interaction, fostering user engagement with the CAI. This study will employ a 2 (response delay: yes vs. no) \u00d7 2 (context awareness: aware vs. unaware) between-subjects experiment. Four versions of CAI, as a virtual wellness counselor for college students, will be designed to manipulate the four experimental conditions, and their impacts on users\u2019 social presence, empathy and responsiveness perceptions, as well as engagement will be examined. Findings will provide theoretical and practical insights into optimizing CAI design for human-like interactions in wellness contexts.",
+  "venue": "AHFE international"
  },
  {
   "title": "Oasis: The First Open-World AI Video Game",
@@ -80813,7 +80909,7 @@
  {
   "title": "Artificial Intelligence (AI) and Extended Reality (XR): A Biomedical Engineering Perspective Investigation Analysis",
   "date": "2024-08",
-  "url": "https://doi.org/10.35882/ijeeemi.v6.i3.4",
+  "url": "",
   "category": "agentic-vr",
   "subcategory": "theory",
   "authors": [
@@ -88666,7 +88762,7 @@
  {
   "title": "Understanding the Impact of Animation Technology in Virtual Reality: A Systematic Literature Review",
   "date": "2024-04",
-  "url": "https://doi.org/10.37934/ctds.1.1.5365",
+  "url": "",
   "category": "agentic-vr",
   "subcategory": "method",
   "authors": [
@@ -88720,7 +88816,7 @@
  {
   "title": "A Comprehensive Study to Build Immersive Virtual Reality-Powered Language Learning",
   "date": "2024-04",
-  "url": "https://doi.org/10.59256/ijrtmr.20240402013",
+  "url": "",
   "category": "agentic-vr",
   "subcategory": "method",
   "authors": [
@@ -90094,7 +90190,7 @@
  {
   "title": "Technology as an Ally: Renewed Resilience and Spirituality Through the Impact of Augmented Reality (AR) in the Context of Dementia and Cognitive Impairment",
   "date": "2024-03",
-  "url": "https://doi.org/10.12775/spi.2024.1.007",
+  "url": "",
   "category": "agentic-vr",
   "subcategory": "application",
   "authors": [
@@ -94135,7 +94231,7 @@
  {
   "title": "Dynamic InfoGraphics (DIG) Capstone: A Concept for Transparency of Intelligent Agent Systems Using Augmented Reality",
   "date": "2024-01",
-  "url": "https://doi.org/10.54941/ahfe1005677",
+  "url": "",
   "category": "agentic-vr",
   "subcategory": "systems",
   "authors": [
@@ -94502,7 +94598,7 @@
  {
   "title": "Komunikasi yang Canggih di Era Society Industri 5.0",
   "date": "2024-01",
-  "url": "https://doi.org/10.47467/dawatuna.v4i2.6257",
+  "url": "",
   "category": "agentic-vr",
   "subcategory": "systems",
   "authors": [
@@ -94881,7 +94977,7 @@
  {
   "title": "Exploration of Visual Communication Design Methods Combining Virtual Reality Technology",
   "date": "2024-01",
-  "url": "https://doi.org/10.2478/amns-2024-1339",
+  "url": "",
   "category": "agentic-vr",
   "subcategory": "method",
   "authors": [
@@ -94905,7 +95001,7 @@
  {
   "title": "Designing Virtual Reality-integrated Immersive Learning Experiences for Art Education",
   "date": "2024-01",
-  "url": "https://doi.org/10.2478/amns-2024-3675",
+  "url": "",
   "category": "agentic-vr",
   "subcategory": "theory",
   "authors": [
@@ -94944,7 +95040,7 @@
  {
   "title": "Deep Learning-Driven Real-Time Facial Expression Tracking and Analysis in Virtual Reality",
   "date": "2024-01",
-  "url": "https://dx.doi.org/10.2478/amns-2024-2283",
+  "url": "",
   "category": "agentic-vr",
   "subcategory": "method",
   "authors": [
@@ -94956,7 +95052,7 @@
  {
   "title": "Research on Innovative Design of Interactive Learning Environment for Architectural Education Integrating Artificial Intelligence and Virtual Reality Technology",
   "date": "2024-01",
-  "url": "https://doi.org/10.2478/amns-2024-3001",
+  "url": "",
   "category": "agentic-vr",
   "subcategory": "application",
   "authors": [
@@ -95158,7 +95254,7 @@
  {
   "title": "A Study on the Innovation of University English Teaching Mode by Integrating OBE and Mixed Reality Technology",
   "date": "2024-01",
-  "url": "https://doi.org/10.2478/amns-2024-2671",
+  "url": "",
   "category": "agentic-vr",
   "subcategory": "evaluation",
   "authors": [
@@ -96256,7 +96352,7 @@
  {
   "title": "IDENTIFYING AND DIAGNOSING THE GAP IN APPLYING ARTIFICIAL INTELLIGENCETECHNIQUES SCALE IN MANAGING HIGH-PERFORMANCE SPORTS ORGANIZATIONS",
   "date": "2023-12",
-  "url": "https://doi.org/10.51558/1840-4561.2023.20.2.27",
+  "url": "",
   "category": "planning",
   "subcategory": "evaluation",
   "authors": [
@@ -96641,7 +96737,7 @@
  {
   "title": "Voice Classification in AI: Harnessing Machine Learning for Enhanced Speech Recognition",
   "date": "2023-12",
-  "url": "https://doi.org/10.70179/grdjev09i110003",
+  "url": "",
   "category": "agentic-vr",
   "subcategory": "application",
   "authors": [
@@ -96853,7 +96949,7 @@
  {
   "title": "Application of Deep Neural Network and Human-Computer Interaction Technology Based on Multimodal Perception in Art Design",
   "date": "2023-12",
-  "url": "https://doi.org/10.2478/amns.2023.2.01447",
+  "url": "",
   "category": "agentic-vr",
   "subcategory": "application",
   "authors": [
@@ -100082,7 +100178,7 @@
  {
   "title": "Construction of a platform for displaying dialectalized graphic design based on virtual reality technology",
   "date": "2023-10",
-  "url": "https://doi.org/10.2478/amns.2023.2.00797",
+  "url": "",
   "category": "agentic-vr",
   "subcategory": "method",
   "authors": [
@@ -106406,7 +106502,7 @@
  {
   "title": "Natural language processing and question answering techniques for communication with conversational agents in virtual reality environments",
   "date": "2022-07",
-  "url": "https://hdl.handle.net/10889/16576",
+  "url": "",
   "category": "dialogue",
   "subcategory": "method",
   "authors": [
@@ -106603,7 +106699,7 @@
  {
   "title": "VIEWER IN THE VIRTUAL REALITY SPACE: PLANETARY OPTICS\u2019 FORMATION",
   "date": "2022-05",
-  "url": "https://doi.org/10.23951/2312-7899-2022-3-73-96",
+  "url": "",
   "category": "perception",
   "subcategory": "method",
   "authors": [

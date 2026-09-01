@@ -245364,3 +245364,164 @@ papers:
     inputs, and guidance. These results underscore the importance of avoiding complexity
     and facilitating intuitive interaction when designing gamified experiences.
   venue: Entertainment Computing
+- title: Procedural Learning through VR-Based Embodied Conversational Agents for Construction
+    Safety Education
+  date: 2026-08
+  url: https://doi.org/10.1061/9780784486962.078
+  category: agentic-vr
+  subcategory: method
+  authors:
+  - Rahat Hussain
+  - Chukwuma Nnaji
+  - Yewande S. Abraham
+  abstract: Construction sites are among the most hazardous work environments, highlighting
+    the critical need for effective procedural skill development. Traditional training
+    predominantly focuses on delivering declarative knowledge while largely neglecting
+    procedural learning to perform tasks effectively under real-world conditions.
+    Virtual Reality (VR) has emerged as a promising medium by enabling experiential
+    learning in controlled environments, while recent advances in Large Language Models
+    (LLMs) have introduced new possibilities for intelligent, language-driven instruction
+    within immersive settings. Existing VR-conversational systems lack the capability
+    to deliver physical demonstrations that are precisely driven by verbal context,
+    which is essential for procedural learning in construction safety, where workers
+    must develop integrated motor-cognitive skills. This paper presents a novel integration
+    of Embodied Conversational Agents (ECAs) with VR environments to enable systematic
+    procedural learning for construction safety education. The framework combines
+    LLM-driven dialogue with physically embodied demonstrations, allowing avatars
+    to guide learners while performing context-sensitive safety procedures. A welding
+    safety case study demonstrates the system’s practical application, where ECAs
+    provide real-time, adaptive instruction and physically interact with the environment.
+    Preliminary expert evaluation indicates that this approach enhances responsiveness,
+    interactivity, and procedural knowledge acquisition. The study contributes a scalable
+    methodology for context-aware safety training in high-risk construction domains.
+  venue: ''
+- title: The Future of Embodied AI in Smart Cities and IoT
+  date: 2026-08
+  url: https://doi.org/10.1002/9781394404384.ch15
+  category: agentic-vr
+  subcategory: method
+  authors:
+  - Manas Kumar Yogi
+  - Subhasri Telkar
+  abstract: Embodied artificial intelligence proves beneficial in smart city advancement
+    because it allows intelligent agents to perform different urban functions. The
+    need to develop robust flexible agents for operating in complicated urban environments
+    demanding innovation in perception technology and localization techniques and
+    machine learning abilities is quite urgent. Create certified dialogue systems
+    between humans and robots which integrate spoken commands with motion interpretation
+    for developing an adequate understanding of artificial intelligence's social effects.
+    Standardized development platforms with virtual avatars address both scalability
+    and cost-efficient challenges during implementation. The security of data and
+    algorithmic disparities along with verification protocols need immediate attention
+    from researchers through a development of proper ethical standards. Using a multidisciplinary
+    approach this work aggregates simulation studies along with high degree of field
+    experiments to deduce the development of resilient smart cities.
+  venue: ''
+- title: An LLM-Based Virtual Assistant for Tele-operation of Industrial Electrical
+    Systems
+  date: 2025-01
+  url: https://doi.org/10.1016/j.ifacol.2025.12.100
+  category: agentic-vr
+  subcategory: method
+  authors:
+  - Ary H. da Luz Sanchez
+  - Iuri C. Figueiró
+  - Daniel H. Pohren
+  abstract: Industrial Internet of Things (IIoT) and Artificial Intelligence (AI)
+    approaches, when combined, represent an innovative way of remote asset operation
+    and maintenance. This paper proposes a novel virtual assistant based on an AI
+    agent for interaction between humans and industrial machines. The system can understand
+    natural human language as input values for tasks such as controlling and monitoring
+    electrical systems, based on a system that allows the parametrization of commands
+    via standardized communication protocols, such as CANopen and Modbus. A generative
+    artificial intelligence model is applied, and refined with persona characteristics
+    and specific settings for standardizing responses to trigger the desired electrical
+    system commands. The evaluation is performed by integrating the AI assistant with
+    an IoT device connected to the CFW-11 frequency inverter, as a case study. The
+    preliminary results show the effectiveness of sending control commands and also
+    the conversion and communication with the device, in test scenarios of control
+    and data acquisition.
+  venue: IFAC-PapersOnLine
+- title: 'Consensus virtual screening to propose antivirals from Myrtus communis L.
+    against human papillomavirus: Machine learning and docking'
+  date: 2025-05
+  url: https://doi.org/10.1016/j.molliq.2025.127734
+  category: agentic-vr
+  subcategory: theory
+  authors:
+  - Mina Maddah
+  - Mahdi Pourfath
+  - Angila Ataei‐Pirkooh
+  abstract: ''
+  venue: Journal of Molecular Liquids
+- title: IVAs to Study Gender Bias in Negotiation
+  date: 2026-02
+  url: https://doi.org/10.1007/s12193-026-00476-5
+  category: agentic-vr
+  subcategory: theory
+  authors:
+  - James Hale
+  - Emmanuel J. Dorley
+  - Peter H. Kim
+  abstract: Abstract Virtual agents offer a powerful and underutilized methodology
+    for studying social interaction, particularly how bias and stereotypes operate.
+    Drawing on theoretical frameworks such as the Media Equation and supported by
+    empirical studies, we demonstrate how virtual agents can serve as controlled proxies
+    for human social actors to study social bias. Through two empirical studies in
+    the negotiation domain, we show how gender cues can be studied in negotiation
+    contexts. Study 1 examines the effects of gendered job descriptions on negotiation
+    behavior — finding that gendered language and gender interact to affect participants’
+    minimally acceptable salary. Study 2 explores how agent embodiment and emotional
+    tone influence user perceptions across gender lines — finding that agent embodiment
+    and one’s gender interact to affect participants’ subjective feelings about the
+    dispute. Together, these findings imply the need for greater use of virtual agents
+    in research, as they help inform the development of more inclusive and equitable
+    AI systems.
+  venue: Journal on Multimodal User Interfaces
+- title: 'Beyond the Response: How Timing and Context Shape Empathy, Responsiveness,
+    and Social Presence in AI Conversations'
+  date: 2025-01
+  url: https://doi.org/10.54941/ahfe1006242
+  category: agentic-vr
+  subcategory: theory
+  authors:
+  - Haya Elbadawy
+  - Wi‐Suk Kwon
+  abstract: 'This study investigates how conversational artificial intelligence (CAI)
+    agents’ response delay and context awareness influence users’ perceptions of social
+    presence, empathy, and responsiveness, and engagement, in the context of stress
+    management and wellness for college students. Grounded in social response theory
+    and social presence theory, this research focuses on the conceptual mechanisms
+    through which these design features shape human-like interactions in CAI. Response
+    delay refers to the intentional pause between a user’s input and the agent’s reply.
+    Social response theory suggests that pauses reflect “thoughtfulness,” which aligns
+    with human expectations of social interaction and thus foster trust and engagement.
+    A short delay (e.g., 2 seconds, accompanied by a visual indicator) may signal
+    CAI’s humanlike cognitive effort and deliberation, enhancing users’ perceptions
+    of social presence or sense of being with an intelligent, socially engaging entity.
+    Context awareness refers to CAI’s ability to recall and integrate conversational
+    history. A context-aware CAI references prior user interactions, ensuring coherence,
+    personalization, and emotional resonance in its interaction with users. Social
+    presence theory suggests that the ability to build on prior interactions enhances
+    social presence. The increased social presence through CAI’s thoughtful delay
+    and personalized responses based on context awareness may create a relationally
+    engaging interaction, fostering user engagement with the CAI. This study will
+    employ a 2 (response delay: yes vs. no) × 2 (context awareness: aware vs. unaware)
+    between-subjects experiment. Four versions of CAI, as a virtual wellness counselor
+    for college students, will be designed to manipulate the four experimental conditions,
+    and their impacts on users’ social presence, empathy and responsiveness perceptions,
+    as well as engagement will be examined. Findings will provide theoretical and
+    practical insights into optimizing CAI design for human-like interactions in wellness
+    contexts.'
+  venue: AHFE international
+- title: XR Technologie – Ein Universum neuer Möglichkeiten
+  date: 2026-01
+  url: https://doi.org/10.1007/978-3-658-52429-6_1
+  category: agentic-vr
+  subcategory: theory
+  authors:
+  - Susanne Haspinger
+  - Sascha Schön
+  - Horst Speichert
+  abstract: ''
+  venue: ''
