@@ -3,23 +3,24 @@
   {
    "id": "agentic-vr",
    "name": "Agentic Vr",
-   "count": 3181,
+   "count": 3183,
    "trajectory": {
-    "2023": 209,
-    "2024": 851,
-    "2025": 1056,
-    "2026": 1065
+    "2013": 1,
+    "2023": 210,
+    "2024": 841,
+    "2025": 1046,
+    "2026": 1079
    },
    "momentum": {
     "id": "agentic-vr",
     "name": "Agentic Vr",
-    "total": 3181,
-    "recent": 1423,
-    "prior": 961,
-    "growth_pct": 48.1,
-    "recent_share": 0.447,
-    "papers_per_month": 118.6,
-    "score": 92.8
+    "total": 3183,
+    "recent": 1257,
+    "prior": 1011,
+    "growth_pct": 24.3,
+    "recent_share": 0.395,
+    "papers_per_month": 104.8,
+    "score": 63.8
    }
   },
   {
@@ -38,12 +39,12 @@
     "id": "dialogue",
     "name": "Dialogue",
     "total": 140,
-    "recent": 55,
-    "prior": 40,
-    "growth_pct": 37.5,
-    "recent_share": 0.393,
-    "papers_per_month": 4.6,
-    "score": 76.8
+    "recent": 48,
+    "prior": 43,
+    "growth_pct": 11.6,
+    "recent_share": 0.343,
+    "papers_per_month": 4.0,
+    "score": 45.9
    }
   },
   {
@@ -62,12 +63,12 @@
     "id": "generative",
     "name": "Generative",
     "total": 637,
-    "recent": 281,
-    "prior": 179,
-    "growth_pct": 57.0,
-    "recent_share": 0.441,
-    "papers_per_month": 23.4,
-    "score": 101.1
+    "recent": 247,
+    "prior": 184,
+    "growth_pct": 34.2,
+    "recent_share": 0.388,
+    "papers_per_month": 20.6,
+    "score": 73.0
    }
   },
   {
@@ -92,18 +93,18 @@
     "id": "navigation",
     "name": "Navigation",
     "total": 727,
-    "recent": 345,
-    "prior": 219,
-    "growth_pct": 57.5,
-    "recent_share": 0.475,
-    "papers_per_month": 28.8,
-    "score": 105.0
+    "recent": 292,
+    "prior": 231,
+    "growth_pct": 26.4,
+    "recent_share": 0.402,
+    "papers_per_month": 24.3,
+    "score": 66.6
    }
   },
   {
    "id": "perception",
    "name": "Perception",
-   "count": 1410,
+   "count": 1405,
    "trajectory": {
     "1993": 1,
     "2000": 2,
@@ -119,20 +120,20 @@
     "2021": 10,
     "2022": 59,
     "2023": 121,
-    "2024": 242,
-    "2025": 479,
-    "2026": 477
+    "2024": 241,
+    "2025": 478,
+    "2026": 474
    },
    "momentum": {
     "id": "perception",
     "name": "Perception",
-    "total": 1410,
-    "recent": 683,
-    "prior": 366,
-    "growth_pct": 86.6,
-    "recent_share": 0.484,
-    "papers_per_month": 56.9,
-    "score": 135.0
+    "total": 1405,
+    "recent": 574,
+    "prior": 424,
+    "growth_pct": 35.4,
+    "recent_share": 0.409,
+    "papers_per_month": 47.8,
+    "score": 76.3
    }
   },
   {
@@ -154,36 +155,36 @@
     "id": "planning",
     "name": "Planning",
     "total": 2959,
-    "recent": 1405,
-    "prior": 810,
-    "growth_pct": 73.5,
-    "recent_share": 0.475,
-    "papers_per_month": 117.1,
-    "score": 121.0
+    "recent": 1188,
+    "prior": 909,
+    "growth_pct": 30.7,
+    "recent_share": 0.401,
+    "papers_per_month": 99.0,
+    "score": 70.8
    }
   },
   {
    "id": "social",
    "name": "Social",
-   "count": 356,
+   "count": 351,
    "trajectory": {
-    "2021": 6,
+    "2021": 5,
     "2022": 21,
-    "2023": 40,
-    "2024": 75,
-    "2025": 129,
-    "2026": 85
+    "2023": 39,
+    "2024": 74,
+    "2025": 128,
+    "2026": 84
    },
    "momentum": {
     "id": "social",
     "name": "Social",
-    "total": 356,
-    "recent": 130,
-    "prior": 107,
-    "growth_pct": 21.5,
-    "recent_share": 0.365,
-    "papers_per_month": 10.8,
-    "score": 58.0
+    "total": 351,
+    "recent": 106,
+    "prior": 117,
+    "growth_pct": -9.4,
+    "recent_share": 0.302,
+    "papers_per_month": 8.8,
+    "score": 20.8
    }
   }
  ],
@@ -191,17 +192,17 @@
   {
    "id": "application",
    "name": "Application",
-   "count": 278
+   "count": 290
   },
   {
    "id": "development",
    "name": "Development",
-   "count": 30
+   "count": 32
   },
   {
    "id": "evaluation",
    "name": "Evaluation",
-   "count": 3020
+   "count": 3018
   },
   {
    "id": "experiment",
@@ -211,22 +212,27 @@
   {
    "id": "method",
    "name": "Method",
-   "count": 4779
+   "count": 4764
+  },
+  {
+   "id": "review",
+   "name": "review",
+   "count": 3
   },
   {
    "id": "survey",
    "name": "Survey",
-   "count": 44
+   "count": 43
   },
   {
    "id": "systems",
    "name": "Systems",
-   "count": 156
+   "count": 155
   },
   {
    "id": "theory",
    "name": "Theory",
-   "count": 1075
+   "count": 1069
   }
  ],
  "timeline": [
@@ -284,6 +290,11 @@
    "2011-11",
    "perception",
    "method"
+  ],
+  [
+   "2013-01",
+   "agentic-vr",
+   "development"
   ],
   [
    "2013-10",
@@ -526,11 +537,6 @@
    "method"
   ],
   [
-   "2021-12",
-   "social",
-   "method"
-  ],
-  [
    "2022-01",
    "navigation",
    "method"
@@ -3116,11 +3122,6 @@
    "method"
   ],
   [
-   "2023-08",
-   "social",
-   "method"
-  ],
-  [
    "2023-09",
    "agentic-vr",
    "application"
@@ -4294,6 +4295,11 @@
    "2023-11",
    "agentic-vr",
    "application"
+  ],
+  [
+   "2023-11",
+   "agentic-vr",
+   "development"
   ],
   [
    "2023-11",
@@ -6008,16 +6014,6 @@
   [
    "2024-01",
    "agentic-vr",
-   "method"
-  ],
-  [
-   "2024-01",
-   "agentic-vr",
-   "method"
-  ],
-  [
-   "2024-01",
-   "agentic-vr",
    "survey"
   ],
   [
@@ -6074,26 +6070,6 @@
    "2024-01",
    "agentic-vr",
    "systems"
-  ],
-  [
-   "2024-01",
-   "agentic-vr",
-   "theory"
-  ],
-  [
-   "2024-01",
-   "agentic-vr",
-   "theory"
-  ],
-  [
-   "2024-01",
-   "agentic-vr",
-   "theory"
-  ],
-  [
-   "2024-01",
-   "agentic-vr",
-   "theory"
   ],
   [
    "2024-01",
@@ -7569,11 +7545,6 @@
    "2024-03",
    "agentic-vr",
    "evaluation"
-  ],
-  [
-   "2024-03",
-   "agentic-vr",
-   "method"
   ],
   [
    "2024-03",
@@ -9094,11 +9065,6 @@
    "2024-04",
    "social",
    "method"
-  ],
-  [
-   "2024-05",
-   "agentic-vr",
-   "application"
   ],
   [
    "2024-05",
@@ -14772,11 +14738,6 @@
   ],
   [
    "2024-11",
-   "perception",
-   "method"
-  ],
-  [
-   "2024-11",
    "planning",
    "evaluation"
   ],
@@ -15014,11 +14975,6 @@
    "2024-11",
    "planning",
    "evaluation"
-  ],
-  [
-   "2024-11",
-   "social",
-   "method"
   ],
   [
    "2024-11",
@@ -15377,16 +15333,6 @@
   ],
   [
    "2024-12",
-   "agentic-vr",
-   "theory"
-  ],
-  [
-   "2024-12",
-   "agentic-vr",
-   "theory"
-  ],
-  [
-   "2024-12",
    "dialogue",
    "method"
   ],
@@ -16559,31 +16505,6 @@
    "2025-01",
    "agentic-vr",
    "systems"
-  ],
-  [
-   "2025-01",
-   "agentic-vr",
-   "theory"
-  ],
-  [
-   "2025-01",
-   "agentic-vr",
-   "theory"
-  ],
-  [
-   "2025-01",
-   "agentic-vr",
-   "theory"
-  ],
-  [
-   "2025-01",
-   "agentic-vr",
-   "theory"
-  ],
-  [
-   "2025-01",
-   "agentic-vr",
-   "theory"
   ],
   [
    "2025-01",
@@ -19147,11 +19068,6 @@
   ],
   [
    "2025-03",
-   "perception",
-   "method"
-  ],
-  [
-   "2025-03",
    "planning",
    "evaluation"
   ],
@@ -19639,11 +19555,6 @@
    "2025-04",
    "agentic-vr",
    "application"
-  ],
-  [
-   "2025-04",
-   "agentic-vr",
-   "method"
   ],
   [
    "2025-04",
@@ -19854,11 +19765,6 @@
    "2025-04",
    "agentic-vr",
    "survey"
-  ],
-  [
-   "2025-04",
-   "agentic-vr",
-   "systems"
   ],
   [
    "2025-04",
@@ -23702,6 +23608,11 @@
   ],
   [
    "2025-07",
+   "agentic-vr",
+   "theory"
+  ],
+  [
+   "2025-07",
    "dialogue",
    "method"
   ],
@@ -26132,11 +26043,6 @@
   ],
   [
    "2025-09",
-   "agentic-vr",
-   "theory"
-  ],
-  [
-   "2025-09",
    "dialogue",
    "method"
   ],
@@ -27109,11 +27015,6 @@
    "2025-09",
    "planning",
    "evaluation"
-  ],
-  [
-   "2025-09",
-   "social",
-   "method"
   ],
   [
    "2025-09",
@@ -27234,16 +27135,6 @@
    "2025-10",
    "agentic-vr",
    "development"
-  ],
-  [
-   "2025-10",
-   "agentic-vr",
-   "evaluation"
-  ],
-  [
-   "2025-10",
-   "agentic-vr",
-   "evaluation"
   ],
   [
    "2025-10",
@@ -28999,11 +28890,6 @@
    "2025-11",
    "agentic-vr",
    "systems"
-  ],
-  [
-   "2025-11",
-   "agentic-vr",
-   "theory"
   ],
   [
    "2025-11",
@@ -31743,6 +31629,61 @@
   [
    "2026-01",
    "agentic-vr",
+   "application"
+  ],
+  [
+   "2026-01",
+   "agentic-vr",
+   "application"
+  ],
+  [
+   "2026-01",
+   "agentic-vr",
+   "application"
+  ],
+  [
+   "2026-01",
+   "agentic-vr",
+   "application"
+  ],
+  [
+   "2026-01",
+   "agentic-vr",
+   "application"
+  ],
+  [
+   "2026-01",
+   "agentic-vr",
+   "application"
+  ],
+  [
+   "2026-01",
+   "agentic-vr",
+   "application"
+  ],
+  [
+   "2026-01",
+   "agentic-vr",
+   "application"
+  ],
+  [
+   "2026-01",
+   "agentic-vr",
+   "application"
+  ],
+  [
+   "2026-01",
+   "agentic-vr",
+   "application"
+  ],
+  [
+   "2026-01",
+   "agentic-vr",
+   "application"
+  ],
+  [
+   "2026-01",
+   "agentic-vr",
    "development"
   ],
   [
@@ -32168,11 +32109,6 @@
   [
    "2026-01",
    "agentic-vr",
-   "method"
-  ],
-  [
-   "2026-01",
-   "agentic-vr",
    "survey"
   ],
   [
@@ -32193,11 +32129,6 @@
   [
    "2026-01",
    "agentic-vr",
-   "survey"
-  ],
-  [
-   "2026-01",
-   "agentic-vr",
    "systems"
   ],
   [
@@ -32244,6 +32175,46 @@
    "2026-01",
    "agentic-vr",
    "systems"
+  ],
+  [
+   "2026-01",
+   "agentic-vr",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "agentic-vr",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "agentic-vr",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "agentic-vr",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "agentic-vr",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "agentic-vr",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "agentic-vr",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "agentic-vr",
+   "theory"
   ],
   [
    "2026-01",
@@ -34079,11 +34050,6 @@
    "2026-01",
    "planning",
    "evaluation"
-  ],
-  [
-   "2026-01",
-   "social",
-   "method"
   ],
   [
    "2026-01",
@@ -34452,11 +34418,6 @@
   ],
   [
    "2026-02",
-   "agentic-vr",
-   "theory"
-  ],
-  [
-   "2026-02",
    "dialogue",
    "method"
   ],
@@ -37062,11 +37023,6 @@
   ],
   [
    "2026-03",
-   "perception",
-   "method"
-  ],
-  [
-   "2026-03",
    "planning",
    "evaluation"
   ],
@@ -38627,11 +38583,6 @@
   ],
   [
    "2026-04",
-   "agentic-vr",
-   "theory"
-  ],
-  [
-   "2026-04",
    "dialogue",
    "method"
   ],
@@ -39028,11 +38979,6 @@
   [
    "2026-04",
    "navigation",
-   "method"
-  ],
-  [
-   "2026-04",
-   "perception",
    "method"
   ],
   [
@@ -41347,11 +41293,6 @@
   ],
   [
    "2026-05",
-   "perception",
-   "method"
-  ],
-  [
-   "2026-05",
    "planning",
    "evaluation"
   ],
@@ -42739,11 +42680,6 @@
    "2026-06",
    "agentic-vr",
    "systems"
-  ],
-  [
-   "2026-06",
-   "agentic-vr",
-   "theory"
   ],
   [
    "2026-06",
@@ -47292,7 +47228,7 @@
   },
   {
    "name": "Lecture notes in computer science",
-   "papers": 101
+   "papers": 92
   },
   {
    "name": "SSRN Electronic Journal",
@@ -47303,151 +47239,151 @@
    "papers": 43
   },
   {
-   "name": "Frontiers in Virtual Reality",
-   "papers": 38
-  },
-  {
    "name": "Figshare",
    "papers": 36
+  },
+  {
+   "name": "Frontiers in Virtual Reality",
+   "papers": 36
+  },
+  {
+   "name": "MED",
+   "papers": 35
   },
   {
    "name": "Research Square",
    "papers": 33
   },
   {
-   "name": "Virtual Reality",
-   "papers": 29
-  },
-  {
    "name": "Scientific Reports",
    "papers": 29
   },
   {
-   "name": "Communications in computer and information science",
-   "papers": 29
-  },
-  {
-   "name": "IEEE Transactions on Visualization and Computer Graphics",
-   "papers": 26
+   "name": "Virtual Reality",
+   "papers": 27
   },
   {
    "name": "IEEE Access",
    "papers": 26
   },
   {
-   "name": "Applied Sciences",
-   "papers": 24
+   "name": "IEEE Transactions on Visualization and Computer Graphics",
+   "papers": 26
   },
   {
-   "name": "Lecture notes in networks and systems",
-   "papers": 22
+   "name": "Communications in computer and information science",
+   "papers": 25
+  },
+  {
+   "name": "Applied Sciences",
+   "papers": 24
   }
  ],
  "keyword_bursts": [
   {
-   "keyword": "agentic vr",
-   "recent": 1,
-   "total": 1,
-   "burst_score": 2.18,
-   "recent_share": 0.0002
-  },
-  {
    "keyword": "spatial",
-   "recent": 671,
-   "total": 1186,
+   "recent": 576,
+   "total": 1183,
    "burst_score": 1.23,
-   "recent_share": 0.1553
-  },
-  {
-   "keyword": "embodied",
-   "recent": 715,
-   "total": 1330,
-   "burst_score": 1.17,
-   "recent_share": 0.1654
-  },
-  {
-   "keyword": "simulation",
-   "recent": 804,
-   "total": 1547,
-   "burst_score": 1.13,
-   "recent_share": 0.186
+   "recent_share": 0.1552
   },
   {
    "keyword": "presence",
-   "recent": 272,
-   "total": 545,
-   "burst_score": 1.09,
-   "recent_share": 0.0629
-  },
-  {
-   "keyword": "agent",
-   "recent": 1957,
-   "total": 3941,
-   "burst_score": 1.08,
-   "recent_share": 0.4528
+   "recent": 258,
+   "total": 544,
+   "burst_score": 1.2,
+   "recent_share": 0.0695
   },
   {
    "keyword": "immersion",
-   "recent": 221,
-   "total": 446,
+   "recent": 213,
+   "total": 449,
+   "burst_score": 1.2,
+   "recent_share": 0.0574
+  },
+  {
+   "keyword": "embodied",
+   "recent": 615,
+   "total": 1326,
+   "burst_score": 1.17,
+   "recent_share": 0.1657
+  },
+  {
+   "keyword": "simulation",
+   "recent": 702,
+   "total": 1546,
+   "burst_score": 1.15,
+   "recent_share": 0.1891
+  },
+  {
+   "keyword": "agent",
+   "recent": 1678,
+   "total": 3929,
    "burst_score": 1.08,
-   "recent_share": 0.0511
+   "recent_share": 0.452
   },
   {
    "keyword": "training",
-   "recent": 863,
-   "total": 1752,
-   "burst_score": 1.07,
-   "recent_share": 0.1997
-  },
-  {
-   "keyword": "environment",
-   "recent": 1489,
-   "total": 3111,
-   "burst_score": 1.04,
-   "recent_share": 0.3445
+   "recent": 729,
+   "total": 1751,
+   "burst_score": 1.05,
+   "recent_share": 0.1964
   },
   {
    "keyword": "computing",
-   "recent": 173,
-   "total": 368,
-   "burst_score": 1.02,
-   "recent_share": 0.04
+   "recent": 152,
+   "total": 366,
+   "burst_score": 1.05,
+   "recent_share": 0.0409
+  },
+  {
+   "keyword": "environment",
+   "recent": 1268,
+   "total": 3109,
+   "burst_score": 1.03,
+   "recent_share": 0.3416
   },
   {
    "keyword": "augmented",
-   "recent": 535,
-   "total": 1164,
-   "burst_score": 1.0,
-   "recent_share": 0.1238
+   "recent": 465,
+   "total": 1166,
+   "burst_score": 1.01,
+   "recent_share": 0.1253
   },
   {
    "keyword": "mixed",
-   "recent": 236,
-   "total": 531,
+   "recent": 203,
+   "total": 529,
    "burst_score": 0.97,
-   "recent_share": 0.0546
+   "recent_share": 0.0547
   },
   {
    "keyword": "interaction",
-   "recent": 1099,
-   "total": 2543,
-   "burst_score": 0.94,
-   "recent_share": 0.2543
+   "recent": 951,
+   "total": 2529,
+   "burst_score": 0.95,
+   "recent_share": 0.2562
   },
   {
    "keyword": "reality",
-   "recent": 1229,
-   "total": 2892,
-   "burst_score": 0.93,
-   "recent_share": 0.2844
+   "recent": 1068,
+   "total": 2879,
+   "burst_score": 0.94,
+   "recent_share": 0.2877
   },
   {
    "keyword": "virtual",
-   "recent": 1339,
-   "total": 3234,
-   "burst_score": 0.9,
-   "recent_share": 0.3098
+   "recent": 1178,
+   "total": 3227,
+   "burst_score": 0.92,
+   "recent_share": 0.3173
+  },
+  {
+   "keyword": "human",
+   "recent": 1025,
+   "total": 2989,
+   "burst_score": 0.87,
+   "recent_share": 0.2761
   }
  ]
 }

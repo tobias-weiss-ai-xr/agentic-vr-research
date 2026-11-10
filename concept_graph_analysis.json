@@ -1,0 +1,508 @@
+{
+  "stats": {
+    "nodes": 29,
+    "edges": 149,
+    "components": 1,
+    "communities": 1,
+    "modularity": -804.5344
+  },
+  "nodes": [
+    {
+      "id": 2,
+      "term": "framework",
+      "kind": "curated",
+      "df": 2038,
+      "degree": 24,
+      "weighted_degree": 2540,
+      "degree_centrality": 0.8571,
+      "pagerank": 0.215705,
+      "betweenness": 48.1658,
+      "clustering": 0.4493
+    },
+    {
+      "id": 0,
+      "term": "Agentic Vr",
+      "kind": "taxonomy",
+      "df": 3183,
+      "degree": 19,
+      "weighted_degree": 1849,
+      "degree_centrality": 0.6786,
+      "pagerank": 0.17866,
+      "betweenness": 45.5523,
+      "clustering": 0.4211
+    },
+    {
+      "id": 1,
+      "term": "Planning",
+      "kind": "taxonomy",
+      "df": 2959,
+      "degree": 11,
+      "weighted_degree": 1092,
+      "degree_centrality": 0.3929,
+      "pagerank": 0.087618,
+      "betweenness": 1.2967,
+      "clustering": 0.8182
+    },
+    {
+      "id": 6,
+      "term": "benchmark",
+      "kind": "curated",
+      "df": 496,
+      "degree": 15,
+      "weighted_degree": 674,
+      "degree_centrality": 0.5357,
+      "pagerank": 0.057408,
+      "betweenness": 6.8813,
+      "clustering": 0.6381
+    },
+    {
+      "id": 3,
+      "term": "Perception",
+      "kind": "taxonomy",
+      "df": 1405,
+      "degree": 13,
+      "weighted_degree": 554,
+      "degree_centrality": 0.4643,
+      "pagerank": 0.048265,
+      "betweenness": 2.869,
+      "clustering": 0.7308
+    },
+    {
+      "id": 7,
+      "term": "dataset",
+      "kind": "curated",
+      "df": 358,
+      "degree": 16,
+      "weighted_degree": 537,
+      "degree_centrality": 0.5714,
+      "pagerank": 0.047816,
+      "betweenness": 5.4638,
+      "clustering": 0.7167
+    },
+    {
+      "id": 10,
+      "term": "qualitative",
+      "kind": "curated",
+      "df": 186,
+      "degree": 19,
+      "weighted_degree": 396,
+      "degree_centrality": 0.6786,
+      "pagerank": 0.042603,
+      "betweenness": 15.4991,
+      "clustering": 0.5731
+    },
+    {
+      "id": 11,
+      "term": "quantitative",
+      "kind": "curated",
+      "df": 163,
+      "degree": 21,
+      "weighted_degree": 386,
+      "degree_centrality": 0.75,
+      "pagerank": 0.041408,
+      "betweenness": 21.6967,
+      "clustering": 0.5286
+    },
+    {
+      "id": 9,
+      "term": "survey",
+      "kind": "curated",
+      "df": 251,
+      "degree": 15,
+      "weighted_degree": 361,
+      "degree_centrality": 0.5357,
+      "pagerank": 0.035456,
+      "betweenness": 3.4258,
+      "clustering": 0.7619
+    },
+    {
+      "id": 14,
+      "term": "systematic review",
+      "kind": "curated",
+      "df": 122,
+      "degree": 17,
+      "weighted_degree": 230,
+      "degree_centrality": 0.6071,
+      "pagerank": 0.026428,
+      "betweenness": 9.1925,
+      "clustering": 0.6471
+    },
+    {
+      "id": 4,
+      "term": "Navigation",
+      "kind": "taxonomy",
+      "df": 727,
+      "degree": 8,
+      "weighted_degree": 264,
+      "degree_centrality": 0.2857,
+      "pagerank": 0.025491,
+      "betweenness": 0.2253,
+      "clustering": 0.8929
+    },
+    {
+      "id": 5,
+      "term": "Generative",
+      "kind": "taxonomy",
+      "df": 637,
+      "degree": 12,
+      "weighted_degree": 251,
+      "degree_centrality": 0.4286,
+      "pagerank": 0.025162,
+      "betweenness": 2.6309,
+      "clustering": 0.7121
+    },
+    {
+      "id": 12,
+      "term": "experiment",
+      "kind": "curated",
+      "df": 144,
+      "degree": 16,
+      "weighted_degree": 227,
+      "degree_centrality": 0.5714,
+      "pagerank": 0.025056,
+      "betweenness": 7.0872,
+      "clustering": 0.6667
+    },
+    {
+      "id": 15,
+      "term": "case study",
+      "kind": "curated",
+      "df": 113,
+      "degree": 16,
+      "weighted_degree": 186,
+      "degree_centrality": 0.5714,
+      "pagerank": 0.021179,
+      "betweenness": 5.0051,
+      "clustering": 0.7417
+    },
+    {
+      "id": 16,
+      "term": "literature review",
+      "kind": "curated",
+      "df": 105,
+      "degree": 11,
+      "weighted_degree": 183,
+      "degree_centrality": 0.3929,
+      "pagerank": 0.021145,
+      "betweenness": 0.5753,
+      "clustering": 0.9091
+    },
+    {
+      "id": 17,
+      "term": "taxonomy",
+      "kind": "curated",
+      "df": 58,
+      "degree": 15,
+      "weighted_degree": 114,
+      "degree_centrality": 0.5357,
+      "pagerank": 0.014889,
+      "betweenness": 3.5193,
+      "clustering": 0.7524
+    },
+    {
+      "id": 8,
+      "term": "Social",
+      "kind": "taxonomy",
+      "df": 351,
+      "degree": 8,
+      "weighted_degree": 105,
+      "degree_centrality": 0.2857,
+      "pagerank": 0.013785,
+      "betweenness": 0.2253,
+      "clustering": 0.8929
+    },
+    {
+      "id": 18,
+      "term": "interview",
+      "kind": "curated",
+      "df": 45,
+      "degree": 8,
+      "weighted_degree": 71,
+      "degree_centrality": 0.2857,
+      "pagerank": 0.011882,
+      "betweenness": 1.5372,
+      "clustering": 0.6786
+    },
+    {
+      "id": 19,
+      "term": "reproducibility",
+      "kind": "curated",
+      "df": 27,
+      "degree": 7,
+      "weighted_degree": 41,
+      "degree_centrality": 0.25,
+      "pagerank": 0.008944,
+      "betweenness": 0.7766,
+      "clustering": 0.7143
+    },
+    {
+      "id": 20,
+      "term": "mixed methods",
+      "kind": "curated",
+      "df": 15,
+      "degree": 5,
+      "weighted_degree": 33,
+      "degree_centrality": 0.1786,
+      "pagerank": 0.00861,
+      "betweenness": 0.0,
+      "clustering": 1.0
+    },
+    {
+      "id": 13,
+      "term": "Dialogue",
+      "kind": "taxonomy",
+      "df": 140,
+      "degree": 6,
+      "weighted_degree": 32,
+      "degree_centrality": 0.2143,
+      "pagerank": 0.00833,
+      "betweenness": 0.375,
+      "clustering": 0.8
+    },
+    {
+      "id": 22,
+      "term": "open access",
+      "kind": "curated",
+      "df": 9,
+      "degree": 4,
+      "weighted_degree": 18,
+      "degree_centrality": 0.1429,
+      "pagerank": 0.007292,
+      "betweenness": 0.0,
+      "clustering": 1.0
+    },
+    {
+      "id": 25,
+      "term": "grounded theory",
+      "kind": "curated",
+      "df": 5,
+      "degree": 5,
+      "weighted_degree": 16,
+      "degree_centrality": 0.1786,
+      "pagerank": 0.00712,
+      "betweenness": 0.0,
+      "clustering": 1.0
+    },
+    {
+      "id": 23,
+      "term": "triangulation",
+      "kind": "curated",
+      "df": 8,
+      "degree": 4,
+      "weighted_degree": 14,
+      "degree_centrality": 0.1429,
+      "pagerank": 0.006926,
+      "betweenness": 0.0,
+      "clustering": 1.0
+    },
+    {
+      "id": 21,
+      "term": "research gap",
+      "kind": "curated",
+      "df": 9,
+      "degree": 2,
+      "weighted_degree": 10,
+      "degree_centrality": 0.0714,
+      "pagerank": 0.006561,
+      "betweenness": 0.0,
+      "clustering": 1.0
+    },
+    {
+      "id": 24,
+      "term": "peer review",
+      "kind": "curated",
+      "df": 7,
+      "degree": 1,
+      "weighted_degree": 6,
+      "degree_centrality": 0.0357,
+      "pagerank": 0.006262,
+      "betweenness": 0.0,
+      "clustering": 0.0
+    },
+    {
+      "id": 26,
+      "term": "Survey",
+      "kind": "taxonomy",
+      "df": 0,
+      "degree": 0,
+      "weighted_degree": 0,
+      "degree_centrality": 0.0,
+      "pagerank": 0.0,
+      "betweenness": 0.0,
+      "clustering": 0.0
+    },
+    {
+      "id": 27,
+      "term": "Method",
+      "kind": "taxonomy",
+      "df": 0,
+      "degree": 0,
+      "weighted_degree": 0,
+      "degree_centrality": 0.0,
+      "pagerank": 0.0,
+      "betweenness": 0.0,
+      "clustering": 0.0
+    },
+    {
+      "id": 28,
+      "term": "meta analysis",
+      "kind": "curated",
+      "df": 0,
+      "degree": 0,
+      "weighted_degree": 0,
+      "degree_centrality": 0.0,
+      "pagerank": 0.0,
+      "betweenness": 0.0,
+      "clustering": 0.0
+    }
+  ],
+  "communities": [
+    {
+      "size": 26,
+      "members": [
+        "Agentic Vr",
+        "Dialogue",
+        "Generative",
+        "Navigation",
+        "Perception",
+        "Planning",
+        "Social",
+        "benchmark",
+        "case study",
+        "dataset",
+        "experiment",
+        "framework",
+        "grounded theory",
+        "interview",
+        "literature review",
+        "mixed methods",
+        "open access",
+        "peer review",
+        "qualitative",
+        "quantitative",
+        "reproducibility",
+        "research gap",
+        "survey",
+        "systematic review",
+        "taxonomy",
+        "triangulation"
+      ]
+    }
+  ],
+  "top_hubs": [
+    "framework",
+    "Agentic Vr",
+    "Planning",
+    "benchmark",
+    "Perception",
+    "dataset",
+    "qualitative",
+    "quantitative",
+    "survey",
+    "systematic review"
+  ],
+  "bridge_nodes": [
+    "framework",
+    "Agentic Vr",
+    "quantitative",
+    "qualitative",
+    "systematic review",
+    "experiment",
+    "benchmark",
+    "dataset",
+    "case study",
+    "taxonomy"
+  ],
+  "bridge_edges": [
+    {
+      "source": "Agentic Vr",
+      "target": "peer review",
+      "weight": 6,
+      "edge_betweenness": 25.0
+    },
+    {
+      "source": "framework",
+      "target": "research gap",
+      "weight": 3,
+      "edge_betweenness": 15.0
+    },
+    {
+      "source": "Agentic Vr",
+      "target": "research gap",
+      "weight": 7,
+      "edge_betweenness": 10.0
+    },
+    {
+      "source": "framework",
+      "target": "Dialogue",
+      "weight": 16,
+      "edge_betweenness": 9.2667
+    },
+    {
+      "source": "framework",
+      "target": "open access",
+      "weight": 2,
+      "edge_betweenness": 8.3333
+    },
+    {
+      "source": "framework",
+      "target": "triangulation",
+      "weight": 3,
+      "edge_betweenness": 8.3333
+    },
+    {
+      "source": "framework",
+      "target": "Navigation",
+      "weight": 142,
+      "edge_betweenness": 7.4024
+    },
+    {
+      "source": "framework",
+      "target": "grounded theory",
+      "weight": 4,
+      "edge_betweenness": 6.8167
+    },
+    {
+      "source": "framework",
+      "target": "mixed methods",
+      "weight": 4,
+      "edge_betweenness": 6.8167
+    },
+    {
+      "source": "quantitative",
+      "target": "open access",
+      "weight": 4,
+      "edge_betweenness": 5.8333
+    },
+    {
+      "source": "quantitative",
+      "target": "triangulation",
+      "weight": 2,
+      "edge_betweenness": 5.8333
+    },
+    {
+      "source": "Agentic Vr",
+      "target": "open access",
+      "weight": 9,
+      "edge_betweenness": 5.8333
+    },
+    {
+      "source": "Agentic Vr",
+      "target": "triangulation",
+      "weight": 7,
+      "edge_betweenness": 5.8333
+    },
+    {
+      "source": "Agentic Vr",
+      "target": "reproducibility",
+      "weight": 16,
+      "edge_betweenness": 5.8071
+    },
+    {
+      "source": "framework",
+      "target": "Social",
+      "weight": 65,
+      "edge_betweenness": 5.7857
+    }
+  ]
+}
