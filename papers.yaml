@@ -263005,3 +263005,482 @@ papers:
     lessons from accidents to future generations. In the future, the proposed VR reconstruction
     system could be utilized as valid evidence in court cases.
   venue: Fire science and engineering
+- title: 'Buri-Buri-Zaemon (Pig''s Hoof Version): An Embodied AI Agent'
+  date: 2026-11
+  url: https://doi.org/10.5281/zenodo.24679204
+  category: agentic-vr
+  subcategory: theory
+  authors:
+  - Shizhuo Zhang
+  abstract: 'Autonomous agent technologies, represented by Copilot and AI coding agents,
+    have advanced rapidly in recent years. Such systems typically use a large language
+    model (LLM) as their core decision-making engine and interact with external operating
+    systems, file systems, networks, and development tools through tool-calling mechanisms,
+    enabling the semi-autonomous execution of complex tasks. Modern agent architectures,
+    however, did not emerge in a vacuum. A retrospective look at the 1998 film Crayon
+    Shin-chan: Blitzkrieg! Pig''s Hoof''s Secret Mission reveals that its central
+    character, Buri-Buri-Zaemon, presents a surprisingly forward-looking agent-system
+    design. His architecture features an independent personality model, a virtual-environment
+    runtime, and multimodal interfaces, while also appearing to support some degree
+    of autonomous environment modification, external-world perception, and network
+    access. This paper revisits Buri-Buri-Zaemon from the perspective of modern AI
+    Agent Engineering and analyzes his underlying model, simulated environment, tool
+    interfaces, and security boundaries. It further considers the agent''s potential
+    suitability for tasks such as automated penetration testing, reverse engineering,
+    and zero-day vulnerability research. We argue that Buri-Buri-Zaemon is fundamentally
+    a highly embodied virtual agent. Although his architecture shares some similarities
+    with modern agent systems, there may be a substantial gap between his actual capabilities
+    and his claims. Rather than deploying him as an automated cyberattack system,
+    he would be better understood as a foundational agent model for robotics and embodied
+    interaction.'
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: 'Transforming Medical Education Through Virtual Reality and Augmented Reality:
+    Current Applications, Benefits, and Future Perspectives'
+  date: 2026-07
+  url: https://doi.org/10.70917/ijcisim-2026-3032
+  category: agentic-vr
+  subcategory: theory
+  authors:
+  - Vamseedhar Annam
+  - Kalaivanam K. N.
+  - Shubha H. V.
+  abstract: The rapid evolution of immersive technologies has positioned Virtual Reality
+    (VR) and Augmented Reality (AR) as transformative pedagogical tools in contemporary
+    medical education. These technologies facilitate highly interactive, three-dimensional
+    learning environments that overcome many of the limitations associated with traditional
+    didactic instruction, cadaver-based training, and apprenticeship models. This
+    review critically examines the current applications, educational effectiveness,
+    technological advancements, implementation challenges, and future directions of
+    VR and AR in medical education across undergraduate, postgraduate, and continuing
+    professional training. A comprehensive synthesis of recent peer-reviewed literature
+    demonstrates that VR enables fully immersive, risk-free simulation of complex
+    clinical scenarios, while AR enhances real-world learning by superimposing context-specific
+    digital information onto physical environments, thereby supporting procedural
+    guidance and clinical decision-making. These immersive technologies have been
+    extensively applied in anatomy education, surgical simulation, emergency medicine,
+    radiology, cardiology, orthopedics, neurology, nursing education, rehabilitation,
+    and patient communication, where they significantly enhance spatial cognition,
+    psychomotor proficiency, procedural accuracy, and clinical competence. Accumulating
+    evidence indicates that VR- and AR-based educational interventions improve learner
+    engagement, knowledge retention, cognitive integration, technical skill acquisition,
+    and self-efficacy through experiential, repetitive, and competency-based learning
+    approaches. Furthermore, immersive simulation platforms provide standardized,
+    reproducible, and objectively measurable training environments that facilitate
+    formative assessment, remote collaboration, tele-mentoring, and interprofessional
+    education while minimizing patient-related risks. Recent technological advances—including
+    artificial intelligence-driven adaptive learning systems, haptic feedback interfaces,
+    cloud-based simulation platforms, digital twins, spatial computing, mixed reality
+    (MR), and extended reality (XR)—have further expanded the educational capabilities
+    of immersive learning ecosystems by enabling personalized instruction, real-time
+    performance analytics, and data-driven competency assessment. Nevertheless, widespread
+    implementation remains constrained by several factors, including substantial infrastructure
+    costs, hardware limitations, technical complexity, limited faculty expertise,
+    interoperability issues, cybersecurity vulnerabilities, learner cybersickness,
+    and the lack of standardized curricular frameworks and validated assessment methodologies.
+    Ethical concerns regarding data privacy, equitable access, informed consent, and
+    responsible integration of emerging digital technologies must also be carefully
+    addressed to ensure sustainable adoption within healthcare education. Future investigations
+    should prioritize multicenter longitudinal studies, randomized controlled educational
+    trials, cost-effectiveness evaluations, and the establishment of evidence-based
+    guidelines for curriculum integration and competency assessment. Moreover, the
+    convergence of immersive technologies with artificial intelligence, digital health,
+    wearable devices, and metaverse-enabled collaborative learning environments is
+    expected to redefine simulation-based medical education by enabling intelligent,
+    adaptive, and globally accessible training experiences. Overall, VR and AR represent
+    a paradigm shift in medical education, offering scientifically validated, learner-centered,
+    and technologically advanced solutions for enhancing clinical reasoning, procedural
+    competency, and patient safety while supporting the ongoing digital transformation
+    of healthcare education.
+  venue: International Journal of Computer Information Systems and Industrial Management
+    Applications
+- title: 'Vibe Coding Reality: Rapid Prototyping of Spatially Aware Augmented Reality
+    Applications'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.37505
+  category: agentic-vr
+  subcategory: application
+  authors:
+  - Jan Kolberg
+  - Michael Pabst
+  - Shohei Mori
+  abstract: 'Vibe coding, the creation of software through natural-language prompts,
+    has transformed application prototyping. However, Augmented Reality (AR) has remained
+    out of reach: Coding agents know nothing about the physical environment an AR
+    application will run in. We close this gap by combining a semantic scene graph
+    with a vibe coding agent. While writing code, the agent queries this structure
+    for objects, spatial and semantic relationships. The vibe-coded application inspects
+    the live environment model at runtime to stay consistent with reality. To demonstrate
+    versatility, we recreate 16 published AR applications and evaluate 120 vibe coding
+    examples. We report an expert study in which 10 participants created 40 spatially
+    registered applications using devices connected to the Internet of Things. Overall,
+    87.5% of the participants'' applications were rated successful at a median of
+    two prompts, with a mean SUS score of 85, confirming the system as a rapid prototyping
+    tool for situated AR.'
+  venue: arXiv
+- title: 'Human-Agent Trust Mediation: Augmented Context Understanding as a Method
+    to Dynamically Calibrate Machine-Reliance in Emergency Response'
+  date: 2026-09
+  url: https://ceur-ws.org/Vol-4256/XR4CE_paper_12.pdf
+  category: agentic-vr
+  subcategory: method
+  authors:
+  - Rodrigo Gutierrez-Maquilon
+  - Georg Regal
+  - Manfred Tscheligi
+  abstract: 'The combination of extended Reality (XR) with conversational AI is emerging
+    as a situational awareness (SA) augmentation layer for Emergency First Responders
+    (EFRs), where stress, uncertainty, and time pressure degrade spatial reasoning
+    and decision-making. Current approaches in conversational AI powered by spatial
+    vision language models (S-VLMs) enable reliable SA support like a robot reporting
+    metrically-grounded distances of detected real-world objects, e.g., "The car is
+    10 meters away. ", to mitigate error-prone human distance estimations. This process
+    constitutes a static human-agent trust relation that has the potential risk of
+    causing over-reliance in EFRs. What happens if the robot''s distance measurement
+    is wrong because of light conditions? or if there is a hidden combustion inside
+    the car? Therefore, we argue toward calibrated trust, including real-time trust
+    measurement in machine-report, accounting for unexpected events, and interface
+    strategies that respond to over and under trust as they emerge, e.g., "The car
+    is estimated at 10 meters away with 65% confidence giving the light conditions.
+    " or "The car is now 5 meters away and a crackling sound is detected near the
+    same location, careful for potential hidden combustion. " Building on our prior
+    prototype demonstrating that ground-truth depth injected into a VLM improves distance
+    judgments and SA in an XR-robotic EFR scenario, we argue that the next iteration
+    must steer spatial context understanding toward conversational agentic trusting:
+    a robot teammate that actively explores, detects dynamic hazards (e.g., structural
+    instability), and communicates changing threat trajectories grounded in multimodal
+    evidence (e.g., depth, audio, thermal cues). We contribute (1) a measurement method
+    for modeling trust in real time under pressure using behavioral, attentional,
+    system, and psychophysiological signals; and (2) actionable XR interface principles
+    for dynamically calibrating reliance, preventing automation misuse, and preserving
+    human authority.'
+  venue: CEUR Workshop Proceedings
+- title: Methodology for rapid development of tactical medicine VR simulators using
+    generative AI and photogrammetry
+  date: 2026-02
+  url: https://ceur-ws.org/Vol-4160/paper24.pdf
+  category: agentic-vr
+  subcategory: method
+  authors:
+  - Sofia Chyrun
+  - Victoria Vysotska
+  abstract: The article presents an approach to developing an interactive VR/AR simulator
+    for first aid in crisis and war situations, utilising generative artificial intelligence
+    (Stable Diffusion, Tripo, Meshy, Trellis3D) and mobile photogrammetry. The goal
+    of the study is to create a safe, realistic and economically optimised learning
+    environment implemented on the Unreal Engine 5 game engine. The proposed methodology
+    allows for a significant reduction in the cost of creating 2D/3D content due to
+    automated model generation and the experimental method of "damaged realism" -a
+    deliberate reduction in the number of input photogrammetric frames for modelling
+    destroyed objects. The MVP prototype implements key VR mechanics, including a
+    combined movement system (Smooth Locomotion with teleportation), physical interaction
+    with medical instruments (Grabbable Objects), spatial audio, and the integration
+    of instructional videos. The experiments carried out confirm the effectiveness
+    of combining GMI and photogrammetry for the rapid development of specialised simulation
+    environments, capable of improving the quality and effectiveness of training in
+    first aid skills.
+  venue: CEUR Workshop Proceedings
+- title: Towards Generic Scenarios for Urban Planning Interactive Multimodal Traffic
+    Simulations
+  date: 2024-11
+  url: https://hal.science/hal-04890247
+  category: agentic-vr
+  subcategory: method
+  authors:
+  - Bruno Dato
+  - Nicolas Verstaevel
+  - Frédéric Amblard
+  abstract: 'This work is part of the Vilagil project whose goal is to provide operational
+    and concrete solutions to pursue an ambition of sustainability, recovery, innovation
+    and decarbonization in the Toulouse metropolitan region in France. The focus is
+    made here in the design of a simulation platform to anticipate the impact of development
+    projects on territories, particularly in terms of mobility. The simulation platform
+    is structured around four complementary research axes: agent-based simulation,
+    3D rendering, augmented reality interactions, and human and social sciences. In
+    this abstract, the focus is made on the agent-based simulation, which is built
+    with the GAMA platform to simulate multimodal mobility dynamics on the scale of
+    an industrial zone. The model generates heterogeneous agent flows (cars, trucks,
+    buses, motorbikes, bicycles, and pedestrians) with low-level behaviors (road sharing,
+    roundabouts, crossroads, bus stops, priorities, traffic signals and crossings)
+    in a fullday scenario. One primary concern of our work is to achieve a generic
+    scenario generation. Building a scenario requires the following data: (i) Geographical
+    Data: obtained with OpenSteetMap (OSM) data. It provides building surface areas,
+    the complete path network for vehicles and bicycles and some pathways for pedestrians.
+    Regarding the genericity of this data, there is no issue. (ii) Transports Data:
+    obtained with General Transit Feed Specification (GTFS) data. It provides all
+    routes, schedules and shapes. A difficulty here is that OSM roads do not match
+    the GTFS trip shapes and transport stops GPS coordinates. Genericity is achieved
+    by combining both data sources and keeping OSM coordinates for trips and stops.
+    (iii) Flow Data: obtained with a traffic flow study of the considered zone. Such
+    studies generally provide limited information concerning the actual flow of vehicles
+    during a complete day (specific counting zones). In this work, the flow is modeled
+    as a linear system allowing extrapolating vehicle counting zones to incoming and
+    outgoing vehicles in the simulation. Flow data generation is a major concern to
+    achieve genericity, and further work will focus on calibration approaches to break
+    free from the dependence on a specific geographical area. (iv) Manual Additions:
+    to complete a scenario, traffic signals and their phases must be added manually
+    as there is no open database providing these data to our knowledge. Other specific
+    events can also be added like blocked roads to test alternative or exceptional
+    situations. When a scenario is played, data is collected and saved in a database
+    so that it can be interacted with using 3D rendering, augmented reality and virtual
+    reality tools. One final goal being to generate scenarios with such tools so that
+    non-expert users like decision-makers could interact and plan several scenarios
+    to better understand their localities.'
+  venue: HAL
+- title: 'Human-Computer Interaction and Human-AI Collaboration in Advanced Air Mobility:
+    A Comprehensive Review'
+  date: 2024-12
+  url: https://arxiv.org/abs/2412.07241
+  category: agentic-vr
+  subcategory: method
+  authors:
+  - Fatma Yamac
+  - Zhao, Xiaopeng
+  - Zhenbo Wang
+  abstract: The increasing rates of global urbanization and vehicle usage are leading
+    to a shift of mobility to the third dimension-through Advanced Air Mobility (AAM)-offering
+    a promising solution for faster, safer, cleaner, and more efficient transportation.
+    As air transportation continues to evolve with more automated and autonomous systems,
+    advancements in AAM require a deep understanding of human-computer interaction
+    and human-AI collaboration to ensure safe and effective operations in complex
+    urban and regional environments. There has been a significant increase in publications
+    regarding these emerging applications; thus, there is a need to review developments
+    in this area. This paper comprehensively reviews the current state of research
+    on human-computer interaction and human-AI collaboration in AAM. Specifically,
+    we focus on AAM applications related to the design of human-machine interfaces
+    for various uses, including pilot training, air traffic management, and the integration
+    of AI-assisted decision-making systems with immersive technologies such as extended,
+    virtual, mixed, and augmented reality devices. Additionally, we provide a comprehensive
+    analysis of the challenges AAM encounters in integrating human-computer frameworks,
+    including unique challenges associated with these interactions, such as trust
+    in AI systems and safety concerns. Finally, we highlight emerging opportunities
+    and propose future research directions to bridge the gap between human factors
+    and technological advancements in AAM.
+  venue: arXiv
+- title: Heritage as a Design Resource for Virtual Reality
+  date: 2025-01
+  url: https://vbn.aau.dk/da/publications/88764b02-fdf9-44e0-ae9c-6f76bc391caa
+  category: agentic-vr
+  subcategory: method
+  authors:
+  - Kasper Rodil
+  - Ivan Adriyanov Nikolov
+  abstract: 'In recent years, there has been a significant increase in the popularity
+    and development of technologies that enable and enhance the fidelity of highly
+    immersive experiences. Worldwide, 171 million people are active virtual reality
+    (VR) users, 78% of all Americans are familiar with VR technology, and VR is forecasted
+    to be the fastest-growing content segment from 2020 to 2025 [1]. VR technology
+    undergoes rapid improvement across all layers of the human–computer interaction
+    (HCI) stack (hardware, software, interaction design, content, experience creation),
+    each serving a specific purpose in creating a rich and immersive experience. These
+    technologies, commonly referred to as mixed reality, enable new spatial user interfaces
+    to emerge and refactor how to embody, interact with, and experience digital content.
+    While these new technological tools are splendid and enable the creation of new
+    experiences, they come embedded with certain priorities of their own. Their development
+    is primarily informed by use and needs in the Global North, leading to a dominant
+    culture, established interaction designs, and priority being given to the mainstream
+    characteristics of the technology, which is akin to standardization. The realm
+    of cultural heritage has seen this development from close by, but when we discuss
+    cultural heritage, we cannot disregard the multimodal splendor that is manifested
+    through this concept, nor the people who seek to make their entry or footprint
+    in digital heritage communication and content creation in contemporary communities.
+    A fear of cultural homogenization of VR system design or a desire for cultural
+    inspiration places cultural heritage at the center of innovation. This Special
+    Issue will collate research and design projects that actively use cultural heritage
+    as a resource for VR system design, thereby placing culture and heritage as primary
+    inspirations for technology design. In this Special Issue, original research articles
+    and reviews are welcome. Research areas may include (but are not limited to) the
+    following: Innovative ways to interact with and experience heritage content; Co-design
+    of systems with heritage stakeholders (e.g. museums, indigenous groups, etc.);
+    Interfaces that are inclusive of the cultural diversity of users; VR applications
+    (e.g., games) that reflect the heritage of vulnerable groups; Cultural manifestation
+    and provocation of the technology mainstream in system designs; Alternative empirical
+    methods aimed at cultural heritage evaluation; Innovative visualization and preservation
+    of tangible cultural heritage through the use of VR and 3D reconstruction; The
+    representation of heritage content through VR digital twins, with a focus on scene
+    geometry, lighting, and interactions. Carefully chosen visuals, in the form of
+    design sketches, system documentation of implementation, and examples from user
+    evaluations are encouraged. We look forward to receiving your contributions. [1]
+    Ivan Stevanovic. 30 Virtual Reality Statistics for 2024. KommandoTech 2024. Available
+    online: https://kommandotech.com/statistics/virtual-reality-statistics/ (accessed
+    on 11 June 2024).'
+  venue: VBN Forskningsportal (Aalborg Universitet)
+- title: 'Beyond Immersion: User Perception and Information Recall Accuracy of Eye-Tracking-Enhanced
+    Virtual Reality'
+  date: 2026-11
+  url: https://doi.org/10.18421/tem154-07
+  category: agentic-vr
+  subcategory: theory
+  authors:
+  - Nadi Suprapto
+  - Septian Rahman Hakim
+  - Dimas Novian Aditia Syahputra
+  abstract: 'Virtual Reality (VR) has been greatly plugged to give immersion. However,
+    immersion itself is not enough to ensure knowledge recall. This research investigates
+    the impact of implementing eye-tracking technology in VR on user perception and
+    information recall accuracy. A total of sixty users were divided into two groups:
+    One was subjected to normal VR (N-VR), and the other used eye-tracking-capable
+    VR (ET-VR). User experience was quantified across five dimensions: Immersion,
+    presence, usability, cognitive load, and satisfaction, while recall accuracy was
+    assessed based on task-based metrics. The findings indicate that eye tracking-enhanced
+    VR scored significantly higher on all dimensions except cognitive load and had
+    higher recall accuracy compared to the normal VR group. The correlation analysis
+    shows that user experience and recall performance are strongly correlated, confirming
+    that higher experiential quality is a direct outcome of better cognitive results.
+    Regression analyses further reveal that immersion, usability, and satisfaction
+    are the strongest predictors of recall performance, while cognitive load is somewhat
+    less influential. These findings demonstrate that eye-tracking, in addition to
+    generating a sense of increased presence, also serves as a cognitive aid that
+    directs user attention to the most important information.'
+  venue: TEM Journal
+- title: Talking to You. Addressing the Viewer in Virtual Reality Scripts
+  date: 2025-11
+  url: https://doi.org/10.58193/ilu.1812
+  category: agentic-vr
+  subcategory: method
+  authors:
+  - Rosamund Davies
+  abstract: A recurring feature of virtual reality (VR) narratives, in addition to
+    the ‘spatialized storytelling’ approach that has been extensively discussed in
+    recent screenwriting literature, is the less examined but frequent use of both
+    fictionalized address of a textual narratee/character and direct address of the
+    viewer. This article investigates the different ways in which such forms of address
+    might be used to script aspects of VR experience such as presence, emotional engagement
+    and empathy. It focuses, in particular, on the ways in which they might serve
+    to highlight and creatively exploit the tension between immersion and self-consciousness
+    in the viewer’s experience. Drawing on analysis of VR narratives and on discussions
+    with the writers/directors of these narratives, it employs the concepts of metalepsis
+    and double deixis to offer new insights into this particular feature of VR storytelling.
+  venue: Iluminace
+- title: Immersive Virtual Reality as educational resource
+  date: 2025-11
+  url: https://doi.org/10.4337/9781803929484.00014
+  category: agentic-vr
+  subcategory: theory
+  authors:
+  - Giuseppe De Luca
+  - Martina Benvenuti
+  - Friederike Blume
+  abstract: 'Virtual Reality (VR) is a powerful tool as it allows individuals to experience
+    a real-life situation by means of technological devices which can replicate real-life
+    elements within immersive environments (Parsons, 2015). When referring to VR,
+    we refer to a technology within which people are embedded in a 3D environment,
+    which they can easily and freely interact with, by means of specific oculus and
+    headsets. VR is considered better than other 3D environments, like 360-degree
+    videos and augmented reality, which represent a lower level of presence and immersion
+    experienced by people (Bowman & McMahan, 2007). As a powerful tool, an increasing
+    interest in using VR within school and educational context is due to the increasing
+    multidisciplinarity this tool is achieving over the years (Adams Becker et al.,
+    2017). Moreover, as a direct consequence of the increasing usability and feasibility,
+    VR devices are becoming less expensive and, consequently, more affordable for
+    everyone, including school context (Brown, McCormack, Reeves, Brooks, & Grajek,
+    2020). Although VR use in school is still not widely affirmed and an overall agreement
+    about its usefulness and safety has not been found yet, research on educational
+    psychology has already demonstrated a wide range of positive implications (Wu,
+    Yu, & Gu, 2020). Positive implications of VR use in students can be mainly explained
+    by the constructivism theory by Piaget (1974), who stated that people learn better
+    by shaping their personal environment, therefore creating their own knowledge
+    instead of receiving external inputs. By means of VR, children explore and shape
+    the environment by themselves, creating an active learning environment that will
+    be the results of their manipulation (Persky & Eccleston, 2011). Basing on the
+    constructivism theory, we can also assume that students’ internal motivation increases
+    thanks to the active participation provided by VR, as well as their way to think
+    and even more advance thinking styles and modalities, like critical, abstract
+    and divergent thinking (Sowndararajan, Wang, & Bowman, 2008). The positive implications
+    mentioned before are due firstly to the VR level of presence and immersion, allowing
+    students to feel engaged in the tasks and activities they carry out into the VR
+    environment (Villena-Taranilla et al., 2022). When referring to presence and immersion,
+    the former refers to the feeling of being involved within that specific situation
+    in that specific environment, while the latest refers to the level of reality
+    perceived. Thanks to these two features, students can experience within VR environment
+    a level of self-engagement they could not ever experience during a theoretical
+    lecture or activity. As they would be the main actors of their activities interacting
+    in first person with the virtual learning environment, they can consequently feel
+    a higher interests in those tasks they carry out within the VR environment (Di
+    Natale et al., 2020). Therefore, we can assume that the interaction with a real
+    environment, the high quality of realism provided by this environment, and the
+    active control experienced by students, are all powerful strength to promote the
+    use of VR in schools. In this regard, research on educational psychology has demonstrated
+    that providing learning contents by VR lead students to elicit positive emotions
+    because of the higher level of active participation and engagement, developing
+    a general positive attitude towards the learning contents (Chirico, Ferrise, Cordella,
+    & Gaggioli, 2018). As it is widely demonstrated that the more positive emotions
+    felt during the learning process, the higher learning outcomes will be, especially
+    knowledge transfer, knowledge retention, and tasks engagement, we can confirm
+    that VR, by eliciting positive emotions in students, predicts higher learning
+    outcomes as well (Cheng & Tsai, 2019). Moreover, as literature widely confirms
+    that exploration, active participation, and engagement are key elements of learning
+    processes, we can summarize that VR, by including these elements, can provide
+    better learning processes (Ai-Lim Lee, Wong, & Fung, 2010). Among the positive
+    outcomes found, research has shown that the use of VR in school improve explorative
+    behaviors, as students have to actively explore their virtual environment, but
+    also contents knowledge and understanding, as students have shown to learn better
+    school contents using (Alalwan, et al., 2020) VR. By providing a better learning
+    experience, VR improve also academic performance, interest, and motivation (Calvert
+    & Abadia, 2020). Moreover, as VR implies the stimulation of multiple sensorial
+    channels, being a 3D experience, students’ brains will receive a higher cognitive
+    stimulation as well. Thanks to this stimulation, several cognitive skills like
+    attention, visualization, collaborative learning, and other skills can be improved
+    by using VR (Araiza-Alba, Keane, & Kaufman, 2022). Basing on the international
+    literature available, we can assume that the use of VR at school is also high
+    recommended by both primary and secondary school teachers and students, who have
+    showed a positive attitude towards VR usefulness (Mukasheva, Kornilov, Beisembayev,
+    Soroko, Sarsimbayeva, & Omirzakova, 2023). Among its quality, VR users at school
+    have emphasized the gamification of learning contents, allowing students to play
+    and manipulate them in a more enjoyable way and to feel actively engaged into
+    learning tasks. Moreover, VR environments and technologies are apparently easy
+    to use after a brief orientation time, therefore they do not need long training
+    periods, consequently leading students to spend less cognitive resources than
+    those ones they are required to spend usually in facing school tasks and activities.
+    Evidence has shown a positive attitude towards VR use from teachers as well, who
+    consider themselves as the learning coordinators, guiding students through the
+    virtual environments and activities, explaining the contents they will encounter
+    and the tasks they will face by means of VR. Nevertheless, previous research has
+    also shown some limitations and problems related to the use of VR at school (Southgate,
+    et al., 2019). The main obstacles to VR use at school are school features and
+    policies: a lot of times school are not willing to spend money and resources in
+    advanced technologies or in suitable physical spaces in which these technologies
+    can be inserted; a lot of school do not have financial resources either, making
+    VR costs unaffordable. Although VR technologies have become cheaper over the time,
+    VR contents and environments are still expensive, and the equipment prices increase
+    if we take in account that equipment should be available for all the school users.
+    Moreover, another issue refers to teachers skills and time: teachers often claim
+    to not be trained about the use of these advanced technologies within their daily
+    work, and, subsequently, they cannot be skilled towards them, provoking difficulties
+    in dealing with VR; sometimes teachers also claim to not have enough time within
+    their daily lectures for VR inclusion, because school programs and activities
+    already steal them a lot of time. Regarding the limitations referred to VR use
+    by students, on the one hand teachers sometimes have noticed that students’ attention
+    is not totally focused on the learning content because they easily fall under
+    the novelty effect, being too enthusiastic for the quality of the tool used, ignoring
+    consequently the content provided by the tool. On the other hand, teachers claims
+    also that, at the opposite, learning contents are too specific and, consequently,
+    students cannot learn the same amount of knowledge they would learn by means of
+    textbooks, making the learning process and the subjects milestones slower as well.
+    A last ethical limitation is due to both physical and psychological discomfort
+    that may occur after the use of VR, especially in children (like nausea and headache),
+    but these discomforts’ causes were not exactly identified yet, although in the
+    most cases they are due to a low quality of VR contents or a bad and incorrect
+    use of these technologies. In order to summarize all these information, we can
+    assume that VR is a powerful resource provided that it is used in an appropriate
+    way by appropriate equipment and keeping always a pedagogical meaning inside by
+    means of teaching material and methods and, surely, by means of the mediation
+    and presence of teachers, through which children avoid feeling isolation and imbalance
+    with the real word. Although the limitations listed before, VR keeps anyway a
+    high added value and benefits within educational contexts. Among the usefulness
+    reported by literature, VR technologies has been most used in teaching History,
+    STEM subjects (especially science), Languages and Art (Aznar, Romero, & Rodríguez,
+    2018). However, apart from the didactic use, VR has been involved within school
+    training programs as well, addressed both to teachers and students (Reiners, Wood,
+    & Bastiaens, 2018). About teachers’ training programs, VR has been widely used
+    in order to improve teachers’ classroom management, teaching skills, emotions
+    understanding, feedback use and nonverbal language (Alonso, et al., 2021). By
+    means of VR within virtual classroom environments, teachers can assess their skills
+    in a more realistic way, obtaining more useful feedback and achieving higher outcomes
+    in improving themselves. With regard to students’ training programs, they have
+    been carried out in order to improve several skills, among which social skills
+    (Zhou, & Kalota, 2020). Analyzing deeper the interventions addressed to students’
+    improvement of social skills, they are based on the theorical assumption that
+    social interaction leads to enjoyment and, consequently, as we have already explained
+    before, they lead indirectly to higher learning outcomes as well (Choi and Kim,
+    2004). Another'
+  venue: Edward Elgar Publishing eBooks
