@@ -263484,3 +263484,143 @@ papers:
     before, they lead indirectly to higher learning outcomes as well (Choi and Kim,
     2004). Another'
   venue: Edward Elgar Publishing eBooks
+- title: 'Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.39809
+  category: agentic-vr
+  subcategory: method
+  authors:
+  - Chang Dong
+  - Jiatong Xia
+  - Wenxuan Song
+  abstract: 'Embodied intelligence has long posed a formidable challenge and has often
+    been regarded as distinct from the intelligence exhibited by language models.
+    Yet frontier models'' growing competence as virtual agents and their emerging
+    ability to interact with physical environments suggest a closer connection between
+    these forms of intelligence. We introduce Embodied Virtual-to-Real Agents (EVA),
+    a conceptual framework for a progressive transition from virtual agency to physical
+    intelligence. Environments and embodied agents are the basic elements of EVA,
+    and recursive self-improvement is the route by which it would be realised: an
+    embodied agent first improves through repeated interaction in an initial environment;
+    the environment is then made more complex and closer to reality, and the agent
+    continues to improve within it. This cycle repeats until the agent is capable
+    enough to enter the real world, where the same process continues. As EVA is an
+    early-stage concept, we gather recent research across language models, agents,
+    and robotics into possible technical solutions for each step of this pathway,
+    examining which components and connections existing approaches establish and which
+    remain unsolved. The survey outlines a potential pathway toward general-purpose
+    physical intelligence and identifies open challenges in sustaining self-improvement
+    across simulated and real environments.'
+  venue: arXiv
+- title: 'From Consumer Electronics to Intelligent Surgery: AI-Driven Augmented Reality
+    for Surgical Assistance'
+  date: 2026-08
+  url: https://doi.org/10.1109/mce.2026.3725434
+  category: agentic-vr
+  subcategory: method
+  authors:
+  - Ismaeel Al Ridhawi
+  - Ali Abbas
+  - Moayad Aloqaily
+  abstract: Augmented reality (AR) headsets and applications are rapidly transforming
+    the consumer electronics landscape, expanding from entertainment and personal
+    use into professional healthcare domains. In this article, we present an Agent-oriented
+    Artificial Intelligence (AAI)–enabled framework that incorporates multi-modal
+    AI reasoning, semantic understanding of surgical environments, voice-enabled intent
+    recognition, and patient data retrieval to deliver cognitive surgical assistance.
+    Video feeds captured from a surgeon’s AR headset go through an anatomical segmentation
+    process of visible organs and structures. The captured video frames are annotated
+    to generate contextual captions describing the surgical scene. Information that
+    could potentially benefit the surgeon, including actionable recommendations, is
+    then interactively overlaid within the surgeon’s AR field of view. The solution
+    is deployable across different consumer devices such as AR headsets and mobile
+    phones, without reliance on expensive proprietary robotic surgery hardware. By
+    reimagining surgical assistance as a software-defined, AR-based consumer electronics
+    application, immersive AI technologies can extend beyond traditional consumer
+    markets into professional-grade decision support.
+  venue: IEEE Consumer Electronics Magazine
+- title: 'GenAI for Automated Assessment and Feedback in VR Procedural Training: An
+    Exploratory Study in Cervical Spine Surgery Training'
+  date: 2025-12
+  url: https://doi.org/10.1109/tale66047.2025.11346778
+  category: agentic-vr
+  subcategory: method
+  authors:
+  - Pak Ming Fan
+  - Yipeng Zhuang
+  - Zhaolong Wu
+  abstract: The integration of Generative AI into virtual reality (VR) training environments
+    presents a transformative opportunity for procedural skill development across
+    a wide range of domains, including engineering, science, and medicine. This work
+    explores a methodology that leverages large language models (LLMs) to automatically
+    assess learner performance and provide formative feedback during VR-based procedural
+    simulations. By analyzing user actions within the virtual environment, the system
+    identifies deviations from correct procedure and generates real-time feedback
+    to support skill acquisition and adaptive learning. We demonstrate the methodology
+    through cervical spine surgery training, presenting how the system assesses and
+    gives feedback to learners’ actions in VR procedural training. While the work
+    is situated in a surgical context, the underlying approach is designed to be domain-agnostic,
+    enabling adoption across various procedural training scenarios. An exploratory
+    user study reveals that while the feedback provided by LLM is effective for assessment,
+    introducing actionable items and including domain-specific terms can further reduce
+    the gap between LLM-generated feedback and feedback given by a domain expert.
+  venue: IEEE International Conference on Teaching, Assessment, and Learning for Engineering
+- title: 'LLM vs. Human Driven Conversation: A User Study in Virtual Reality Medical
+    Simulation'
+  date: 2025-09
+  url: https://doi.org/10.1109/svr67689.2025.00073
+  category: agentic-vr
+  subcategory: systems
+  authors:
+  - Wesley Ferreira de Ferreira
+  - Matheus D. Negrão
+  - Anderson Maciel
+  abstract: Virtual humans are an important area of study in human-computer interaction,
+    where artificial intelligence-driven agents have gained prominence with the emergence
+    of large language models (LLMs). This work explores user’s preferences in conversations
+    produced either by a large language model or by a human in a synthesized voice
+    conversation. To address this question, we developed a scenario within a medical
+    learning simulator. There, the LLM and a human participant alternately simulate
+    the role of a patient in the medical scenario while the subject user takes the
+    role of the doctor. We conducted a user experiment with a relevant population
+    to assess the use of AI agents in realistic training environments, focusing on
+    user perceptions of realism, empathy, and utility. The findings suggest that LLM-based
+    virtual patients hold strong potential for scalable clinical training, but improvements
+    in expressiveness and interaction flow are essential for broader adoption.
+  venue: Symposium on Virtual and Augmented Reality (SVR)
+- title: Tactile Feedback Algorithm to Enhance Immersion in Virtual Reality (VR) Human–Computer
+    Interaction
+  date: 2026-07
+  url: https://doi.org/10.1007/978-981-95-6212-1_24
+  category: agentic-vr
+  subcategory: method
+  authors:
+  - Huanxin Yan
+  - Yanli You
+  abstract: ''
+  venue: Lecture notes in electrical engineering
+- title: Development of Immersive Virtual Helmet Simulation Platform Based on Virtual
+    Reality Technology
+  date: 2025-10
+  url: https://doi.org/10.1109/ssitcon66133.2025.11342183
+  category: agentic-vr
+  subcategory: application
+  authors:
+  - Tingting Li
+  - Lan Zou
+  abstract: 'In recent years, immersive virtual reality technology has developed rapidly
+    and has been widely applied in fields such as gaming, education, healthcare, and
+    military. This study selected representative helmet products of immersive virtual
+    reality technologies such as VR WORLD, PSVR, OCTOPUS, and HTC Vive for analysis.
+    A comprehensive application of 3D modeling, human-computer interaction, system
+    integration, and compatibility processing technologies was utilized to design
+    and develop an immersive virtual helmet simulation platform on Unreal Engine.
+    The platform has built two major functional modules: a “helmet exhibition hall”
+    focused on device visits and learning, and a “quiz hall” centered on knowledge
+    testing. The experimental results indicate that the simulation platform constructed
+    in this study is feasible and effective. This platform provides an innovative
+    technological solution for the functional display, teaching and training, and
+    knowledge dissemination of virtual reality helmets, with good application value
+    and development potential.'
+  venue: International Conference on Software, Systems and Information Technology
+    (SSITCON)
