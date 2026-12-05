@@ -263661,3 +263661,107 @@ papers:
   - Rae-Anne Kastle
   abstract: ''
   venue: Medical Science Educator
+- title: 'From text to touch: choosing how artificial intelligence communicates empathy
+    in healthcare.'
+  date: 2026-01
+  url: https://doi.org/10.3389/fpsyg.2026.2010347
+  category: agentic-vr
+  subcategory: application
+  authors:
+  - Howcroft A
+  - Giannaccini ME
+  - Blake H
+  abstract: 'Artificial intelligence (AI) systems can offer patients empathic support
+    in forms as different as a chatbot on a phone that fits in a pocket and a soft
+    robot they can hug. Much research on empathy in AI, including large language models,
+    focuses on text, which lacks the rich non-verbal cues conveyed '
+  doi: 10.3389/fpsyg.2026.2010347
+  venue: MED
+- title: 'Editorial: Multimodal human action recognition in real or virtual environments.'
+  date: 2026-01
+  url: https://doi.org/10.3389/fnbot.2026.2042877
+  category: agentic-vr
+  subcategory: application
+  authors:
+  - Vrigkas M
+  - Nikou C
+  doi: 10.3389/fnbot.2026.2042877
+  venue: MED
+- title: Can artificial systems become conscious?-Recursive embodied closure as an
+    integrative framework.
+  date: 2026-01
+  url: https://doi.org/10.3389/fpsyg.2026.1950309
+  category: agentic-vr
+  subcategory: application
+  authors:
+  - Schilling A
+  - Krauss P
+  abstract: 'Recent advances in artificial intelligence, connectomics, and computational
+    neuroscience increasingly raise the question of whether artificial systems-or
+    even pure computer simulations-could become conscious. Contemporary theories emphasize
+    embodiment, predictive processing, homeostatic regulation, '
+  doi: 10.3389/fpsyg.2026.1950309
+  venue: MED
+- title: 'AI-Driven Rehabilitation Systems for Supporting Motivation, Engagement,
+    and Adherence: Scoping Review.'
+  date: 2026-01
+  url: https://doi.org/10.2196/89727
+  category: agentic-vr
+  subcategory: application
+  authors:
+  - Liu T
+  - Choi H
+  - Swaminathan S
+  abstract: <h4>Background</h4>Telerehabilitation improves access to care; however,
+    without adequate human supervision, patients often struggle to adhere to prescribed
+    programs. Motivation critically influences rehabilitation outcomes, yet sustaining
+    engagement in remote settings remains challenging. Recent adv
+  doi: 10.2196/89727
+  venue: MED
+- title: Who Stays and Who Leaves? A Mixed-Methods Process Evaluation of Immersive
+    Virtual Reality Boxing for Autistic Young Adults
+  date: 2026-01
+  url: https://doi.org/10.21203/rs.3.rs-11804391/v1
+  category: agentic-vr
+  subcategory: theory
+  authors:
+  - Lee Y
+  abstract: <title>Abstract</title>  <p>Little is known about why autistic adults
+    stay in or leave new exercise programs. This mixed-methods process evaluation,
+    conducted within a small pilot randomized trial, followed all 11 autistic young
+    adults (aged 18–27 years) who were allocated to eight supervised sessio
+  doi: 10.21203/rs.3.rs-11804391/v1
+  venue: PPR
+- title: 'Beyond Pills: Moving Towards the Use of Virtual Bikes and Virtual Reality
+    Headsets to Treat Depression in Elderly People with Cognitive Impairments in Care
+    Homes.'
+  date: 2026-01
+  url: https://doi.org/10.3390/geriatrics11060165
+  category: agentic-vr
+  subcategory: theory
+  authors:
+  - Machot-Isaac D
+  - Lefèvre C
+  - Kabuth B
+  abstract: Nowadays, the management of depressive disorders in older people is a
+    major public health issue. Whilst pharmacological treatment is still prescribed
+    in all cases, the need to provide accessible psychotherapy to residents of care
+    homes for older people with cognitive impairments presents an addition
+  doi: 10.3390/geriatrics11060165
+  venue: MED
+- title: 'Public mental health implications of intelligent heritage environments for
+    wellbeing: environmental-psychological pathways across SDG 3 and SDG 11.'
+  date: 2026-01
+  url: https://doi.org/10.3389/fpsyg.2026.1935709
+  category: agentic-vr
+  subcategory: theory
+  authors:
+  - Feng S
+  - Huang W
+  - Ao J
+  abstract: '<h4>Introduction</h4>Heritage environments combine architectural space,
+    cultural participation, and digital mediation, yet evidence on their environmental-psychological
+    and public-health implications remains fragmented. This review pursued two linked
+    objectives: to map the literature across time, ge'
+  doi: 10.3389/fpsyg.2026.1935709
+  venue: MED
