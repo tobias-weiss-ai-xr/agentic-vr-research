@@ -263624,3 +263624,40 @@ papers:
     and development potential.'
   venue: International Conference on Software, Systems and Information Technology
     (SSITCON)
+- title: Task Adaptation, User Experience, and Related Challenges in Virtual Reality
+    Human-Computer Interaction Technologies
+  date: 2026-12
+  url: https://doi.org/10.70267/cai.v3n8.2544
+  category: agentic-vr
+  subcategory: application
+  authors:
+  - Jinming Chen
+  abstract: 'Virtual reality (VR) interaction has expanded from controllers to bare-hand
+    input, eye tracking, speech, full-body motion, haptics, and multimodal input,
+    but the benefits of each technology vary with the task and user conditions. With
+    task adaptation as the main thread, this paper conducts a narrative analysis of
+    representative theories, empirical studies, and related reviews, and organizes
+    the evidence at four levels: engineering performance, task performance, user experience,
+    and human factors. Existing studies show that controllers offer advantages in
+    speed and confirmation in some short-duration fine-operation tasks; the direct
+    mapping of bare-hand input does not necessarily improve efficiency; teleportation
+    delivered better task performance with fewer nausea symptoms in specific navigation
+    experiments; and the benefits of eye tracking mainly occur in such stages as localization
+    and depth disambiguation. Because tasks, devices, durations, and samples are heterogeneous,
+    cross-study results can only be interpreted conditionally. This paper summarizes
+    the trade-offs between naturalness and stability, immersion and physical burden,
+    feedback and cost, and data and privacy, and proposes research directions for
+    individual differences, long-term use, and reproducible experiments.'
+  venue: Computers and artificial intelligence.
+- title: Behavioral Telemetry, Immersion, and Assessment Alignment in Immersive Virtual
+    Reality Anatomy Education
+  date: 2026-12
+  url: https://doi.org/10.1007/s40670-026-02948-5
+  category: agentic-vr
+  subcategory: theory
+  authors:
+  - Christopher M Ahmad
+  - Ambrose Ngo
+  - Rae-Anne Kastle
+  abstract: ''
+  venue: Medical Science Educator
