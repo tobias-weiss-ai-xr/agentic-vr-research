@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-11-10  
-**Corpus:** 9,402 papers across 7 categories
+**Generated:** 2026-12-12  
+**Corpus:** 10,008 papers across 7 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,7 +11,7 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Agentic Vr | 3183 |
+| 1 | Agentic Vr | 3789 |
 | 2 | Planning | 2959 |
 | 3 | Perception | 1405 |
 | 4 | Navigation | 727 |
@@ -20,7 +20,7 @@
 | 7 | Dialogue | 140 |
 
 **Time span:** 1993–2026 (median year 2015)
-**Dominant aspects:** Method (4764), Evaluation (3018), Theory (1069)
+**Dominant aspects:** Method (5022), Evaluation (3039), Theory (1288)
 
 ---
 
@@ -28,13 +28,13 @@
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
-| Perception | 1405 | 574 | 424 | +35% | 41% | 47.8 |
-| Generative | 637 | 247 | 184 | +34% | 39% | 20.6 |
-| Planning | 2959 | 1188 | 909 | +31% | 40% | 99.0 |
-| Navigation | 727 | 292 | 231 | +26% | 40% | 24.3 |
-| Agentic Vr | 3183 | 1257 | 1011 | +24% | 40% | 104.8 |
-| Dialogue | 140 | 48 | 43 | +12% | 34% | 4.0 |
-| Social | 351 | 106 | 117 | -9% | 30% | 8.8 |
+| Agentic Vr | 3789 | 1583 | 1138 | +39% | 42% | 131.9 |
+| Generative | 637 | 231 | 185 | +25% | 36% | 19.2 |
+| Planning | 2959 | 1091 | 958 | +14% | 37% | 90.9 |
+| Perception | 1405 | 519 | 456 | +14% | 37% | 43.2 |
+| Navigation | 727 | 271 | 241 | +12% | 37% | 22.6 |
+| Dialogue | 140 | 45 | 42 | +7% | 32% | 3.8 |
+| Social | 351 | 92 | 121 | -24% | 26% | 7.7 |
 
 ---
 
@@ -42,14 +42,14 @@
 
 | Cell | Papers |
 |------|--------:|
-| `agentic-vr/review` | 3 |
-| `agentic-vr/experiment` | 28 |
-| `agentic-vr/development` | 32 |
-| `agentic-vr/survey` | 43 |
-| `agentic-vr/evaluation` | 59 |
+| `agentic-vr/experiment` | 33 |
+| `agentic-vr/development` | 38 |
+| `agentic-vr/survey` | 50 |
+| `agentic-vr/evaluation` | 80 |
 | `dialogue/method` | 140 |
-| `agentic-vr/systems` | 155 |
-| `agentic-vr/application` | 290 |
+| `agentic-vr/systems` | 188 |
+| `agentic-vr/application` | 350 |
+| `social/method` | 351 |
 
 ---
 
@@ -58,13 +58,13 @@
 
 ### Agentic Vr (`agentic-vr`)
 
-**Corpus size:** 3183 papers
+**Corpus size:** 3789 papers
 
 **Recent papers:**
 
-- [2026-08] (Dis)Embodied Joint Agency in Human-Virtual Agents Interactions — https://osf.io/e96x5
-- [2026-08] A Corrigible Artificial Self Separating Identity Continuity from Instance Survival in Persisten — https://doi.org/10.5281/zenodo.21741189
-- [2026-08] A multilevel computing framework for behavior recognition and interaction in mixed reality work — https://doi.org/10.1007/s44223-026-00127-5
+- [2026-12] Task Adaptation, User Experience, and Related Challenges in Virtual Reality Human-Computer Inte — https://doi.org/10.70267/cai.v3n8.2544
+- [2026-12] Behavioral Telemetry, Immersion, and Assessment Alignment in Immersive Virtual Reality Anatomy  — https://doi.org/10.1007/s40670-026-02948-5
+- [2026-12] Characterizing and Detecting Harassment in Social Virtual Reality — https://arxiv.org/abs/2612.09253
 
 ---
 

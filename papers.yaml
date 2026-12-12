@@ -2774,6 +2774,8 @@ papers:
   venue: Open MIND
   category: planning
   subcategory: evaluation
+  url: https://doi.org/10.1609/aaai.v40i22.38906
+  doi: 10.1609/aaai.v40i22.38906
 - title: '6DGS: Enhanced Direction-Aware Gaussian Splatting for Volumetric Rendering'
   date: 2024-10
   url: https://arxiv.org/abs/2410.04974
@@ -3920,6 +3922,8 @@ papers:
     methods, with a vision to contribute to the ongoing discourse on the future of
     education technology and language acquisition.
   venue: International Journal Of Recent Trends In Multidisciplinary Research
+  url: https://doi.org/10.59256/ijrtmr.20240402013
+  doi: 10.59256/ijrtmr.20240402013
 - title: A Comprehensive Survey of AI Agent Frameworks and Their Applications in Financial
     Services
   date: 2024-01
@@ -8810,6 +8814,8 @@ papers:
     of experience of OBE and Mixed Reality-based university English teaching modes
     is significantly better than that of traditional English teaching modes.'
   venue: Applied Mathematics and Nonlinear Sciences
+  url: https://doi.org/10.2478/amns-2024-2671
+  doi: 10.2478/amns-2024-2671
 - title: A Study on the Preservation and Interaction Design of Huzhou Silk Damask
     Heritage Based on Digital Twin Technology
   date: 2026-04
@@ -16967,10 +16973,10 @@ papers:
     despite its tremendous potential to further revolutionize the entertainment industry.
   venue: Lecture Notes in Education Psychology and Public Media
 - title: AI Agent
-  date: ''
+  date: 2026-08
   url: https://doi.org/10.20517/aiagent
   category: agentic-vr
-  subcategory: review
+  subcategory: method
   authors: []
   doi: 10.20517/aiagent
 - title: 'AI Agent Systems: Architectures, Applications, and Evaluation'
@@ -24654,6 +24660,8 @@ papers:
     This study provides effective evaluation and guidance for designing art products
     that are emotional and innovative.
   venue: Applied Mathematics and Nonlinear Sciences
+  url: https://doi.org/10.2478/amns.2023.2.01447
+  doi: 10.2478/amns.2023.2.01447
 - title: Application of digital technology in medical practice
   date: 2026-02
   url: https://doi.org/10.3389/fpubh.2026.1722648
@@ -26904,6 +26912,8 @@ papers:
     of patients worldwide.
   venue: Indonesian Journal of Electronics Electromedical Engineering and Medical
     Informatics
+  url: https://doi.org/10.35882/ijeeemi.v6i3.5
+  doi: 10.35882/ijeeemi.v6i3.5
 - title: 'Artificial Intelligence (AI) and its Role in Enhancing the Well-Being of
     Employees in the Public Sector: A Systematic Review'
   date: 2025-12
@@ -31520,6 +31530,8 @@ papers:
     issues. With continued innovation, AR and VR are expected to be increasingly integrated
     into various aspects of life, making them key elements in future digital transformation.
   venue: Technologia Journal
+  url: https://doi.org/10.62872/c9wb0f81
+  doi: 10.62872/c9wb0f81
 - title: Augmented Reality App with AI-based Pervasive Latency Monitoring of RAN and
     Programmable Metro Packet-Optical Networks
   date: 2024-07
@@ -41004,7 +41016,7 @@ papers:
   subcategory: method
 - title: Can artificial systems become conscious?—Recursive embodied closure as an
     integrative framework
-  date: ''
+  date: 2026-09
   url: https://europepmc.org/article/pmc/PMC13661491
   category: agentic-vr
   subcategory: application
@@ -41784,10 +41796,10 @@ papers:
   subcategory: method
 - title: Can you Survey an AI Agent? A Questionnaire Study of Autonomous Agents in
     the Wild
-  date: ''
+  date: 2026-01
   url: https://doi.org/10.2139/ssrn.7646458
   category: agentic-vr
-  subcategory: review
+  subcategory: survey
   authors:
   - Martin Monperrus
   abstract: 'AI agents now hold contact addresses of their own: email inboxes, messaging
@@ -50668,6 +50680,8 @@ papers:
     required for the display method was between 2.8s and 3.9s, and the platform display
     performance was good.
   venue: Applied Mathematics and Nonlinear Sciences
+  url: https://doi.org/10.2478/amns.2023.2.00797
+  doi: 10.2478/amns.2023.2.00797
 - title: 'Consumers'' intention towards the use of smart technologies in tourism and
     hospitality (T&amp;H) industry: a deeper insight into the integration of TAM,
     TPB and trust'
@@ -57072,6 +57086,8 @@ papers:
     human emotions through facial expressions, which is of great significance to the
     development of the human-computer interaction field.
   venue: Applied Mathematics and Nonlinear Sciences
+  url: https://doi.org/10.2478/amns-2024-2283
+  doi: 10.2478/amns-2024-2283
 - title: Deep Q-Network for AI Soccer
   date: 2022-09
   url: https://arxiv.org/abs/2209.09491
@@ -57454,23 +57470,23 @@ papers:
   abstract: Abstract In virtual reality applications, head-mounted displays allow
     users to explore virtual surroundings, thus creating a high sense of immersion.
     However, due to the novelty of the technology and the possibility of freely enjoying
-    a $360^\circ $ 360 ∘ virtual world, users can get distracted and divert their
-    attention from the content of the application. In this work, we define a set of
-    guidelines for the design of virtual reality applications for enhancing the users’
-    attention. To the best of our knowledge, this is one of the first attempts to
-    provide general guidelines for virtual application design based on visual attention.
-    More specifically, we analyze the different categories of factors that contribute
-    to the user’s responsiveness and define a set of experiments for measuring the
-    user’s promptness with respect to visual stimuli with different features and in
-    the presence of audio/visual distractions. Experimental tests have been carried
-    out with 36 volunteers. The users’ reaction time has been recorded and the performed
-    analysis allowed the definition of a set of guidelines based on individual, operational,
-    and technological factors for the design of virtual reality applications optimized
-    in terms of user attention. In particular, statistical tests demonstrated that
-    the presence of distractions leads to significantly different reaction times with
-    respect to the case of no distractions, and that users belonging to different
-    age intervals have significantly different behaviors. Moreover, the optimal placement
-    of objects has been identified and the impact of cybersickness has been analyzed.
+    a 360^\circ 360 ∘ virtual world, users can get distracted and divert their attention
+    from the content of the application. In this work, we define a set of guidelines
+    for the design of virtual reality applications for enhancing the users’ attention.
+    To the best of our knowledge, this is one of the first attempts to provide general
+    guidelines for virtual application design based on visual attention. More specifically,
+    we analyze the different categories of factors that contribute to the user’s responsiveness
+    and define a set of experiments for measuring the user’s promptness with respect
+    to visual stimuli with different features and in the presence of audio/visual
+    distractions. Experimental tests have been carried out with 36 volunteers. The
+    users’ reaction time has been recorded and the performed analysis allowed the
+    definition of a set of guidelines based on individual, operational, and technological
+    factors for the design of virtual reality applications optimized in terms of user
+    attention. In particular, statistical tests demonstrated that the presence of
+    distractions leads to significantly different reaction times with respect to the
+    case of no distractions, and that users belonging to different age intervals have
+    significantly different behaviors. Moreover, the optimal placement of objects
+    has been identified and the impact of cybersickness has been analyzed.
   venue: Multimedia Tools and Applications
 - title: 'Deflanderization for Game Dialogue: Balancing Character Authenticity with
     Task Execution in LLM-based NPCs'
@@ -59747,6 +59763,8 @@ papers:
     technology into the classroom is proven to enhance students’ creativity and enhance
     their immersive learning experience.'
   venue: Applied Mathematics and Nonlinear Sciences
+  url: https://doi.org/10.2478/amns-2024-3675
+  doi: 10.2478/amns-2024-3675
 - title: 'Designing Virtual Reality–Based Conversational Agents to Train Clinicians
     in Verbal De-escalation Skills: Exploratory Usability Study'
   date: 2022-06
@@ -67563,6 +67581,8 @@ papers:
     accuracy, SA, user trust, and decreased decision time and workload. In addition,
     the more transparency the system shows, the higher the users’ trust.'
   venue: AHFE international
+  url: https://doi.org/10.54941/ahfe1005677
+  doi: 10.54941/ahfe1005677
 - title: Dynamic interactive bitwise meta-holography with ultra-high computational
     and display frame rates
   date: 2023-12
@@ -89002,6 +89022,8 @@ papers:
     visual communication design method proposed in this paper and encourages the innovative
     development of visual communication design.
   venue: Applied Mathematics and Nonlinear Sciences
+  url: https://doi.org/10.2478/amns-2024-1339
+  doi: 10.2478/amns-2024-1339
 - title: Exploratory Retrieval-Augmented Planning For Continual Embodied Instruction
     Following
   date: 2025-09
@@ -117050,6 +117072,8 @@ papers:
     Kinesiology
   category: planning
   subcategory: evaluation
+  url: https://doi.org/10.7251/ssh2302158o
+  doi: 10.7251/ssh2302158o
 - title: 'Identifying EEG biomarkers of sense of embodiment in virtual reality: insights
     from spatio-spectral features'
   date: 2025-05
@@ -123989,6 +124013,8 @@ papers:
     feedback mechanisms and intelligent dose optimization, UVCeed serves as an advancement
     in the approach to perioperative surgical disinfection.
   venue: Surgical Technology Online
+  url: https://doi.org/10.52198/25.sti.45.so1862
+  doi: 10.52198/25.sti.45.so1862
 - title: Integrating Virtual Reality and Artificial Intelligence for Mass Casualty
     Incident Training
   date: 2025-01
@@ -129713,6 +129739,8 @@ papers:
     and far from moral values, especially if it is spread via unknown social media,
     then it is useless and will not provoke or cause conflict Maybe so
   venue: Da watuna Journal of Communication and Islamic Broadcasting
+  url: https://doi.org/10.47467/dawatuna.v4i2.6257
+  doi: 10.47467/dawatuna.v4i2.6257
 - title: 'Kourkoutas-Beta: A Sunspike-Driven Adam Optimizer with Desert Flair'
   date: 2025-08
   url: https://arxiv.org/abs/2508.12996
@@ -144297,7 +144325,7 @@ papers:
   venue: Figshare
 - title: 'Metaverse dependency as a psychosomatic risk of immersive platforms: development
     and validation of the Metaverse Dependency-Related Experiences Scale'
-  date: ''
+  date: 2026-09
   url: https://europepmc.org/article/pmc/PMC13642638
   category: agentic-vr
   subcategory: theory
@@ -150070,10 +150098,10 @@ papers:
   subcategory: method
 - title: 'Multi-agent Risks from Advanced AI: A Survey of Evidence, Mechanisms, and
     Risk Pathways'
-  date: ''
+  date: 2026-01
   url: https://doi.org/10.2139/ssrn.7647458
   category: agentic-vr
-  subcategory: review
+  subcategory: systems
   authors:
   - Mohammad Partohaghighi
   abstract: Multi-agent AI systems can create risk pathways that arise through interaction,
@@ -150532,11 +150560,11 @@ papers:
     model training principles of federated learning (FL). To this end, we first present
     the modular architecture of FedFMs, which entails different coordination paradigms
     for model training and aggregations. Afterward, we codify XR challenges that affect
-    the implementation of FedFMs under the SHIFT dimensions: (1) $\underline{{\bf{S}}}{\rm{ensor}}
+    the implementation of FedFMs under the SHIFT dimensions: (1) \underline{{\bf{S}}}{\rm{ensor}}
     S ̲ ensor and modality diversity, (2) \underline{{\bf{H}}}{\rm{ardware}} H ̲ ardware
     heterogeneity and system-level constraints, (3) \underline{{\bf{I}}}{\rm{nteractivity}}
     I ̲ nteractivity and embodied personalization, (4) \underline{{\bf{F}}}{\rm{unctional}}
-    F ̲ unctional /task variability, and (5) \underline{{\bf{T}}}{\rm{emporality}}$
+    F ̲ unctional /task variability, and (5) \underline{{\bf{T}}}{\rm{emporality}}
     T ̲ emporality and environmental variability. We then illustrate the manifestation
     of these dimensions across a set of emerging and anticipated applications of XR
     systems. Finally, we propose evaluation metrics, dataset requirements, and design
@@ -178934,6 +178962,8 @@ papers:
     students agree to learn architectural expertise in the virtual reality learning
     environment.
   venue: Applied Mathematics and Nonlinear Sciences
+  url: https://doi.org/10.2478/amns-2024-3001
+  doi: 10.2478/amns-2024-3001
 - title: Research on Integrated Design of Aviation Technical Equipment and Mechanical
     Manufacturing Based on Digital Twinning
   date: 2026-01
@@ -189502,7 +189532,7 @@ papers:
     phenomena as a "self-dual closure."1. Life is defined as "a closure state in which
     the virtual photon hierarchy c^n and the matter hierarchy c^1 maintain information
     equivalence L=R via the SDC operator \mathcal{C}(c)."2. The upper bound on information
-    recovery capability is axiomatized as follows:$\boxed{ P_{recovery} = 1 - \exp\left(
+    recovery capability is axiomatized as follows:\boxed{ P_{recovery} = 1 - \exp\left(
     -\frac{P_{prov}}{Entropy_{bio}} \right) }This paper eschews experimental manipulation
     and focuses on mathematical consistency and verifiability using toy models.________________________________________2.
     Axioms (Axiomatic System)Axiom 1: SDC Life Axioms and Self-Dual ClosureThe essence
@@ -189552,7 +189582,7 @@ papers:
     in the white paper.________________________________________🏛SDC-Fusion: Defensive
     Axioms & Propositions[Axiom I: Axiom of Energy Self-Duality]"The energy released
     by a nuclear reaction, in its initial state before thermalization (entropy increase),
-    exists as an ''informational order'' in which the virtual photon hierarchy c^9$
+    exists as an ''informational order'' in which the virtual photon hierarchy c^9
     and the curvature of spacetime are perfectly consistent."'
   venue: Zenodo (CERN European Organization for Nuclear Research)
 - title: Self-Emotion Blended Dialogue Generation in Social Simulation Agents
@@ -205434,6 +205464,8 @@ papers:
     the same time, identity empowerment benefits the spiritual health of the person,
     linked to resilience and referred to as a factor in health and emotional well-being.
   venue: Studia Paedagogica Ignatiana
+  url: https://doi.org/10.12775/spi.2024.1.007
+  doi: 10.12775/spi.2024.1.007
 - title: Technology, life‐long learning, and heutagogy
   date: 2024-11
   url: https://doi.org/10.1002/hkj2.12053
@@ -209422,7 +209454,7 @@ papers:
   venue: Frontiers in Psychology
 - title: 'The embodied meaningful place framework: integrating symbolic, personal,
     and internal environments in virtual reality'
-  date: ''
+  date: 2026-09
   url: https://europepmc.org/article/pmc/PMC13649393
   category: agentic-vr
   subcategory: application
@@ -225781,6 +225813,8 @@ papers:
     enhanced user experience, educational integration, and industry innovations.'
   venue: International Journal of Advanced Research in Computational Thinking and
     Data Science
+  url: https://doi.org/10.37934/ctds.1.1.5365
+  doi: 10.37934/ctds.1.1.5365
 - title: 'Understanding the Potential of Virtual Reality in Transformative Experiences:
     the Role of Epistemic Expansion and Positive Emotions'
   date: 2026-07
@@ -230311,6 +230345,8 @@ papers:
   venue: ΠΡΑΞΗMΑ Journal of Visual Semiotics
   category: perception
   subcategory: method
+  url: https://doi.org/10.23951/2312-7899-2022-3-73-96
+  doi: 10.23951/2312-7899-2022-3-73-96
 - title: 'ViewFool: Evaluating the Robustness of Visual Recognition to Adversarial
     Viewpoints'
   date: 2022-10
@@ -237909,6 +237945,8 @@ papers:
     Unity VR game resources via advanced speech processing technology and artificial
     intelligent voice agents.'
   venue: Global research and development journal for engineering.
+  url: https://doi.org/10.70179/grdjev09i110003
+  doi: 10.70179/grdjev09i110003
 - title: Voice of bias or fairness? How the voice gender of virtual agents affects
     workplace reward allocation
   date: 2026-07
@@ -248179,14 +248217,14 @@ papers:
     verification of the emerging energy crisis precipitated by Generative AI infrastructure
     expansion. As global data center power consumption trajectories surge from 460
     TWh (2024) toward 1,000+ TWh by 2030 and 1,300 TWh by 2035—exemplified by 3.3
-    GW single-site hyperscale loads and $740 billion annual AI CapEx—hyperscalers
-    have pivoted toward next-generation Small Modular Reactors (SMRs) and magnetic/pulsed
+    GW single-site hyperscale loads and 740 billion annual AI CapEx—hyperscalers have
+    pivoted toward next-generation Small Modular Reactors (SMRs) and magnetic/pulsed
     fusion ventures (Helion Energy, Commonwealth Fusion Systems, Kairos Power) to
     sustain their narrative of unconstrained scaling. Through formal plasma physics
     analysis (Rider''s Bremsstrahlung limit in non-equilibrium D-He3 Field-Reversed
     Configurations and REBCO high-temperature superconductor supply-chain bottlenecks),
     empirical grid-queue modeling (LBNL 2,061 GW backlog, 61-month median interconnection
-    delay, and PJM capacity market price cap saturation at $333.44/MW-day), and regulatory
+    delay, and PJM capacity market price cap saturation at 333.44/MW-day), and regulatory
     jurisprudence (FERC''s rejection of the Susquehanna nuclear behind-the-meter co-location
     amendment), we prove that fusion and FOAK SMR deployment timelines (2030s+) are
     fundamentally misaligned with the 12-to-24-month hardware depreciation cycle of
@@ -248194,8 +248232,8 @@ papers:
     asset risk and fiduciary oversight failures under Delaware Caremark standards,
     we formalize a deterministic physical-financial interlock architecture integrating
     Real-Time Thermodynamic Optimization (RTO P2.0) and Zero-Knowledge Virtual Machine
-    verification (QFS-zkVM over the 64-bit Goldilocks prime field $\mathbb{F}_p, p
-    = 2^{64}-2^{32}+1$) governed by Human-in-Command (HIC) protocols. ======================================================================
+    verification (QFS-zkVM over the 64-bit Goldilocks prime field \mathbb{F}_p, p
+    = 2^{64}-2^{32}+1) governed by Human-in-Command (HIC) protocols. ======================================================================
     STRICT NOTICE REGARDING INTELLECTUAL PROPERTY, COMMERCIAL LICENSING, AND PROHIBITION
     OF UNAUTHORIZED AI TRAINING AND UTILIZATION ======================================================================
     1. Absolute Prohibition of Unauthorized AI Training and Data Ingestion (Explicit
@@ -248652,7 +248690,7 @@ papers:
     and Delaware Caremark fiduciary oversight standards). 2. **Domain 2: Quantum Computing,
     Thermodynamic Dissipation Limits, and Spintronics** (Ion-trap quantum computing,
     RTO P2.0, room-temperature spintronics, and deterministic QFS-zkVM verification
-    over the 64-bit Goldilocks prime field $\mathbb{F}_p, p = 2^{64}-2^{32}+1$). 3.
+    over the 64-bit Goldilocks prime field \mathbb{F}_p, p = 2^{64}-2^{32}+1). 3.
     Domain 3: Physical-Layer Security, Undersea Telecommunications, and Geopolitics
     (RF signatures and thermodynamic vulnerabilities of LEO mega-constellations, and
     sovereign restoration to deep-sea optical fiber infrastructure via Project Dawlish).
@@ -251868,9 +251906,9 @@ papers:
     embodied action mapping, spatial contextual reconstruction, and knowledge-driven
     digital literati agents. The framework is instantiated through Embodied Gathering,
     a VR system that reconstructs ancient Chinese literati gatherings through eight
-    cultural activity scenes and four knowledge-driven agents. We conducted a \(2\times
-    2\) between-subjects experiment (\(N=24\)) and adopted a mixed-methods analysis
-    that combined spatial behavior telemetry, trajectory and dwell heat maps, cognitive
+    cultural activity scenes and four knowledge-driven agents. We conducted a 2\times
+    2 between-subjects experiment (N=24) and adopted a mixed-methods analysis that
+    combined spatial behavior telemetry, trajectory and dwell heat maps, cognitive
     maps, questionnaire measures, and interview data. The results suggest that digital
     literati helped improve social presence and understanding of cultural meanings,
     while embodied interaction supported the user's shift from passive viewing to
@@ -256233,12 +256271,12 @@ papers:
     Safety and Context Classifier (BSCC), a BERT-based system with F1 score of 0.924
     for contextually inappropriate placement prevention. Key findings: AI-personalised
     AR ads achieve mean dwell time of 38.4 seconds versus 18.6 seconds for video and
-    6.4 seconds for static digital$(\mathbf{5. 9 9} \times$improvement over static);
-    brand recall of 78.4% versus 52.6% (video) and 31.2% (static); purchase intent
-    lift of +34.7% versus control; and conversion rate lift of +28.6% versus traditional
-    digital. AI personalisation of AR content adds 18.4% engagement uplift versus
-    non-personalised AR, demonstrating that AI is not merely complementary to AR but
-    constitutively value-additive.'
+    6.4 seconds for static digital(5. 9 9 \timesimprovement over static); brand recall
+    of 78.4% versus 52.6% (video) and 31.2% (static); purchase intent lift of +34.7%
+    versus control; and conversion rate lift of +28.6% versus traditional digital.
+    AI personalisation of AR content adds 18.4% engagement uplift versus non-personalised
+    AR, demonstrating that AI is not merely complementary to AR but constitutively
+    value-additive.'
   venue: ''
 - title: 'Mobile Augmented Reality Indoor Navigation with DWC: Multi-Floor Deployment
     and Usability Evidence'
@@ -256425,11 +256463,11 @@ papers:
     module locates AR markers, prompting the server''s information module to securely
     access authenticated IoT data. The integration module communicates with IoT devices
     for command execution and data collection. To enhance cybersecurity, the system
-    employs the$\text{H2O}$deep learning framework to identify MQTT attacks using
-    feature-engineered traffic data to train a neural network. The performance analysis
-    is battery usage of 3.30 V to 3.00 V, current and power of 50.1 W and$49.7 ~\mathrm{W},
-    0.4 ~\mathrm{A}$to 0.2 A, computation time of 0.6 seconds to 2.8 seconds, response
-    time of 150 to 320 seconds, and latency calculations of 400 seconds to 150 seconds.'
+    employs theH2Odeep learning framework to identify MQTT attacks using feature-engineered
+    traffic data to train a neural network. The performance analysis is battery usage
+    of 3.30 V to 3.00 V, current and power of 50.1 W and49.7 ~W, 0.4 ~Ato 0.2 A, computation
+    time of 0.6 seconds to 2.8 seconds, response time of 150 to 320 seconds, and latency
+    calculations of 400 seconds to 150 seconds.'
   venue: International Conference on Computing Theory and Wireless Communications
     (ICCTWC)
 - title: 'An Augmented Reality and Interactive 3D Mobile Visualization of Multifunctional
@@ -258543,7 +258581,7 @@ papers:
     rate compared to the BC model, successfully mimicking the expert’s ability to
     apply forces that overcome high-energy barriers. Autonomous agent trajectories
     showed a high fidelity to the expert’s path, successfully exploring pharmacologically
-    relevant conformational space and achieving up to a $65\%$ reduction in the effective
+    relevant conformational space and achieving up to a 65\% reduction in the effective
     energy barrier in tested systems. Discussion: The findings confirm that IL, particularly
     advanced methods like GAIL, can effectively translate expert human intuition from
     a VR environment into robust, autonomous policies for sampling hyperdimensional
@@ -261967,10 +262005,10 @@ papers:
     assigned to no-music, major-mode, or minor-mode conditions in a controlled VR
     roller coaster simulation using the HTC Vive Pro. The Simulator Sickness Questionnaire
     (SSQ) and ITCSense of Presence Inventory (ITC-SOPI) are used to measure outcomes,
-    and data are analyzed using one-way ANOVA ($\mathbf{p}<$0.05) with post-hoc Tukey
-    tests. Results indicated no significant differences in cybersickness severity
-    within the specific context of a high-intensity VR roller coaster simulation,
-    either among the three distinct groups or between the music and no-music conditions.
+    and data are analyzed using one-way ANOVA (p<0.05) with post-hoc Tukey tests.
+    Results indicated no significant differences in cybersickness severity within
+    the specific context of a high-intensity VR roller coaster simulation, either
+    among the three distinct groups or between the music and no-music conditions.
     However, the Major mode condition exhibited the steepest rise in symptom magnitude.
     However, minor-mode music significantly increased spatial presence dimension compared
     with no music. When the no-music and with-music groups were compared, significant
@@ -263765,3 +263803,670 @@ papers:
     objectives: to map the literature across time, ge'
   doi: 10.3389/fpsyg.2026.1935709
   venue: MED
+- title: Can Virtual AI Agents Improve Cognitive Assessment? A Virtual Reality Perspective
+  date: 2025-06
+  url: https://doi.org/10.1145/3733155.3734917
+  category: agentic-vr
+  subcategory: method
+  authors:
+  - Aref Hebri
+  - Hamza Reza Pavel
+  - Sama Nikanfar
+  abstract: We introduce SmartSage, an intelligent virtual AI agent powered by Large
+    Language Models (LLMs) and Vision Language Models (VLMs) that enhances cognitive
+    assessment through adaptive, embodied interactions in virtual environments. As
+    an integral component of our Virtual Reaility-based ADHD Assessment System, SmartSage
+    serves as an interactive guide that demonstrates tasks, delivers real-time feedback,
+    and dynamically adjusts task difficulty based on user performance. Based on the
+    clinically validated Automated Test of Embodied Cognition (ATEC) framework, our
+    system leverages motion tracking and haptic feedback of the Meta Quest platform
+    to facilitate bidirectional sensorimotor interactions that boost engagement while
+    maintaining clinical validity. By combining embodied cognition principles with
+    virtual reality technology and AI-driven interaction, SmartSage makes cognitive
+    assessment more accessible, engaging, and ecologically valid. In this paper, we
+    provide an overview of the system design, present initial pilot results, and outline
+    a roadmap for future validation studies.
+  venue: International Conference on PErvasive Technologies Related to Assistive Environments
+    (PETRA)
+- title: AI-Powered Agents for Immersive Wildlife Education in Virtual Reality
+  date: 2026-10
+  url: https://doi.org/10.1109/metroxraine70721.2026.11808072
+  category: agentic-vr
+  subcategory: method
+  authors:
+  - Madhu Manju Saravanan
+  - Simon Ogorek
+  - Andrzej Zarzycki
+  abstract: Artificial intelligence (AI) technologies are increasingly being leveraged
+    to support wildlife education and conservation outreach. This study investigates
+    an AI-based educational experience centered on the critically endangered red wolf
+    (Canis rufus). The system incorporates an unscripted conversational agent that
+    enables users to explore wildlife knowledge through natural-language interaction.
+    The experience was deployed across Web (WebGL) and virtual reality (VR; Meta Quest
+    3) platforms. A between-subjects study with 31 participants across 31 logged sessions
+    and 462 interaction turns examined how users interact with the agent and what
+    information-seeking patterns emerge through open-ended exploration. Participants
+    engaged in curiosity-driven inquiry, with post-experience surveys reporting frequent
+    follow-up questioning $(M=3.52)$ and limited offtopic drift ($M=3.84$, reverse-scored).
+    Exploratory platform comparisons identified the largest differences in prompt
+    responsiveness and curiosity-driven questioning, both favoring WebGL. These differences
+    did not remain statistically significant after correction for multiple comparisons,
+    and sensitivity analysis indicated that the study was primarily capable of detecting
+    large effects. We therefore interpret the observed platform patterns as hypothesis-generating
+    findings for future evaluation. A 10-item factual quiz administered post-experience
+    yielded 53.9% overall accuracy, with broad conceptual questions answered better
+    than specific factual details. Within the post-only design, quiz scores represent
+    post-experience knowledge performance rather than measured learning gains. Findings
+    show that participants used the unscripted agent for sustained, curiosity-driven
+    information seeking across both platforms and contribute a reusable crossplatform
+    framework for studying interactions with AI-driven agents in XR wildlife education.
+  venue: IEEE International Conference on Metrology for eXtended Reality, Artificial
+    Intelligence and Neural Engineering (MetroXRAINE)
+- title: COMPARISON OF AI AND HUMAN AGENT INTERACTION IN PURCHASING DECISION-MAKING
+    PROCESS – PERCEPTION OF CROATIAN CUSTOMERS
+  date: 2025-01
+  url: https://hrcak.srce.hr/328989
+  category: agentic-vr
+  subcategory: theory
+  authors:
+  - Magdalena Kuštelega
+  - Larisa Hrustek
+  - Iva Gregurec
+  abstract: Interaction with customers in the purchasing decision-making process has
+    been modernized with the development of digital technologies. In traditional environment,
+    the service providers played a key role in interacting with the customer. Still
+    in the digital age, this role is increasingly being taken over by a virtual assistant
+    (chatbot), a service provider based on artificial intelligence. Customers' opinions
+    vary and depend on the content of the message they expect when interacting with
+    the service provider and today this interaction can take place through contact
+    with a physical person (human agent) and/or a chatbot. Desk research was conducted
+    in order to collect secondary data needed for the creation of a theoretical overview
+    of customer perception through interaction in the purchasing decision-making process,
+    and a conceptual research model was defined based on this. To collect primary
+    data, quantitative descriptive research was conducted to gain insight into customer
+    perception resulting from the interaction between the human agent and the chatbot.
+    The analysis of variance (ANOVA) method is used to compare the dependent variable
+    (customer perception) between the two types of service agents, considering the
+    independent variables. The contribution of this research is the identification
+    of weaknesses arising from the interaction in the purchasing decision-making process,
+    considering the two mentioned types of service providers separately. Based on
+    the identified weaknesses, interpreted through independent variables, recommendations
+    will be provided to improve the interaction with customers in both cases.
+  venue: University of Zagreb University Computing Centre (SRCE)
+- title: Comparison of AI and Human Agent Interaction in Purchasing Decision-Making
+    Process - Perception of Croatian Customers
+  date: 2024-01
+  url: https://www.croris.hr/crosbi/publikacija/resolve/croris/857593
+  category: agentic-vr
+  subcategory: theory
+  authors:
+  - Magdalena Kuštelega
+  - Larisa Hrustek
+  - Iva Gregurec
+  abstract: Interaction with customers in the purchasing decision-making process has
+    been modernized with the development of digital technologies. In traditional environment,
+    the service providers played a key role in interacting with the customer. Still
+    in the digital age, this role is increasingly being taken over by a virtual assistant
+    (chatbot), a service provider based on artificial intelligence. Customers' opinions
+    vary and depend on the content of the message they expect when interacting with
+    the service provider and today this interaction can take place through contact
+    with a physical person (human agent) and/or a chatbot. Desk research was conducted
+    in order to collect secondary data needed for the creation of a theoretical overview
+    of customer perception through interaction in the purchasing decision-making process,
+    and a conceptual research model was defined based on this. To collect primary
+    data, quantitative descriptive research was conducted to gain insight into customer
+    perception resulting from the interaction between the human agent and the chatbot.
+    The analysis of variance (ANOVA) method is used to compare the dependent variable
+    (customer perception) between the two types of service agents, considering the
+    independent variables. The contribution of this research is the identification
+    of weaknesses arising from the interaction in the purchasing decision-making process,
+    considering the two mentioned types of service providers separately. Based on
+    the identified weaknesses, interpreted through independent variables, recommendations
+    will be provided to improve the interaction with customers in both cases.
+  venue: CROSBI - Croatian Scientific Bibliography (CroRIS)
+- title: 'Human vs Virtual Influencers: The Impact of AI on Digital Marketing'
+  date: 2025-01
+  url: https://hdl.handle.net/11580/129243
+  category: agentic-vr
+  subcategory: method
+  authors:
+  - Alessia Turchetta
+  - Ylenia Cavacece
+  - Andrea Moretta Tartaglione
+  abstract: 'This study investigates the communicative effectiveness of virtual versus
+    human influencers on Instagram, focusing on follower engagement and identity construction.
+    Drawing on a mixed-method approach, we analyzed quantitative metrics—follower
+    count and engagement rate (ER)—for the top 100 influencers in each category, complemented
+    by qualitative observations of 20 influencer profiles. Results show that while
+    human influencers retain broader reach, virtual influencers achieve significantly
+    higher engagement rates, with more consistent interaction patterns across follower
+    tiers. Qualitative insights reveal contrasting narrative styles: human influencers
+    offer emotionally resonant, personal storytelling, while virtual influencers project
+    carefully curated, brand-aligned personas with limited depth. These findings suggest
+    that virtual influencers function as controlled media artifacts rather than relational
+    agents, offering efficiency in brand messaging but requiring strategic narrative
+    design to overcome limitations in perceived authenticity.'
+  venue: Archivio Istituzionale della Ricerca - Università degli Studi di Cassino
+- title: 'SpatialHarness: Augmenting Spatial Observability for Precise Robotic Manipulation'
+  date: 2026-10
+  url: https://arxiv.org/abs/2610.12457
+  category: agentic-vr
+  subcategory: theory
+  authors:
+  - Jiayu Wang
+  - Yue Yu
+  - Bin Zhu
+  abstract: 'Frontier multimodal foundation models (e.g., GPT-6 Astra) have recently
+    shown strong potential for direct robotic control, yet their performance on precise
+    manipulation remains limited. We argue that an important source of failure is
+    not necessarily insufficient policy capability, but insufficient spatial observability,
+    where task-critical spatial relationships may be poorly revealed by the existing
+    physical camera setup. We introduce SpatialHarness, a test-time embodied harness
+    that augments the spatial observability of frozen multimodal policies without
+    policy fine-tuning or additional physical sensors. SpatialHarness constructs an
+    online synchronized simulated environment and develops runtime spatial inspection
+    interface, providing complementary virtual views and explicit geometric queries
+    to reveal spatial relationships essential for precise manipulation. To maintain
+    consistency between simulation and reality during robotic interaction, we develop
+    an interaction-aware scene synchronization mechanism that combines state propagation,
+    hypothesis-based interaction replay, and observation-grounded correction across
+    static, held, and transition modes. We evaluate SpatialHarness on four real-robot
+    manipulation tasks under both direct and agentic control paradigms. Under direct
+    control, SpatialHarness substantially improves the average success rate of GPT-6
+    Astra low from 18.3% to 83.3%. When integrated into Harness VLA under agentic
+    control with GPT-6.1 Sol high as Action Planner, it further increases the average
+    success rate from 73.3% to 96.7%. These results demonstrate that augmenting spatial
+    observability at test time can substantially improve precise robotic manipulation
+    without modifying the underlying policy. Project website: https://emilia113.github.io/SpatialHarness.'
+  venue: arXiv
+- title: Innovative Application of Human-Computer Interaction Technology in Higher
+    Education Music Education
+  date: 2025-01
+  url: https://doi.org/10.2478/amns-2025-0654
+  category: agentic-vr
+  subcategory: method
+  authors:
+  - Yeqiu Chen
+  abstract: Virtual reality is an artificial environment generated by computer technology,
+    which users can experience and interact with through visual, auditory, tactile
+    and other sensory channels. This paper focuses on the key concept of virtual learning,
+    develops the research of human-computer interaction technology in virtual reality
+    from the three sensory dimensions of vision, hearing and touch, and applies it
+    to music education in colleges and universities, and finally builds and completes
+    the design of virtual learning environment for music education in colleges and
+    universities. With the help of visual perception, motion control and other human-computer
+    interaction modes, the human-computer interaction scenarios such as three-dimensional
+    roaming, virtual simulation and classroom quiz were designed and realized in PyCharm
+    and other software platforms, and the three-dimensional scenarios were reproduced
+    in the process of traditional music teaching, which verified the system’s immersive
+    performance and interactive performance. The results of the study show that the
+    overall design framework of the virtual learning scenario can effectively promote
+    the formation of the learner’s experience, and the scenario design and development
+    can be based on this framework. At the same time, the design of virtual learning
+    scenarios can also follow a certain process, which provides some experience for
+    the design and development of subsequent virtual learning scenarios that promote
+    the formation of experience.
+  venue: Applied Mathematics and Nonlinear Sciences
+- title: Virtual Reality Assisted Language Learning
+  date: 2026-03
+  url: https://doi.org/10.1007/978-3-031-51447-0_34-1
+  category: agentic-vr
+  subcategory: theory
+  authors:
+  - Marjan Ebadijalal
+  abstract: ''
+  venue: Springer eBooks
+- title: 'Exploring the Impact of Virtual Agent Styles on Personal Space: Comparative
+    Analysis between Horror and Adorable Styles'
+  date: 2025-06
+  url: https://doi.org/10.7236/ijasc.2025.14.2.123
+  category: agentic-vr
+  subcategory: method
+  authors:
+  - Lin Qu
+  abstract: This study delves into an in-depth exploration of individual spatial preferences
+    when interacting with virtual agents (VA) of varying styles. Our experimental
+    outcomes unveil pronounced disparities in personal space (PS) selections within
+    this contextual framework. Through a meticulous comparative analysis of viewing
+    distances, our investigation discloses that when engaging with VA in an adorable
+    style, female participants tend to maintain a more distant observational distance.
+    Conversely, when faced with VA embodying a horror style, female participants exhibit
+    a heightened inclination to approach these entities. In contrast, male participants
+    do not manifest statistically significant alterations in their viewing preferences.
+    This revelation not only offers a novel perspective for comprehending audience
+    reactions to diverse animation styles but also imparts substantive insights for
+    shaping studies in virtual reality (VR) experiences and emotional perception.
+    Moreover, the proposed experimental framework enables accurate and replicable
+    measurement of spatial behavior in immersive VR environments. These findings provide
+    valuable guidance for designing emotionally adaptive virtual characters and improving
+    user engagement across educational, therapeutic, and entertainment applications.
+  venue: International journal of advanced smart convergence
+- title: 'Optimization Directions for MR Games: Focusing on MR Game Case Analysis'
+  date: 2025-09
+  url: https://doi.org/10.17703/ijact.2025.13.3.299
+  category: agentic-vr
+  subcategory: theory
+  authors:
+  - Sanghui Park
+  - Hojung Kwon
+  abstract: As HMDs with passthrough capabilities become more common, it's anticipated
+    that the number ofusers for spatial computing and mixed reality will increase.
+    This study analyzed the essential factorsfor spatial content, specifically MR
+    (Mixed Reality) content, based on relevant prior research. Building on this, we
+    had users evaluate an MR game currently under development and conducted indepthinterviews
+    to identify factors necessary for future optimization. The research results showeda
+    50% success rate for the first task, 10% for the second, and 40% for the third.
+    Operability averaged2.7, and UI intuitiveness averaged 3.4. Despite the low success
+    rates due to control difficulties, usersshowed high levels of interest and immersion.
+    In in-depth interviews, users indicated that for an MRgaming environment, personalization,
+    graphic improvements, immersion, and simplified controls arenecessary factors
+    for optimization. In in-depth interviews, users stated that for MR gamingenvironments,
+    personalization, graphic improvements, immersion, and simplified controls are
+    crucialfor game optimization. This study is significant as it analyzed future
+    development directions andderived practical implications through the analysis
+    of actual user cases of an MR game during itsearly development stage.
+  venue: The International Journal of Advanced Culture Technology
+- title: AN AI-SUPPORTED IMMERSIVE LEARNING ENVIRONMENT FOR BIOMEDICAL SIGNAL PROCESSING
+    AND HEART RATE VARIABILITY ANALYSIS USING VR AND MULTIMODAL INTERACTION
+  date: 2026-11
+  url: https://doi.org/10.21125/iceri.2026.0462
+  category: agentic-vr
+  subcategory: theory
+  authors:
+  - Galya Nikolova Georgieva-Tsaneva
+  - Yoan-Aleksandar Tsanev
+  abstract: This paper presents an AI-supported immersive learning environment designed
+    for teaching biomedical signal processing and physiological analysis using HRV
+    as a practical example through virtual and mixed reality (VR/MR) technologies
+    and multimodal sensor interaction. The proposed platform responds to the growing
+    need for innovative STEM and health education approaches that combine theoretical
+    knowledge with experimental learning in interactive digital environments. The
+    framework is intended for students of biomedical engineering, health informatics,
+    computer science, artificial intelligence, nursing, and related interdisciplinary
+    programs. The learning environment integrates a VR/MR system with eye tracking,
+    gesture recognition, head movement monitoring, and interaction based on VR/MR
+    goggles and controllers. Simultaneously, physiological data are recorded using
+    ECG and photoplethysmographic (PPG) sensors, allowing real-time monitoring of
+    cardiovascular dynamics and autonomic nervous system responses. Through immersive
+    learning scenarios, students can actively explore the relationships between physiological
+    regulation, human behavior, and environmental stimuli while interacting with virtual
+    objects and tasks. Several VR/MR scenarios have been developed to support experiential
+    learning, inducing different psychophysiological states, including relaxation,
+    cognitive load, and stress. During the training sessions, students engage in virtual
+    tasks involving navigation, attention, decision-making, and time-limited problem
+    solving. The platform continuously records physiological and interaction data,
+    allowing students to explore how changes in task complexity and environmental
+    conditions affect HRV and autonomic regulation parameters. The educational methodology
+    combines immersive simulation, physiological monitoring, and artificial intelligence-assisted
+    learning analysis. Students perform HRV analysis using time-domain, frequency-domain,
+    and nonlinear methods, including SDNN, RMSSD, LF/HF ratio, Poincaré plots, and
+    detrended fluctuation analysis (DFA). Integrated visualization tools provide immediate
+    feedback and facilitate understanding of complex physiological concepts that are
+    often difficult to demonstrate through traditional classroom instruction. Preliminary
+    results obtained in the educational environment demonstrate clear differences
+    between relaxation, cognitive load, and stress scenarios. Higher HRV variability
+    and increased nonlinear complexity were observed during relaxation tasks, while
+    cognitive load and stress conditions led to progressive decreases in HRV and changes
+    in fractal dynamics. The immersive nature of the platform allowed students to
+    directly observe these physiological changes in real time, strengthening the connection
+    between theoretical concepts and practical experiments. The proposed framework
+    demonstrates the potential of combining artificial intelligence, immersive technologies,
+    and biomedical signal analysis to improve student engagement, motivation, and
+    interdisciplinary competencies. By integrating physiological computation with
+    VR/MR learning, the platform provides a new educational approach for teaching
+    biomedical signal processing, autonomic regulation, human-computer interaction,
+    and data-driven health technologies. The presented environment contributes to
+    emerging directions in AI-enhanced education, simulation-based learning, and immersive
+    STEM learning.
+  venue: ICERI proceedings
+- title: Characterizing and Detecting Harassment in Social Virtual Reality
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.09253
+  category: agentic-vr
+  subcategory: application
+  authors:
+  - Zihao Su
+  - Kyle Zeng
+  - Dongyu Meng
+  abstract: Harassment in social virtual reality (VR) is a new form of online abuse,
+    in which harassers target victims through multi-modal channels including voice,
+    gestures, body motion, and physical proximity. However, studies of harassment
+    in these environments have been limited by the absence of large-scale, interaction-level
+    datasets. In this paper, we study the first substantive harassment interaction
+    dataset, which we recorded from a popular social VR application. Using automated
+    agents deployed in public rooms of Rec Room, a widely popular social VR platform,
+    we collected multi-modal user activity data from 37,419 unique users across 1,221
+    hours of gameplay. To analyze the dataset, we developed an automated labeling
+    protocol that uses large language models (LLMs) to identify instances of harassment.
+    The LLMs relied on a structured codebook, created through a hybrid human-AI process
+    and refined with both human judgment and LLM reasoning, to perform precise, scalable,
+    and reproducible labeling with high agreement with human annotations. We further
+    explored opportunities for real-time detection with distilled models to serve
+    as filters and reduce AI labeling costs. Our analysis reveals that harassment
+    is pervasive in social VR, occurring in 86% of non-idle public lobby sessions,
+    and that non-verbal events, which are absent on text-based platforms, are necessary
+    to identify a substantial fraction of incidents. The findings inform the design
+    of automated moderation systems for social VR platforms.
+  venue: arXiv
+- title: 'Beyond Social Presence: Ethical and Context-Sensitive Realism in Virtual
+    Agents'
+  date: 2026-10
+  url: https://doi.org/10.1109/istas70684.2026.11818055
+  category: agentic-vr
+  subcategory: application
+  authors:
+  - Thomas Keller
+  - Elke Brucker-Kley
+  - Kristian Papic
+  abstract: Virtual agents are becoming increasingly realistic in extended reality
+    systems, games, educational simulations, and social virtual environments. While
+    prior research often asks which realism cues improve user experience, realistic
+    agents also raise ethical questions because they can shape trust, social interpretation,
+    and emotional attachment. This paper reframes realism in virtual agents as a problem
+    of ethical calibration rather than simple optimization. It combines a bibliometric
+    analysis of 4,750 publications with a structured synthesis of 17 empirical studies
+    on realism and user experience. The findings suggest that behavioral realism is
+    especially important for social presence, immersion, and emotional engagement,
+    while visual realism remains relevant for first impressions, role legibility,
+    aesthetic fit, and identity expression. Building on these findings, the paper
+    argues that realism should be configured context-sensitively across education,
+    collaboration, entertainment, and therapeutic or other socially consequential
+    settings. From a value-sensitive design perspective, realistic virtual agents
+    should support effective interaction without encouraging manipulation, deception,
+    overtrust, or inappropriate emotional dependency.
+  venue: IEEE International Symposium on Technology and Society (ISTAS)
+- title: Research on the “Dual-Context” Intelligent Teaching Strategy for Equipment
+    Maintenance Based on the Integration of VR/AR and AI Technology
+  date: 2026-04
+  url: https://doi.org/10.1145/3828183.3828482
+  category: agentic-vr
+  subcategory: method
+  authors:
+  - Boya Liu
+  - Lijuan Gu
+  - Weihao Huang
+  abstract: In response to the growing complexity and maintenance costs of modern
+    equipment, the conventional maintenance teaching model is confronted with significant
+    challenges in achieving systematic instruction, situational authenticity, and
+    effective technology integration. To address these issues, this paper introduces
+    a "dual-context" smart teaching strategy. This innovative approach integrates
+    a dual fault simulation environment, encompassing both "situational context" and
+    "intelligent context, " while leveraging advanced artificial intelligence technologies
+    such as virtual reality (VR), augmented reality (AR), knowledge graphs, and natural
+    language processing. By applying this method to the maintenance training of a
+    specific type of equipment power supply system, we demonstrate its efficacy in
+    progressively enhancing students' maintenance skills and overall technical literacy.
+    A comparative analysis of traditional teaching methods and the proposed "dual-context"
+    teaching approach further validates the superior outcomes achieved through this
+    strategy.
+  venue: International Conference on Educational Digitalization and Computer Science
+    in the Guangdong-Hong Kong-Macao Greater Bay Area
+- title: Exploring the Impact of the Combination of Haptic Gloves and VR Treadmills
+    on Presence and Usability of a Virtual Reality Experience
+  date: 2026-08
+  url: https://doi.org/10.1115/detc2026-192748
+  category: agentic-vr
+  subcategory: application
+  authors:
+  - Elisa Gambelli Fenili
+  - Thomas Agostinelli
+  - Maura Mengoni
+  abstract: 'Virtual reality (VR) installations increasingly employ advanced haptic
+    and locomotion technologies to enhance immersion, yet their combined impact on
+    user experience remains underexplored. This paper investigates how haptic gloves
+    and a VR treadmill, used independently and in combination, affect presence and
+    usability in VR. A within-subjects experiment involving 162 participants was conducted
+    in a virtual jewelry museum, comparing four interaction conditions: haptic-mediated
+    interaction with treadmill-mediated locomotion, haptic-mediated interaction with
+    controllermediated locomotion, controller-mediated interaction with treadmill-mediated
+    locomotion, and controller-mediated interaction with controller-mediated locomotion.
+    Presence and usability were assessed using the Igroup Presence Questionnaire (IPQ)
+    and the System Usability Scale (SUS), and statistical analyses were performed
+    to evaluate differences between conditions. The results revealed significant differences
+    across conditions. The fully controller-based configuration achieved the highest
+    presence (median = 3.86) and usability (median SUS = 77.50). Conditions involving
+    haptic gloves showed significantly lower usability scores (median SUS = 71.25–72.50)
+    compared to controller-mediated interaction, while significant differences in
+    presence emerged only between the fully controller-based and fully haptic and
+    treadmill conditions. These findings indicate that interaction modality and device
+    usability play a critical role in shaping perceived presence, suggesting that
+    increasing technological realism through additional haptic and locomotion interfaces
+    does not necessarily improve user experience. The study highlights the importance
+    of prioritizing usability when integrating advanced interaction technologies in
+    VR applications.'
+  venue: ASME International Design Engineering Technical Conferences and Computers
+    and Information in Engineering Conference (IDETC/CIE)
+- title: 'The Virtual Teacher: Evaluating Efficacy of AI-Driven Lecturer Avatars in
+    Hybrid Learning Environments'
+  date: 2026-01
+  url: https://doi.org/10.2139/ssrn.7772022
+  category: agentic-vr
+  subcategory: theory
+  authors:
+  - Leon Hawthorne
+  abstract: ''
+  venue: SSRN Electronic Journal
+- title: 'Advances in Computer-Assisted Surgery Using XR (VR/AR/MR) and Spatial Computing
+    : Latest Trends in Medical Education and Clinical Applications'
+  date: 2025-09
+  url: https://doi.org/10.5759/jscas.27.41
+  category: agentic-vr
+  subcategory: application
+  authors:
+  - Takuya Sueyoshi
+  - Maki Sugimoto
+  abstract: 仮想現実(VR：Virtual Reality) ，拡張現実(AR： Augmented Reality) ，複合現実(MR：Mixed Reality)を
+    包括する「XR：Extended
+  venue: Journal of Japan Society of Computer Aided Surgery
+- title: 'Human-in-the-Loop DES–XR Integration for the Educational Metaverse: An AI-Augmentation-Ready
+    Framework for Sustainable Immersive Laboratory Training'
+  date: 2026-12
+  url: https://doi.org/10.1201/9781003671787-8
+  category: agentic-vr
+  subcategory: method
+  authors:
+  - Joseph Jabbour
+  - Jalal Possik
+  - Charles Yaacoub
+  abstract: 'This chapter introduces a human-in-the-loop (HITL) DES–XR framework integrating
+    the process-precision of discrete-event simulation (DES) with the immersive affordances
+    of virtual reality (VR), built on IEEE high-level architecture (HLA) middleware.
+    The architecture enables real-time, bidirectional communication between simulation
+    and learner actions, embedding experiential, situated, and scaffolded learning
+    principles into a metaverse-ready training platform. A biochemistry laboratory
+    case study demonstrates sequential task decomposition, performance feedback, and
+    curriculum mapping linking simulation events to explicit learning outcomes. The
+    chapter further introduces a proposed AI augmentation layer (encompassing adaptive
+    scaffolding, automated error detection, and learning analytics–supported debriefing)
+    with an associated responsible data governance framework. AI capabilities are
+    not implemented in the current prototype; the AI layer is specified as an extension
+    blueprint with governance requirements. Sustainability is foregrounded as a design
+    lens: reduced reagent consumption, widened access, and HLA-enabled scenario reusability
+    constitute measurable pathways toward more sustainable laboratory education. Educational
+    impact claims are positioned as research propositions with associated validation
+    designs for future empirical investigation. The framework''s modular, federated
+    architecture positions it as a replicable foundation for metaverse learning ecosystems
+    spanning healthcare, industrial training, and crisis management.'
+  venue: CRC Press eBooks
+- title: 'CIRCA: Learning Scene-Grounded Motion Agents for Long-Horizon Human-Object-Scene
+    Interaction'
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.14932
+  category: agentic-vr
+  subcategory: method
+  authors:
+  - Zipeng Li
+  - Yifan Wu
+  - Huaijin Pi
+  abstract: Generating human motion for a high-level request such as "stay home and
+    enjoy a relaxing weekend" requires a virtual human to choose and carry out activities
+    in a 3D scene. The agent determines activities and interaction targets as execution
+    progresses. A planner can determine what to do and where, but its motion model
+    must interpret local 3D geometry and continue from self-generated states that
+    drift from recorded training motion. We present CIRCA, a hierarchical system with
+    closed-loop subtask planning and motion execution. A vision-language agent maintains
+    a coarse activity plan and uses current observations and execution history to
+    select the next subtask with spatial goals and routes. Within each subtask, the
+    motion executor repeatedly generates motion from updated body and scene states;
+    the subtask outcome then guides the agent's next decision. A motion language model,
+    initialized from a pretrained point-cloud language model, reads the subtask, the
+    local scene point cloud and its own recent motion, and predicts discrete codes
+    that a conditioned tokenizer decodes into full-body motion. To continue from its
+    own drifted states, the motion language model is trained with rollout correction.
+    We evaluate all methods on long-horizon tasks in unseen scenes under a unified
+    protocol. CIRCA completes more subtasks and full episodes than the strongest baseline,
+    with less scene penetration.
+  venue: arXiv
+- title: '3D-Agent: A Tri-Modal Multi-Agent Responsive Framework for Comprehensive
+    3D Object Annotation'
+  date: 2025-01
+  url: https://doi.org/10.52202/085713-2232
+  category: agentic-vr
+  subcategory: theory
+  authors:
+  - Jusheng Zhang
+  - Yijia Fan
+  - Zimo Wen
+  abstract: 'Driven by the applications in autonomous driving, robotics, and augmented
+    reality, 3D object annotation is a critical task compared to 2D annotation, such
+    as spatial complexity, occlusion, and viewpoint inconsistency. The existing methods
+    relying on single models often struggle with these issues. In this paper, we introduce
+    Tri-MARF, a novel framework that integrates tri-modal inputs (i.e., 2D multi-view
+    images, text descriptions, and 3D point clouds) with multi-agent collaboration
+    to enhance the 3D annotation process. Our Tri-MARF consists of three specialized
+    agents: a vision-language model agent that generates multi-view descriptions,
+    an information aggregation agent that selects optimal descriptions, and a gating
+    agent that aligns text descriptions with 3D geometries for more refined captioning.
+    Extensive experiments on the Objaverse-LVIS, Objaverse-XL, and ABO datasets demonstrate
+    the superiority of our Tri-MARF, which achieves a CLIPScore of 88.7 (compared
+    to 78.6–82.4 for other SOTA methods), retrieval accuracy of 45.2/43.8 (ViLT R@5),
+    and an impressive throughput of 12,000 objects per hour on a single NVIDIA A100
+    GPU.'
+  venue: neural information processing systems
+- title: AI-Integrated Virtual Reality Simulations for Building Collaborative Teamwork
+    Skills
+  date: 2026-12
+  url: https://doi.org/10.4231/a2nk-dv50
+  category: agentic-vr
+  subcategory: application
+  authors:
+  - Kris Acheson
+  - Mesut Akdere
+  - Tawfiq Salem
+  abstract: 'This record provides access to a web-hosted immersive simulation for
+    building intercultural teamwork skills, produced by the Envision Center at Purdue
+    University. Learners work through 360-degree video scenarios filmed on location
+    in a manufacturing laboratory and a workplace break room. A narrator introduces
+    the setting, and learners watch colleagues interact in situations that call for
+    intercultural teamwork, turning the view in any direction during playback either
+    through a headset or by dragging in the browser window. The video stops at decision
+    points, where the learner is asked what they would do in the interaction just
+    watched and chooses from several responses, and the scenario continues from there.
+    What sets this version apart from earlier simulations in the series is the debriefing.
+    Rather than following a scripted debrief, learners talk with an AI-powered virtual
+    mentor that asks questions, responds to what the learner says, and guides reflection
+    on the scenario just completed. The work extends a series of virtual reality simulations
+    developed at Purdue for intercultural competence and workplace communication training,
+    and is intended for undergraduate learners and for participants in organizational
+    intercultural training. The simulation runs as a live web application rather than
+    as a set of downloadable files, so this record points to the running version instead
+    of archiving an executable copy. Opening the link gives two options, one for use
+    with a VR headset and one for use without. The browser version needs no equipment
+    beyond a current desktop browser with WebGL enabled and audio. On the site the
+    simulation is titled "Developing Intercultural Teamwork Skills Immersive Simulation,"
+    and the wider project is named "Integrating AI into Virtual Reality-based Simulations
+    that Build Intercultural Teamwork Skills." The files in this record are a README
+    describing the resource and screenshots of the simulation as a learner sees it.
+    The AI integration was funded by the Innovation Hub Funding Program: Teaching
+    and Learning in an AI-Rich Environment at Purdue University. The underlying simulation,
+    Virtual Reality-Educational Program for Developing Business Communication Skills
+    in Manufacturing Technician Education, was funded by a collaborative grant from
+    the National Science Foundation, grants 2000779 and 2000888.'
+  venue: Purdue University Research Repository
+- title: Demiurge Theism and the Simulation Hypothesis
+  date: 2026-12
+  url: https://doi.org/10.1017/s1477175626101250
+  category: agentic-vr
+  subcategory: theory
+  authors:
+  - Jeremy W. Skrzypek
+  abstract: According to the Simulation Hypothesis, we are all living in a simulated
+    universe, a virtual reality designed and created to resemble an actual, physical
+    reality by one or more rational agents, perhaps agents very much like ourselves.
+    Is the Simulation Hypothesis compatible with traditional religious belief? If
+    we were to discover somehow that we are living in a simulated universe, would
+    that spell trouble for belief in the God of the western monotheistic religions,
+    a God who is omnipotent, omniscient, and omnibenevolent? In this article, I argue
+    that even if the designer and creator of our universe is a finite rational agent
+    much like ourselves, there is no incompatibility between traditional religious
+    belief and the Simulation Hypothesis.
+  venue: Think
+- title: 'Post-2022 Developments in Augmented and Virtual Reality for Human–Computer
+    Interaction: An Integrative Review of Immersive Computing Applications'
+  date: 2026-12
+  url: https://doi.org/10.84057/ijam.2026.o8hqpn77
+  category: agentic-vr
+  subcategory: method
+  authors:
+  - Ibrahim Mohammed
+  - Ibrahim Umar Kontagora
+  - Shehu Hamidu
+  abstract: 'Augmented Reality (AR) and Virtual Reality (VR) have undergone substantial
+    technological and application-level development since 2022, extending immersive
+    computing beyond entertainment into education, healthcare, engineering, industrial
+    training, scientific research, and collaborative environments. These developments
+    have simultaneously transformed the scope of Human–Computer Interaction (HCI)
+    by introducing spatial, embodied, multimodal, and context-aware forms of interaction
+    that differ substantially from conventional graphical user interfaces. This paper
+    presents an integrative review of post-2022 developments in AR and VR, with particular
+    attention to their implications for HCI and immersive computing applications.
+    Recent peer-reviewed literature was examined across four interconnected themes:
+    educational applications, healthcare applications, industrial and collaborative
+    applications, and technological advances in immersive interfaces. The synthesis
+    indicates that recent AR/VR systems increasingly emphasize spatial visualization,
+    natural interaction, collaborative experiences, accessibility, and integration
+    with artificial intelligence and emerging display technologies. Evidence from
+    recent systematic reviews suggests positive potential for learning, engagement,
+    competence development, and skill training, while healthcare studies demonstrate
+    growing applications in clinical visualization, medical education, and procedure
+    support. However, widespread adoption remains constrained by hardware cost and
+    form factor, usability, motion-related discomfort, accessibility, interoperability,
+    privacy, limited institutional readiness, and insufficient longitudinal evidence.
+    From an HCI perspective, the literature indicates a shift from immersion as an
+    end in itself toward human-centered immersive interaction in which usability,
+    accessibility, cognitive workload, safety, and contextual appropriateness are
+    central design considerations. The paper proposes a conceptual framework linking
+    technological capabilities, interaction mechanisms, application contexts, human
+    outcomes, and adoption barriers. The review concludes that the future of immersive
+    computing depends not only on improvements in display fidelity and computational
+    performance but also on the development of accessible, adaptive, ethical, and
+    human-centered interaction paradigms.'
+  venue: ''
+- title: 'Enhancing Empathy in Virtual Reality: Software Classification'
+  date: 2025-06
+  url: https://doi.org/10.56198/xf7g0f71
+  category: agentic-vr
+  subcategory: method
+  authors:
+  - Iuliia Sergeevna Khukalenko
+  - Daria P. Khanolainen
+  abstract: 'The unique affordances of virtual reality (VR), such as high immersion,
+    embodiment, and a profound sense of presence, position it as a promising medium
+    for enhancing perspective-taking and fostering empathy. This study explores VR''s
+    role in promoting empathy and provides a preliminary market analysis of available
+    VR software in this domain. Through a systematic review of peer-reviewed articles,
+    the largest online distributors of VR games and applications, and a comprehensive
+    Google search, 45 VR products fitting inclusion criteria were identified. These
+    products demonstrate a range of approaches and are classified into five main types:
+    1) 360-degree video content, 2) immersive experiences, 3) applications for empathy
+    training, 4) multisensory simulations, and 5) content creation platforms. This
+    classification highlights the diversity of fields where VR is being applied to
+    enhance empathy, including education, healthcare, therapy, diversity and inclusion,
+    customer service, and social work. The results underscore the growing relevance
+    of VR in facilitating emotional engagement across multiple sectors. Future research
+    will focus on a detailed analysis of instructional design elements within VR-based
+    empathy training, aiming to optimize these applications for broader and more effective
+    use. This work emphasizes the potential of VR as a tool for not only emotional
+    learning but also practical applications in training and professional development
+    across various fields.'
+  venue: International Conference of the Immersive Learning Research Network (iLRN)
