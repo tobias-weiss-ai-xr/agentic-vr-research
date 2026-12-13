@@ -5,7 +5,7 @@
       "term": "Agentic Vr",
       "kind": "taxonomy",
       "seed": true,
-      "df": 3792,
+      "df": 3774,
       "match": {
         "type": "field",
         "field": "category",
@@ -17,7 +17,7 @@
         "agentic-vr/application",
         "agentic-vr/systems"
       ],
-      "papers": 3792
+      "papers": 3774
     },
     {
       "term": "Planning",
@@ -38,14 +38,14 @@
       "term": "framework",
       "kind": "curated",
       "seed": true,
-      "df": 2194,
+      "df": 2192,
       "match": {
         "type": "text",
         "forms": [
           "framework"
         ]
       },
-      "papers": 2194,
+      "papers": 2192,
       "top_cells": [
         "planning/evaluation",
         "agentic-vr/method",
@@ -57,7 +57,7 @@
       "term": "Perception",
       "kind": "taxonomy",
       "seed": true,
-      "df": 1405,
+      "df": 1404,
       "match": {
         "type": "field",
         "field": "category",
@@ -66,7 +66,7 @@
       "top_cells": [
         "perception/method"
       ],
-      "papers": 1405
+      "papers": 1404
     },
     {
       "term": "Navigation",
@@ -212,14 +212,14 @@
       "term": "experiment",
       "kind": "curated",
       "seed": true,
-      "df": 179,
+      "df": 177,
       "match": {
         "type": "text",
         "forms": [
           "experiment"
         ]
       },
-      "papers": 179,
+      "papers": 177,
       "top_cells": [
         "agentic-vr/method",
         "agentic-vr/theory",
@@ -250,7 +250,7 @@
       "term": "Dialogue",
       "kind": "taxonomy",
       "seed": true,
-      "df": 140,
+      "df": 139,
       "match": {
         "type": "field",
         "field": "category",
@@ -259,7 +259,7 @@
       "top_cells": [
         "dialogue/method"
       ],
-      "papers": 140
+      "papers": 139
     },
     {
       "term": "case study",
@@ -284,14 +284,14 @@
       "term": "literature review",
       "kind": "curated",
       "seed": true,
-      "df": 116,
+      "df": 115,
       "match": {
         "type": "text",
         "forms": [
           "literature review"
         ]
       },
-      "papers": 116,
+      "papers": 115,
       "top_cells": [
         "agentic-vr/method",
         "agentic-vr/theory",

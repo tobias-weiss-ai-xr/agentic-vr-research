@@ -1,20 +1,20 @@
 # Concept Graph Analysis
 
-**Generated:** 29 nodes, 160 edges, 1 components, 1 communities (modularity -872.425). Edges = co-occurrence.
+**Generated:** 29 nodes, 160 edges, 1 components, 1 communities (modularity -870.526). Edges = co-occurrence.
 
 ## Top hubs (by PageRank)
 
-- **framework** — PR 0.2124, degree 24, df 2194
-- **Agentic Vr** — PR 0.1889, degree 19, df 3792
+- **framework** — PR 0.2124, degree 24, df 2192
+- **Agentic Vr** — PR 0.1887, degree 19, df 3774
 - **Planning** — PR 0.0797, degree 11, df 2959
 - **benchmark** — PR 0.0540, degree 15, df 506
-- **dataset** — PR 0.0474, degree 18, df 381
-- **qualitative** — PR 0.0457, degree 20, df 226
-- **Perception** — PR 0.0440, degree 13, df 1405
+- **dataset** — PR 0.0475, degree 18, df 381
+- **qualitative** — PR 0.0458, degree 20, df 226
+- **Perception** — PR 0.0440, degree 13, df 1404
 - **quantitative** — PR 0.0423, degree 21, df 190
 - **survey** — PR 0.0347, degree 15, df 267
 - **systematic review** — PR 0.0282, degree 18, df 144
-- **experiment** — PR 0.0267, degree 16, df 179
+- **experiment** — PR 0.0265, degree 16, df 177
 - **Navigation** — PR 0.0236, degree 8, df 727
 
 ## Bridge nodes (high betweenness — connect clusters)

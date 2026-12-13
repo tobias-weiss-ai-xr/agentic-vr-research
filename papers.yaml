@@ -31751,51 +31751,6 @@ papers:
     for refractory epilepsy by aligning thalamic stimulation with patient-specific
     hodological signatures.
   venue: ''
-- title: Augmented reality-based radiation visualization for nuclear-facility decommissioning
-  date: 2025-10
-  category: agentic-vr
-  subcategory: theory
-  authors:
-  - Namvar, Morteza
-  - Ivan, Lucian
-  - McDonald, James G.
-  abstract: 'The decommissioning of nuclear power plants is a complex process that
-    requires precise knowledge of radiation fields to identify high-risk zones, satisfy
-    the safety requirements for protection of workers and equipment, and enhance the
-    efficiency and cost-effectiveness of the operations. Augmented Reality (AR) offers
-    a novel real-world approach to radiation visualization by overlaying digital radiation
-    maps onto the real-world environment. This work presents an AR-based, three-dimensional
-    (3D), radiation visualization system that provides an intuitive and immersive
-    representation of radiation fields within nuclear facilities, thereby enhancing
-    the occupational radiation safety. The process includes: 1) 3D Environment Capture:
-    a LiDAR-based point cloud is generated to reconstruct the facility’s geometric
-    structure, 2) Digital Model Generation: a CAD-based digital model to integrate
-    the facility layout with radiation field data, 3) Radiation Field Computation:
-    precomputed radiation data is used to estimate the radiation distribution within
-    the facility, which is further refined in real time as additional measurements
-    are made, 4) AR Integration: the digital model is projected into an AR environment
-    using a hologram capable device, which currently is a “Microsoft HoloLens 2”,
-    and 5) Real-Time Interaction: users interact with the AR interface to analyze
-    radiation intensity, inspect different sections of the facility, and filter data
-    layers to focus on specific areas of interest.The application is developed using
-    the Unity framework as the AR development platform, leveraging Microsoft’s Mixed
-    Reality Toolkit (MRTK 3) for user interaction. The back-end computations are implemented
-    in Python, with VTK for radiation field rendering and Open3D for aligning AR-generated
-    point clouds with pre-computed models. The entire system is deployed in a two-tier
-    architecture, where the AR device serves as the front end and the remote server
-    handles computational processing.The developed application provides an overlay
-    of radiation on physical boundaries. The radiation intensity field is displayed
-    as a transparent 3D “heat map” overlaid onto facility surfaces. Users can adjust
-    intensity thresholds using an intuitive AR user interface to filter critical zones.
-    It is also possible to view radiation fields in specific slices of the facility
-    by dynamically adjusting a slicing plane. This feature provides insight into hidden
-    radiation hot spots and allows targeted analysis. Moreover, to help identify the
-    spatial distribution of radiation sources, the application renders isosurfaces
-    that represent constant radiation intensity levels. The application significantly
-    enhances situational awareness and supports real-time decision-making, making
-    it a valuable tool for decommissioning efforts, radiation safety training, and
-    emergency response scenarios.'
-  venue: Espace ÉTS (ETS)
 - title: 'Augmented robot agent: Enhancing co-presence of the remote participant'
   date: 2008-09
   url: https://doi.org/10.1109/ismar.2008.4637346
@@ -81439,47 +81394,6 @@ papers:
     our results demonstrate that embedding explicit physical structures into latent
     spaces intrinsically bridges the gap between predictive world models and safe,
     dynamically feasible motion planning.
-- title: 'Engaging photorealistic VR: An aesthetic process of interaction.'
-  date: 2026-06
-  category: agentic-vr
-  subcategory: method
-  authors:
-  - Fiona Carroll
-  abstract: This thesis investigates the potential of aesthetics in the design of
-    Human-Computer Interactions (HCI). In particular, it aims to provide a means by
-    which aesthetics can be applied in photorealistic virtual reality (VR) to create
-    ‘engaging’ experiences. Indeed, the author of this thesis suggests that much can
-    be gained from looking at the aesthetics of photorealistic VR content as opposed
-    to the more traditional HCI approaches that have primarily focused on the performance
-    and efficiency issues of the technology. The thesis is motivated by the very notion
-    that the aesthetic potential of photorealistic VR content is, and continues to
-    be, underestimated whilst the emphasis on the development of newer and more efficient
-    visualisation technologies to create engaging VR experiences increases. Challenging
-    this, the research is firmly based on the premise that the aesthetic content of
-    photorealistic VR environments holds at least as many possibilities for the creation
-    of more complete and ‘engaging’ experiences. To explore this, the thesis describes
-    the aesthetic-interaction as a new type of interaction that focuses primarily
-    on how one aesthetically interacts with an interface (as opposed to how one cognitively
-    interacts with interface metaphors to activate certain aspects of its functionality).
-    By concentrating on the design and the aesthetic content of photorealistic VR,
-    more so than the building and enhancing of its functional capabilities, the research
-    aims to probe how the user might be sensually attracted and aroused into the sharing
-    of information and hence the creation of new and ‘engaging’ experiences. In particular,
-    this thesis examines the role of narrative in VR and from this, moves to the visual-narrative
-    which for centuries has employed the use of aesthetics to ‘engage’ the spectator
-    in its process of storytelling. Integrating traits of the VR medium and the visualnarrative,
-    the author develops a visual-narrative structure which is used to elicit a number
-    of design requirements specifically for photorealistic VR. From this, a visual-narrative
-    model is developed, and in a second study, it is demonstrated that the photorealistic
-    VR environments designed with the visual-narrative model can, indeed, create more
-    ‘engaging’ experiences. In summary, this research provides a means by which the
-    aesthetics of photorealistic VR (or other HCI technologies) might be strategically
-    patterned and applied to the creation of various different types of ‘engaging’
-    experiences. By describing the aesthetic-interaction and how it can be articulated
-    through a visual-narrative model, the research not only successfully highlights
-    the experiential side of photorealistic VR, but also advances the new ‘design’
-    drive of HCI.
-  venue: UPT. Syiah Kuala University Library (Syiah Kuala University)
 - title: 'EngiAI: A Multi-Agent Framework and Benchmark Suite for LLM-Driven Engineering
     Design'
   date: 2026-05
@@ -103705,57 +103619,6 @@ papers:
   - Francesco Leotta
   abstract: ''
   venue: Lecture notes in computer science
-- title: Gesture-based exploration of 3D medical images in virtual reality
-  date: 2026-02
-  category: agentic-vr
-  subcategory: method
-  authors:
-  - Andrey Titov
-  abstract: Virtual reality (VR) is a technology that enables more immersive visualization
-    and newinteraction possibilities compared to a standard desktop computer setup.
-    In this thesis, we explore how VR can be used in the field of medical imaging
-    to improve the visualization of human anatomy. This work focuses on two specific
-    problems in anatomical visualization. For each problem, we examine how VR may
-    help address current limitations or enhance the visualization process. The first
-    problem is depth perception when visualizing cerebral angiographic data, which
-    represents blood vessels inside the brain, or unsegmented data. The second problem
-    is self-occlusion, which occurs when visualizing regions of the human body that
-    are densely packed with organs and tissues, where outer layers of anatomy hide
-    inner regions. We propose gesture-based interactive methods implemented in VR
-    to tackle these two problems. For angiographic visualization, multiple depth visualization
-    techniques have been developed to improve the readability of such data. Our first
-    goal is to determine how techniques originally designed for 2D screens translate
-    to VR, and how the depth cues provided by VR headsets affect them. We found that
-    the evaluated depth perception techniques showed very few differences when measured
-    with commonly used metrics, which suggests that VR already provides powerful depth
-    cues. However, using study-specific metrics, we observed that variants with greater
-    interactivity, where hand movements modified the visualization, performed better
-    than less interactive variants. The visualization of datasets with substantial
-    self-occlusion has been the focus of two publications. In both, we study interactive
-    occlusion management in VR to improve data exploration. In the first publication,
-    we propose Contextual Ambient Occlusion, a new implementation of an existing high-quality
-    ambient occlusion technique. This method makes it possible to achieve real-time
-    clipping with dynamically calculated volumetric ambient occlusion at every frame
-    without sacrificing visual quality. The proposed algorithm improves depth perception
-    in volume visualization by leveraging shading cues, thereby facilitating a clearer
-    understanding of the underlying structure. In the second publication, we introduce
-    AnatomyCarve, an interactive segment-aware clipping technique that facilitates
-    exploration of specific segments, understood as pre-labeled anatomical structures
-    obtained by image segmentation, in VR. AnatomyCarve employs the idea of stepwise
-    dissection, making it possible to remove outer tissues layer by layer and reveal
-    inner anatomy. It supports the creation of visualizations similar to anatomical
-    book illustrations and shows high usability and positive ratings for preoperative
-    planning from neurosurgeons and neurosurgical residents. Our work demonstrates
-    that VR is a promising technology for medical visualization. Our findings indicate
-    that in VR, existing depth cues provide strong perceptual support, but that enhancing
-    interactivity may further improve depth perception. Our results also show that
-    interactive clipping in VR is an effective way to visualize anatomical datasets
-    with strong self-occlusion, enabling clear inspection of both segmented and unsegmented
-    structures through precise control of clipping planes. Overall, this thesis highlights
-    how VR can bridge the gap between visual fidelity and intuitive interaction in
-    medical imaging, offering new pathways toward more effective and immersive exploration
-    of complex anatomical data.
-  venue: Espace ÉTS (ETS)
 - title: Gesture-Based Mixed Reality Registration for Intraoperative Surgical Navigation
   date: 2026-08
   url: https://doi.org/10.1007/978-3-032-33500-5_35
@@ -152657,20 +152520,6 @@ papers:
     models such as ChatGPT usually do not disclose the reliability of answers to their
     users.
   venue: ''
-- title: Natural language processing and question answering techniques for communication
-    with conversational agents in virtual reality environments
-  date: 2022-07
-  agent_type: ''
-  environment: ''
-  capability: dialogue
-  authors:
-  - Ιωάννης Χατζηζήσης
-  abstract: Οι Διαλογικοί Πράκτορες (Conversational Agents), μπορούν να οριστούν ως
-    αυτόματα συστήματα, ικανά να προσομοιώσουν μια διαδικασία διαλόγου με έναν άνθρωπο,
-    έτσι ώστε να ολοκληρωθεί κάποια διεργασία, ό
-  venue: Νημερτής
-  category: dialogue
-  subcategory: method
 - title: 'NATURAL LANGUAGE PROCESSING IN WEB APPLICATIONS: ENHANCING HUMAN–COMPUTER
     INTERACTION'
   date: 2026-03
@@ -215122,68 +214971,6 @@ papers:
   venue: ''
   category: social
   subcategory: method
-- title: 'The State of the Union: How We Build My Weird Prompts'
-  date: 2026-03
-  category: agentic-vr
-  subcategory: method
-  authors:
-  - Daniel Rosehill
-  - Gemini 3.1 (Flash)
-  - Chatterbox TTS
-  abstract: 'Episode summary: In this milestone 1,464th episode, we pull back the
-    curtain on the technical architecture and human resilience driving My Weird Prompts
-    through the challenges of early 2026. Explore the sophisticated three-agent pipeline
-    powered by Gemini 3.1 Pro and Modal''s serverless infrastructure, a system that
-    allows for high-speed knowledge synthesis and rigorous fact-checking even as global
-    events shift the show''s primary input from audio to text-based frameworks. From
-    the nuanced emotional controls of the Chatterbox voice model to the surprising
-    growth of a global listener base spanning from Sweden to Singapore, this episode
-    offers a transparent look at the democratization of expertise through artificial
-    intelligence. As the show approaches fifty thousand plays, we examine the balance
-    of accuracy and speed in a frenetic tech landscape, proving that a small, AI-augmented
-    team can rival traditional research institutions in delivering deep dives into
-    the world''s most curious questions. Show Notes Reaching nearly 1,500 episodes
-    is a significant milestone for any digital media project, but for a show built
-    on the "weird prompts" of human curiosity, it represents a successful experiment
-    in AI-driven synthesis. As of March 2026, the production of this show has evolved
-    into a sophisticated operation that balances cutting-edge technology with the
-    realities of global events. ### A Three-Agent Pipeline The backbone of the current
-    production process is a multi-tiered reasoning system. Utilizing the Gemini 3.1
-    Pro model, the show employs a "three-agent pipeline" to ensure depth and accuracy.
-    This digital newsroom consists of a research agent that scours verified sources,
-    a synthesis agent to structure the narrative, and a hyper-critical review agent.
-    This final agent acts as a quality gate, flagging hallucinations or factual drifts.
-    If an episode fails to meet a specific logic threshold, it is flagged for a rewrite
-    or pulled entirely. This rigorous approach is essential when dealing with generative
-    models, ensuring that the democratization of expertise does not come at the cost
-    of the truth. ### The Infrastructure of Speed To maintain a high-volume release
-    schedule, the show relies on serverless GPU platforms like Modal. By utilizing
-    H100 and A100 compute power with sub-second cold starts, the production team can
-    spin up a "supercomputer" for a few minutes to generate an episode and then spin
-    it back down. This per-second billing model allows independent creators to compete
-    with major media houses by focusing on content rather than server maintenance.
-    For voice synthesis, the show utilizes the Chatterbox model via Replicate. This
-    technology allows for "emotion exaggeration control," which prevents the monotone
-    delivery common in older text-to-speech engines. This nuance is vital for conveying
-    the excitement and gravity of complex topics. ### Resilience Amidst Conflict The
-    show''s creative process has recently adapted to significant real-world pressures.
-    Due to ongoing military operations and airspace restrictions in Israel, the primary
-    prompt source has shifted from spontaneous audio recordings to detailed text-based
-    frameworks. This transition allows the show to continue its mission while the
-    team manages local pressures on the ground. It highlights a core philosophy: using
-    technology to keep the flow of ideas moving even when physical circumstances are
-    difficult. ### Global Reach and the Future What began as a niche experiment has
-    grown into a global phenomenon, reaching listeners in 29 countries. While the
-    United States remains the largest audience base, there has been significant growth
-    in tech-literate populations in Sweden, Singapore, and South Korea. With nearly
-    50,000 plays in the last year, the data suggests a universal hunger for content
-    that explores "shower thoughts" through a technical lens. Looking ahead, the goal
-    is to move toward real-time, interactive episodes. As latency continues to drop,
-    the possibility of a live version of the show—where listener prompts are synthesized
-    on the fly—is becoming a reality. For now, the focus remains on refining the agentic
-    pipeline and maintaining the intellectual curiosity that started it all. Listen
-    online: https://myweirdprompts.com/episode/ai-podcast-production-mechanics'
-  venue: Open MIND
 - title: The Status of the Audience in New Advertising Policies (With a Focus on Iran)
   date: 2025-01
   url: https://doi.org/10.61838/bmfopen.2.4.12
@@ -216150,83 +215937,6 @@ papers:
     multi-scale therapeutic analyses, helping to accelerate early-stage drug discovery
     workflows while keeping human scientists in the loop.
   venue: bioRxiv (Cold Spring Harbor Laboratory)
-- title: 'The Virtual UN: AI Diplomats in a Digital Chamber'
-  date: 2026-03
-  category: agentic-vr
-  subcategory: method
-  authors:
-  - Daniel Rosehill
-  - Gemini 3.1 (Flash)
-  - Chatterbox TTS
-  abstract: 'Episode summary: Imagine a UN Security Council where holographic terminals
-    represent nations, each running a fine-tuned AI model trained on diplomatic history.
-    This episode explores the technical feasibility and political hurdles of a virtual
-    AI UN. From cryptographic verification to multi-agent orchestration, we dive into
-    how AI could accelerate treaty drafting while raising questions about bias, accountability,
-    and human oversight. Is this the future of global governance or a dystopian shortcut?
-    Show Notes The concept of a virtual United Nations, populated by sovereign AI
-    representatives, is no longer pure science fiction. As discussed in this episode,
-    the technical pieces are rapidly falling into place, but the political and philosophical
-    hurdles remain immense. **What Is a Sovereign AI Model?** A sovereign AI model
-    goes beyond a simple chatbot with a flag emoji. It''s a large language model fine-tuned
-    on a nation''s entire curated corpus: constitution, treaties, parliamentary debates,
-    supreme court rulings, and cultural texts. This training doesn''t just impart
-    facts—it shapes the model''s underlying value weights and reasoning patterns.
-    For instance, a model trained on common law precedent will approach legal ambiguity
-    differently than one trained on civil law codes. The result is an AI that doesn''t
-    just recite policy but embodies a nation''s diplomatic posture and legal traditions.
-    **Building the Virtual Negotiation Table** To make this work, you''d need a structured
-    multi-agent orchestration framework, like LangChain or Microsoft''s AutoGen, hardened
-    for diplomatic use. Each sovereign agent would have a seat, a speaking order,
-    and a defined agenda. The framework would manage turn-taking, ensure all agents
-    receive the same base documents, and log interactions—essentially a digital version
-    of Robert''s Rules of Order. Authentication is a critical challenge. How do you
-    know the French sovereign model is genuine and not a spoof? The solution lies
-    in cryptographic signatures. A draft standard from the IETF in January 2026 proposes
-    using public-key infrastructure to sign AI outputs, much like website security.
-    Each nation''s designated authority would hold a private key, with the public
-    key verifiable by all participants. Any unsigned output would be flagged as illegitimate.
-    But the deeper challenge is securing the model itself. Nations would need to treat
-    their sovereign AI''s training environment with the same security as a nuclear
-    launch facility—air-gapped networks, hardware security modules, and rigorous provenance
-    tracking for training data. Estonia''s 2025 experiment with their "e-Residency
-    AI" offers a small-scale glimpse: a model fine-tuned on e-governance documentation,
-    deployed in a secure digital infrastructure. **Negotiation and Simulation** The
-    real power of a virtual AI UN lies in its ability to run parallel simulations.
-    Before a formal session, the orchestrator could simulate thousands of negotiation
-    paths between agents, identifying potential zones of agreement. This isn''t about
-    replacing diplomats but augmenting them. Human diplomats would enter negotiations
-    with a "heat map" of likely deal points, saving months of preliminary talks. The
-    2025 ASEAN Digital Economy Framework Agreement negotiations used a primitive version
-    of this, with AI tools drafting initial text across ten languages and identifying
-    semantic clashes early. **Speed vs. Legitimacy** This acceleration comes with
-    a flip side: reduced time for human reflection and public debate. A treaty drafted
-    by AI in a weekend might be technically optimal but politically radioactive back
-    home. To address this, a layered approval system is needed. The AI could draft
-    agreements, but human experts would review them for errors and loopholes, followed
-    by standard political review by national cabinets or legislatures. The AI accelerates
-    drafting and exploration, not ratification. **Cultural Bias and Intractable Conflicts**
-    Fine-tuning on national data inevitably embeds historical biases. The Israeli
-    and Palestinian sovereign models, for example, would be trained on fundamentally
-    different historical accounts. This makes resolving existential conflicts challenging.
-    However, the virtual UN could still manage technical, economic, and environmental
-    cooperation where shared interests are clearer. For intractable conflicts, the
-    AI forum could act as a perfect mirror, precisely documenting irreconcilable differences.
-    **The Role of the Real UN** The physical UN wouldn''t become obsolete. Instead,
-    it would evolve into a board of directors, providing legitimacy and political
-    mandate, while the virtual AI UN acts as a hyper-competent executive team. This
-    division of labor leverages the UN''s strength in convening and agenda-setting
-    while adding superhuman drafting and simulation capabilities. **Actionable Takeaways
-    for Developers** For developers interested in this space, start with open-source
-    multi-agent frameworks like AutoGen or CrewAI. Specialize in secure fine-tuning
-    pipelines or verification protocols for AI outputs. Explore datasets like Georgetown''s
-    "Diplomatic Corpus" to experiment with training models on negotiation data. In
-    conclusion, a virtual AI UN represents a powerful evolution in global governance,
-    blending cutting-edge technology with centuries-old diplomatic traditions. While
-    challenges around bias, security, and legitimacy remain, the potential for faster,
-    more efficient negotiations is undeniable. The future of diplomacy may well be
-    digital. Listen online: https://myweirdprompts.com/episode/virtual-un-ai-diplomats'
-  venue: Open MIND
 - title: The voice quality of pedagogical agent impacts learning and agent perceptions
   date: 2024-06
   url: https://doi.org/10.1111/jcal.13027
@@ -244465,36 +244175,6 @@ papers:
   - benchmark
   category: generative
   subcategory: method
-- title: Επαυξημένη πραγματικότητα με ψφιακά δίδυμα για διαδραστική πλοήγηση σε αποθήκες
-  date: 2025-09
-  category: agentic-vr
-  subcategory: application
-  authors:
-  - Θεόφιλος Χρυσικόπουλος
-  abstract: Augmented Reality (AR) is increasingly being adopted in industrial and
-    logistics settings for its ability to enhance real-world environments with interactive
-    digital content. This thesis presents the development of an AR application for
-    the Meta Quest 3,-built in Unity, that demonstrates a functional prototype for
-    warehouse visualization-and robot simulation. The core objective was to register
-    a digital twin of a warehouse—captured as a point cloud via LiDAR—and enable a
-    virtual storage robot to-autonomously navigate this environment while responding
-    to spatial constraints. Registration is achieved through Meta’s Scene Understanding
-    API by detecting predefined reference objects in the user’s environment. Once
-    aligned, the warehouse-digital twin is rendered using custom GPU shaders optimized
-    for the Quest 3’s mobile hardware. The rendering system allows users to adjust
-    point size and transparency in real time, balancing visual clarity with environmental
-    awareness. A Unity-NavMesh-based agent drives the robot’s motion, allowing it
-    to autonomously move-through the scene while avoiding virtual colliders that correspond
-    to real-world obstacles. To enhance realism, the application incorporates occlusion
-    and shadow casting using the Depth API and shaders of ARFoundation. Virtual objects
-    visually blend into-the physical space, improving immersion and spatial coherence.
-    Wrist-mounted interfaces and controller-based interaction enable users to configure
-    the environment,-place virtual objects, and define navigation constraints. This
-    project demonstrates the feasibility of combining digital twins with real-time-AR
-    interaction and agents with autonomous behavior in a mobile headset context. It-lays
-    the groundwork for future AR applications in logistics, simulation, and spatial-computing
-    environments.
-  venue: Νημερτής
 - title: 'ρ-NeRF: Leveraging Attenuation Priors in Neural Radiance Field for 3D Computed
     Tomography Reconstruction'
   date: 2024-12
