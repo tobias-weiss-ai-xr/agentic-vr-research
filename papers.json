@@ -19824,7 +19824,7 @@
  {
   "title": "The Connotation, Characteristics and Application of Digital Media Therapy in the Treatment of Autistic Children",
   "date": "2026-05",
-  "url": "https://doi.org/10.70114/aimedr.2026.1.1.p90",
+  "url": "https://doi.org/10.70114/aimedr.2026.3.1.p90",
   "category": "agentic-vr",
   "subcategory": "application",
   "authors": [
@@ -50046,20 +50046,6 @@
   "venue": "Frontiers in Microbiology"
  },
  {
-  "title": "Next-gen surgical telementoring: real-time collaboration for safer patient care and smarter training",
-  "date": "2025-10",
-  "url": "https://doi.org/10.1097/io9.0000000000000326",
-  "category": "agentic-vr",
-  "subcategory": "method",
-  "authors": [
-   "G. Gulothungan",
-   "Ramkumar Vahalingam",
-   "Y P Ragini"
-  ],
-  "abstract": "Surgical telementoring is now an innovative approach, where technologies of modern communication are used to connect professional surgeons with trainees at a distance. This technology allows the eradication of old geography and accessibility issues to such an extent that expert-level surgical guidance may be provided, even given the geographical location[1]. It democratizes advanced surgical education through the facilitation of knowledge sharing, real-time real world mentoring (via live surgery), especially in resource limited and rural health care settings worldwide[2]. This kind of experience growth offers equitable opportunities to grow surgical skills and improved patient care rates in diverse clinical settings. This paper supports the ethical application and communication of AI-based technologies in surgical caregiving practices by the TITAN 2025 Guidelines, emphasizing AI reporting within healthcare systems[3]. Incorporation of the most recent technology population of high-definition video streaming, augmented reality (AR), virtual reality (VR), and cloud-based networks to enable fully immersive and interactive mentoring platforms is the future of surgical telementoring. Mentors can provide correct, context-based guidance because of real-time audio-visual communications enhanced by telestration, which allows the mentor to annotate live video feeds, and because of AI-enabled performance analytics, mentors can provide correct, context based guidance as though they were in the physical presence[4]. The instructions and situational awareness become far more visible to the mentee with these technologies, resulting in a better compliance rate and belief to procedure. The development of a network infrastructure, specifically 5G, with ultra-low latency and high bandwidth has made such demanding applications possible to maintain the stable connection. Different studies indicate that surgical telementoring is not only informative but also just as effective as traditional face-to-face mentoring. Remote mentored trainees exhibit substantial progress both technically, in the use of the instruments and navigation in the anatomy, and in decision making and surgical judgment. This makes the learning curve easier to navigate as the mentees are able to apply their techniques in real time with the norms of effective work being supervised in real time. It will be certain that they will develop lifelong competencies and inspire confidence in such a manner that any surgeon anywhere in the world will have the capacity to access the advanced procedure with professional assistance, even though the location is different[5]. The patient safety will increase significantly because surgical telementoring is the direct effector of the expert guidance in the more complex or less familiar surgical operation. The remote mentor advice is what minimizes the errors during surgery intraoperative, better methods in surgery, and faster decision making, which subsequently, lead to better surgical results and lower complication rates[6,7]. This live surgery is especially crucial in the underserved or rural communities where an expert surgeon might not be accessible in the area. By teaching the method to fill this gap of knowledge, telementoring will be used to promote safer delivery of surgical care, leading to better prognoses and quality healthcare provided to more patients worldwide. Among the revolutionary advantages of telementoring are that it can be scaled in the sense of a single competent surgeon being able to mentor more mentees, in other locations, at the same time. This will make a mass access to optimize the use of resources and reduce the disparities in worldwide surgical training. In low- and middle-income countries, the experience deficit in surgical education is a chronic problem which can be addressed by telementoring systems. By deploying mobile tele-surgical units and connecting with the existing healthcare infrastructure, remote training will be available even to the most remote locations, thereby guaranteeing sustainable increase in the surgical capacity and health equity[8]. Even with its promises, surgical telementoring has challenges including poor internet connectivity, latency, proprietary system incompatibilities, and the issue of data security and privacy of patients. In low-resource environments, e.g. telementoring solutions that require high fidelity are limited by a lack of broadband infrastructure. Nevertheless, these barriers are being overcome by solutions such as 5G mobile networks integrated with satellite internet systems as well as hybrid communication architectures[9]. Development of cost-effective and easy-to-use platforms, standardization of protocols, and investment in cybersecurity are key measures that can be taken to address the challenges of operation and guarantee effective and secure telementoring services. The future of surgical telementoring has gone through dramatic evolution in terms of artificial intelligence (AI), holograph imaging, and advanced simulation platforms. AI will help to enable smart real-time skills assessment and personal feedback in order to optimize training efficacy[10]. Holograph and mixed reality will provide a more availed, spatially intuitive guidance that will not only enhance the mentor-mentee interaction but it is going to be more than the flat screens. The technologies, along with the development of 5G networks and telecommunication technology, will form an international system of continuous surgical mentorship, and, as it is planned, the professional and high-quality training of surgeons and the improved treatment of patients will become accessible to all people and affordable worldwide.",
-  "venue": "International Journal of Surgery Open"
- },
- {
   "title": "Nuance in Non-Verbal Communication: How Emotional Granularity Impacts Perception of Intelligent Virtual Agents in Virtual Reality",
   "date": "2025-10",
   "url": "https://doi.org/10.1109/ismar-adjunct68609.2025.00070",
@@ -61864,20 +61850,6 @@
   "venue": ""
  },
  {
-  "title": "Integrating UVCeed Technology into Operating Rooms: A Narrative Review of Its Applications and Efficacy",
-  "date": "2025-06",
-  "url": "https://doi.org/10.52198/25.sti.45.so1862",
-  "category": "agentic-vr",
-  "subcategory": "method",
-  "authors": [
-   "Mitchell K Ng",
-   "Michael A. Mont",
-   "Peter M. Bonutti"
-  ],
-  "abstract": "Surgical site infections (SSIs) remain a significant complication in modern healthcare, particularly in orthopaedic surgery, where implants carry potential risk of contamination with biofilm formation. Traditional disinfection methods, such as chemical agents or ultraviolet-C (UVC) devices, carry limitations and may not ensure consistent and comprehensive anti-microbial effects. To this end, a novel technology UVCeed, an advanced disinfection system integrating artificial intelligence (AI), augmented reality (AR), and gamification, offers a promising solution to improve infection control within the operating room (OR). This narrative review explores the application of UVCeed technology in surgical environments, with a special focus on orthopaedic surgery. The paper discusses the unique advantages of UVCeed to enhancing surface sterilization, mitigating airborne contaminants, and overall augmenting existing infection control protocols. By leveraging real-time feedback mechanisms and intelligent dose optimization, UVCeed serves as an advancement in the approach to perioperative surgical disinfection.",
-  "venue": "Surgical Technology Online"
- },
- {
   "title": "Integrating Virtual Reality, Augmented Reality, Mixed Reality, Extended Reality, and Simulation-Based Systems into Fire and Rescue Service Training: Current Practices and Future Directions",
   "date": "2025-06",
   "url": "https://doi.org/10.3390/fire8060228",
@@ -63611,20 +63583,6 @@
   ],
   "abstract": "Behavioral agency relies on our ability to observe and mentally interpret our surroundings. However, interactions between gaze and brain activity often escape data capture and are difficult to model, as their dynamics are sensitive to individual differences and situational context. We examine how immersive virtual reality (VR), brain-computer interfaces (BCIs), and agent-based models (ABMs) can combine to overcome these limitations. We show that electroencephalography (EEG), coupled to VR head-mounted displays (HMDs) and single-board computers (SBCs), can inform simulations of road-crossing with mixtures of real, thinking humans and synthetic agents.",
   "venue": "ACM/IEEE/SCS Workshop on Principles of Advanced and Distributed Simulation (PADS)"
- },
- {
-  "title": "Human-AI-human Collaboration: Learning about Climate Change in Virtual Reality",
-  "date": "2025-06",
-  "url": "https://doi.org/10.22318/cscl2025.111297",
-  "category": "agentic-vr",
-  "subcategory": "theory",
-  "authors": [
-   "Emilia Ahlstr\u00f6m",
-   "Francesca De Sanctis",
-   "Tuula Nousiainen"
-  ],
-  "abstract": "The aim of this study is to explore human-AI-human interactions in virtual reality and how AI characters can be designed for enhancing collaborative learning. The data analysis explores human-AI-human interactions and identifies how human-human and AI-human interactions fluctuate during a collaborative learning task about climate change. This study contributes to the research area of computer-supported collaborative learning and gives practical information about human-AI-human interaction possibilities in higher education contexts.",
-  "venue": "Computer-supported collaborative learning/The Computer-Supported Collaborative Learning Conference"
  },
  {
   "title": "Human-Computer Interaction: Bridging the Gap Between Humans and Technology",
@@ -72150,20 +72108,6 @@
   "authors": [],
   "abstract": "This paper introduces a novel pipeline to enhance the precision of object masking for robotic manipulation within the specific domain of masking products in convenience stores. The approach integrates two advanced AI models, CLIP and SAM, focusing on their synergistic combination and the effective use of multimodal data (image and text). Emphasis is placed on utilizing gradient-based attention mechanisms and customized datasets to fine-tune performance. While CLIP, SAM, and Grad- CAM are establi",
   "venue": ""
- },
- {
-  "title": "Augmented Reality and Virtual Reality: Transforming Digital Experiences",
-  "date": "2025-02",
-  "url": "https://doi.org/10.62872/c9wb0f81",
-  "category": "agentic-vr",
-  "subcategory": "method",
-  "authors": [
-   "Dwi Atmodjo Wp",
-   "Ahmad Sahar Syamsudin",
-   "Legito"
-  ],
-  "abstract": "This article discusses the development of Augmented Reality (AR) and Virtual Reality (VR) technologies and their role in the transformation of digital experiences. Using a literature study approach, this study examines various written sources, including scientific journals, technology articles, and recent industry reports, to understand how AR and VR have developed, are applied in various fields, and the challenges faced in their development. The analysis is carried out by comparing the main characteristics of AR and VR, especially in terms of immersion, interactivity, and hardware requirements. The results of the study show that AR is increasingly used in mobile applications, education, manufacturing, and marketing by combining digital elements into the real world. Meanwhile, VR offers a more immersive virtual environment and is widely applied in the entertainment industry, simulation training, and health. Advances in hardware, graphics, and artificial intelligence (AI) have increased the realism and interactivity of these two technologies, expanding their application in various sectors. Although promising, AR and VR still face challenges such as hardware limitations, high production costs, and ergonomic and privacy issues. With continued innovation, AR and VR are expected to be increasingly integrated into various aspects of life, making them key elements in future digital transformation.",
-  "venue": "Technologia Journal"
  },
  {
   "title": "AuthSim: Towards Authentic and Effective Safety-critical Scenario Generation for Autonomous Driving Tests",
@@ -88827,18 +88771,6 @@
   "venue": "Entertainment Computing"
  },
  {
-  "title": "Artificial Intelligence in Measurement and Evaluation for Athletes",
-  "date": "2024-07",
-  "url": "https://doi.org/10.21608/isalexu.2024.372749",
-  "category": "agentic-vr",
-  "subcategory": "method",
-  "authors": [
-   "Hala Youssef Mandour"
-  ],
-  "abstract": "The sports industry, like all other industries, has been affected by the technology of artificial intelligence technology, and all scientific research has already begun to deploy AI-based tools in almost all major sports disciplines.artificial intelligence It is the simulation of human intelligence processes by computers and machines. Learning is obtaining information and the rules for using it uses rules to communicate approximate or specific conclusions Self-correction Artificial Intelligence (AI) refers to multiple tools and technologies that can be combined in diverse ways to sense, cognize and perform with the ability to learn from experience and adapt over time Artificial intelligence leverages computers and machines to mimic the problem-solving and decision-making capabilities of the human mind AI Measurement and Evaluation for Athletes Player Data Analysis Artificial intelligence algorithms can analyze athletes' performance data to create plans tailored to their specific needs and Goals Injury prevention by identifying potential injuries by analyzing athletes' movement patterns and predicting when they may be at risk of injury Feedback Provide real-time feedback to athletes during training periods, helping them improve their performance. Virtual coaching Athletes receive personal guidance and feedback from each other through digital platforms. This can be particularly beneficial for athletes who live in remote areas. Data analysis by processing large amounts of data related to sports performance and providing insights into areas such as player and team performance and game strategy. This may help improve training programs. Fitness monitoring to determine athletes' fitness levels and alert coaches if they need more rest or recovery time. Helping people with disabilities, such as visual disabilities or movement problems, as technology that works with artificial intelligence can convert written instructions into audio, It enables athletes with disabilities to fully participate in sports training. The contribution of artificial intelligence in sports Robot coach An obscure club called FC Finchley from the English seventh division used artificial intelligence by creating an intelligent speaker who works as an assistant coach and gives advice on developing the team. Player Tek Shirts Artificial intelligence in the field of sports training has not only helped people prepare their plans according to the data, but has exceeded all expectations, as the Australian company Catapult has created a device on the players\u2019 shirts that monitors the physical condition of the athletes more. It is called Player Tek, and it is a device that the player wears through a short black shirt. It is characterized by its extreme lightness, which does not affect the performance of athletes during training and matches RC-Computer Shoe Artificial intelligence has exceeded all expectations, as many studies have shown that sports shoes can reflect the performance of many athletes. Puma has designed a smart shoe that can store private data for 30 days, and it also charges the shoe\u2019s battery or drains data from them via USB. This shoe may be an alternative to other technical programs found in phones or smart watches that monitor our movements and record our data. Tools of Digital Transformation: :- Cloud technology - Artificial intelligence -Robotics = Big data. -IoT and 5G. - Augmented and virtual reality. - Digital twin. Cloud technology: Cloud technology refers to accessing computer system resources like data storage, servers, databases, networking, and even software over the internet. It's like having a virtual storage space and powerful computing abilities available online, instead of relying on your own physical device's hard drive or processing power. Artificial intelligence : is the field of computer science focused on creating intelligent machines that can mimic human cognitive functions. This includes learning, problem-solving, reasoning, and decision-making. AI systems are often trained on vast amounts of data, allowing them to identify patterns and make predictions without being explicitly programmed for every situation. Robotics : is the field that combines engineering and computer science to design, build, operate, and improve robots. These machines can sense their surroundings, make decisions, and perform tasks, often mimicking or replacing human actions. Robotics applications range from industrial robots performing repetitive tasks in manufacturing to surgical robots assisting doctors in complex procedures. The ultimate goal is to create intelligent machines that can efficiently and safely help humans in various endeavors. Big data: Big data refers to massive and complex datasets that grow rapidly. These datasets are too large and varied for traditional data processing tools to handle. They come in different formats, from structured data like spreadsheets to unstructured data like social media posts. The sheer volume, variety, and velocity (speed of arrival) of big data necessitate specialized techniques to analyze it and extract valuable insights that can inform better decision-making. IoT : Internet of Things (IoT) refers to everyday objects embedded with sensors and software that connect to the internet. These \"things\" collect and exchange data, allowing them to interact with the environment and be controlled remotely. This creates a network of connected devices that can automate tasks, gather insights, and improve efficiency. 5G: is the latest generation of cellular network technology, offering significantly faster data speeds, lower latency (response time), and the ability to connect many more devices compared to previous generations. This paves the way for innovations like ultra-high-definition video streaming, virtual reality experiences, and the ever- Augmented reality: Augmented reality (AR) in sports overlays digital elements onto the real world, enhancing the experience for athletes, coaches, and fans. Imagine players seeing virtual opponents during training, fans getting 3D player stats mid-game, or referees using AR tools for accurate calls. It's a revolutionary way to train, play, and watch sports. Virtual reality: Virtual reality (VR) in sports creates immersive training environments where athletes can practice in realistic scenarios without risk of injury. Imagine facing virtual opponents, practicing plays in different stadiums, or perfecting technique \u2013 all within a VR headset. This allows for focused training, strategic planning, and skill development in a safe and controlled space. Digital twin: In sports, a digital twin is a virtual replica of an athlete, team, or even a stadium. This digital model is linked to real-time data (like performance metrics or environmental sensors), allowing for analysis, simulation, and optimization. It's like having a virtual lab to test strategies, improve performance, and enhance the fan experience. We are in era of Big Data with four Vs Volume \u2013 Velocity - Variety - Variability",
-  "venue": "International Sports Science Alexandria Journal"
- },
- {
   "title": "Artificial intelligence innovations in neurosurgical oncology: a narrative review",
   "date": "2024-07",
   "url": "https://doi.org/10.1007/s11060-024-04757-5",
@@ -94695,20 +94627,6 @@
   "venue": "Sensors"
  },
  {
-  "title": "A Comprehensive Study to Build Immersive Virtual Reality-Powered Language Learning",
-  "date": "2024-04",
-  "url": "https://doi.org/10.59256/ijrtmr.20240402013",
-  "category": "agentic-vr",
-  "subcategory": "method",
-  "authors": [
-   "Soumyadeep Baidya",
-   "Poulami Ghosh",
-   "Aparajita Mukherjee"
-  ],
-  "abstract": "In the rapidly evolving landscape of education technology, this project explores the integration of Immersive Virtual Reality (IVR) to revolutionize language learning experiences. Leveraging the power of virtual reality, this innovative approach aims to provide a dynamic and immersive language acquisition platform that transcends traditional methods. The project focuses on creating a virtual environment where language learners can engage with authentic scenarios, fostering practical language application and cultural understanding. Users will navigate through lifelike settings, interact with virtual native speakers, and participate in real-world conversations, thus enhancing their linguistic proficiency in a contextualized manner. Key features include personalized learning paths, adaptive challenges, and gamified elements to sustain user motivation and accommodate diverse learning styles. The incorporation of artificial intelligence ensures tailored feedback, tracking individual progress, and dynamically adjusting the learning curriculum to suit each user's proficiency level. The virtual reality language learning experience is designed to be accessible and user-friendly, catering to a broad demographic. Emphasis is placed on creating a sense of presence and cultural immersion, allowing learners to develop language skills in an environment that mirrors real-life scenarios. Through a combination of cutting-edge virtual reality technology, linguistic expertise, and pedagogical principles, this project aspires to redefine language education. The research and development aim to assess the efficacy of this immersive approach, comparing learning outcomes with traditional methods, with a vision to contribute to the ongoing discourse on the future of education technology and language acquisition.",
-  "venue": "International Journal Of Recent Trends In Multidisciplinary Research"
- },
- {
   "title": "A Framework for Leveraging Human Computation Gaming to Enhance Knowledge Graphs for Accuracy Critical Generative AI Applications",
   "date": "2024-04",
   "url": "https://arxiv.org/abs/2404.19729",
@@ -96276,20 +96194,6 @@
   ],
   "abstract": "Gaze estimation plays an important role for indicating the human behavior and intention. It has developed rapidly with the field of computer vision, enabling it to be used in a variety of applications, such as virtual reality and human-computer interaction. However, gaze estimation in the field is still challenging due to different head postures, lighting conditions and eye appearances. In this work, we propose a novel gaze estimation model with framework based on ResNet-50, which improves its estimation accuracy. In addition, the same loss function for each predicted angle is used to improve the generalization performance of the model. Finally, the proposed model is validated on the two most unconstrained popular datasets, such as MPIIGAZE and GAZE360. The experimental results show the proposed approach performs better compared to other better methods.",
   "venue": ""
- },
- {
-  "title": "Understanding the Impact of Animation Technology in Virtual Reality: A Systematic Literature Review",
-  "date": "2024-04",
-  "url": "https://doi.org/10.37934/ctds.1.1.5365",
-  "category": "agentic-vr",
-  "subcategory": "method",
-  "authors": [
-   "Mohd Ekram Alhafis Hashim",
-   "Nur Safinas Albakry",
-   "Wan Azani Mustafa"
-  ],
-  "abstract": "This systematic literature review examines at the impact of animation technology on virtual reality (VR) environments. Using complex search techniques on the Scopus and ERIC databases, 30 articles were chosen, with an emphasis on the keywords \"animation,\" \"virtual reality,\" and \"technology.\" The investigation identifies three major themes: improved user experience, educational integration, and industry innovations. The study investigates how animation innovations contribute to immersion, presence, and involvement in virtual reality contexts. Educational Integration studies the use of animation technology in training simulations, virtual classrooms, and skill development. Industry Innovations evaluates the impact of animation technology on various industries, highlighting developing trends and potential for innovation. This study, through a thorough analysis of the literature, gives significant insights into the varied relationship between animation technology and VR, shedding light on its importance for user engagement, educational applications, and industrial advancement. Keywords include animation, virtual reality, technology, enhanced user experience, educational integration, and industry innovations.",
-  "venue": "International Journal of Advanced Research in Computational Thinking and Data Science"
  },
  {
   "title": "Unified Scene Representation and Reconstruction for 3D Large Language Models",
@@ -99557,18 +99461,6 @@
   "venue": ""
  },
  {
-  "title": "Technology-Based Training: The Future of Using Virtual Reality Training in the Egyptian Hotel Sector",
-  "date": "2024-02",
-  "url": "https://doi.org/10.21608/mjthr.2024.265399.1139",
-  "category": "agentic-vr",
-  "subcategory": "method",
-  "authors": [
-   "Mahmoud Mohamed Shaaban Abdelbasir"
-  ],
-  "abstract": "Virtual reality (VR) training in hospitality establishments offers a revolutionary approach to employee training and skill development. Traditional immersive technology creates realistic, interactive simulations that can enhance the training experience in a way that traditional methods cannot. This paper aims to explore the prospects related to the adoption of virtual reality training (VRT) in the Egyptian hotel sector. To complete this research primary data were collected through an exploratory study. The exploratory study was conducted using the Delphi technique which includes three rounds with (19) academic experts and hospitality industry experts. The results showed that most hospitality establishments in Egypt do not use virtual reality technology in training. The results also indicated that one of the prospects for training with virtual reality technology is that it will support multi-user interactions remotely, and technologies such as artificial intelligence (AI) and augmented reality (AR). The research recommends that the Egyptian hotel sector use virtual reality technology in training to improve staff performance, skills, and productivity.",
-  "venue": "Minia Journal of Tourism and Hospitality Research"
- },
- {
   "title": "Tell Me More! Towards Implicit User Intention Understanding of Language Model Driven Agents",
   "date": "2024-02",
   "url": "https://arxiv.org/abs/2402.09205",
@@ -101001,18 +100893,6 @@
   "venue": "arXiv (Cornell University)"
  },
  {
-  "title": "Dynamic InfoGraphics (DIG) Capstone: A Concept for Transparency of Intelligent Agent Systems Using Augmented Reality",
-  "date": "2024-01",
-  "url": "https://doi.org/10.54941/ahfe1005677",
-  "category": "agentic-vr",
-  "subcategory": "systems",
-  "authors": [
-   "Gina Hartnett"
-  ],
-  "abstract": "Autonomous and artificial intelligence (AI) systems are beginning to inundate almost all industries, providing humans with enormous amounts of sensed information and aid or replacement with complex and rapid decision making. The use of these systems is growing in almost all military operations, providing aid to the Soldier or replacement with complex, rapid decision making and actions that become extremely difficult for humans to quickly understand (Ha et al., 2019; Holzinger et al., 2019; Le Roux, 2010) and, if needed, intervene. It becomes challenging for humans to decipher the plethora of sensed information (Ha et al., 2019; Holzinger et al., 2019). This is true for many Army operations in which decisions, actions, and mistakes happen quickly. The rapid and complex actions these systems take often make it difficult to understand the vast amount of sensed information or the transparency of system reasoning for a specific action. Currently, in Army rotary wing platforms, automated systems make some decisions and take various actions to alleviate workload (Crawford & Neal, 2006). Often, however, no explanations are provided to the pilot or crew. This lack of reasoning frequently leads to uncertainty in users (Bobek & Nalepa, 2021; Zhang & Hu\u00dfmann, 2021; Jiang et al., 2022). This uncertainty will likely exacerbate the situation when AI is introduced into the cockpit (Sutthithatip et al., 2021). This information gap and uncertainty leaves operators with decreased situation awareness (SA) and user trust in these systems, especially if the system makes an obvious error (Pomranky et al., 2001; Pak et al., 2017; Schmitt et al., 2018). With the future battlefield becoming an exceedingly complex environment that is difficult for a Soldier to fully digest alone, Soldiers will need to understand their environment as quickly as possible when working with intelligent agents (IAs). The Dynamic InfoGraphics (DIG) concept (patent # US 11960710 B1) bridges that gap by providing the user transparency and rapid understanding of autonomous or IA system actions and decisions and increase user SA and user trust. This concept combines intuitive graphics with bits of textual information that are dynamic and quickly understood by the user. The goal is to present relevant informational DIGs in augmented reality (AR) to the user. This study presents a solution that increases SA and user trust in the system and improves user workload and overall mission performance as Soldiers are given a tool to facilitate a new capability in understanding. A total of 54 rotary wing pilots, medics and crew, and civilian aviation subject matter experts (SMEs) participated in this 2 (display presentation type: DIG [in AR], text [on an aircraft inside screen]) \u00d7 2 (level of transparency: less [L1 sense and display {what}]; more [L1/sense and display {what}, L2/transparency through XAI {why}, L3/trend forecasting through trend analysis {next}]) within-subjects design study. Results indicated that the DIG presentation type outperformed the text presentation type with increased accuracy, SA, user trust, and decreased decision time and workload. In addition, the more transparency the system shows, the higher the users\u2019 trust.",
-  "venue": "AHFE international"
- },
- {
   "title": "E - mpathy \u2013 Powerfull AR learning tool to improve Call Center Representative Soft Skills",
   "date": "2024-01",
   "url": "https://hdl.handle.net/10906/130299",
@@ -101722,20 +101602,6 @@
   ],
   "abstract": "Abstract Head and neck squamous cell carcinoma (HNSCC) are between most common cancer worldwide. Most HNSCC tumors are characterized by higher expression of human epidermal growth factor receptor 2 (HER2) that is related to resistance to chemotherapy and radiotherapy. Accordingly, HER2 has been proposed as a fair target for specific chemotherapy. Lapatinib as a potent inhibitor of the EGFR family were proposed for the treatment of HER2-positive HNSCC cases. In current study, at first step we used the crystal structure of HER1-lapatinib complex (PDB ID: 1XKK) to deeply investigate lapatinib interaction with HER1. Based on the HER1-lapatinib crystal structure and conserved structure of EGFR family, we made a confirmed coordination to survey HER2-lapatinib interactions. After investigation of lapatinib with HER1 and HER2 structures via docking approach, we evaluated lapatinib effect on HN5 cells as HER2-overxpressing HNSCC-originating cell line. At last, we used created 3D coordination to introduce other efficient and specific inhibitors for HER1 and HER2 based on virtual screening processing according on structural similarity to lapatinib. Also, Pharmacokinetic properties of indicated ligands were assessed by ADMET in silico modelling tool. Obtained results showed, in accordance with our obtained docking result while the presence of lapatinib could enhance the optimum effect of cisplatin on ablation of HN5 cells it could not empower the specific effect of cisplatin on HN5 cells when compared with normal HER2-expressing MCF-7 cells. Following, based on virtual screening process, we introduce agents with high and specific affinity for HER1 and HER2.",
   "venue": "Research Square"
- },
- {
-  "title": "Komunikasi yang Canggih di Era Society Industri 5.0",
-  "date": "2024-01",
-  "url": "https://doi.org/10.47467/dawatuna.v4i2.6257",
-  "category": "agentic-vr",
-  "subcategory": "systems",
-  "authors": [
-   "Wilda Afriyani",
-   "Mickael Halomoan Harahap",
-   "Nursapia Harahap"
-  ],
-  "abstract": "Industry 5.0 is a new industrial era characterized by the use of advanced technology such as the Internet of Things (IoT), artificial intelligence (AI), and robotics. In this day and age, communication has become increasingly important as technological advances allow humans to interact more effectively with machines and systems. Advanced communications in the Industry 5.0 era require the use of new technologies such as augmented reality (AR) and virtual reality (VR) to enhance the user experience. For example, in manufacturing, AR can be used to visually guide workers through the production process, and VR can be used for training and simulations. In addition, AI technology also enables more effective communication between humans and machines. For example, in the automotive industry, AI can be used to monitor vehicle performance and provide early warning if there is a problem. This reduces downtime and increases production efficiency. As communication technology advances, concerns arise regarding changes in communication ethics. Apart from the many positive benefits, virtual communication also has a negative impact on society. This includes the development of individualistic personalities which can give rise to social communication crises, especially among the younger generation. This article discusses the communication ethics of young women on social media. Basically, communication ethics is very important and easy to implement. Both as media and as media. Good communication ethics prevent misunderstandings and arguments that lead to mutual insults. If the communication is rude, impolite, and far from moral values, especially if it is spread via unknown social media, then it is useless and will not provoke or cause conflict Maybe so",
-  "venue": "Da watuna Journal of Communication and Islamic Broadcasting"
  },
  {
   "title": "Large Language Model based Multi-Agents: A Survey of Progress and Challenges",
@@ -104750,20 +104616,6 @@
   "venue": ""
  },
  {
-  "title": "Pluralistic extension at village level: exploratory study of a virtual community of practice with multiple service providers in a village of El-Sharkia Governorate\u2019s",
-  "date": "2023-12",
-  "url": "https://dx.doi.org/10.21608/ejar.2023.254066.1481",
-  "category": "agentic-vr",
-  "subcategory": "method",
-  "authors": [
-   "Mohamed A. Kassem",
-   "Fekry Kamal Kamel",
-   "Laila Habaa"
-  ],
-  "abstract": "Research centers and universities are no longer the sole source of agricultural knowledge and innovations as most service providers generate and use the information. Although this is a reality, organizing interaction for the benefit of all parties, i.e., applying a pluralistic extension approach, has not had sufficient study to attract decision-makers attention in Egypt. Therefore, this study aimed to identify the impact of including multiple service providers in a virtual community of practice at the village level.This research was conducted on a virtual community of practice in the village of Mit Habib, Belbeis district, Sharkia Governorate, within the national campaign of wheat, 22/2023 season. Out of the 151 participants in the community, the sample represented 40 randomly selected respondents, including 35 farmers, 3 input suppliers, and 2 supply companies\u2019 agents/dealers. Data were collected using two telephone questionnaire forms applied during the month of May 2023. The main results showed that the diversity of service providers in virtual communities of practice is welcomed by all participants, and supports free sharing of knowledge, learning by observation, maintaining the timeliness of information needs, and respecting the opinions of others. Categories of service providers in the community of practice followed the categories of the crop supply chain. The extension worker alone (as a knowledge broker) is able to build one virtual communities of practice, or more, to assist him to achieve his daily tasks. Nevertheless, he needs to undergo training specifically related to coordination and management of communities of practice to manipulate cases of disagreement and/or conflict between the groups of participants.",
-  "venue": "Egyptian Journal of Agricultural Research"
- },
- {
   "title": "Promptable Behaviors: Personalizing Multi-Objective Rewards from Human Preferences",
   "date": "2023-12",
   "url": "https://arxiv.org/abs/2312.09337",
@@ -105149,20 +105001,6 @@
   "authors": [],
   "abstract": "Understanding how humans leverage semantic knowledge to navigate unfamiliar environments and decide where to explore next is pivotal for developing robots capable of human-like search behaviors. We introduce a zero-shot navigation approach, Vision-Language Frontier Maps (VLFM), which is inspired by human reasoning and designed to navigate towards unseen semantic objects in novel environments. VLFM builds occupancy maps from depth observations to identify frontiers, and leverages RGB observations",
   "venue": ""
- },
- {
-  "title": "Voice Classification in AI: Harnessing Machine Learning for Enhanced Speech Recognition",
-  "date": "2023-12",
-  "url": "https://doi.org/10.70179/grdjev09i110003",
-  "category": "agentic-vr",
-  "subcategory": "application",
-  "authors": [
-   "Tata Consult. Serv. Sr. Solution Arch",
-   "Gagan Kumar Patra",
-   "Chandrababu Kuraku"
-  ],
-  "abstract": "Voice Classification in AI: Harnessing Machine Learning for Enhanced Speech Recognition Communication between machines is at the heart of modern computer science. As a form of technology developed for interaction and understanding with concerned humans, voice classification (VC) is a means of identifying, observing, and recognizing human voice in natural acoustic signal sounds. As a practical case, voice classification is immensely useful in numerous applications, with a focus on, among others, (i) language identification, (ii) detection and notification of voice biometrics, (iii) speaker recognition, and (iv) speech recognition in general. The latter is required in developing augmented reality (AR) in assistive technology, educational games, learning from children's TV programs, and foreign language learning. However, some factors can affect the accuracy of a current voice classification model in speech recognition, including (i) background noise, (ii) microphone effects, and (iii) environments with a variable number of speakers. Speech as an audio signal plays a key role in speech processing. With the rapid evolution and access to collection and storage capabilities, much-unorganized speech data on speech is available at the user's fingertips. That speech can also be produced, animated, managed, and incorporated into the human-computer Unity VR game resources via advanced speech processing technology and artificial intelligent voice agents.",
-  "venue": "Global research and development journal for engineering."
  },
  {
   "title": "Weakly-Supervised 3D Visual Grounding based on Visual Language Alignment",
@@ -114633,18 +114471,6 @@
   ],
   "abstract": "We introduce a visually-guided task-and-motion planning benchmark, which we call the ThreeDWorld Trans-port Challenge. In this challenge, an embodied agent is spawned randomly in a simulated physical ",
   "venue": "2022 International Conference on Robotics and Automation (ICRA)"
- },
- {
-  "title": "VIEWER IN THE VIRTUAL REALITY SPACE: PLANETARY OPTICS\u2019 FORMATION",
-  "date": "2022-05",
-  "url": "https://doi.org/10.23951/2312-7899-2022-3-73-96",
-  "category": "perception",
-  "subcategory": "method",
-  "authors": [
-   "Tatiana E. Fadeeva"
-  ],
-  "abstract": "\u0420\u0430\u0441\u0441\u043c\u0430\u0442\u0440\u0438\u0432\u0430\u0435\u0442\u0441\u044f \u043e\u0441\u043e\u0431\u044b\u0439 \u0441\u043f\u043e\u0441\u043e\u0431 \u0442\u0435\u043b\u0435\u0441\u043d\u043e\u0433\u043e \u043f\u0440\u0438\u0441\u0443\u0442\u0441\u0442\u0432\u0438\u044f \u0437\u0440\u0438\u0442\u0435\u043b\u044f \u0432 \u0440\u0430\u0437\u043b\u0438\u0447\u043d\u044b\u0445 \u043f\u0440\u043e\u0438\u0437\u0432\u0435\u0434\u0435\u043d\u0438\u044f\u0445 \u0432\u0438\u0440\u0442\u0443\u0430\u043b\u044c\u043d\u043e\u0439 \u0440\u0435\u0430\u043b\u044c\u043d\u043e\u0441\u0442\u0438 (VR). \u0412 \u043d\u0435\u043a\u043e\u0442\u043e\u0440\u044b\u0445 \u0438\u0437 \u043d\u0438\u0445 \u0437\u0440\u0438\u0442\u0435\u043b\u044c \u043f\u0440\u0438\u0441\u0443\u0442\u0441\u0442\u0432\u0443\u0435\u0442 \u043b\u0438\u0448\u044c \u0432 \u0440\u043e\u043b\u0438 \u043d\u0430\u0431\u043b\u044e\u0434\u0430\u0442\u0435\u043b\u044f / \u0441\u0432\u0438\u0434\u0435\u0442\u0435\u043b\u044f, \u0438\u043b\u0438 \u00ab\u043f\u0440\u0438",
-  "venue": "\u03a0\u03a1\u0391\u039e\u0397M\u0391 Journal of Visual Semiotics"
  },
  {
   "title": "Designing Virtual Reality\u2013Based Conversational Agents to Train Clinicians in Verbal De-escalation Skills: Exploratory Usability Study (Preprint)",
