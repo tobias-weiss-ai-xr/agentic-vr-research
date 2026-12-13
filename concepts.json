@@ -5,7 +5,7 @@
       "term": "Agentic Vr",
       "kind": "taxonomy",
       "seed": true,
-      "df": 3183,
+      "df": 3792,
       "match": {
         "type": "field",
         "field": "category",
@@ -17,7 +17,7 @@
         "agentic-vr/application",
         "agentic-vr/systems"
       ],
-      "papers": 3183
+      "papers": 3792
     },
     {
       "term": "Planning",
@@ -38,19 +38,19 @@
       "term": "framework",
       "kind": "curated",
       "seed": true,
-      "df": 2038,
+      "df": 2194,
       "match": {
         "type": "text",
         "forms": [
           "framework"
         ]
       },
-      "papers": 2038,
+      "papers": 2194,
       "top_cells": [
         "planning/evaluation",
         "agentic-vr/method",
-        "perception/method",
-        "agentic-vr/theory"
+        "agentic-vr/theory",
+        "perception/method"
       ]
     },
     {
@@ -102,14 +102,14 @@
       "term": "benchmark",
       "kind": "curated",
       "seed": true,
-      "df": 496,
+      "df": 506,
       "match": {
         "type": "text",
         "forms": [
           "benchmark"
         ]
       },
-      "papers": 496,
+      "papers": 506,
       "top_cells": [
         "planning/evaluation",
         "perception/method",
@@ -121,19 +121,19 @@
       "term": "dataset",
       "kind": "curated",
       "seed": true,
-      "df": 358,
+      "df": 381,
       "match": {
         "type": "text",
         "forms": [
           "dataset"
         ]
       },
-      "papers": 358,
+      "papers": 381,
       "top_cells": [
         "planning/evaluation",
         "agentic-vr/method",
         "perception/method",
-        "navigation/method"
+        "agentic-vr/theory"
       ]
     },
     {
@@ -155,14 +155,14 @@
       "term": "survey",
       "kind": "curated",
       "seed": true,
-      "df": 251,
+      "df": 267,
       "match": {
         "type": "text",
         "forms": [
           "survey"
         ]
       },
-      "papers": 251,
+      "papers": 267,
       "top_cells": [
         "agentic-vr/method",
         "planning/evaluation",
@@ -174,14 +174,14 @@
       "term": "qualitative",
       "kind": "curated",
       "seed": true,
-      "df": 186,
+      "df": 226,
       "match": {
         "type": "text",
         "forms": [
           "qualitative"
         ]
       },
-      "papers": 186,
+      "papers": 226,
       "top_cells": [
         "agentic-vr/method",
         "agentic-vr/theory",
@@ -193,14 +193,14 @@
       "term": "quantitative",
       "kind": "curated",
       "seed": true,
-      "df": 163,
+      "df": 190,
       "match": {
         "type": "text",
         "forms": [
           "quantitative"
         ]
       },
-      "papers": 163,
+      "papers": 190,
       "top_cells": [
         "agentic-vr/method",
         "agentic-vr/theory",
@@ -212,19 +212,38 @@
       "term": "experiment",
       "kind": "curated",
       "seed": true,
-      "df": 144,
+      "df": 179,
       "match": {
         "type": "text",
         "forms": [
           "experiment"
         ]
       },
-      "papers": 144,
+      "papers": 179,
       "top_cells": [
         "agentic-vr/method",
         "agentic-vr/theory",
         "agentic-vr/experiment",
         "agentic-vr/application"
+      ]
+    },
+    {
+      "term": "systematic review",
+      "kind": "curated",
+      "seed": true,
+      "df": 144,
+      "match": {
+        "type": "text",
+        "forms": [
+          "systematic review"
+        ]
+      },
+      "papers": 144,
+      "top_cells": [
+        "agentic-vr/method",
+        "agentic-vr/theory",
+        "agentic-vr/application",
+        "agentic-vr/systems"
       ]
     },
     {
@@ -243,36 +262,17 @@
       "papers": 140
     },
     {
-      "term": "systematic review",
-      "kind": "curated",
-      "seed": true,
-      "df": 122,
-      "match": {
-        "type": "text",
-        "forms": [
-          "systematic review"
-        ]
-      },
-      "papers": 122,
-      "top_cells": [
-        "agentic-vr/method",
-        "agentic-vr/theory",
-        "agentic-vr/application",
-        "agentic-vr/systems"
-      ]
-    },
-    {
       "term": "case study",
       "kind": "curated",
       "seed": true,
-      "df": 113,
+      "df": 126,
       "match": {
         "type": "text",
         "forms": [
           "case study"
         ]
       },
-      "papers": 113,
+      "papers": 126,
       "top_cells": [
         "agentic-vr/method",
         "agentic-vr/theory",
@@ -284,14 +284,14 @@
       "term": "literature review",
       "kind": "curated",
       "seed": true,
-      "df": 105,
+      "df": 116,
       "match": {
         "type": "text",
         "forms": [
           "literature review"
         ]
       },
-      "papers": 105,
+      "papers": 116,
       "top_cells": [
         "agentic-vr/method",
         "agentic-vr/theory",
@@ -303,14 +303,14 @@
       "term": "taxonomy",
       "kind": "curated",
       "seed": true,
-      "df": 58,
+      "df": 61,
       "match": {
         "type": "text",
         "forms": [
           "taxonomy"
         ]
       },
-      "papers": 58,
+      "papers": 61,
       "top_cells": [
         "planning/evaluation",
         "agentic-vr/method",
@@ -322,14 +322,14 @@
       "term": "interview",
       "kind": "curated",
       "seed": true,
-      "df": 45,
+      "df": 55,
       "match": {
         "type": "text",
         "forms": [
           "interview"
         ]
       },
-      "papers": 45,
+      "papers": 55,
       "top_cells": [
         "agentic-vr/method",
         "agentic-vr/theory",
@@ -341,14 +341,14 @@
       "term": "reproducibility",
       "kind": "curated",
       "seed": true,
-      "df": 27,
+      "df": 33,
       "match": {
         "type": "text",
         "forms": [
           "reproducibility"
         ]
       },
-      "papers": 27,
+      "papers": 33,
       "top_cells": [
         "agentic-vr/method",
         "agentic-vr/theory",
@@ -360,14 +360,14 @@
       "term": "mixed methods",
       "kind": "curated",
       "seed": true,
-      "df": 15,
+      "df": 21,
       "match": {
         "type": "text",
         "forms": [
           "mixed methods"
         ]
       },
-      "papers": 15,
+      "papers": 21,
       "top_cells": [
         "agentic-vr/method",
         "agentic-vr/theory",
@@ -378,18 +378,18 @@
       "term": "research gap",
       "kind": "curated",
       "seed": true,
-      "df": 9,
+      "df": 12,
       "match": {
         "type": "text",
         "forms": [
           "research gap"
         ]
       },
-      "papers": 9,
+      "papers": 12,
       "top_cells": [
         "agentic-vr/theory",
-        "agentic-vr/survey",
         "agentic-vr/method",
+        "agentic-vr/survey",
         "perception/method"
       ]
     },
@@ -397,31 +397,32 @@
       "term": "open access",
       "kind": "curated",
       "seed": true,
-      "df": 9,
+      "df": 11,
       "match": {
         "type": "text",
         "forms": [
           "open access"
         ]
       },
-      "papers": 9,
+      "papers": 11,
       "top_cells": [
         "agentic-vr/method",
-        "agentic-vr/theory"
+        "agentic-vr/theory",
+        "agentic-vr/survey"
       ]
     },
     {
       "term": "triangulation",
       "kind": "curated",
       "seed": true,
-      "df": 8,
+      "df": 10,
       "match": {
         "type": "text",
         "forms": [
           "triangulation"
         ]
       },
-      "papers": 8,
+      "papers": 10,
       "top_cells": [
         "agentic-vr/method",
         "agentic-vr/theory",
@@ -450,14 +451,14 @@
       "term": "grounded theory",
       "kind": "curated",
       "seed": true,
-      "df": 5,
+      "df": 6,
       "match": {
         "type": "text",
         "forms": [
           "grounded theory"
         ]
       },
-      "papers": 5,
+      "papers": 6,
       "top_cells": [
         "agentic-vr/theory"
       ]

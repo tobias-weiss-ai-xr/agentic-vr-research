@@ -1,47 +1,47 @@
 # Concept Graph Analysis
 
-**Generated:** 29 nodes, 149 edges, 1 components, 1 communities (modularity -804.534). Edges = co-occurrence.
+**Generated:** 29 nodes, 160 edges, 1 components, 1 communities (modularity -872.425). Edges = co-occurrence.
 
 ## Top hubs (by PageRank)
 
-- **framework** — PR 0.2157, degree 24, df 2038
-- **Agentic Vr** — PR 0.1787, degree 19, df 3183
-- **Planning** — PR 0.0876, degree 11, df 2959
-- **benchmark** — PR 0.0574, degree 15, df 496
-- **Perception** — PR 0.0483, degree 13, df 1405
-- **dataset** — PR 0.0478, degree 16, df 358
-- **qualitative** — PR 0.0426, degree 19, df 186
-- **quantitative** — PR 0.0414, degree 21, df 163
-- **survey** — PR 0.0355, degree 15, df 251
-- **systematic review** — PR 0.0264, degree 17, df 122
-- **Navigation** — PR 0.0255, degree 8, df 727
-- **Generative** — PR 0.0252, degree 12, df 637
+- **framework** — PR 0.2124, degree 24, df 2194
+- **Agentic Vr** — PR 0.1889, degree 19, df 3792
+- **Planning** — PR 0.0797, degree 11, df 2959
+- **benchmark** — PR 0.0540, degree 15, df 506
+- **dataset** — PR 0.0474, degree 18, df 381
+- **qualitative** — PR 0.0457, degree 20, df 226
+- **Perception** — PR 0.0440, degree 13, df 1405
+- **quantitative** — PR 0.0423, degree 21, df 190
+- **survey** — PR 0.0347, degree 15, df 267
+- **systematic review** — PR 0.0282, degree 18, df 144
+- **experiment** — PR 0.0267, degree 16, df 179
+- **Navigation** — PR 0.0236, degree 8, df 727
 
 ## Bridge nodes (high betweenness — connect clusters)
 
-- framework
 - Agentic Vr
+- framework
 - quantitative
 - qualitative
 - systematic review
-- experiment
-- benchmark
 - dataset
 - case study
-- taxonomy
+- experiment
+- benchmark
+- interview
 
 ## Bridge edges (high edge-betweenness)
 
 - Agentic Vr ↔ peer review (weight 6, EB 25.0)
-- framework ↔ research gap (weight 3, EB 15.0)
-- Agentic Vr ↔ research gap (weight 7, EB 10.0)
-- framework ↔ Dialogue (weight 16, EB 9.2667)
-- framework ↔ open access (weight 2, EB 8.3333)
-- framework ↔ triangulation (weight 3, EB 8.3333)
-- framework ↔ Navigation (weight 142, EB 7.4024)
-- framework ↔ grounded theory (weight 4, EB 6.8167)
-- framework ↔ mixed methods (weight 4, EB 6.8167)
-- quantitative ↔ open access (weight 4, EB 5.8333)
+- framework ↔ research gap (weight 4, EB 9.0833)
+- framework ↔ triangulation (weight 4, EB 8.25)
+- framework ↔ Dialogue (weight 16, EB 7.4667)
+- Agentic Vr ↔ research gap (weight 10, EB 6.9167)
+- framework ↔ open access (weight 3, EB 6.2333)
+- framework ↔ Navigation (weight 142, EB 5.9857)
+- quantitative ↔ triangulation (weight 3, EB 5.75)
+- Agentic Vr ↔ triangulation (weight 9, EB 5.75)
+- systematic review ↔ research gap (weight 2, EB 5.5833)
 
 ## Communities (clusters of related concepts)
 
