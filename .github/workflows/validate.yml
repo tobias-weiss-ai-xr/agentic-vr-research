@@ -29,8 +29,6 @@ jobs:
           key: ${{ runner.os }}-pip-validate-${{ hashFiles('**/requirements*.txt') }}
           restore-keys: |
             ${{ runner.os }}-pip-
-
-      - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
 
