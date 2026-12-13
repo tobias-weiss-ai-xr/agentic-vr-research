@@ -28,7 +28,7 @@ permissions:
 
 jobs:
   build:
-    runs-on: [self-hosted, ci-host]
+    runs-on: fleet-runner
     steps:
       - uses: actions/checkout@v4
       
@@ -39,8 +39,6 @@ jobs:
           key: ${{ runner.os }}-pip-concept-${{ hashFiles('**/requirements*.txt') }}
           restore-keys: |
             ${{ runner.os }}-pip-
-        with:
-          python-version: "3.11"
       - name: Install dependencies (cached)
         run: python3 -m pip install --user --break-system-packages pyyaml --quiet
       - name: Build + analyze concept graph

@@ -18,7 +18,7 @@ concurrency:
 
 jobs:
   validate:
-    runs-on: [self-hosted, ci-host]
+    runs-on: fleet-runner
     steps:
       - uses: actions/checkout@v4
 
@@ -29,8 +29,6 @@ jobs:
           key: ${{ runner.os }}-pip-validate-${{ hashFiles('**/requirements*.txt') }}
           restore-keys: |
             ${{ runner.os }}-pip-
-        with:
-          python-version: "3.11"
 
       - name: Install dependencies (cached)
         run: |
