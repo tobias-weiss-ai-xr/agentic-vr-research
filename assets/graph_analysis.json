@@ -3,24 +3,24 @@
   {
    "id": "agentic-vr",
    "name": "Agentic Vr",
-   "count": 3789,
+   "count": 3792,
    "trajectory": {
     "2013": 1,
     "2023": 210,
     "2024": 928,
     "2025": 1178,
-    "2026": 1472
+    "2026": 1475
    },
    "momentum": {
     "id": "agentic-vr",
     "name": "Agentic Vr",
-    "total": 3789,
-    "recent": 1583,
+    "total": 3792,
+    "recent": 1586,
     "prior": 1138,
-    "growth_pct": 39.1,
+    "growth_pct": 39.4,
     "recent_share": 0.418,
-    "papers_per_month": 131.9,
-    "score": 80.9
+    "papers_per_month": 132.2,
+    "score": 81.2
    }
   },
   {
@@ -192,7 +192,7 @@
   {
    "id": "application",
    "name": "Application",
-   "count": 350
+   "count": 351
   },
   {
    "id": "development",
@@ -212,7 +212,7 @@
   {
    "id": "method",
    "name": "Method",
-   "count": 5022
+   "count": 5023
   },
   {
    "id": "survey",
@@ -227,7 +227,7 @@
   {
    "id": "theory",
    "name": "Theory",
-   "count": 1288
+   "count": 1289
   }
  ],
  "timeline": [
@@ -32829,6 +32829,11 @@
   [
    "2026-01",
    "agentic-vr",
+   "application"
+  ],
+  [
+   "2026-01",
+   "agentic-vr",
    "development"
   ],
   [
@@ -50260,6 +50265,16 @@
    "2026-12",
    "agentic-vr",
    "method"
+  ],
+  [
+   "2026-12",
+   "agentic-vr",
+   "method"
+  ],
+  [
+   "2026-12",
+   "agentic-vr",
+   "theory"
   ],
   [
    "2026-12",
@@ -50340,105 +50355,105 @@
    "recent": 336,
    "total": 687,
    "burst_score": 1.28,
-   "recent_share": 0.0877
+   "recent_share": 0.0876
   },
   {
    "keyword": "immersion",
    "recent": 287,
    "total": 591,
    "burst_score": 1.27,
-   "recent_share": 0.0749
+   "recent_share": 0.0748
   },
   {
    "keyword": "spatial",
-   "recent": 612,
-   "total": 1300,
+   "recent": 613,
+   "total": 1301,
    "burst_score": 1.23,
-   "recent_share": 0.1597
+   "recent_share": 0.1598
   },
   {
    "keyword": "embodied",
    "recent": 649,
    "total": 1429,
    "burst_score": 1.19,
-   "recent_share": 0.1694
+   "recent_share": 0.1692
   },
   {
    "keyword": "simulation",
-   "recent": 738,
-   "total": 1692,
+   "recent": 739,
+   "total": 1693,
    "burst_score": 1.14,
-   "recent_share": 0.1926
+   "recent_share": 0.1927
   },
   {
    "keyword": "agent",
-   "recent": 1772,
-   "total": 4198,
+   "recent": 1773,
+   "total": 4199,
    "burst_score": 1.1,
-   "recent_share": 0.4624
+   "recent_share": 0.4623
   },
   {
    "keyword": "computing",
-   "recent": 183,
-   "total": 436,
+   "recent": 184,
+   "total": 437,
    "burst_score": 1.1,
-   "recent_share": 0.0478
+   "recent_share": 0.048
   },
   {
    "keyword": "augmented",
-   "recent": 543,
-   "total": 1325,
+   "recent": 544,
+   "total": 1326,
    "burst_score": 1.07,
-   "recent_share": 0.1417
+   "recent_share": 0.1419
   },
   {
    "keyword": "mixed",
-   "recent": 259,
-   "total": 634,
+   "recent": 260,
+   "total": 635,
    "burst_score": 1.07,
-   "recent_share": 0.0676
+   "recent_share": 0.0678
   },
   {
    "keyword": "training",
-   "recent": 757,
-   "total": 1877,
+   "recent": 758,
+   "total": 1878,
    "burst_score": 1.05,
-   "recent_share": 0.1975
+   "recent_share": 0.1977
   },
   {
    "keyword": "environment",
-   "recent": 1349,
-   "total": 3397,
+   "recent": 1350,
+   "total": 3398,
    "burst_score": 1.04,
    "recent_share": 0.352
   },
   {
    "keyword": "interaction",
-   "recent": 1127,
-   "total": 2896,
+   "recent": 1130,
+   "total": 2899,
    "burst_score": 1.02,
-   "recent_share": 0.2941
+   "recent_share": 0.2947
   },
   {
    "keyword": "reality",
-   "recent": 1283,
-   "total": 3354,
+   "recent": 1285,
+   "total": 3356,
    "burst_score": 1.0,
-   "recent_share": 0.3348
+   "recent_share": 0.3351
   },
   {
    "keyword": "virtual",
-   "recent": 1417,
-   "total": 3748,
+   "recent": 1420,
+   "total": 3751,
    "burst_score": 0.99,
-   "recent_share": 0.3698
+   "recent_share": 0.3703
   },
   {
    "keyword": "human",
-   "recent": 1135,
-   "total": 3299,
+   "recent": 1137,
+   "total": 3301,
    "burst_score": 0.9,
-   "recent_share": 0.2962
+   "recent_share": 0.2965
   }
  ]
 }

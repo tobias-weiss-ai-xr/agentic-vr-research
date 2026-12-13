@@ -108,6 +108,34 @@
   "venue": ""
  },
  {
+  "title": "Beyond Touch: Design and Working of Gesture-Driven 3D Spatial Interfaces",
+  "date": "2026-12",
+  "url": "https://doi.org/10.55041/ijsrem70112",
+  "category": "agentic-vr",
+  "subcategory": "method",
+  "authors": [
+   "Ashik BIju",
+   "Abil K Baby",
+   "Adhul Jeejo"
+  ],
+  "abstract": "Interactive spatial computing is a human-computer interaction paradigm in which digital information and three-dimensional (3D) content are positioned, understood, and manipulated in relation to the physical environment. This paper examines the design and working of gesture-controlled 3D spatial interfaces implemented on mixed-reality (MR) systems that combine head-mounted displays, cameras, depth sensors, inertial measurement units, hand tracking, spatial mapping, and real-time 3D graphics. The complete operational pipeline is analyzed across environment sensing, visual-inertial localization, 3D hand-pose estimation, gesture classification, homogeneous coordinate transformation, and low-latency rendering. Synthesizing foundational methods and recent 2021-2026 advances in visual-inertial Gaussian splatting simultaneous localization and mapping (SLAM), transformer-based hand reconstruction, and OpenXR-compliant interaction, this study presents a six-layer architecture and two practical prototype pathways: a mobile augmented-reality viewer and a head-mounted mixed-reality viewer. Accuracy constraints and a standardized evaluation plan are established. The analysis clarifies that such interfaces deliver spatially registered virtual content rather than true free-floating optical holograms.",
+  "venue": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT"
+ },
+ {
+  "title": "ServiceSim VR: A Virtual Reality Simulation Framework for Automated Service Machine Training",
+  "date": "2026-12",
+  "url": "https://doi.org/10.3390/computers15120924",
+  "category": "agentic-vr",
+  "subcategory": "theory",
+  "authors": [
+   "Miaoyao Liu",
+   "Muhammad Zahid Iqbal",
+   "Md Golam Muttaquee Talukder"
+  ],
+  "abstract": "Self-service systems such as automated teller machines (ATMs) and ticket vending machines are ubiquitous in public spaces, yet their multi-step transactional interfaces continue to pose significant usability barriers, particularly for novice users and in contexts where staff assistance is unavailable. While virtual reality (VR) has demonstrated efficacy in procedural training and simulation, its systematic application to the evaluation and iterative design of self-service interfaces remains underexplored. This study presents ServiceSim VR, a Unity-based prototype that applies existing XR tools to the simulation and usability evaluation of public self-service transactional workflows. Twenty participants completed structured interaction tasks in both the ATM and ticket machine modules and evaluated the system using a post-experience questionnaire that assessed usability, clarity, realism, confidence, and satisfaction. Results indicate strong positive perceptions of workflow clarity and overall usability (ATM: M = 3.92; Ticket Machine: M = 4.03), with practical confidence emerging as the highest-rated dimension (M = 4.10), suggesting that VR-based simulation effectively prepares users for real-world self-service interactions. AI-generated voice guidance received the lowest mean score (M = 3.71), with instruction clarity identified as the weakest individual item (M = 3.60). Qualitative analysis revealed that inconsistency between on-screen and auditory prompts were the primary contributor to this friction. These findings demonstrate that workflow structure is effective for simulating complex self-service transactions in VR, and that VR-based prototyping can serve as a cost-efficient, scalable tool for early-stage usability evaluation of public self-service interfaces enabling iterative refinement before costly physical deployment.",
+  "venue": "Computers"
+ },
+ {
   "title": "Perceived Agency During Agent-Avatar Control Transitions in Virtual Reality",
   "date": "2026-11",
   "url": "https://arxiv.org/abs/2611.12529",
@@ -40949,6 +40977,20 @@
   ],
   "abstract": "",
   "venue": "SSRN Electronic Journal"
+ },
+ {
+  "title": "Beyond Human Interaction - How AI-Powered Virtual Agents Are Reshaping Consumer Trust and Purchase Decisions: An Empirical Study",
+  "date": "2026-01",
+  "url": "https://doi.org/10.52710/ijept.1310",
+  "category": "agentic-vr",
+  "subcategory": "application",
+  "authors": [
+   "Neha Agrawal",
+   "Ashu Monga",
+   "Lalit Kumar Sharma"
+  ],
+  "abstract": "The way the businesses are interacting with consumers with the help of \u201cAI-powered virtual agents, chatbots, and intelligent digital assistants\u201d is completely changed with the increase in sue of Artificial intelligence (AI). \u201cInstant responses, personalised recommendations, and continuous customer support\u201d are provided by these technologies which in turn influences the trust and buying intentions of the consumers. The present study is aiming to examine the vital factors shaping the perception and trust of the consumers towards AI powered virtual agents (VA). The way the service quality, personalisation, perceived reliability, privacy, and responsiveness are affecting purchasing intentions of the consumers are also explored. In addition, the study is also highlighting the transforming role of AI in making relations with the customers and improving their online shopping experience. 341 consumers were surveyed to explore the factors determining the way the AI-Powered Virtual Agents Are Reshaping Consumer Trust and Purchase Decisions and measured the impact of AI-powered virtual agents on consumer trust and purchase decision. The study concludes that there is significant impact of AI-powered virtual agents on consumer trust and purchase decision.",
+  "venue": ""
  },
  {
   "title": "A comparative research of cache-friendly data structures for beginner-level algorithms",
