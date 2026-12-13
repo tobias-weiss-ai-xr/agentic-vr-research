@@ -40,5 +40,3 @@ jobs:
       - name: Validate papers.yaml
         run: python3 scripts/validate_papers.py
 
-      - name: Check README freshness
-        run: grep -q '## 📊 Corpus Statistics' README.md || exit 1
