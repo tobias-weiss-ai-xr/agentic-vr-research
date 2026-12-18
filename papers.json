@@ -136,6 +136,139 @@
   "venue": "Computers"
  },
  {
+  "title": "Human-driven and Autonomous Vehicles Interaction Discovery via Virtual Reality-based Multi-Agent Driving Environment: a Machine Learning-based Causal Inference Approach",
+  "date": "2026-12",
+  "url": "https://doi.org/10.26599/etsd.2026.9190135",
+  "category": "agentic-vr",
+  "subcategory": "method",
+  "authors": [
+   "wei xuan",
+   "wen xiao",
+   "xue hengyu"
+  ],
+  "abstract": "",
+  "venue": ""
+ },
+ {
+  "title": "Wild AI: Conversational Agents for Wildlife Education in Virtual Reality",
+  "date": "2026-12",
+  "url": "https://doi.org/10.1007/978-3-032-22648-8_9",
+  "category": "agentic-vr",
+  "subcategory": "theory",
+  "authors": [
+   "Margarita Vinnikov",
+   "Simon Ogorek",
+   "Andrzej Zarzycki"
+  ],
+  "abstract": "",
+  "venue": "Simulation foundations, methods and applications"
+ },
+ {
+  "title": "Global Augmented Reality and Virtual Reality Headset Market: Transforming Digital Experiences Through Immersive Technologies and Spatial Computing",
+  "date": "2026-12",
+  "url": "https://doi.org/10.5281/zenodo.25235487",
+  "category": "agentic-vr",
+  "subcategory": "application",
+  "authors": [
+   "Deb"
+  ],
+  "abstract": "This publication provides an overview of the global Augmented Reality and Virtual Reality Headset Market, examining industry trends, market growth drivers, technological advancements, competitive developments, and future opportunities. AR and VR headsets are wearable devices that deliver immersive digital experiences by overlaying virtual information onto real-world environments or creating fully simulated surroundings. These devices are increasingly used in gaming, entertainment, healthcare, education, manufacturing, retail, defense, and enterprise training. Growing demand for immersive experiences, advancements in spatial computing, improvements in display resolution, and the integration of artificial intelligence are supporting market expansion. Developments in lightweight designs, wireless connectivity, gesture recognition, and mixed reality capabilities are further enhancing user experience and broadening commercial applications.",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+ },
+ {
+  "title": "From controllers to pens: evaluating spatial stylus interaction for inclusive VR urban planning",
+  "date": "2026-12",
+  "url": "https://doi.org/10.1515/icom-2026-0071",
+  "category": "agentic-vr",
+  "subcategory": "method",
+  "authors": [
+   "Zhaoyang Wang",
+   "Thomas G. Ludwig"
+  ],
+  "abstract": "Standard gaming controllers used in head-mounted displays impose steep cognitive learning curves that restrict inclusive citizen participation in Virtual Reality (VR) urban planning workflows. To address this interaction bottleneck, this study examines the integration of a 6-DoF spatial stylus pen as an input device in the context of citizen participation. We developed a VR spatial co-design application and evaluated it through a multi-stage, mixed-methods field study involving N = 35 key stakeholders, including technical experts, municipal administration and local citizens across real-world participation contexts. Qualitative thematic analysis suggests that the familiar pen metaphor lowers entry barriers for citizens, streamlines onboarding, and enhances creative spatial expression through 3D freehand sketching and annotation. Furthermore, quantitative feature preference evaluations among municipal experts (N = 11) demonstrated strong overall functional endorsement (T2B \u2265 72.73 %) and high user delight (average T1B = 45.45 %). These findings indicate importance of all implemented features for municipal governance and yield optimization and design implications for future pen-based spatial computing tools.",
+  "venue": "i-com"
+ },
+ {
+  "title": "Beyond the Screen: Isolating the Local Presence of Pedagogical Agents with Augmented Reality",
+  "date": "2026-12",
+  "url": "https://aisel.aisnet.org/sighci2026/5",
+  "category": "agentic-vr",
+  "subcategory": "experiment",
+  "authors": [
+   "Christian Murlowski",
+   "Stefan Morana",
+   "Amelie Klein"
+  ],
+  "abstract": "This study investigates the effect of shifting an embodied PA's local presence from a conventional screen-based environment to the user's physical space using Augmented Reality (AR). We conducted a laboratory experiment comparing a screen-based group (SCG) with an AR-based group (ARG) to isolate the contribution of co-location on learning outcomes, learning experience, and behavioral intentions. Results show that the co-located AR agent was perceived as significantly more locally present, human-like, and credible. It also led to higher ratings for learning facilitation, enjoyment, engagement, reuse intention, and word-of-mouth. However, this enhanced social and motivational experience did not translate into an immediate, significant increase in knowledge acquisition. The findings highlight local presence as a powerful factor for creating a socially richer, more engaging, and human-like learning experience with PAs, offering clear guidance for AR-based microlearning design.",
+  "venue": "AIS Electronic Library (AISeL)"
+ },
+ {
+  "title": "ARM-RSPA: Augmented Reality Meeting with Real-Time Summarization and Playback Assistant",
+  "date": "2026-12",
+  "url": "https://arxiv.org/abs/2612.20534",
+  "category": "agentic-vr",
+  "subcategory": "application",
+  "authors": [
+   "Yu-Hsiang Chen",
+   "Xing-You Chen",
+   "Hsing-Yuan Wang"
+  ],
+  "abstract": "Augmented Reality (AR) meetings enable immersive collaboration but impose high cognitive load because speech, visual context, and 3D spatial interactions aretransientanddifficulttoreview. Thisworkinvestigateswhetherreal- time summarization combined with spatial playback can improve understanding in synchronous AR collaboration. We propose ARM-RSPA, an AR meeting system that integrates Whisper, CLIP, LLaVA-Next, retrieval-augmented generation, and an application-specific multi-agent orchestration pipeline. The system synchronizes user-specific views, records interaction events, retrieves relevant meeting segments from user queries, and reconstructs 3D object manipulations for contextual playback. A controlled user study (N=11) compared ARM-RSPA with traditional video meetings and AR-only meetings. ARM-RSPA significantly improved information recall (p <0.05) and usability while reducing cognitive load measured through the NASA Task Load Index (NASA-TLX). The results show that integrating multimodal summarization with spatial playback can mitigate the split-attention effect in AR meetings and provide an effective external memory mechanism for reviewing collaborative 3D interactions.",
+  "venue": "arXiv"
+ },
+ {
+  "title": "Intelligent virtual reality industrial training with human-centered agentic feedback for machinery operation and maintenance",
+  "date": "2026-12",
+  "url": "https://doi.org/10.1007/s10845-026-03020-0",
+  "category": "agentic-vr",
+  "subcategory": "systems",
+  "authors": [
+   "Yousef I. Gomaa",
+   "Yahya R. Azab",
+   "Mazen H. Hassan"
+  ],
+  "abstract": "This paper presents an industrial VR training system augmented with an explainable agentic AI tutor that delivers grounded, context-aware feedback during machinery operation and maintenance tasks. Unlike conventional scripted VR instruction, the tutor uses retrieval-augmented generation (RAG) over verified manuals and safety documentation to provide adaptive guidance, detect unsafe or incorrect actions, and support objective performance assessment. The work is motivated by the safety, cost, and scalability limitations of traditional industrial training and by the need for more human-centered intelligent support in advanced manufacturing. The system is evaluated through technical, behavioral, and user-centered metrics including procedural accuracy, safety compliance, latency, usability, immersion, and training confidence. The study positions explainable grounded feedback as a key mechanism for trustworthy Industry 5.0 training systems.",
+  "venue": "Journal of Intelligent Manufacturing"
+ },
+ {
+  "title": "AI\u2013VR Hybrid Training for Customer Service Excellence",
+  "date": "2026-12",
+  "url": "https://doi.org/10.21872/annual2026_16479",
+  "category": "agentic-vr",
+  "subcategory": "theory",
+  "authors": [
+   "Hirsh Vardhan Kedia",
+   "Hailey Tamara",
+   "Jill Speece"
+  ],
+  "abstract": "Customer service is a key driver of business success, shaping client relationships, communication effectiveness, reputation, customer satisfaction, and revenue growth. To help organizations achieve consistency and quality in these interactions, frameworks such as SERVQUAL and AIDET provide structured methods for evaluating and improving service performance. This research seeks to validate these types of frameworks by utilizing artificial intelligence (AI) and virtual reality (VR) in a hybrid training program, combining in-person training with digitally immersive simulations. Within the simulation scenarios, AI evaluates both verbal and nonverbal interactions using customized performance criteria focused on AIDET communication, situational de-escalation, and mistake reconciliation. VR enables employees to engage in lifelike customer interactions, capturing body language and behavioral responses while avoiding the potential risks of live-customer training. These tools generate quantifiable feedback to measure progress and pinpoint specific areas for improvement. To ensure the program\u2019s real-world applicability, the research partners with local businesses to assess the training model. Participating local businesses provide baseline customer service data, establishing benchmarks for comparison. After training, follow-up data is collected and analyzed to assess performance gains and overall program effectiveness. By validating established frameworks through concrete data, this study can demonstrate how AI and VR can enhance the consistency, accessibility, and impact of customer service training. This presentation will share findings on the effectiveness of integrating AI and VR in customer service training and the results of the validation study.",
+  "venue": "IISE Annual Conference & Expo"
+ },
+ {
+  "title": "Revolutionizing Intercultural Training in the Age of AI",
+  "date": "2026-12",
+  "url": "https://doi.org/10.1201/9781779645623-5",
+  "category": "agentic-vr",
+  "subcategory": "method",
+  "authors": [
+   "Renata \u010cuhlov\u00e1"
+  ],
+  "abstract": "This chapter explores the transformative role of artificial intelligence (AI) in intercultural training, emphasizing the critical need for cultural competence in today\u2019s globalized contexts. Traditional approaches, while valuable, often lack scalability and adaptability. Integrating AI offers significant advancements by providing personalized, adaptive learning through machine learning algorithms and natural language processing, tailoring content to individual learning styles and paces. AI can simulate complex intercultural interactions, enabling learners to practice in safe, controlled environments before facing real-world scenarios. Practical applications include virtual reality (VR) simulations replicating diverse cultural settings and AI-powered chatbots providing real-time feedback. The chapter presents AI tools for intercultural training, such as language learning apps, VR platforms, and analytics systems tracking cultural competence development, empowering educators and organizations to implement AI-enhanced programs effectively. It also highlights challenges of over-reliance on AI, underscoring the irreplaceable human elements of empathy, intuition, and nuanced understanding. As AI automates training tasks, trainers\u2019 roles shift to mentors who guide reflection and skills application. Ethical considerations such as transparency, bias mitigation, 136 inclusivity, data privacy, and digital accessibility are discussed. The chapter concludes by envisioning AI-integrated intercultural training as an ongoing, embedded practice rather than a one-off intervention, shaping the future of learning and development.",
+  "venue": "Apple Academic Press eBooks"
+ },
+ {
+  "title": "Artificial Intelligence and Virtual Client Simulations in Counselor Education: A Systematic Review of Pedagogical Designs and Learning Outcomes",
+  "date": "2026-12",
+  "url": "https://doi.org/10.52380/mojet.2027.15.1.708",
+  "category": "agentic-vr",
+  "subcategory": "method",
+  "authors": [
+   "Erhan TUN\u00c7"
+  ],
+  "abstract": "Artificial intelligence (AI) and simulation technologies are increasingly used in counselor education, but the evidence is fragmented across counseling, education, and computing outlets. This review synthesizes 31 empirical studies published in English between January 2015 and October 15, 2026, identified through Web of Science Core Collection, Scopus, and ERIC (24/31) and through backward and forward citation chasing and preprint follow-up in OpenAlex (7/31), following PRISMA 2020. Studies were appraised with the Mixed Methods Appraisal Tool, synthesized narratively following Synthesis Without Meta-analysis guidance, and confidence in each finding was rated with the domains of GRADE-CERQual. Of the 31 studies, 27 reported sample sizes (1,410 analyzed participants; 1,460 enrolled), one analyzed 138 training sessions, and three evaluated AI output without learners. By primary use, 20/31 studies involved simulated-client practice with learners (17 with an AI-driven conversational client and 3 with virtual reality systems), 3/31 provided AI-generated feedback or a real-time co-pilot without an AI client, 3/31 evaluated AI client output, 2/31 examined AI as a supervision or teaching aid, 2/31 used generative imagery, and 1/31 tested a non-AI three-dimensional role-play environment. Large language model chatbots were used in 20/31 studies, custom conversational agents in 4/31, virtual reality or 3D systems in 3/31 (plus 1/31 virtual reality and large language model hybrid), generative image tools in 2/31, and machine-learning feedback in 1/31; automated feedback or co-pilot loops were embedded in 12/31 studies, instructor feedback in 4/31, and no feedback loop in 15/31. In the randomized evidence (5/31 randomized controlled trials, 1/31 mixed-methods randomized trial, and 1/31 randomized crossover experiment), the clearest gains in coded micro-skills and empathy occurred when simulated practice was paired with structured automated feedback, whereas practice without feedback was followed by an empathy decline in one trial and active-comparator trials found parity with video modeling, role-play, or human debriefing (moderate confidence). Self-efficacy findings were inconsistent (8/31; low confidence), real-time co-pilots risked attentional disruption or premature advice (2/31), and no study (0/31) measured transfer to real clients. The evidence supports simulation as a supervised, feedback-scaffolded supplement to live practice.",
+  "venue": "Malaysian Online Journal of Educational Technology"
+ },
+ {
   "title": "Perceived Agency During Agent-Avatar Control Transitions in Virtual Reality",
   "date": "2026-11",
   "url": "https://arxiv.org/abs/2611.12529",
@@ -1419,6 +1552,18 @@
   "venue": "ICERI proceedings"
  },
  {
+  "title": "Knowing Left from Right Without Saying It: Hidden Egocentric Spatial Knowledge in Small Open Language Models, and a Reliable Spatial Assistant for Mixed Reality",
+  "date": "2026-11",
+  "url": "https://doi.org/10.5281/zenodo.25178057",
+  "category": "agentic-vr",
+  "subcategory": "evaluation",
+  "authors": [
+   "Abdulmujeeb Ayomide Awodi"
+  ],
+  "abstract": "A spatial assistant in a headset must answer questions such as \"is the door on my left?\" correctly every time. We study why small, openly available language models (Google's Gemma 2 and Gemma 4, 2-4 billion effective parameters) get such egocentric left/right questions wrong, and what that means for building reliable mixed-reality assistants. On EgoSpatial, a controlled benchmark of 5,600 egocentric and object-to-object direction questions, fine-tuning Gemma-2-2B with LoRA solved front/behind but left left/right at chance, and its hidden layers carried no usable left/right signal. Gemma 4 behaves differently. Its answers are also at chance, but a simple linear probe reads the correct left/right answer from its late layers with 85% (E2B) and 98% (E4B) accuracy, far above a permutation baseline. We call this the knows-but-doesn't-say gap. Adding the probe's direction to the model's hidden state moves its answer causally, and repairs E4B's left/right decisions from 50% to 79% without changing any weights. The same fine-tuning recipe that failed on Gemma 2 brings Gemma-4-E2B to 99.9% on the untouched test set. When every question is reworded in phrasings never seen in training, egocentric left and right stay at 98% and 96% (versus 30% and 48% before fine-tuning), while object-to-object questions transfer only partly (74.5%). Guided by these results, we built an assistant that computes directions with exact geometry and uses the language model only for language. It runs on a Meta Quest 3S headset and as an Android XR app. Code, data, adapters and results are public.",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+ },
+ {
   "title": "When a Virtual Agent Touches You: How a Partner\u2019s Attributed Agency Shapes the Acceptability of Social Touch in VR",
   "date": "2026-10",
   "url": "https://doi.org/10.1007/978-3-032-42847-9_5",
@@ -2567,6 +2712,20 @@
   ],
   "abstract": "Virtual agents are becoming increasingly realistic in extended reality systems, games, educational simulations, and social virtual environments. While prior research often asks which realism cues improve user experience, realistic agents also raise ethical questions because they can shape trust, social interpretation, and emotional attachment. This paper reframes realism in virtual agents as a problem of ethical calibration rather than simple optimization. It combines a bibliometric analysis of 4,750 publications with a structured synthesis of 17 empirical studies on realism and user experience. The findings suggest that behavioral realism is especially important for social presence, immersion, and emotional engagement, while visual realism remains relevant for first impressions, role legibility, aesthetic fit, and identity expression. Building on these findings, the paper argues that realism should be configured context-sensitively across education, collaboration, entertainment, and therapeutic or other socially consequential settings. From a value-sensitive design perspective, realistic virtual agents should support effective interaction without encouraging manipulation, deception, overtrust, or inappropriate emotional dependency.",
   "venue": "IEEE International Symposium on Technology and Society (ISTAS)"
+ },
+ {
+  "title": "Visualization and Customization of Customer's House Design in Virtual Reality",
+  "date": "2026-10",
+  "url": "https://doi.org/10.1109/icitee71123.2026.11831727",
+  "category": "agentic-vr",
+  "subcategory": "method",
+  "authors": [
+   "Julius Evan A. R. Suryanto",
+   "Ahmad Nasikun",
+   "Bimo Sunarfri Hantono"
+  ],
+  "abstract": "The increasing demand for housing in Indonesia is not yet matched by satisfaction in home design. Conventional 2D and 3D design visualization methods often fail to effectively convey spatial perception, especially for buyers with little architectural backgrounds. To address this, the study developed a Virtual Reality (VR) application that offers immersive design visualization and customization features. Built using the agile Scrum methodology, the application allows the users to visualize and explore the house in 1:1 scale, giving the perspective of how the house looks like when is built. We evaluated the design via a within-subject experiment comparing 2D, 3D, and VR methods. Evaluation included black-box testing, questionnaires, the System Usability Scale (SUS), the User Experience Questionnaire (UEQ), and an adapted version of the ITC-Sense of Presence Inventory (ITC-SOPI). The results showed improved usability (SUS: 70.63) and excellent user experience in Attractiveness (2.34), Stimulation (2.11), Dependability (2.00), and Novelty (1.96). The VR application also demonstrated high immersion, with strong scores for sense of presence (4.51), psychological engagement (4.67), realistic visuals (4.05), and minimal side effects. These findings suggest that Virtual Reality with customization features is an effective tool for enhancing prospective buyers' understanding of house designs and supporting better-informed purchasing decisions.",
+  "venue": ""
  },
  {
   "title": "Can artificial systems become conscious?\u2014Recursive embodied closure as an integrative framework",
@@ -40941,6 +41100,20 @@
   "venue": ""
  },
  {
+  "title": "Virtual reality in professional training of bacteriologists: current state of affairs and development trends",
+  "date": "2026-01",
+  "url": "https://doi.org/10.33029/2305-3496-2026-15-3-100",
+  "category": "agentic-vr",
+  "subcategory": "method",
+  "authors": [
+   "\u041c\u0430\u043b\u044e\u043a\u043e\u0432\u0430 \u0422\u0430\u0442\u044c\u044f\u043d\u0430 \u0410\u043d\u0430\u0442\u043e\u043b\u044c\u0435\u0432\u043d\u0430",
+   "\u041c\u0430\u043b\u044e\u043a\u043e\u0432 \u0410\u043d\u0434\u0440\u0435\u0439 \u0412\u0438\u0442\u0430\u043b\u044c\u0435\u0432\u0438\u0447",
+   "\u0421\u044b\u0440\u043e\u0432\u0430 \u041d\u0430\u0442\u0430\u043b\u044c\u044f \u0410\u043b\u0435\u043a\u0441\u0435\u0435\u0432\u043d\u0430"
+  ],
+  "abstract": "An analysis of the use of virtual reality (VR) systems in the field of training personnel for work with pathogenic biological agents in the Russian Federation and abroad was carried out. The aim of the study was to assess the possibilities and risks of introducing VR technologies when training medical and preventive-service specialists to safely work with pathogens of particularly dangerous infections. Material and methods. Systematic review of the literature for the period of 2000\u20132026 on the use of virtual reality (VR) technologies for training in manipulations with hazardous and dangerous production factors, including pathogens of particularly dangerous infections in compliance with biological safety rules, was carried out in international databases (PubMed, Scopus, Web of Science, IEEE Xplore, Google Scholar), the national CyberLeninka system and the FIIP patent database in accordance with the PRISMA protocol. For a detailed analysis, 14 publications on specialized VR systems for training medical workers (surgeons, therapists, pharmacists, nurses, medical students) and microbiologists were selected from the initial data set. The possibilities and risks of introducing virtual simulation were investigated, including using the example of a pilot project of the VSO (Virtual Simulation of Operations) desktop platform. Results and discussion. Analysis of the use of virtual reality technologies in medical training has been conducted. The relevance and feasibility of using these technologies for training bacteriologists were considered, taking into account their advantages and constraints. A pilot project compared training outcomes using a virtual operation simulation platform (experimental group) and applying video materials (control group). Statistically significant differences in skill acquisition by trainees in the experimental group compared to the control group were revealed for three key parameters: comprehensive practical skills (Me 90.31 and 86.00, respectively, p<0.001); operational skills (92.00 and 87.00, respectively, p<0.001); knowledge of biosafety regulations in a BSL-3 laboratory (86.00 and 78.00, respectively, p<0.001). Conclusion. The use of virtual reality technologies is advisable for increasing the effectiveness of mastering individual algorithms for safely performing manipulations with pathogens and should be integrated with practical training.",
+  "venue": "Infectious diseases: News, Opinions, Training"
+ },
+ {
   "title": "A comparative research of cache-friendly data structures for beginner-level algorithms",
   "date": "2025-12",
   "url": "https://doi.org/10.33545/27076636.2026.v7.i1a.145",
@@ -51480,6 +51653,33 @@
   "venue": "International Conference on Software, Systems and Information Technology (SSITCON)"
  },
  {
+  "title": "Augmented reality-based radiation visualization for nuclear-facility decommissioning",
+  "date": "2025-10",
+  "url": "https://espace2.etsmtl.ca/id/eprint/31972/1/497%20-%20Augmented%20reality-based%20radiation%20.pdf",
+  "category": "agentic-vr",
+  "subcategory": "theory",
+  "authors": [
+   "Namvar, Morteza",
+   "Ivan, Lucian",
+   "McDonald, James G."
+  ],
+  "abstract": "The decommissioning of nuclear power plants is a complex process that requires precise knowledge of radiation fields to identify high-risk zones, satisfy the safety requirements for protection of workers and equipment, and enhance the efficiency and cost-effectiveness of the operations. Augmented Reality (AR) offers a novel real-world approach to radiation visualization by overlaying digital radiation maps onto the real-world environment. This work presents an AR-based, three-dimensional (3D), radiation visualization system that provides an intuitive and immersive representation of radiation fields within nuclear facilities, thereby enhancing the occupational radiation safety. The process includes: 1) 3D Environment Capture: a LiDAR-based point cloud is generated to reconstruct the facility\u2019s geometric structure, 2) Digital Model Generation: a CAD-based digital model to integrate the facility layout with radiation field data, 3) Radiation Field Computation: precomputed radiation data is used to estimate the radiation distribution within the facility, which is further refined in real time as additional measurements are made, 4) AR Integration: the digital model is projected into an AR environment using a hologram capable device, which currently is a \u201cMicrosoft HoloLens 2\u201d, and 5) Real-Time Interaction: users interact with the AR interface to analyze radiation intensity, inspect different sections of the facility, and filter data layers to focus on specific areas of interest. The application is developed using the Unity framework as the AR development platform, leveraging Microsoft\u2019s Mixed Reality Toolkit (MRTK 3) for user interaction. The back-end computations are implemented in Python, with VTK for radiation field rendering and Open3D for aligning AR-generated point clouds with pre-computed models. The entire system is deployed in a two-tier architecture, where the AR device serves as the front end and the remote server handles computational processing. The developed application provides an overlay of radiation on physical boundaries. The radiation intensity field is displayed as a transparent 3D \u201cheat map\u201d overlaid onto facility surfaces. Users can adjust intensity thresholds using an intuitive AR user interface to filter critical zones. It is also possible to view radiation fields in specific slices of the facility by dynamically adjusting a slicing plane. This feature provides insight into hidden radiation hot spots and allows targeted analysis. Moreover, to help identify the spatial distribution of radiation sources, the application renders isosurfaces that represent constant radiation intensity levels. The application significantly enhances situational awareness and supports real-time decision-making, making it a valuable tool for decommissioning efforts, radiation safety training, and emergency response scenarios.",
+  "venue": "Espace \u00c9TS (ETS)"
+ },
+ {
+  "title": "Immersed in the News: The Effect of Sensorimotor Contingencies in Virtual Reality Immersive Journalism on Empathetic Reactions and the Mediating Role of Presence",
+  "date": "2025-10",
+  "url": "https://doi.org/10.1007/978-3-032-05802-7_17",
+  "category": "agentic-vr",
+  "subcategory": "theory",
+  "authors": [
+   "Dalis Robinson",
+   "Gabriela G\u00f3rska"
+  ],
+  "abstract": "",
+  "venue": "Lecture notes in networks and systems"
+ },
+ {
   "title": "1234 Reflecting on attitudes and experiences of clinicians. The qualitative interview journey when building immersive education",
   "date": "2025-09",
   "url": "https://doi.org/10.1136/spcare-2025-acp.58",
@@ -57861,6 +58061,20 @@
   ],
   "abstract": "Virtual reality (VR) is a powerful tool for language acquisition and intercultural communication, as it creates immersive, interactive environments that can enhance language learning (Dhimolea et al., 2022) and facilitate authentic intercultural exchanges (Canto et al., 2023; Gruber et al., 2023). However, the specific relationship between different levels of VR immersion and a user's sense of presence and engagement remains underexplored. This study addresses that gap by investigating how varying immersion levels affect virtual exchange outcomes. The research involved 24 students from Utrecht University and Valencia University. After an initial connection on Microsoft Teams, they completed four dyadic tasks over five weeks. Two tasks were conducted in a high-immersion VR environment using Meta Quest 3 headsets, while the other two were performed in a low-immersion environment via laptops and tablets. All tasks used the FrameVR platform. Data were collected through weekly reflections, surveys, focus groups, and session recordings. Preliminary findings from the final surveys and focus group interviews suggest that high-immersion VR fostered a greater sense of presence and more natural communication, leading to deeper interpersonal connections. Conversely, low-immersion interactions were found to be functional but less emotionally engaging. Participants also reported varying comfort levels with the VR equipment.",
   "venue": "European Association for Computer Assisted Language Learning Conference (EUROCALL)"
+ },
+ {
+  "title": "The Complex Interaction Between the Sense of Presence, Movement Features, and Performance in a Virtual Reality Spatial Task: A Preliminary Study",
+  "date": "2025-08",
+  "url": "https://doi.org/10.3390/electronics14153143",
+  "category": "agentic-vr",
+  "subcategory": "application",
+  "authors": [
+   "Tommaso Palombi",
+   "Andrea Chirico",
+   "Laura Mandolesi"
+  ],
+  "abstract": "The present study explores the innovative application of virtual reality (VR) in conducting the Radial Arm Maze (RAM) task, a performance-based test traditionally utilized for assessing spatial memory. This study aimed to develop a gamified version of the RAM implemented in immersive VR and investigate the interaction between the sense of presence, movement features, and performance within the RAM. We developed software supporting a head-mounted display (HMD), addressing prior limitations in the scientific literature concerning user interaction, data collection accuracy, operational flexibility, and immersion level. This study involved a sample of healthy young adults who engaged with the immersive VR version of the RAM, examining the influence of VR experience variables (sense of presence, motion sickness, and usability) on RAM performance. Notably, it also introduced the collection and analysis of movement features within the VR environment to ascertain their impact on performance outcomes and their relationship with VR experience variables. The VR application developed is notable for its user-friendliness, adaptability, and integration capability with physiological monitoring devices, marking a significant advance in utilizing VR for cognitive assessments. Findings from our study underscore the importance of VR experience factors in RAM performance, highlighting how a heightened sense of presence can predict better performance, thereby emphasizing engagement and immersion as crucial for task success in VR settings. Additionally, this study revealed how movement parameters within the VR environment, specifically speed and directness, significantly influence RAM performance, offering new insights into optimizing VR experiences for enhanced task performance.",
+  "venue": "Electronics"
  },
  {
   "title": "\"Yours Virtually\", Advancing Affective Intelligence in Virtual Agents",
@@ -78048,6 +78262,20 @@
   "venue": "neural information processing systems"
  },
  {
+  "title": "Human-AI-human collaboration: Learning about climate change in virtual reality",
+  "date": "2025-01",
+  "url": "https://doi.org/10.22318/cscl2025.111297",
+  "category": "agentic-vr",
+  "subcategory": "theory",
+  "authors": [
+   "Emilia Ahlstr\u00f6m",
+   "Francesca De Sanctis",
+   "Tuula Nousiainen"
+  ],
+  "abstract": "The aim of this study is to explore human-AI-human interactions in virtual reality and how AI characters can be designed for enhancing collaborative learning. The data analysis explores human-AI-human interactions and identifies how human-human and AI-human interactions fluctuate during a collaborative learning task about climate change. This study contributes to the research area of computer-supported collaborative learning and gives practical information about human-AI-human interaction possibilities in higher education contexts.",
+  "venue": "Computer-supported collaborative learning/The Computer-Supported Collaborative Learning Conference"
+ },
+ {
   "title": "3D-Consistent Image Inpainting with Diffusion Models",
   "date": "2024-12",
   "url": "https://arxiv.org/abs/2412.05881",
@@ -96364,6 +96592,20 @@
   "venue": "Fire science and engineering"
  },
  {
+  "title": "Understanding the Impact of Animation Technology in Virtual Reality: A Systematic Literature Review",
+  "date": "2024-04",
+  "url": "https://doi.org/10.37934/ctds.1.1.5365a",
+  "category": "agentic-vr",
+  "subcategory": "method",
+  "authors": [
+   "Mohd Ekram Alhafis Hashim",
+   "Nur Safinas Albakry",
+   "Wan Azani Mustafa"
+  ],
+  "abstract": "This systematic literature review examines at the impact of animation technology on virtual reality (VR) environments. Using complex search techniques on the Scopus and ERIC databases, 30 articles were chosen, with an emphasis on the keywords \"animation,\" \"virtual reality,\" and \"technology.\" The investigation identifies three major themes: improved user experience, educational integration, and industry innovations. The study investigates how animation innovations contribute to immersion, presence, and involvement in virtual reality contexts. Educational Integration studies the use of animation technology in training simulations, virtual classrooms, and skill development. Industry Innovations evaluates the impact of animation technology on various industries, highlighting developing trends and potential for innovation. This study, through a thorough analysis of the literature, gives significant insights into the varied relationship between animation technology and VR, shedding light on its importance for user engagement, educational applications, and industrial advancement. Keywords include animation, virtual reality, technology, enhanced user experience, educational integration, and industry innovations.",
+  "venue": "International Journal of Advanced Research in Computational Thinking and Data Science"
+ },
+ {
   "title": "\"Like a Nesting Doll\": Analyzing Recursion Analogies Generated by CS Students using Large Language Models",
   "date": "2024-03",
   "url": "https://arxiv.org/abs/2403.09409",
@@ -103286,6 +103528,18 @@
   ],
   "abstract": "Interaction with customers in the purchasing decision-making process has been modernized with the development of digital technologies. In traditional environment, the service providers played a key role in interacting with the customer. Still in the digital age, this role is increasingly being taken over by a virtual assistant (chatbot), a service provider based on artificial intelligence. Customers' opinions vary and depend on the content of the message they expect when interacting with the service provider and today this interaction can take place through contact with a physical person (human agent) and/or a chatbot. Desk research was conducted in order to collect secondary data needed for the creation of a theoretical overview of customer perception through interaction in the purchasing decision-making process, and a conceptual research model was defined based on this. To collect primary data, quantitative descriptive research was conducted to gain insight into customer perception resulting from the interaction between the human agent and the chatbot. The analysis of variance (ANOVA) method is used to compare the dependent variable (customer perception) between the two types of service agents, considering the independent variables. The contribution of this research is the identification of weaknesses arising from the interaction in the purchasing decision-making process, considering the two mentioned types of service providers separately. Based on the identified weaknesses, interpreted through independent variables, recommendations will be provided to improve the interaction with customers in both cases.",
   "venue": "CROSBI - Croatian Scientific Bibliography (CroRIS)"
+ },
+ {
+  "title": "Pervasive Games",
+  "date": "2024-01",
+  "url": "https://doi.org/10.1007/978-3-031-23161-2_73",
+  "category": "agentic-vr",
+  "subcategory": "theory",
+  "authors": [
+   "Kim J. L. Nevelsteen"
+  ],
+  "abstract": "",
+  "venue": "Springer eBooks"
  },
  {
   "title": "\"\\\"It patted my arm\\\": Investigating Social Touch from a Virtual Agent\"",

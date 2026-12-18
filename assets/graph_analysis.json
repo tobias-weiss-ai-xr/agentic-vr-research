@@ -3,24 +3,24 @@
   {
    "id": "agentic-vr",
    "name": "Agentic Vr",
-   "count": 3774,
+   "count": 3793,
    "trajectory": {
     "2013": 1,
     "2023": 208,
-    "2024": 922,
-    "2025": 1172,
-    "2026": 1471
+    "2024": 924,
+    "2025": 1176,
+    "2026": 1484
    },
    "momentum": {
     "id": "agentic-vr",
     "name": "Agentic Vr",
-    "total": 3774,
-    "recent": 1582,
-    "prior": 1132,
-    "growth_pct": 39.8,
-    "recent_share": 0.419,
-    "papers_per_month": 131.8,
-    "score": 81.7
+    "total": 3793,
+    "recent": 1595,
+    "prior": 1136,
+    "growth_pct": 40.4,
+    "recent_share": 0.421,
+    "papers_per_month": 132.9,
+    "score": 82.5
    }
   },
   {
@@ -192,7 +192,7 @@
   {
    "id": "application",
    "name": "Application",
-   "count": 349
+   "count": 352
   },
   {
    "id": "development",
@@ -202,17 +202,17 @@
   {
    "id": "evaluation",
    "name": "Evaluation",
-   "count": 3039
+   "count": 3040
   },
   {
    "id": "experiment",
    "name": "Experiment",
-   "count": 33
+   "count": 34
   },
   {
    "id": "method",
    "name": "Method",
-   "count": 5009
+   "count": 5016
   },
   {
    "id": "survey",
@@ -222,12 +222,12 @@
   {
    "id": "systems",
    "name": "Systems",
-   "count": 186
+   "count": 187
   },
   {
    "id": "theory",
    "name": "Theory",
-   "count": 1287
+   "count": 1293
   }
  ],
  "timeline": [
@@ -6493,6 +6493,11 @@
   ],
   [
    "2024-01",
+   "agentic-vr",
+   "theory"
+  ],
+  [
+   "2024-01",
    "dialogue",
    "method"
   ],
@@ -8564,6 +8569,11 @@
   [
    "2024-04",
    "agentic-vr",
+   "method"
+  ],
+  [
+   "2024-04",
+   "agentic-vr",
    "survey"
   ],
   [
@@ -17383,6 +17393,11 @@
   ],
   [
    "2025-01",
+   "agentic-vr",
+   "theory"
+  ],
+  [
+   "2025-01",
    "dialogue",
    "method"
   ],
@@ -25074,6 +25089,11 @@
   [
    "2025-08",
    "agentic-vr",
+   "application"
+  ],
+  [
+   "2025-08",
+   "agentic-vr",
    "development"
   ],
   [
@@ -28378,6 +28398,16 @@
   ],
   [
    "2025-10",
+   "agentic-vr",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "agentic-vr",
+   "theory"
+  ],
+  [
+   "2025-10",
    "dialogue",
    "method"
   ],
@@ -32795,6 +32825,11 @@
    "2026-01",
    "agentic-vr",
    "experiment"
+  ],
+  [
+   "2026-01",
+   "agentic-vr",
+   "method"
   ],
   [
    "2026-01",
@@ -49265,6 +49300,11 @@
    "2026-10",
    "agentic-vr",
    "experiment"
+  ],
+  [
+   "2026-10",
+   "agentic-vr",
+   "method"
   ],
   [
    "2026-10",
@@ -49690,6 +49730,11 @@
    "2026-11",
    "agentic-vr",
    "development"
+  ],
+  [
+   "2026-11",
+   "agentic-vr",
+   "evaluation"
   ],
   [
    "2026-11",
@@ -50154,6 +50199,31 @@
   [
    "2026-12",
    "agentic-vr",
+   "application"
+  ],
+  [
+   "2026-12",
+   "agentic-vr",
+   "application"
+  ],
+  [
+   "2026-12",
+   "agentic-vr",
+   "experiment"
+  ],
+  [
+   "2026-12",
+   "agentic-vr",
+   "method"
+  ],
+  [
+   "2026-12",
+   "agentic-vr",
+   "method"
+  ],
+  [
+   "2026-12",
+   "agentic-vr",
    "method"
   ],
   [
@@ -50170,6 +50240,31 @@
    "2026-12",
    "agentic-vr",
    "method"
+  ],
+  [
+   "2026-12",
+   "agentic-vr",
+   "method"
+  ],
+  [
+   "2026-12",
+   "agentic-vr",
+   "method"
+  ],
+  [
+   "2026-12",
+   "agentic-vr",
+   "systems"
+  ],
+  [
+   "2026-12",
+   "agentic-vr",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "agentic-vr",
+   "theory"
   ],
   [
    "2026-12",
@@ -50194,7 +50289,7 @@
   },
   {
    "name": "Zenodo (CERN European Organization for Nuclear Research)",
-   "papers": 134
+   "papers": 136
   },
   {
    "name": "Lecture notes in computer science",
@@ -50245,115 +50340,115 @@
    "papers": 27
   },
   {
-   "name": "Applied Sciences",
-   "papers": 25
+   "name": "Lecture notes in networks and systems",
+   "papers": 26
   }
  ],
  "keyword_bursts": [
   {
    "keyword": "presence",
-   "recent": 336,
-   "total": 684,
+   "recent": 338,
+   "total": 689,
    "burst_score": 1.28,
-   "recent_share": 0.0877
+   "recent_share": 0.0879
   },
   {
    "keyword": "immersion",
-   "recent": 287,
-   "total": 587,
-   "burst_score": 1.28,
-   "recent_share": 0.0749
+   "recent": 289,
+   "total": 591,
+   "burst_score": 1.27,
+   "recent_share": 0.0752
   },
   {
    "keyword": "spatial",
-   "recent": 613,
-   "total": 1298,
+   "recent": 618,
+   "total": 1305,
    "burst_score": 1.23,
-   "recent_share": 0.16
+   "recent_share": 0.1608
   },
   {
    "keyword": "embodied",
-   "recent": 649,
-   "total": 1429,
+   "recent": 650,
+   "total": 1430,
    "burst_score": 1.18,
-   "recent_share": 0.1694
+   "recent_share": 0.1691
   },
   {
    "keyword": "simulation",
-   "recent": 738,
-   "total": 1685,
+   "recent": 742,
+   "total": 1690,
    "burst_score": 1.14,
-   "recent_share": 0.1926
-  },
-  {
-   "keyword": "agent",
-   "recent": 1771,
-   "total": 4191,
-   "burst_score": 1.1,
-   "recent_share": 0.4623
+   "recent_share": 0.193
   },
   {
    "keyword": "computing",
-   "recent": 184,
-   "total": 435,
+   "recent": 187,
+   "total": 438,
+   "burst_score": 1.11,
+   "recent_share": 0.0486
+  },
+  {
+   "keyword": "agent",
+   "recent": 1778,
+   "total": 4198,
    "burst_score": 1.1,
-   "recent_share": 0.048
+   "recent_share": 0.4625
   },
   {
    "keyword": "augmented",
-   "recent": 543,
-   "total": 1315,
+   "recent": 547,
+   "total": 1320,
    "burst_score": 1.08,
-   "recent_share": 0.1417
+   "recent_share": 0.1423
   },
   {
    "keyword": "mixed",
-   "recent": 260,
-   "total": 633,
-   "burst_score": 1.07,
-   "recent_share": 0.0679
+   "recent": 264,
+   "total": 638,
+   "burst_score": 1.08,
+   "recent_share": 0.0687
   },
   {
    "keyword": "training",
-   "recent": 757,
-   "total": 1869,
+   "recent": 764,
+   "total": 1878,
    "burst_score": 1.06,
-   "recent_share": 0.1976
+   "recent_share": 0.1988
   },
   {
    "keyword": "environment",
-   "recent": 1348,
-   "total": 3385,
+   "recent": 1353,
+   "total": 3393,
    "burst_score": 1.04,
-   "recent_share": 0.3519
+   "recent_share": 0.352
   },
   {
    "keyword": "interaction",
-   "recent": 1127,
-   "total": 2889,
+   "recent": 1132,
+   "total": 2897,
    "burst_score": 1.02,
-   "recent_share": 0.2942
+   "recent_share": 0.2945
   },
   {
    "keyword": "reality",
-   "recent": 1282,
-   "total": 3337,
-   "burst_score": 1.0,
-   "recent_share": 0.3346
+   "recent": 1295,
+   "total": 3355,
+   "burst_score": 1.01,
+   "recent_share": 0.3369
   },
   {
    "keyword": "virtual",
-   "recent": 1417,
-   "total": 3736,
+   "recent": 1427,
+   "total": 3750,
    "burst_score": 0.99,
-   "recent_share": 0.3699
+   "recent_share": 0.3712
   },
   {
    "keyword": "human",
-   "recent": 1133,
-   "total": 3292,
+   "recent": 1138,
+   "total": 3298,
    "burst_score": 0.9,
-   "recent_share": 0.2957
+   "recent_share": 0.296
   }
  ]
 }
