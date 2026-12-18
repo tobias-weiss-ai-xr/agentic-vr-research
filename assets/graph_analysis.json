@@ -3,24 +3,24 @@
   {
    "id": "agentic-vr",
    "name": "Agentic Vr",
-   "count": 3793,
+   "count": 3792,
    "trajectory": {
     "2013": 1,
     "2023": 208,
     "2024": 924,
     "2025": 1176,
-    "2026": 1484
+    "2026": 1483
    },
    "momentum": {
     "id": "agentic-vr",
     "name": "Agentic Vr",
-    "total": 3793,
-    "recent": 1595,
+    "total": 3792,
+    "recent": 1594,
     "prior": 1136,
-    "growth_pct": 40.4,
-    "recent_share": 0.421,
-    "papers_per_month": 132.9,
-    "score": 82.5
+    "growth_pct": 40.3,
+    "recent_share": 0.42,
+    "papers_per_month": 132.8,
+    "score": 82.3
    }
   },
   {
@@ -227,7 +227,7 @@
   {
    "id": "theory",
    "name": "Theory",
-   "count": 1293
+   "count": 1292
   }
  ],
  "timeline": [
@@ -50275,11 +50275,6 @@
    "2026-12",
    "agentic-vr",
    "theory"
-  ],
-  [
-   "2026-12",
-   "agentic-vr",
-   "theory"
   ]
  ],
  "venues": [
@@ -50350,7 +50345,7 @@
    "recent": 338,
    "total": 689,
    "burst_score": 1.28,
-   "recent_share": 0.0879
+   "recent_share": 0.088
   },
   {
    "keyword": "immersion",
@@ -50375,24 +50370,24 @@
   },
   {
    "keyword": "simulation",
-   "recent": 742,
-   "total": 1690,
+   "recent": 741,
+   "total": 1689,
    "burst_score": 1.14,
-   "recent_share": 0.193
+   "recent_share": 0.1928
   },
   {
    "keyword": "computing",
    "recent": 187,
    "total": 438,
    "burst_score": 1.11,
-   "recent_share": 0.0486
+   "recent_share": 0.0487
   },
   {
    "keyword": "agent",
    "recent": 1778,
    "total": 4198,
    "burst_score": 1.1,
-   "recent_share": 0.4625
+   "recent_share": 0.4627
   },
   {
    "keyword": "augmented",
@@ -50410,45 +50405,45 @@
   },
   {
    "keyword": "training",
-   "recent": 764,
-   "total": 1878,
+   "recent": 763,
+   "total": 1877,
    "burst_score": 1.06,
-   "recent_share": 0.1988
+   "recent_share": 0.1985
   },
   {
    "keyword": "environment",
    "recent": 1353,
    "total": 3393,
    "burst_score": 1.04,
-   "recent_share": 0.352
+   "recent_share": 0.3521
   },
   {
    "keyword": "interaction",
-   "recent": 1132,
-   "total": 2897,
+   "recent": 1131,
+   "total": 2896,
    "burst_score": 1.02,
-   "recent_share": 0.2945
+   "recent_share": 0.2943
   },
   {
    "keyword": "reality",
-   "recent": 1295,
-   "total": 3355,
-   "burst_score": 1.01,
-   "recent_share": 0.3369
+   "recent": 1294,
+   "total": 3354,
+   "burst_score": 1.0,
+   "recent_share": 0.3367
   },
   {
    "keyword": "virtual",
-   "recent": 1427,
-   "total": 3750,
+   "recent": 1426,
+   "total": 3749,
    "burst_score": 0.99,
-   "recent_share": 0.3712
+   "recent_share": 0.3711
   },
   {
    "keyword": "human",
    "recent": 1138,
    "total": 3298,
    "burst_score": 0.9,
-   "recent_share": 0.296
+   "recent_share": 0.2961
   }
  ]
 }
