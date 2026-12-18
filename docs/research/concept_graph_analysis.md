@@ -1,20 +1,20 @@
 # Concept Graph Analysis
 
-**Generated:** 29 nodes, 160 edges, 1 components, 1 communities (modularity -870.526). Edges = co-occurrence.
+**Generated:** 29 nodes, 161 edges, 1 components, 1 communities (modularity -864.974). Edges = co-occurrence.
 
 ## Top hubs (by PageRank)
 
-- **framework** — PR 0.2124, degree 24, df 2192
-- **Agentic Vr** — PR 0.1887, degree 19, df 3774
-- **Planning** — PR 0.0797, degree 11, df 2959
-- **benchmark** — PR 0.0540, degree 15, df 506
-- **dataset** — PR 0.0475, degree 18, df 381
-- **qualitative** — PR 0.0458, degree 20, df 226
-- **Perception** — PR 0.0440, degree 13, df 1404
-- **quantitative** — PR 0.0423, degree 21, df 190
-- **survey** — PR 0.0347, degree 15, df 267
-- **systematic review** — PR 0.0282, degree 18, df 144
-- **experiment** — PR 0.0265, degree 16, df 177
+- **framework** — PR 0.2118, degree 24, df 2193
+- **Agentic Vr** — PR 0.1890, degree 19, df 3793
+- **Planning** — PR 0.0795, degree 11, df 2959
+- **benchmark** — PR 0.0540, degree 15, df 507
+- **dataset** — PR 0.0474, degree 18, df 381
+- **qualitative** — PR 0.0457, degree 20, df 227
+- **Perception** — PR 0.0439, degree 13, df 1404
+- **quantitative** — PR 0.0423, degree 21, df 191
+- **survey** — PR 0.0346, degree 15, df 267
+- **systematic review** — PR 0.0285, degree 18, df 146
+- **experiment** — PR 0.0271, degree 17, df 180
 - **Navigation** — PR 0.0236, degree 8, df 727
 
 ## Bridge nodes (high betweenness — connect clusters)
@@ -25,8 +25,8 @@
 - qualitative
 - systematic review
 - dataset
-- case study
 - experiment
+- case study
 - benchmark
 - interview
 
@@ -35,10 +35,10 @@
 - Agentic Vr ↔ peer review (weight 6, EB 25.0)
 - framework ↔ research gap (weight 4, EB 9.0833)
 - framework ↔ triangulation (weight 4, EB 8.25)
-- framework ↔ Dialogue (weight 16, EB 7.4667)
+- framework ↔ Dialogue (weight 16, EB 7.3)
 - Agentic Vr ↔ research gap (weight 10, EB 6.9167)
 - framework ↔ open access (weight 3, EB 6.2333)
-- framework ↔ Navigation (weight 142, EB 5.9857)
+- framework ↔ Navigation (weight 142, EB 5.819)
 - quantitative ↔ triangulation (weight 3, EB 5.75)
 - Agentic Vr ↔ triangulation (weight 9, EB 5.75)
 - systematic review ↔ research gap (weight 2, EB 5.5833)

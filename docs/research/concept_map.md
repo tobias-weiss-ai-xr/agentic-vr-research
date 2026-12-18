@@ -1,32 +1,32 @@
 # Concept Map — Knowledge Graph of the Corpus
 
-**Generated:** 29 concepts, 160 relationships from 9991 papers. Edges = co-occurrence (shared papers).
+**Generated:** 29 concepts, 161 relationships from 10010 papers. Edges = co-occurrence (shared papers).
 
 ## Top concepts
 
 | Concept | Kind | Papers |
 |----------|------|--------|
-| Agentic Vr | taxonomy | 3774 |
+| Agentic Vr | taxonomy | 3793 |
 | Planning | taxonomy | 2959 |
-| framework | curated | 2192 |
+| framework | curated | 2193 |
 | Perception | taxonomy | 1404 |
 | Navigation | taxonomy | 727 |
 | Generative | taxonomy | 637 |
-| benchmark | curated | 506 |
+| benchmark | curated | 507 |
 | dataset | curated | 381 |
 | Social | taxonomy | 351 |
 | survey | curated | 267 |
-| qualitative | curated | 226 |
-| quantitative | curated | 190 |
-| experiment | curated | 177 |
-| systematic review | curated | 144 |
+| qualitative | curated | 227 |
+| quantitative | curated | 191 |
+| experiment | curated | 180 |
+| systematic review | curated | 146 |
 | Dialogue | taxonomy | 139 |
 | case study | curated | 126 |
-| literature review | curated | 115 |
+| literature review | curated | 116 |
 | taxonomy | curated | 61 |
 | interview | curated | 55 |
 | reproducibility | curated | 33 |
-| mixed methods | curated | 21 |
+| mixed methods | curated | 22 |
 | research gap | curated | 12 |
 | open access | curated | 11 |
 | triangulation | curated | 10 |
@@ -40,14 +40,14 @@
 
 ### Agentic Vr
 
-- framework — 864 shared paper(s)
-- qualitative — 209 shared paper(s)
-- quantitative — 161 shared paper(s)
-- experiment — 161 shared paper(s)
+- framework — 865 shared paper(s)
+- qualitative — 210 shared paper(s)
+- experiment — 164 shared paper(s)
+- quantitative — 162 shared paper(s)
 - dataset — 154 shared paper(s)
 - survey — 139 shared paper(s)
-- systematic review — 126 shared paper(s)
-- literature review — 107 shared paper(s)
+- systematic review — 128 shared paper(s)
+- literature review — 108 shared paper(s)
 
 ### Planning
 
@@ -62,7 +62,7 @@
 
 ### framework
 
-- Agentic Vr — 864 shared paper(s)
+- Agentic Vr — 865 shared paper(s)
 - Planning — 633 shared paper(s)
 - Perception — 334 shared paper(s)
 - Navigation — 142 shared paper(s)
@@ -109,7 +109,7 @@
 - Planning — 233 shared paper(s)
 - framework — 105 shared paper(s)
 - Perception — 81 shared paper(s)
-- Agentic Vr — 65 shared paper(s)
+- Agentic Vr — 66 shared paper(s)
 - Navigation — 63 shared paper(s)
 - dataset — 62 shared paper(s)
 - Generative — 48 shared paper(s)
@@ -150,8 +150,8 @@
 
 ### qualitative
 
-- Agentic Vr — 209 shared paper(s)
-- quantitative — 91 shared paper(s)
+- Agentic Vr — 210 shared paper(s)
+- quantitative — 92 shared paper(s)
 - framework — 65 shared paper(s)
 - systematic review — 20 shared paper(s)
 - case study — 15 shared paper(s)
@@ -161,8 +161,8 @@
 
 ### quantitative
 
-- Agentic Vr — 161 shared paper(s)
-- qualitative — 91 shared paper(s)
+- Agentic Vr — 162 shared paper(s)
+- qualitative — 92 shared paper(s)
 - framework — 67 shared paper(s)
 - survey — 20 shared paper(s)
 - systematic review — 15 shared paper(s)
@@ -172,25 +172,25 @@
 
 ### experiment
 
-- Agentic Vr — 161 shared paper(s)
+- Agentic Vr — 164 shared paper(s)
 - framework — 31 shared paper(s)
 - quantitative — 13 shared paper(s)
 - survey — 11 shared paper(s)
 - qualitative — 10 shared paper(s)
 - dataset — 9 shared paper(s)
+- systematic review — 7 shared paper(s)
 - interview — 6 shared paper(s)
-- systematic review — 6 shared paper(s)
 
 ### systematic review
 
-- Agentic Vr — 126 shared paper(s)
+- Agentic Vr — 128 shared paper(s)
 - framework — 42 shared paper(s)
 - literature review — 22 shared paper(s)
 - qualitative — 20 shared paper(s)
 - quantitative — 15 shared paper(s)
+- mixed methods — 8 shared paper(s)
 - survey — 8 shared paper(s)
-- mixed methods — 7 shared paper(s)
-- experiment — 6 shared paper(s)
+- experiment — 7 shared paper(s)
 
 ### Dialogue
 
@@ -214,7 +214,7 @@
 
 ### literature review
 
-- Agentic Vr — 107 shared paper(s)
+- Agentic Vr — 108 shared paper(s)
 - framework — 31 shared paper(s)
 - systematic review — 22 shared paper(s)
 - qualitative — 13 shared paper(s)
@@ -258,13 +258,14 @@
 
 ### mixed methods
 
-- Agentic Vr — 20 shared paper(s)
+- Agentic Vr — 21 shared paper(s)
+- systematic review — 8 shared paper(s)
 - qualitative — 8 shared paper(s)
-- systematic review — 7 shared paper(s)
 - framework — 6 shared paper(s)
 - quantitative — 4 shared paper(s)
 - literature review — 2 shared paper(s)
 - interview — 2 shared paper(s)
+- experiment — 2 shared paper(s)
 
 ### research gap
 

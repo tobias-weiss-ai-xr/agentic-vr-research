@@ -4,7 +4,7 @@
       "id": 0,
       "term": "Agentic Vr",
       "kind": "taxonomy",
-      "df": 3774
+      "df": 3793
     },
     {
       "id": 1,
@@ -16,7 +16,7 @@
       "id": 2,
       "term": "framework",
       "kind": "curated",
-      "df": 2192
+      "df": 2193
     },
     {
       "id": 3,
@@ -40,7 +40,7 @@
       "id": 6,
       "term": "benchmark",
       "kind": "curated",
-      "df": 506
+      "df": 507
     },
     {
       "id": 7,
@@ -64,25 +64,25 @@
       "id": 10,
       "term": "qualitative",
       "kind": "curated",
-      "df": 226
+      "df": 227
     },
     {
       "id": 11,
       "term": "quantitative",
       "kind": "curated",
-      "df": 190
+      "df": 191
     },
     {
       "id": 12,
       "term": "experiment",
       "kind": "curated",
-      "df": 177
+      "df": 180
     },
     {
       "id": 13,
       "term": "systematic review",
       "kind": "curated",
-      "df": 144
+      "df": 146
     },
     {
       "id": 14,
@@ -100,7 +100,7 @@
       "id": 16,
       "term": "literature review",
       "kind": "curated",
-      "df": 115
+      "df": 116
     },
     {
       "id": 17,
@@ -124,7 +124,7 @@
       "id": 20,
       "term": "mixed methods",
       "kind": "curated",
-      "df": 21
+      "df": 22
     },
     {
       "id": 21,
@@ -179,7 +179,7 @@
     {
       "source": 0,
       "target": 2,
-      "weight": 864
+      "weight": 865
     },
     {
       "source": 0,
@@ -199,7 +199,7 @@
     {
       "source": 0,
       "target": 10,
-      "weight": 209
+      "weight": 210
     },
     {
       "source": 2,
@@ -209,7 +209,7 @@
     {
       "source": 0,
       "target": 16,
-      "weight": 107
+      "weight": 108
     },
     {
       "source": 10,
@@ -224,7 +224,7 @@
     {
       "source": 0,
       "target": 11,
-      "weight": 161
+      "weight": 162
     },
     {
       "source": 0,
@@ -234,7 +234,7 @@
     {
       "source": 0,
       "target": 12,
-      "weight": 161
+      "weight": 164
     },
     {
       "source": 9,
@@ -269,7 +269,7 @@
     {
       "source": 0,
       "target": 13,
-      "weight": 126
+      "weight": 128
     },
     {
       "source": 2,
@@ -279,7 +279,7 @@
     {
       "source": 10,
       "target": 11,
-      "weight": 91
+      "weight": 92
     },
     {
       "source": 11,
@@ -289,7 +289,7 @@
     {
       "source": 0,
       "target": 20,
-      "weight": 20
+      "weight": 21
     },
     {
       "source": 2,
@@ -309,12 +309,12 @@
     {
       "source": 13,
       "target": 20,
-      "weight": 7
+      "weight": 8
     },
     {
       "source": 0,
       "target": 6,
-      "weight": 65
+      "weight": 66
     },
     {
       "source": 2,
@@ -429,7 +429,7 @@
     {
       "source": 12,
       "target": 13,
-      "weight": 6
+      "weight": 7
     },
     {
       "source": 12,
@@ -605,6 +605,11 @@
       "source": 11,
       "target": 20,
       "weight": 4
+    },
+    {
+      "source": 12,
+      "target": 20,
+      "weight": 2
     },
     {
       "source": 18,
@@ -979,7 +984,7 @@
   ],
   "stats": {
     "concepts": 29,
-    "edges": 160,
-    "papers": 9991
+    "edges": 161,
+    "papers": 10010
   }
 }
