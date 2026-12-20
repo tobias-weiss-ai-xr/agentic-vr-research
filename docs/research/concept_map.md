@@ -1,25 +1,25 @@
 # Concept Map — Knowledge Graph of the Corpus
 
-**Generated:** 29 concepts, 161 relationships from 10010 papers. Edges = co-occurrence (shared papers).
+**Generated:** 29 concepts, 161 relationships from 10015 papers. Edges = co-occurrence (shared papers).
 
 ## Top concepts
 
 | Concept | Kind | Papers |
 |----------|------|--------|
-| Agentic Vr | taxonomy | 3793 |
+| Agentic Vr | taxonomy | 3798 |
 | Planning | taxonomy | 2959 |
-| framework | curated | 2193 |
+| framework | curated | 2196 |
 | Perception | taxonomy | 1404 |
 | Navigation | taxonomy | 727 |
 | Generative | taxonomy | 637 |
 | benchmark | curated | 507 |
 | dataset | curated | 381 |
 | Social | taxonomy | 351 |
-| survey | curated | 267 |
+| survey | curated | 268 |
 | qualitative | curated | 227 |
 | quantitative | curated | 191 |
 | experiment | curated | 180 |
-| systematic review | curated | 146 |
+| systematic review | curated | 147 |
 | Dialogue | taxonomy | 139 |
 | case study | curated | 126 |
 | literature review | curated | 116 |
@@ -40,13 +40,13 @@
 
 ### Agentic Vr
 
-- framework — 865 shared paper(s)
+- framework — 868 shared paper(s)
 - qualitative — 210 shared paper(s)
 - experiment — 164 shared paper(s)
 - quantitative — 162 shared paper(s)
 - dataset — 154 shared paper(s)
-- survey — 139 shared paper(s)
-- systematic review — 128 shared paper(s)
+- survey — 140 shared paper(s)
+- systematic review — 129 shared paper(s)
 - literature review — 108 shared paper(s)
 
 ### Planning
@@ -62,7 +62,7 @@
 
 ### framework
 
-- Agentic Vr — 865 shared paper(s)
+- Agentic Vr — 868 shared paper(s)
 - Planning — 633 shared paper(s)
 - Perception — 334 shared paper(s)
 - Navigation — 142 shared paper(s)
@@ -139,7 +139,7 @@
 
 ### survey
 
-- Agentic Vr — 139 shared paper(s)
+- Agentic Vr — 140 shared paper(s)
 - Planning — 50 shared paper(s)
 - framework — 42 shared paper(s)
 - Perception — 42 shared paper(s)
@@ -183,7 +183,7 @@
 
 ### systematic review
 
-- Agentic Vr — 128 shared paper(s)
+- Agentic Vr — 129 shared paper(s)
 - framework — 42 shared paper(s)
 - literature review — 22 shared paper(s)
 - qualitative — 20 shared paper(s)

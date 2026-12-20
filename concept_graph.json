@@ -4,7 +4,7 @@
       "id": 0,
       "term": "Agentic Vr",
       "kind": "taxonomy",
-      "df": 3793
+      "df": 3798
     },
     {
       "id": 1,
@@ -16,7 +16,7 @@
       "id": 2,
       "term": "framework",
       "kind": "curated",
-      "df": 2193
+      "df": 2196
     },
     {
       "id": 3,
@@ -58,7 +58,7 @@
       "id": 9,
       "term": "survey",
       "kind": "curated",
-      "df": 267
+      "df": 268
     },
     {
       "id": 10,
@@ -82,7 +82,7 @@
       "id": 13,
       "term": "systematic review",
       "kind": "curated",
-      "df": 146
+      "df": 147
     },
     {
       "id": 14,
@@ -179,7 +179,7 @@
     {
       "source": 0,
       "target": 2,
-      "weight": 865
+      "weight": 868
     },
     {
       "source": 0,
@@ -229,7 +229,7 @@
     {
       "source": 0,
       "target": 9,
-      "weight": 139
+      "weight": 140
     },
     {
       "source": 0,
@@ -269,7 +269,7 @@
     {
       "source": 0,
       "target": 13,
-      "weight": 128
+      "weight": 129
     },
     {
       "source": 2,
@@ -985,6 +985,6 @@
   "stats": {
     "concepts": 29,
     "edges": 161,
-    "papers": 10010
+    "papers": 10015
   }
 }
