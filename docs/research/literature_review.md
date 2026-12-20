@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-18  
-**Corpus:** 10,009 papers across 7 categories
+**Generated:** 2026-12-20  
+**Corpus:** 10,015 papers across 7 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,7 +11,7 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Agentic Vr | 3792 |
+| 1 | Agentic Vr | 3798 |
 | 2 | Planning | 2959 |
 | 3 | Perception | 1404 |
 | 4 | Navigation | 727 |
@@ -20,7 +20,7 @@
 | 7 | Dialogue | 139 |
 
 **Time span:** 1993–2026 (median year 2015)
-**Dominant aspects:** Method (5016), Evaluation (3040), Theory (1292)
+**Dominant aspects:** Method (5018), Evaluation (3040), Theory (1295)
 
 ---
 
@@ -28,7 +28,7 @@
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
-| Agentic Vr | 3792 | 1594 | 1136 | +40% | 42% | 132.8 |
+| Agentic Vr | 3798 | 1600 | 1136 | +41% | 42% | 133.3 |
 | Generative | 637 | 231 | 185 | +25% | 36% | 19.2 |
 | Perception | 1404 | 519 | 456 | +14% | 37% | 43.2 |
 | Planning | 2959 | 1091 | 958 | +14% | 37% | 90.9 |
@@ -47,7 +47,7 @@
 | `agentic-vr/survey` | 50 |
 | `agentic-vr/evaluation` | 81 |
 | `dialogue/method` | 139 |
-| `agentic-vr/systems` | 187 |
+| `agentic-vr/systems` | 188 |
 | `social/method` | 351 |
 | `agentic-vr/application` | 352 |
 
@@ -58,7 +58,7 @@
 
 ### Agentic Vr (`agentic-vr`)
 
-**Corpus size:** 3792 papers
+**Corpus size:** 3798 papers
 
 **Recent papers:**
 

@@ -255,6 +255,72 @@
   "venue": "Malaysian Online Journal of Educational Technology"
  },
  {
+  "title": "Metaverse in the AI Era: Adoption Patterns among Romanian Millennials and Gen Z",
+  "date": "2026-12",
+  "url": "https://doi.org/10.24818/18423264/60.4.26.17",
+  "category": "agentic-vr",
+  "subcategory": "theory",
+  "authors": [
+   "C\u0103t\u0103lina Chinie",
+   "Marian Oancea",
+   "Alexandru Nazare"
+  ],
+  "abstract": "In recent years, the metaverse has been positioned as a transformative digital environment, yet its relevance is increasingly questioned following unmet expectations and the rising interest in artificial intelligence. The paper investigates how metaverse adoption has evolved among Romanian Millennials and Generation Z in a post-pandemic, AI-intensive context. Drawing on a 2025 non-probability online panel survey (N = 768), the study measures metaverse familiarity, usage intensity, access to immersive devices (ownership or regular access) and purchase intentions, as well as engagement with proto-metaverse applications such as RPGs and social VR platforms. Reported time and money spent in RPG/VR/AR applications (3.3 hours per week and about 110 RON per month) are higher than in our 2022 study, although the two surveys are not strictly comparable, while only about one third of respondents report regular use of metaverse environments beyond gaming and socialising. After controlling for digital skills and gaming intensity, Generation Z reports higher conceptual familiarity (2.31 vs 2.11 on a 1-5 scale; adjusted b = 0.26) and is more likely to plan the purchase of an immersive device (49.7% vs 40.2%; adjusted OR = 1.62), whereas Millennials spend more time in these applications (3.6 vs 3.0 hours per week; adjusted OR for Gen Z = 0.74), although this last difference does not hold in the robustness check. Spending and access to immersive devices do not differ by cohort. The two generations thus differ in the form rather than the level of engagement, and the fact that AI avatars and agents are the metaverse-related concept respondents know best points to convergence with artificial intelligence rather than displacement.",
+  "venue": "ECONOMIC COMPUTATION AND ECONOMIC CYBERNETICS STUDIES AND RESEARCH"
+ },
+ {
+  "title": "Self-Similarity in Immersive Human-Virtual Agent Interaction: A Systematic Review",
+  "date": "2026-12",
+  "url": "https://doi.org/10.1145/3875009",
+  "category": "agentic-vr",
+  "subcategory": "systems",
+  "authors": [
+   "Siqi Guo",
+   "Fu\u2010Chia Yang",
+   "Dixuan Cui"
+  ],
+  "abstract": "Self-similar virtual agents, those that closely resemble specific individuals, such as the user, are gaining popularity due to advances in affordable 3D avatar modeling and voice cloning technologies. Prior research suggests that people tend to respond more favorably to agents who resemble them, reflecting the well-established similarity-attraction effect. Emerging evidence indicates that familiar visual or vocal features can enhance user trust, engagement, and presence. However, research remains fragmented across key dimensions of self-similarity, including appearance, voice, motion, and personality. In this systematic review, we explored previously conducted studies to clarify how each dimension of self-similarity influences user perception and performance outcomes. Following the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) pipeline, we retrieved 2,510 records from multiple databases and identified 30 peer-reviewed papers for in-depth review. These studies examined how self-similarity influences user experiences, including trust, likability, rapport, and task performance. Our analysis reveals consistent benefits of moderate visual similarity while also highlighting underexplored areas, such as voice matching and multimodal similarity. We also identify key research gaps, including the potential for uncanny valley effects at extreme similarity levels and the limited availability of longitudinal studies. Finally, we outline the practical implications and future opportunities for deploying self-similar virtual agents in education, healthcare, and beyond.",
+  "venue": "ACM Computing Surveys"
+ },
+ {
+  "title": "Augmenting Ideation: A Mixed Reality Framework for Dynamic Mind Mapping and Content Generation",
+  "date": "2026-12",
+  "url": "https://doi.org/10.7264/mcfh9324",
+  "category": "agentic-vr",
+  "subcategory": "method",
+  "authors": [
+   "Ashish Kumar"
+  ],
+  "abstract": "Ideation and brainstorming are inherently non-linear cognitive processes. Traditional mind-mapping techniques, whether paper-based or implemented through two-dimensional digital interfaces, often fail to adequately represent the spatial and associative nature of human thought. While such tools are effective for basic organization, they impose limitations through fixed perspectives, constrained canvases, and text-centric interaction. Recent advancements in mixed reality (MR) and spatial computing enable the embedding of digital information directly into the user\u2019s physical environment. This extended abstract introduces Mind Bubble, a mixed-reality ideation framework that transforms mind mapping into an immersive spatial experience. The system leverages hand tracking, voice input, and generative artificial intelligence to support dynamic idea generation, manipulation, and visualization. The primary objective is to explore how spatialized mind mapping enhances cognitive offloading, recall, and workflow efficiency during complex planning tasks such as website development and system architecture design.",
+  "venue": ""
+ },
+ {
+  "title": "Shared Virtual Pasts: Investigating Peer-to-Peer Discourse in Multi-User Augmented Reality History Simulations with AI Facilitators",
+  "date": "2026-12",
+  "url": "https://doi.org/10.5281/zenodo.25378575",
+  "category": "agentic-vr",
+  "subcategory": "method",
+  "authors": [
+   "Lee Bih Ni"
+  ],
+  "abstract": "This study investigated peer-to-peer discourse in multi-user augmented reality (AR) history simulations supported by artificial intelligence (AI) facilitators. It examined how collaborative virtual historical environments influence students' historical understanding, peer interaction, evidence-based reasoning, and engagement in history learning. The study involved 120 secondary school students participating in collaborative AR historical simulations facilitated by an AI conversational agent. Data were examined using descriptive statistics, comparative analysis, and thematic analysis of students' interactions and discussion transcripts. The findings indicated improvements in students' collaborative engagement, historical interpretation, chronological understanding, and evidence-based discussions following participation in the learning activities. Peer-to-peer discourse demonstrated the importance of questioning, exchanging historical perspectives, negotiating interpretations, and jointly constructing historical knowledge. AI facilitators appeared particularly useful in encouraging participation, providing contextual prompts, and maintaining discussion focus without replacing students' independent reasoning. The study highlights the educational potential of integrating multi-user AR environments and AI facilitation into history education. It contributes to discussions on technology-enhanced historical inquiry by proposing an interactive learning framework that connects immersive historical experiences with collaborative discourse and critical historical thinking.",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+ },
+ {
+  "title": "AI\u2013VR Hybrid Training for Customer Service Excellence",
+  "date": "2026-12",
+  "url": "https://doi.org/10.21872/annual2026_16479",
+  "category": "agentic-vr",
+  "subcategory": "theory",
+  "authors": [
+   "Hirsh Vardhan Kedia",
+   "Hailey Tamara",
+   "Jill Speece"
+  ],
+  "abstract": "Customer service is a key driver of business success, shaping client relationships, communication effectiveness, reputation, customer satisfaction, and revenue growth. To help organizations achieve consistency and quality in these interactions, frameworks such as SERVQUAL and AIDET provide structured methods for evaluating and improving service performance. This research seeks to validate these types of frameworks by utilizing artificial intelligence (AI) and virtual reality (VR) in a hybrid training program, combining in-person training with digitally immersive simulations. Within the simulation scenarios, AI evaluates both verbal and nonverbal interactions using customized performance criteria focused on AIDET communication, situational de-escalation, and mistake reconciliation. VR enables employees to engage in lifelike customer interactions, capturing body language and behavioral responses while avoiding the potential risks of live-customer training. These tools generate quantifiable feedback to measure progress and pinpoint specific areas for improvement. To ensure the program\u2019s real-world applicability, the research partners with local businesses to assess the training model. Participating local businesses provide baseline customer service data, establishing benchmarks for comparison. After training, follow-up data is collected and analyzed to assess performance gains and overall program effectiveness. By validating established frameworks through concrete data, this study can demonstrate how AI and VR can enhance the consistency, accessibility, and impact of customer service training. This presentation will share findings on the effectiveness of integrating AI and VR in customer service training and the results of the validation study.",
+  "venue": "IISE Annual Conference & Expo"
+ },
+ {
   "title": "Perceived Agency During Agent-Avatar Control Transitions in Virtual Reality",
   "date": "2026-11",
   "url": "https://arxiv.org/abs/2611.12529",
@@ -44572,6 +44638,18 @@
   ],
   "abstract": "The integration of Generative AI into virtual reality (VR) training environments presents a transformative opportunity for procedural skill development across a wide range of domains, including engineering, science, and medicine. This work explores a methodology that leverages large language models (LLMs) to automatically assess learner performance and provide formative feedback during VR-based procedural simulations. By analyzing user actions within the virtual environment, the system identifies deviations from correct procedure and generates real-time feedback to support skill acquisition and adaptive learning. We demonstrate the methodology through cervical spine surgery training, presenting how the system assesses and gives feedback to learners\u2019 actions in VR procedural training. While the work is situated in a surgical context, the underlying approach is designed to be domain-agnostic, enabling adoption across various procedural training scenarios. An exploratory user study reveals that while the feedback provided by LLM is effective for assessment, introducing actionable items and including domain-specific terms can further reduce the gap between LLM-generated feedback and feedback given by a domain expert.",
   "venue": "IEEE International Conference on Teaching, Assessment, and Learning for Engineering"
+ },
+ {
+  "title": "Design of a Tennis Tactical Simulation Teaching Framework Based on VR Technology",
+  "date": "2025-12",
+  "url": "https://dl.acm.org/doi/10.1145/3796028.3796077",
+  "category": "agentic-vr",
+  "subcategory": "theory",
+  "authors": [
+   "JIAO Xiaochen"
+  ],
+  "abstract": "Conventional methods for teaching tennis tactics are often hampered by three primary obstacles: limited access to physical facilities, a shortage of advanced practice partners, and the inherently subjective feedback from coaches. These challenges hinder the delivery of repeatable, quantifiable, and deeply immersive tactical training. To address these issues, this paper proposes an innovative framework for tennis tactical simulation teaching that leverages Virtual Reality (VR) technology. This framework systematically integrates immersive VR environments, high-fidelity physics engines, artificially intelligent opponents trained with Reinforcement Learning (RL), and multimodal, data-driven feedback mechanisms. Its core innovation is the creation of a highly controllable and customizable \u201cvirtual tactical laboratory,\u201d where trainees can engage in unlimited tactical drills against AI opponents that emulate diverse playing styles\u2014such as baseline defenders and aggressive net-rushers\u2014across various match scenarios like break points. The system collects multi-dimensional trainee data, including positioning, shot selection, and movement trajectories, in real time, enabling intuitive visual analysis and immediate performance feedback through 3D visualization. This paper elaborates on the framework's layered architecture and provides a detailed analysis of the design principles and implementation pathways for its four core subsystems: the Environment, AI Behavior, Physics Simulation, and Human-Computer Interaction modules. Furthermore, it explores the framework's potential applications and innovative value in personalized coaching, tactical rehearsal for elite athletes, and tennis science popularization. This research offers an advanced theoretical model and a practical engineering reference for the digital and intelligent transformation of sports education.",
+  "venue": "International Conference on Sports Technology and Performance Analysis (ICSTPA)"
  },
  {
   "title": "10 Open Challenges Steering the Future of Vision-Language-Action Models",
