@@ -157651,20 +157651,6 @@
       "venue": "International Conference on Movement and Computing (MOCO)"
     },
     {
-      "title": "AI–VR Hybrid Training for Customer Service Excellence",
-      "date": "2026-12",
-      "url": "https://doi.org/10.21872/annual2026_16479",
-      "category": "agentic-vr",
-      "subcategory": "theory",
-      "authors": [
-        "Hirsh Vardhan Kedia",
-        "Hailey Tamara",
-        "Jill Speece"
-      ],
-      "abstract": "Customer service is a key driver of business success, shaping client relationships, communication effectiveness, reputation, customer satisfaction, and revenue growth. To help organizations achieve consistency and quality in these interactions, frameworks such as SERVQUAL and AIDET provide structured methods for evaluating and improving service performance. This research seeks to validate these types of frameworks by utilizing artificial intelligence (AI) and virtual reality (VR) in a hybrid training program, combining in-person training with digitally immersive simulations. Within the simulation scenarios, AI evaluates both verbal and nonverbal interactions using customized performance criteria focused on AIDET communication, situational de-escalation, and mistake reconciliation. VR enables employees to engage in lifelike customer interactions, capturing body language and behavioral responses while avoiding the potential risks of live-customer training. These tools generate quantifiable feedback to measure progress and pinpoint specific areas for improvement. To ensure the program’s real-world applicability, the research partners with local businesses to assess the training model. Participating local businesses provide baseline customer service data, establishing benchmarks for comparison. After training, follow-up data is collected and analyzed to assess performance gains and overall program effectiveness. By validating established frameworks through concrete data, this study can demonstrate how AI and VR can enhance the consistency, accessibility, and impact of customer service training. This presentation will share findings on the effectiveness of integrating AI and VR in customer service training and the results of the validation study.",
-      "venue": "IISE Annual Conference & Expo"
-    },
-    {
       "title": "The development of algorithmic awareness and critical thinking in the age of virtual entities",
       "date": "2026-01",
       "url": "https://doi.org/10.66538/dh.2026.2.1.93",

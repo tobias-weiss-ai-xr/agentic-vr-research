@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "total_papers": 10020,
+    "total_papers": 10019,
     "generated_date": "2026-12",
     "taxonomy": {
       "categories": 7,
@@ -15,7 +15,7 @@
     }
   },
   "by_category": {
-    "agentic-vr": 3803,
+    "agentic-vr": 3802,
     "dialogue": 139,
     "generative": 637,
     "navigation": 727,
@@ -31,7 +31,7 @@
     "method": 5021,
     "survey": 50,
     "systems": 188,
-    "theory": 1296
+    "theory": 1295
   },
   "by_year": {
     "1993": 1,
@@ -54,13 +54,13 @@
     "2023": 809,
     "2024": 2148,
     "2025": 3263,
-    "2026": 3544
+    "2026": 3543
   },
   "by_cell": {
     "planning/evaluation": 2959,
     "agentic-vr/method": 1763,
     "perception/method": 1404,
-    "agentic-vr/theory": 1296,
+    "agentic-vr/theory": 1295,
     "navigation/method": 727,
     "generative/method": 637,
     "agentic-vr/application": 353,
@@ -91,7 +91,7 @@
     },
     {
       "keyword": "simulation",
-      "papers": 745
+      "papers": 744
     },
     {
       "keyword": "computing",
@@ -111,20 +111,20 @@
     },
     {
       "keyword": "training",
-      "papers": 765
+      "papers": 764
     }
   ],
   "momentum": [
     {
       "id": "agentic-vr",
       "name": "Agentic Vr",
-      "total": 3803,
-      "recent": 1603,
+      "total": 3802,
+      "recent": 1602,
       "prior": 1137,
-      "growth_pct": 41.0,
-      "recent_share": 0.422,
-      "papers_per_month": 133.6,
-      "score": 83.2
+      "growth_pct": 40.9,
+      "recent_share": 0.421,
+      "papers_per_month": 133.5,
+      "score": 83.0
     },
     {
       "id": "generative",
@@ -199,7 +199,7 @@
       "2023": 208,
       "2024": 925,
       "2025": 1178,
-      "2026": 1491
+      "2026": 1490
     },
     "dialogue": {
       "2021": 2,
@@ -301,10 +301,10 @@
     },
     {
       "keyword": "simulation",
-      "recent": 745,
-      "total": 1693,
+      "recent": 744,
+      "total": 1692,
       "burst_score": 1.14,
-      "recent_share": 0.1934
+      "recent_share": 0.1932
     },
     {
       "keyword": "computing",
@@ -318,14 +318,14 @@
       "recent": 1783,
       "total": 4204,
       "burst_score": 1.1,
-      "recent_share": 0.4629
+      "recent_share": 0.463
     },
     {
       "keyword": "augmented",
       "recent": 549,
       "total": 1322,
       "burst_score": 1.08,
-      "recent_share": 0.1425
+      "recent_share": 0.1426
     },
     {
       "keyword": "mixed",
@@ -336,38 +336,38 @@
     },
     {
       "keyword": "training",
-      "recent": 765,
-      "total": 1879,
+      "recent": 764,
+      "total": 1878,
       "burst_score": 1.06,
-      "recent_share": 0.1986
+      "recent_share": 0.1984
     },
     {
       "keyword": "environment",
       "recent": 1360,
       "total": 3402,
       "burst_score": 1.04,
-      "recent_share": 0.3531
+      "recent_share": 0.3532
     },
     {
       "keyword": "interaction",
-      "recent": 1137,
-      "total": 2904,
+      "recent": 1136,
+      "total": 2903,
       "burst_score": 1.02,
-      "recent_share": 0.2952
+      "recent_share": 0.295
     },
     {
       "keyword": "reality",
-      "recent": 1300,
-      "total": 3362,
+      "recent": 1299,
+      "total": 3361,
       "burst_score": 1.01,
-      "recent_share": 0.3375
+      "recent_share": 0.3373
     },
     {
       "keyword": "virtual",
-      "recent": 1433,
-      "total": 3758,
+      "recent": 1432,
+      "total": 3757,
       "burst_score": 0.99,
-      "recent_share": 0.372
+      "recent_share": 0.3719
     },
     {
       "keyword": "human",
@@ -379,7 +379,7 @@
   ],
   "source_breakdown": {
     "arxiv": 5687,
-    "doi": 3930,
+    "doi": 3929,
     "other": 403
   },
   "venues": [

@@ -1,7 +1,7 @@
 # Trends (12-Month View)
 
 **Generated:** 2026-12-23  
-**Window:** since 2025-12 — 3852 of 10020 papers
+**Window:** since 2025-12 — 3851 of 10019 papers
 
 ## 🔥 Keyword Bursts
 
@@ -10,7 +10,7 @@
 | agentic | 231 | 328 | 1.8× |
 | retrieval | 133 | 221 | 1.6× |
 | opponent | 23 | 39 | 1.5× |
-| benchmark | 404 | 752 | 1.4× |
+| benchmark | 403 | 751 | 1.4× |
 | scalable | 222 | 404 | 1.4× |
 | world model | 138 | 265 | 1.4× |
 | uncertainty | 83 | 151 | 1.4× |
@@ -20,7 +20,7 @@
 | memory | 217 | 422 | 1.3× |
 | stochastic | 22 | 43 | 1.3× |
 | embodied | 651 | 1432 | 1.2× |
-| tool | 522 | 1130 | 1.2× |
+| tool | 521 | 1129 | 1.2× |
 | decision | 453 | 995 | 1.2× |
 
 ## 📈 Fastest-Growing Cells
@@ -28,7 +28,7 @@
 | Cell | Recent | Total | Recent Share |
 |------|--------|-------|--------------|
 | `agentic-vr/evaluation` | 48 | 81 | 59% |
-| `agentic-vr/theory` | 596 | 1296 | 46% |
+| `agentic-vr/theory` | 595 | 1295 | 46% |
 | `agentic-vr/application` | 143 | 353 | 41% |
 | `agentic-vr/method` | 701 | 1763 | 40% |
 | `agentic-vr/systems` | 75 | 188 | 40% |
