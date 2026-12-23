@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "total_papers": 10014,
+    "total_papers": 10020,
     "generated_date": "2026-12",
     "taxonomy": {
       "categories": 7,
@@ -15,7 +15,7 @@
     }
   },
   "by_category": {
-    "agentic-vr": 3797,
+    "agentic-vr": 3803,
     "dialogue": 139,
     "generative": 637,
     "navigation": 727,
@@ -24,14 +24,14 @@
     "social": 351
   },
   "by_subcategory": {
-    "application": 352,
+    "application": 353,
     "development": 38,
     "evaluation": 3040,
     "experiment": 34,
-    "method": 5018,
+    "method": 5021,
     "survey": 50,
     "systems": 188,
-    "theory": 1294
+    "theory": 1296
   },
   "by_year": {
     "1993": 1,
@@ -52,18 +52,18 @@
     "2021": 26,
     "2022": 196,
     "2023": 809,
-    "2024": 2147,
-    "2025": 3262,
-    "2026": 3540
+    "2024": 2148,
+    "2025": 3263,
+    "2026": 3544
   },
   "by_cell": {
     "planning/evaluation": 2959,
-    "agentic-vr/method": 1760,
+    "agentic-vr/method": 1763,
     "perception/method": 1404,
-    "agentic-vr/theory": 1294,
+    "agentic-vr/theory": 1296,
     "navigation/method": 727,
     "generative/method": 637,
-    "agentic-vr/application": 352,
+    "agentic-vr/application": 353,
     "social/method": 351,
     "agentic-vr/systems": 188,
     "dialogue/method": 139,
@@ -75,56 +75,56 @@
   "emerging_themes_12m": [
     {
       "keyword": "presence",
-      "papers": 339
+      "papers": 340
     },
     {
       "keyword": "immersion",
-      "papers": 289
+      "papers": 290
     },
     {
       "keyword": "spatial",
-      "papers": 619
+      "papers": 620
     },
     {
       "keyword": "embodied",
-      "papers": 650
+      "papers": 651
     },
     {
       "keyword": "simulation",
-      "papers": 743
+      "papers": 745
     },
     {
       "keyword": "computing",
-      "papers": 188
+      "papers": 190
     },
     {
       "keyword": "agent",
-      "papers": 1781
+      "papers": 1783
     },
     {
       "keyword": "augmented",
-      "papers": 548
+      "papers": 549
     },
     {
       "keyword": "mixed",
-      "papers": 265
+      "papers": 266
     },
     {
       "keyword": "training",
-      "papers": 764
+      "papers": 765
     }
   ],
   "momentum": [
     {
       "id": "agentic-vr",
       "name": "Agentic Vr",
-      "total": 3797,
-      "recent": 1599,
-      "prior": 1136,
-      "growth_pct": 40.8,
-      "recent_share": 0.421,
-      "papers_per_month": 133.2,
-      "score": 82.9
+      "total": 3803,
+      "recent": 1603,
+      "prior": 1137,
+      "growth_pct": 41.0,
+      "recent_share": 0.422,
+      "papers_per_month": 133.6,
+      "score": 83.2
     },
     {
       "id": "generative",
@@ -197,9 +197,9 @@
     "agentic-vr": {
       "2013": 1,
       "2023": 208,
-      "2024": 924,
-      "2025": 1177,
-      "2026": 1487
+      "2024": 925,
+      "2025": 1178,
+      "2026": 1491
     },
     "dialogue": {
       "2021": 2,
@@ -273,114 +273,114 @@
   "keyword_bursts": [
     {
       "keyword": "presence",
-      "recent": 339,
-      "total": 690,
+      "recent": 340,
+      "total": 691,
       "burst_score": 1.28,
-      "recent_share": 0.0881
+      "recent_share": 0.0883
     },
     {
       "keyword": "immersion",
-      "recent": 289,
-      "total": 591,
+      "recent": 290,
+      "total": 593,
       "burst_score": 1.27,
-      "recent_share": 0.0751
+      "recent_share": 0.0753
     },
     {
       "keyword": "spatial",
-      "recent": 619,
-      "total": 1306,
+      "recent": 620,
+      "total": 1307,
       "burst_score": 1.23,
-      "recent_share": 0.1609
+      "recent_share": 0.161
     },
     {
       "keyword": "embodied",
-      "recent": 650,
-      "total": 1430,
+      "recent": 651,
+      "total": 1432,
       "burst_score": 1.18,
-      "recent_share": 0.1689
+      "recent_share": 0.169
     },
     {
       "keyword": "simulation",
-      "recent": 743,
-      "total": 1691,
+      "recent": 745,
+      "total": 1693,
       "burst_score": 1.14,
-      "recent_share": 0.1931
+      "recent_share": 0.1934
     },
     {
       "keyword": "computing",
-      "recent": 188,
-      "total": 439,
-      "burst_score": 1.11,
-      "recent_share": 0.0489
+      "recent": 190,
+      "total": 441,
+      "burst_score": 1.12,
+      "recent_share": 0.0493
     },
     {
       "keyword": "agent",
-      "recent": 1781,
-      "total": 4201,
+      "recent": 1783,
+      "total": 4204,
       "burst_score": 1.1,
-      "recent_share": 0.4628
+      "recent_share": 0.4629
     },
     {
       "keyword": "augmented",
-      "recent": 548,
-      "total": 1321,
+      "recent": 549,
+      "total": 1322,
       "burst_score": 1.08,
-      "recent_share": 0.1424
+      "recent_share": 0.1425
     },
     {
       "keyword": "mixed",
-      "recent": 265,
-      "total": 639,
+      "recent": 266,
+      "total": 640,
       "burst_score": 1.08,
-      "recent_share": 0.0689
+      "recent_share": 0.0691
     },
     {
       "keyword": "training",
-      "recent": 764,
-      "total": 1878,
+      "recent": 765,
+      "total": 1879,
       "burst_score": 1.06,
-      "recent_share": 0.1985
+      "recent_share": 0.1986
     },
     {
       "keyword": "environment",
-      "recent": 1357,
-      "total": 3397,
+      "recent": 1360,
+      "total": 3402,
       "burst_score": 1.04,
-      "recent_share": 0.3527
+      "recent_share": 0.3531
     },
     {
       "keyword": "interaction",
-      "recent": 1135,
-      "total": 2900,
+      "recent": 1137,
+      "total": 2904,
       "burst_score": 1.02,
-      "recent_share": 0.295
+      "recent_share": 0.2952
     },
     {
       "keyword": "reality",
-      "recent": 1297,
-      "total": 3357,
+      "recent": 1300,
+      "total": 3362,
       "burst_score": 1.01,
-      "recent_share": 0.3371
+      "recent_share": 0.3375
     },
     {
       "keyword": "virtual",
-      "recent": 1429,
-      "total": 3752,
+      "recent": 1433,
+      "total": 3758,
       "burst_score": 0.99,
-      "recent_share": 0.3714
+      "recent_share": 0.372
     },
     {
       "keyword": "human",
-      "recent": 1141,
-      "total": 3301,
+      "recent": 1142,
+      "total": 3303,
       "burst_score": 0.9,
       "recent_share": 0.2965
     }
   ],
   "source_breakdown": {
     "arxiv": 5687,
-    "doi": 3926,
-    "other": 401
+    "doi": 3930,
+    "other": 403
   },
   "venues": [
     {
@@ -476,7 +476,7 @@
       },
       {
         "cell": "agentic-vr/application",
-        "papers": 352
+        "papers": 353
       },
       {
         "cell": "generative/method",

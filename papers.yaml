@@ -264340,3 +264340,164 @@ papers:
     model and a practical engineering reference for the digital and intelligent transformation
     of sports education.'
   venue: International Conference on Sports Technology and Performance Analysis (ICSTPA)
+- title: 'HawkerVerse: Crafting Immersive Singapore Hawker Heritage Experiences through
+    Multisensory Virtual Reality and Large Language Models'
+  date: 2025-11
+  url: https://dl.acm.org/doi/10.1145/3775021.3787094
+  category: agentic-vr
+  subcategory: application
+  authors:
+  - Quanhao Gan
+  - Tao Lin
+  - Eng Tat Khoo
+  abstract: We present HawkerVerse, a multisensory virtual reality (VR) system that
+    supports immersive Singapore hawker cultural heritage experiences through embodied
+    interaction. Using Newton Food Centre as a case study, we developed a system that
+    integrates virtual architectural hawker environments, an Artificial Intelligence
+    (AI)-driven conversational agent, and a haptic-olfactory interface to recreate
+    the sensory and social dimensions of hawker life. Users can explore the virtual
+    hawker centre via natural locomotion, converse with an AI agent powered by a local
+    large language model (LLM), and experience realistic haptic and olfactory feedback
+    related to representative hawker foods, such as laksa, prawn noodles, and Hainanese
+    chicken rice. HawkerVerse demonstrates how multimodal feedback and context-aware
+    AI can support interactive cultural learning and embodied heritage interaction
+    in virtual environments.
+  venue: International Conference on Human-Engaged Computing (ICHEC)
+- title: Applications and Reflections on Virtual Humans in Women's Healthcare
+  date: 2026-02
+  url: https://doi.org/10.6224/jn.26102
+  category: agentic-vr
+  subcategory: method
+  authors:
+  - Tzu-Ling Chen
+  - Chien‐Lin Kuo
+  abstract: The rapid advancement of digital technologies in recent years has profoundly
+    transformed healthcare service models. Among related innovations, virtual care
+    and virtual agents have emerged as integral components of intelligent healthcare
+    systems. Their underlying technologies combine artificial intelligence, natural
+    language processing, affective computing, and multimodal interaction to provide
+    continuous, personalized health education, disease management, postoperative follow-up,
+    and psychological support through text, voice, human-like interfaces and immersive
+    environments. Women's healthcare, characterized by high privacy sensitivity and
+    long-term care needs, has shown growing demand for digital tools that ensure anonymous
+    interaction, empathetic communication, informational accuracy, and cultural sensitivity.
+    In this paper, a synthesis of international and local empirical research and policy
+    frameworks is used to examine virtual agent applications, user experiences and
+    acceptance, and related emerging challenges, ethical considerations, and future
+    directions in the context of women's healthcare. Practical implications and policy
+    recommendations are proposed to inform the integration of virtual agents into
+    clinical practice and health service innovation.
+  venue: Hu li za zhi The journal of nursing
+- title: 'Extending the Site: XR modalities for Site-Specific Dance'
+  date: 2026-04
+  url: https://dl.acm.org/doi/10.1145/3802842.3802891
+  category: agentic-vr
+  subcategory: method
+  authors:
+  - Dimitris Baltas
+  - Spyros Vosinakis
+  abstract: This study investigates how Extended Reality (XR) technologies can support
+    site-specific dance creation when physical access to the performance site is limited.
+    Drawing on somatic and phenomenological approaches, it compares three modalities—video
+    documentation, Augmented Reality via Microsoft HoloLens 2, and Mixed Reality via
+    Meta Quest 3—to examine how each shapes dancers’ embodied connection to place,
+    sensory imagination, and creative movement generation within the studio. A practice-based
+    experiment with contemporary dancers explored how varying degrees of g271immersion
+    and interactivity affect spatial perception, presence, and choreographic engagement.
+    Qualitative and quantitative findings indicate a continuum from representational
+    engagement (video) to embodied coexistence (HoloLens) and immersive presence (Quest
+    3), highlighting how XR systems can act as somatic interfaces that extend dancers’
+    perceptual and imaginative relationship to remote environments. While this paper
+    focuses on the comparative study, the findings point toward the potential development
+    of a future framework for remote site-specific choreography using XR and motion
+    capture technologies to enable embodied exchanges between performance sites and
+    studio environments. This research contributes to ongoing discussions in movement
+    computing by demonstrating how technological mediation can sustain and transform
+    embodied knowledge, spatial memory, and choreographic creativity across hybrid
+    physical–virtual contexts.
+  venue: International Conference on Movement and Computing (MOCO)
+- title: AI–VR Hybrid Training for Customer Service Excellence
+  date: 2026-12
+  url: https://doi.org/10.21872/annual2026_16479
+  category: agentic-vr
+  subcategory: theory
+  authors:
+  - Hirsh Vardhan Kedia
+  - Hailey Tamara
+  - Jill Speece
+  abstract: Customer service is a key driver of business success, shaping client relationships,
+    communication effectiveness, reputation, customer satisfaction, and revenue growth.
+    To help organizations achieve consistency and quality in these interactions, frameworks
+    such as SERVQUAL and AIDET provide structured methods for evaluating and improving
+    service performance. This research seeks to validate these types of frameworks
+    by utilizing artificial intelligence (AI) and virtual reality (VR) in a hybrid
+    training program, combining in-person training with digitally immersive simulations.
+    Within the simulation scenarios, AI evaluates both verbal and nonverbal interactions
+    using customized performance criteria focused on AIDET communication, situational
+    de-escalation, and mistake reconciliation. VR enables employees to engage in lifelike
+    customer interactions, capturing body language and behavioral responses while
+    avoiding the potential risks of live-customer training. These tools generate quantifiable
+    feedback to measure progress and pinpoint specific areas for improvement. To ensure
+    the program’s real-world applicability, the research partners with local businesses
+    to assess the training model. Participating local businesses provide baseline
+    customer service data, establishing benchmarks for comparison. After training,
+    follow-up data is collected and analyzed to assess performance gains and overall
+    program effectiveness. By validating established frameworks through concrete data,
+    this study can demonstrate how AI and VR can enhance the consistency, accessibility,
+    and impact of customer service training. This presentation will share findings
+    on the effectiveness of integrating AI and VR in customer service training and
+    the results of the validation study.
+  venue: IISE Annual Conference & Expo
+- title: The development of algorithmic awareness and critical thinking in the age
+    of virtual entities
+  date: 2026-01
+  url: https://doi.org/10.66538/dh.2026.2.1.93
+  category: agentic-vr
+  subcategory: theory
+  authors:
+  - Olívia Kis-Torma
+  - Dalma Lilla Dominek
+  abstract: 'This study examines the transformation of digital identity construction
+    in the age of hyperreality, focusing on the impact of virtual influencers on the
+    self-concept development of younger generations. The research posits that AI-driven,
+    algorithmically controlled entities — such as Lil Miquela or Shudu Gram — are
+    no longer merely media artifacts but active socialization agents participating
+    in the identity formation of the Alpha generation. The theoretical framework is
+    based on Jean Baudrillard’s concept of hyperreality and Erving Goffman’s dramaturgical
+    model, complemented by critical perspectives on emotional capitalism. Using a
+    qualitative case study and digital content analysis of three prominent virtual
+    influencers, the research explores the role of invisible corporate agency and
+    the mechanisms of strategic sincerity. Findings indicate that AI aesthetics and
+    simulated perfection establish a new normative framework where biological reality
+    may be perceived as a mere “system error”. This presents a significant pedagogical
+    challenge: education must move beyond technical literacy. The study concludes
+    that digital literacy must be integrated with algorithmic awareness and simulation
+    recognition competencies. The objective is to develop ethical and pedagogical
+    responses that help preserve the autonomy and identity integrity of young individuals
+    in artificially generated media environments.'
+  venue: Digital Horizons
+- title: 'Immersion in Virtual Reality: CAVE Automatic Virtual Environments vs. Head-Mounted
+    Displays'
+  date: 2024-09
+  url: https://dx.doi.org/10.62036/isd.2024.62
+  category: agentic-vr
+  subcategory: method
+  authors:
+  - Michał Mielcarek
+  - Miłosz Rzeźniczak
+  - Jacek Lebiedź
+  abstract: The paper describes immersive capabilities of CAVE Automatic Virtual Environment
+    and Head-Mounted Display. An important aspect of this research was to develop
+    a method for quantifying user immersion in both systems. Two virtual reality applications,
+    "Flat of Negative Emotions" and "Arachnophobia Treatment Support" were used to
+    observe and analyze user reactions and engagement levels. Participants were exposed
+    to these applica¬tions in both environments, allowing for a comparative analysis
+    of the technologies. The methodology incorporated surveys, observation forms,
+    and direct interaction analysis, combining qualitative and quantitative data for
+    a comprehensive evaluation of both sys¬tems. The study involved 124 participants
+    from varied backgrounds. The paper presents the objectives, methodology, and findings,
+    with a focus on comparing the immersion levels in CAVE and HMD settings. The results
+    contribute to the academic discourse in virtual reality and human-computer interaction,
+    offering methodological advancements in measuring immersion and guiding future
+    research in immersive technology.
+  venue: Proceedings of the International Conference on Information Systems Development
