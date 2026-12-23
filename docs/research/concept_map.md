@@ -1,14 +1,14 @@
 # Concept Map — Knowledge Graph of the Corpus
 
-**Generated:** 29 concepts, 161 relationships from 10015 papers. Edges = co-occurrence (shared papers).
+**Generated:** 29 concepts, 161 relationships from 10020 papers. Edges = co-occurrence (shared papers).
 
 ## Top concepts
 
 | Concept | Kind | Papers |
 |----------|------|--------|
-| Agentic Vr | taxonomy | 3798 |
+| Agentic Vr | taxonomy | 3803 |
 | Planning | taxonomy | 2959 |
-| framework | curated | 2196 |
+| framework | curated | 2198 |
 | Perception | taxonomy | 1404 |
 | Navigation | taxonomy | 727 |
 | Generative | taxonomy | 637 |
@@ -16,12 +16,12 @@
 | dataset | curated | 381 |
 | Social | taxonomy | 351 |
 | survey | curated | 268 |
-| qualitative | curated | 227 |
-| quantitative | curated | 191 |
-| experiment | curated | 180 |
+| qualitative | curated | 230 |
+| quantitative | curated | 193 |
+| experiment | curated | 181 |
 | systematic review | curated | 147 |
 | Dialogue | taxonomy | 139 |
-| case study | curated | 126 |
+| case study | curated | 128 |
 | literature review | curated | 116 |
 | taxonomy | curated | 61 |
 | interview | curated | 55 |
@@ -40,10 +40,10 @@
 
 ### Agentic Vr
 
-- framework — 868 shared paper(s)
-- qualitative — 210 shared paper(s)
-- experiment — 164 shared paper(s)
-- quantitative — 162 shared paper(s)
+- framework — 870 shared paper(s)
+- qualitative — 213 shared paper(s)
+- experiment — 165 shared paper(s)
+- quantitative — 164 shared paper(s)
 - dataset — 154 shared paper(s)
 - survey — 140 shared paper(s)
 - systematic review — 129 shared paper(s)
@@ -62,14 +62,14 @@
 
 ### framework
 
-- Agentic Vr — 868 shared paper(s)
+- Agentic Vr — 870 shared paper(s)
 - Planning — 633 shared paper(s)
 - Perception — 334 shared paper(s)
 - Navigation — 142 shared paper(s)
 - Generative — 138 shared paper(s)
 - benchmark — 105 shared paper(s)
 - dataset — 95 shared paper(s)
-- quantitative — 67 shared paper(s)
+- quantitative — 68 shared paper(s)
 
 ### Perception
 
@@ -150,33 +150,33 @@
 
 ### qualitative
 
-- Agentic Vr — 210 shared paper(s)
-- quantitative — 92 shared paper(s)
-- framework — 65 shared paper(s)
+- Agentic Vr — 213 shared paper(s)
+- quantitative — 94 shared paper(s)
+- framework — 67 shared paper(s)
 - systematic review — 20 shared paper(s)
-- case study — 15 shared paper(s)
+- case study — 16 shared paper(s)
 - survey — 14 shared paper(s)
 - literature review — 13 shared paper(s)
-- interview — 10 shared paper(s)
+- experiment — 11 shared paper(s)
 
 ### quantitative
 
-- Agentic Vr — 162 shared paper(s)
-- qualitative — 92 shared paper(s)
-- framework — 67 shared paper(s)
+- Agentic Vr — 164 shared paper(s)
+- qualitative — 94 shared paper(s)
+- framework — 68 shared paper(s)
 - survey — 20 shared paper(s)
 - systematic review — 15 shared paper(s)
-- experiment — 13 shared paper(s)
+- experiment — 14 shared paper(s)
 - Planning — 13 shared paper(s)
 - dataset — 11 shared paper(s)
 
 ### experiment
 
-- Agentic Vr — 164 shared paper(s)
-- framework — 31 shared paper(s)
-- quantitative — 13 shared paper(s)
+- Agentic Vr — 165 shared paper(s)
+- framework — 32 shared paper(s)
+- quantitative — 14 shared paper(s)
 - survey — 11 shared paper(s)
-- qualitative — 10 shared paper(s)
+- qualitative — 11 shared paper(s)
 - dataset — 9 shared paper(s)
 - systematic review — 7 shared paper(s)
 - interview — 6 shared paper(s)
@@ -203,9 +203,9 @@
 
 ### case study
 
-- Agentic Vr — 92 shared paper(s)
-- framework — 36 shared paper(s)
-- qualitative — 15 shared paper(s)
+- Agentic Vr — 94 shared paper(s)
+- framework — 37 shared paper(s)
+- qualitative — 16 shared paper(s)
 - Planning — 12 shared paper(s)
 - quantitative — 10 shared paper(s)
 - Generative — 9 shared paper(s)

@@ -5,7 +5,7 @@
       "term": "Agentic Vr",
       "kind": "taxonomy",
       "seed": true,
-      "df": 3798,
+      "df": 3803,
       "match": {
         "type": "field",
         "field": "category",
@@ -17,7 +17,7 @@
         "agentic-vr/application",
         "agentic-vr/systems"
       ],
-      "papers": 3798
+      "papers": 3803
     },
     {
       "term": "Planning",
@@ -38,14 +38,14 @@
       "term": "framework",
       "kind": "curated",
       "seed": true,
-      "df": 2196,
+      "df": 2198,
       "match": {
         "type": "text",
         "forms": [
           "framework"
         ]
       },
-      "papers": 2196,
+      "papers": 2198,
       "top_cells": [
         "planning/evaluation",
         "agentic-vr/method",
@@ -174,14 +174,14 @@
       "term": "qualitative",
       "kind": "curated",
       "seed": true,
-      "df": 227,
+      "df": 230,
       "match": {
         "type": "text",
         "forms": [
           "qualitative"
         ]
       },
-      "papers": 227,
+      "papers": 230,
       "top_cells": [
         "agentic-vr/method",
         "agentic-vr/theory",
@@ -193,14 +193,14 @@
       "term": "quantitative",
       "kind": "curated",
       "seed": true,
-      "df": 191,
+      "df": 193,
       "match": {
         "type": "text",
         "forms": [
           "quantitative"
         ]
       },
-      "papers": 191,
+      "papers": 193,
       "top_cells": [
         "agentic-vr/method",
         "agentic-vr/theory",
@@ -212,14 +212,14 @@
       "term": "experiment",
       "kind": "curated",
       "seed": true,
-      "df": 180,
+      "df": 181,
       "match": {
         "type": "text",
         "forms": [
           "experiment"
         ]
       },
-      "papers": 180,
+      "papers": 181,
       "top_cells": [
         "agentic-vr/method",
         "agentic-vr/theory",
@@ -265,14 +265,14 @@
       "term": "case study",
       "kind": "curated",
       "seed": true,
-      "df": 126,
+      "df": 128,
       "match": {
         "type": "text",
         "forms": [
           "case study"
         ]
       },
-      "papers": 126,
+      "papers": 128,
       "top_cells": [
         "agentic-vr/method",
         "agentic-vr/theory",

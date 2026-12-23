@@ -4,7 +4,7 @@
       "id": 0,
       "term": "Agentic Vr",
       "kind": "taxonomy",
-      "df": 3798
+      "df": 3803
     },
     {
       "id": 1,
@@ -16,7 +16,7 @@
       "id": 2,
       "term": "framework",
       "kind": "curated",
-      "df": 2196
+      "df": 2198
     },
     {
       "id": 3,
@@ -64,19 +64,19 @@
       "id": 10,
       "term": "qualitative",
       "kind": "curated",
-      "df": 227
+      "df": 230
     },
     {
       "id": 11,
       "term": "quantitative",
       "kind": "curated",
-      "df": 191
+      "df": 193
     },
     {
       "id": 12,
       "term": "experiment",
       "kind": "curated",
-      "df": 180
+      "df": 181
     },
     {
       "id": 13,
@@ -94,7 +94,7 @@
       "id": 15,
       "term": "case study",
       "kind": "curated",
-      "df": 126
+      "df": 128
     },
     {
       "id": 16,
@@ -179,7 +179,7 @@
     {
       "source": 0,
       "target": 2,
-      "weight": 868
+      "weight": 870
     },
     {
       "source": 0,
@@ -199,12 +199,12 @@
     {
       "source": 0,
       "target": 10,
-      "weight": 210
+      "weight": 213
     },
     {
       "source": 2,
       "target": 10,
-      "weight": 65
+      "weight": 67
     },
     {
       "source": 0,
@@ -224,7 +224,7 @@
     {
       "source": 0,
       "target": 11,
-      "weight": 162
+      "weight": 164
     },
     {
       "source": 0,
@@ -234,7 +234,7 @@
     {
       "source": 0,
       "target": 12,
-      "weight": 164
+      "weight": 165
     },
     {
       "source": 9,
@@ -264,7 +264,7 @@
     {
       "source": 0,
       "target": 15,
-      "weight": 92
+      "weight": 94
     },
     {
       "source": 0,
@@ -274,12 +274,12 @@
     {
       "source": 2,
       "target": 11,
-      "weight": 67
+      "weight": 68
     },
     {
       "source": 10,
       "target": 11,
-      "weight": 92
+      "weight": 94
     },
     {
       "source": 11,
@@ -294,7 +294,7 @@
     {
       "source": 2,
       "target": 15,
-      "weight": 36
+      "weight": 37
     },
     {
       "source": 2,
@@ -334,7 +334,7 @@
     {
       "source": 2,
       "target": 12,
-      "weight": 31
+      "weight": 32
     },
     {
       "source": 2,
@@ -409,7 +409,7 @@
     {
       "source": 10,
       "target": 15,
-      "weight": 15
+      "weight": 16
     },
     {
       "source": 9,
@@ -484,7 +484,7 @@
     {
       "source": 11,
       "target": 12,
-      "weight": 13
+      "weight": 14
     },
     {
       "source": 11,
@@ -514,7 +514,7 @@
     {
       "source": 10,
       "target": 12,
-      "weight": 10
+      "weight": 11
     },
     {
       "source": 0,
@@ -985,6 +985,6 @@
   "stats": {
     "concepts": 29,
     "edges": 161,
-    "papers": 10015
+    "papers": 10020
   }
 }
