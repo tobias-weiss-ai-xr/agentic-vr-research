@@ -1,35 +1,35 @@
 {
   "stats": {
     "nodes": 29,
-    "edges": 161,
+    "edges": 167,
     "components": 1,
     "communities": 1,
-    "modularity": -873.5369
+    "modularity": -1039.0532
   },
   "nodes": [
     {
       "id": 2,
       "term": "framework",
       "kind": "curated",
-      "df": 2198,
-      "degree": 24,
-      "weighted_degree": 2787,
-      "degree_centrality": 0.8571,
-      "pagerank": 0.211719,
-      "betweenness": 34.7122,
-      "clustering": 0.4928
+      "df": 2354,
+      "degree": 25,
+      "weighted_degree": 3059,
+      "degree_centrality": 0.8929,
+      "pagerank": 0.209558,
+      "betweenness": 46.5498,
+      "clustering": 0.4733
     },
     {
       "id": 0,
       "term": "Agentic Vr",
       "kind": "taxonomy",
-      "df": 3803,
+      "df": 4413,
       "degree": 19,
-      "weighted_degree": 2256,
+      "weighted_degree": 2692,
       "degree_centrality": 0.6786,
-      "pagerank": 0.189246,
-      "betweenness": 38.9892,
-      "clustering": 0.4912
+      "pagerank": 0.197049,
+      "betweenness": 22.0108,
+      "clustering": 0.5263
     },
     {
       "id": 1,
@@ -39,105 +39,129 @@
       "degree": 11,
       "weighted_degree": 1092,
       "degree_centrality": 0.3929,
-      "pagerank": 0.07924,
-      "betweenness": 0.6475,
-      "clustering": 0.8727
+      "pagerank": 0.071972,
+      "betweenness": 0.4262,
+      "clustering": 0.9091
     },
     {
       "id": 6,
       "term": "benchmark",
       "kind": "curated",
-      "df": 507,
-      "degree": 15,
-      "weighted_degree": 693,
-      "degree_centrality": 0.5357,
-      "pagerank": 0.053801,
-      "betweenness": 5.7099,
-      "clustering": 0.6667
-    },
-    {
-      "id": 7,
-      "term": "dataset",
-      "kind": "curated",
-      "df": 381,
-      "degree": 18,
-      "weighted_degree": 581,
-      "degree_centrality": 0.6429,
-      "pagerank": 0.047191,
-      "betweenness": 10.0693,
-      "clustering": 0.6471
+      "df": 523,
+      "degree": 16,
+      "weighted_degree": 726,
+      "degree_centrality": 0.5714,
+      "pagerank": 0.05141,
+      "betweenness": 5.0497,
+      "clustering": 0.7
     },
     {
       "id": 10,
       "term": "qualitative",
       "kind": "curated",
-      "df": 230,
+      "df": 286,
       "degree": 20,
-      "weighted_degree": 505,
+      "weighted_degree": 641,
       "degree_centrality": 0.7143,
-      "pagerank": 0.046212,
-      "betweenness": 14.1503,
+      "pagerank": 0.050863,
+      "betweenness": 12.4545,
+      "clustering": 0.6263
+    },
+    {
+      "id": 7,
+      "term": "dataset",
+      "kind": "curated",
+      "df": 405,
+      "degree": 18,
+      "weighted_degree": 636,
+      "degree_centrality": 0.6429,
+      "pagerank": 0.046626,
+      "betweenness": 8.6401,
+      "clustering": 0.6601
+    },
+    {
+      "id": 11,
+      "term": "quantitative",
+      "kind": "curated",
+      "df": 232,
+      "degree": 21,
+      "weighted_degree": 567,
+      "degree_centrality": 0.75,
+      "pagerank": 0.045319,
+      "betweenness": 15.2557,
       "clustering": 0.6
     },
     {
       "id": 3,
       "term": "Perception",
       "kind": "taxonomy",
-      "df": 1404,
+      "df": 1405,
       "degree": 13,
       "weighted_degree": 554,
       "degree_centrality": 0.4643,
-      "pagerank": 0.043746,
-      "betweenness": 1.6713,
-      "clustering": 0.7949
-    },
-    {
-      "id": 11,
-      "term": "quantitative",
-      "kind": "curated",
-      "df": 193,
-      "degree": 21,
-      "weighted_degree": 461,
-      "degree_centrality": 0.75,
-      "pagerank": 0.042564,
-      "betweenness": 17.2098,
-      "clustering": 0.5762
+      "pagerank": 0.039874,
+      "betweenness": 1.2323,
+      "clustering": 0.8333
     },
     {
       "id": 9,
       "term": "survey",
       "kind": "curated",
-      "df": 268,
-      "degree": 15,
-      "weighted_degree": 395,
-      "degree_centrality": 0.5357,
-      "pagerank": 0.034562,
-      "betweenness": 3.4258,
-      "clustering": 0.7619
-    },
-    {
-      "id": 13,
-      "term": "systematic review",
-      "kind": "curated",
-      "df": 147,
-      "degree": 18,
-      "weighted_degree": 284,
-      "degree_centrality": 0.6429,
-      "pagerank": 0.028422,
-      "betweenness": 12.4865,
-      "clustering": 0.6078
+      "df": 292,
+      "degree": 17,
+      "weighted_degree": 451,
+      "degree_centrality": 0.6071,
+      "pagerank": 0.035066,
+      "betweenness": 4.22,
+      "clustering": 0.7426
     },
     {
       "id": 12,
       "term": "experiment",
       "kind": "curated",
-      "df": 181,
-      "degree": 17,
-      "weighted_degree": 287,
-      "degree_centrality": 0.6071,
-      "pagerank": 0.027286,
-      "betweenness": 8.4638,
-      "clustering": 0.6471
+      "df": 221,
+      "degree": 18,
+      "weighted_degree": 354,
+      "degree_centrality": 0.6429,
+      "pagerank": 0.029012,
+      "betweenness": 8.341,
+      "clustering": 0.6536
+    },
+    {
+      "id": 13,
+      "term": "systematic review",
+      "kind": "curated",
+      "df": 165,
+      "degree": 18,
+      "weighted_degree": 326,
+      "degree_centrality": 0.6429,
+      "pagerank": 0.02878,
+      "betweenness": 11.8937,
+      "clustering": 0.6078
+    },
+    {
+      "id": 16,
+      "term": "literature review",
+      "kind": "curated",
+      "df": 133,
+      "degree": 14,
+      "weighted_degree": 248,
+      "degree_centrality": 0.5,
+      "pagerank": 0.02297,
+      "betweenness": 5.0678,
+      "clustering": 0.7033
+    },
+    {
+      "id": 14,
+      "term": "case study",
+      "kind": "curated",
+      "df": 146,
+      "degree": 18,
+      "weighted_degree": 248,
+      "degree_centrality": 0.6429,
+      "pagerank": 0.021978,
+      "betweenness": 5.9343,
+      "clustering": 0.719
     },
     {
       "id": 4,
@@ -147,9 +171,9 @@
       "degree": 8,
       "weighted_degree": 264,
       "degree_centrality": 0.2857,
-      "pagerank": 0.023515,
-      "betweenness": 0.2253,
-      "clustering": 0.8929
+      "pagerank": 0.021778,
+      "betweenness": 0.1429,
+      "clustering": 0.9286
     },
     {
       "id": 5,
@@ -159,127 +183,103 @@
       "degree": 12,
       "weighted_degree": 251,
       "degree_centrality": 0.4286,
-      "pagerank": 0.023124,
-      "betweenness": 1.4999,
-      "clustering": 0.7879
-    },
-    {
-      "id": 16,
-      "term": "literature review",
-      "kind": "curated",
-      "df": 116,
-      "degree": 13,
-      "weighted_degree": 212,
-      "degree_centrality": 0.4643,
-      "pagerank": 0.022436,
-      "betweenness": 3.736,
-      "clustering": 0.7564
-    },
-    {
-      "id": 15,
-      "term": "case study",
-      "kind": "curated",
-      "df": 128,
-      "degree": 18,
-      "weighted_degree": 218,
-      "degree_centrality": 0.6429,
-      "pagerank": 0.021985,
-      "betweenness": 7.1991,
-      "clustering": 0.6993
+      "pagerank": 0.021364,
+      "betweenness": 1.1608,
+      "clustering": 0.8182
     },
     {
       "id": 17,
       "term": "taxonomy",
       "kind": "curated",
-      "df": 61,
+      "df": 67,
       "degree": 15,
-      "weighted_degree": 121,
+      "weighted_degree": 137,
       "degree_centrality": 0.5357,
-      "pagerank": 0.01438,
-      "betweenness": 3.5193,
-      "clustering": 0.7524
+      "pagerank": 0.014496,
+      "betweenness": 2.9171,
+      "clustering": 0.7619
     },
     {
       "id": 18,
       "term": "interview",
       "kind": "curated",
-      "df": 55,
-      "degree": 12,
-      "weighted_degree": 101,
-      "degree_centrality": 0.4286,
-      "pagerank": 0.014252,
-      "betweenness": 4.405,
-      "clustering": 0.6515
+      "df": 60,
+      "degree": 13,
+      "weighted_degree": 112,
+      "degree_centrality": 0.4643,
+      "pagerank": 0.013887,
+      "betweenness": 4.444,
+      "clustering": 0.6667
     },
     {
       "id": 8,
       "term": "Social",
       "kind": "taxonomy",
-      "df": 351,
+      "df": 353,
       "degree": 8,
       "weighted_degree": 105,
       "degree_centrality": 0.2857,
-      "pagerank": 0.012936,
-      "betweenness": 0.2253,
-      "clustering": 0.8929
+      "pagerank": 0.012204,
+      "betweenness": 0.1429,
+      "clustering": 0.9286
     },
     {
       "id": 19,
       "term": "reproducibility",
       "kind": "curated",
-      "df": 33,
-      "degree": 11,
-      "weighted_degree": 61,
-      "degree_centrality": 0.3929,
-      "pagerank": 0.010184,
-      "betweenness": 1.1432,
-      "clustering": 0.8364
+      "df": 38,
+      "degree": 12,
+      "weighted_degree": 80,
+      "degree_centrality": 0.4286,
+      "pagerank": 0.010899,
+      "betweenness": 0.941,
+      "clustering": 0.8485
     },
     {
       "id": 20,
       "term": "mixed methods",
       "kind": "curated",
-      "df": 22,
-      "degree": 8,
-      "weighted_degree": 53,
-      "degree_centrality": 0.2857,
-      "pagerank": 0.009852,
-      "betweenness": 0.2111,
-      "clustering": 0.9286
-    },
-    {
-      "id": 14,
-      "term": "Dialogue",
-      "kind": "taxonomy",
-      "df": 139,
-      "degree": 6,
-      "weighted_degree": 32,
-      "degree_centrality": 0.2143,
-      "pagerank": 0.00805,
-      "betweenness": 0.2,
-      "clustering": 0.8667
+      "df": 26,
+      "degree": 9,
+      "weighted_degree": 72,
+      "degree_centrality": 0.3214,
+      "pagerank": 0.010893,
+      "betweenness": 0.6766,
+      "clustering": 0.8611
     },
     {
       "id": 22,
       "term": "open access",
       "kind": "curated",
-      "df": 11,
-      "degree": 5,
-      "weighted_degree": 23,
-      "degree_centrality": 0.1786,
-      "pagerank": 0.007433,
-      "betweenness": 0.0,
-      "clustering": 1.0
+      "df": 13,
+      "degree": 7,
+      "weighted_degree": 33,
+      "degree_centrality": 0.25,
+      "pagerank": 0.008022,
+      "betweenness": 0.2262,
+      "clustering": 0.9048
+    },
+    {
+      "id": 15,
+      "term": "Dialogue",
+      "kind": "taxonomy",
+      "df": 140,
+      "degree": 6,
+      "weighted_degree": 32,
+      "degree_centrality": 0.2143,
+      "pagerank": 0.007814,
+      "betweenness": 0.1818,
+      "clustering": 0.8667
     },
     {
       "id": 21,
       "term": "research gap",
       "kind": "curated",
-      "df": 12,
+      "df": 15,
       "degree": 4,
-      "weighted_degree": 20,
+      "weighted_degree": 25,
       "degree_centrality": 0.1429,
-      "pagerank": 0.007271,
+      "pagerank": 0.007409,
       "betweenness": 0.0,
       "clustering": 1.0
     },
@@ -287,23 +287,23 @@
       "id": 25,
       "term": "grounded theory",
       "kind": "curated",
-      "df": 6,
+      "df": 7,
       "degree": 6,
-      "weighted_degree": 19,
+      "weighted_degree": 23,
       "degree_centrality": 0.2143,
-      "pagerank": 0.007256,
-      "betweenness": 0.1,
+      "pagerank": 0.007338,
+      "betweenness": 0.0909,
       "clustering": 0.9333
     },
     {
       "id": 23,
       "term": "triangulation",
       "kind": "curated",
-      "df": 10,
+      "df": 11,
       "degree": 4,
-      "weighted_degree": 19,
+      "weighted_degree": 21,
       "degree_centrality": 0.1429,
-      "pagerank": 0.007138,
+      "pagerank": 0.007098,
       "betweenness": 0.0,
       "clustering": 1.0
     },
@@ -311,13 +311,13 @@
       "id": 24,
       "term": "peer review",
       "kind": "curated",
-      "df": 7,
-      "degree": 1,
-      "weighted_degree": 6,
-      "degree_centrality": 0.0357,
-      "pagerank": 0.006197,
+      "df": 8,
+      "degree": 2,
+      "weighted_degree": 9,
+      "degree_centrality": 0.0714,
+      "pagerank": 0.006321,
       "betweenness": 0.0,
-      "clustering": 0.0
+      "clustering": 1.0
     },
     {
       "id": 26,
@@ -394,67 +394,73 @@
     "Agentic Vr",
     "Planning",
     "benchmark",
-    "dataset",
     "qualitative",
-    "Perception",
+    "dataset",
     "quantitative",
+    "Perception",
     "survey",
-    "systematic review"
+    "experiment"
   ],
   "bridge_nodes": [
-    "Agentic Vr",
     "framework",
+    "Agentic Vr",
     "quantitative",
     "qualitative",
     "systematic review",
     "dataset",
     "experiment",
     "case study",
-    "benchmark",
-    "interview"
+    "literature review",
+    "benchmark"
   ],
   "bridge_edges": [
     {
+      "source": "framework",
+      "target": "peer review",
+      "weight": 2,
+      "edge_betweenness": 15.5
+    },
+    {
       "source": "Agentic Vr",
       "target": "peer review",
-      "weight": 6,
-      "edge_betweenness": 25.0
+      "weight": 7,
+      "edge_betweenness": 9.5
     },
     {
       "source": "framework",
       "target": "research gap",
-      "weight": 4,
-      "edge_betweenness": 9.0833
+      "weight": 5,
+      "edge_betweenness": 9.4167
     },
     {
       "source": "framework",
       "target": "triangulation",
       "weight": 4,
-      "edge_betweenness": 8.25
+      "edge_betweenness": 8.75
     },
     {
       "source": "framework",
       "target": "Dialogue",
       "weight": 16,
-      "edge_betweenness": 7.3
-    },
-    {
-      "source": "Agentic Vr",
-      "target": "research gap",
-      "weight": 10,
-      "edge_betweenness": 6.9167
-    },
-    {
-      "source": "framework",
-      "target": "open access",
-      "weight": 3,
-      "edge_betweenness": 6.2333
+      "edge_betweenness": 8.0167
     },
     {
       "source": "framework",
       "target": "Navigation",
       "weight": 142,
-      "edge_betweenness": 5.819
+      "edge_betweenness": 6.5607
+    },
+    {
+      "source": "Agentic Vr",
+      "target": "research gap",
+      "weight": 13,
+      "edge_betweenness": 6.25
+    },
+    {
+      "source": "framework",
+      "target": "grounded theory",
+      "weight": 5,
+      "edge_betweenness": 6.0333
     },
     {
       "source": "quantitative",
@@ -463,46 +469,40 @@
       "edge_betweenness": 5.75
     },
     {
-      "source": "Agentic Vr",
-      "target": "triangulation",
-      "weight": 9,
-      "edge_betweenness": 5.75
-    },
-    {
-      "source": "systematic review",
-      "target": "research gap",
-      "weight": 2,
-      "edge_betweenness": 5.5833
-    },
-    {
       "source": "framework",
-      "target": "grounded theory",
-      "weight": 4,
-      "edge_betweenness": 5.5667
-    },
-    {
-      "source": "qualitative",
-      "target": "triangulation",
-      "weight": 3,
-      "edge_betweenness": 5.25
-    },
-    {
-      "source": "Agentic Vr",
       "target": "open access",
-      "weight": 11,
-      "edge_betweenness": 5.15
-    },
-    {
-      "source": "Agentic Vr",
-      "target": "benchmark",
-      "weight": 66,
-      "edge_betweenness": 5.1006
+      "weight": 4,
+      "edge_betweenness": 5.7024
     },
     {
       "source": "framework",
       "target": "Social",
       "weight": 65,
-      "edge_betweenness": 4.9524
+      "edge_betweenness": 5.694
+    },
+    {
+      "source": "systematic review",
+      "target": "research gap",
+      "weight": 3,
+      "edge_betweenness": 5.5833
+    },
+    {
+      "source": "qualitative",
+      "target": "triangulation",
+      "weight": 4,
+      "edge_betweenness": 5.25
+    },
+    {
+      "source": "Agentic Vr",
+      "target": "triangulation",
+      "weight": 10,
+      "edge_betweenness": 5.25
+    },
+    {
+      "source": "Planning",
+      "target": "framework",
+      "weight": 633,
+      "edge_betweenness": 4.533
     }
   ]
 }
