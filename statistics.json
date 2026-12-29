@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "total_papers": 10019,
+    "total_papers": 10634,
     "generated_date": "2026-12",
     "taxonomy": {
       "categories": 7,
@@ -15,23 +15,23 @@
     }
   },
   "by_category": {
-    "agentic-vr": 3802,
-    "dialogue": 139,
+    "agentic-vr": 4413,
+    "dialogue": 140,
     "generative": 637,
     "navigation": 727,
-    "perception": 1404,
+    "perception": 1405,
     "planning": 2959,
-    "social": 351
+    "social": 353
   },
   "by_subcategory": {
-    "application": 353,
-    "development": 38,
-    "evaluation": 3040,
-    "experiment": 34,
-    "method": 5021,
-    "survey": 50,
-    "systems": 188,
-    "theory": 1295
+    "application": 392,
+    "development": 47,
+    "evaluation": 3054,
+    "experiment": 38,
+    "method": 5317,
+    "survey": 54,
+    "systems": 219,
+    "theory": 1513
   },
   "by_year": {
     "1993": 1,
@@ -49,82 +49,82 @@
     "2018": 4,
     "2019": 5,
     "2020": 6,
-    "2021": 26,
-    "2022": 196,
-    "2023": 809,
-    "2024": 2148,
-    "2025": 3263,
-    "2026": 3543
+    "2021": 27,
+    "2022": 198,
+    "2023": 828,
+    "2024": 2251,
+    "2025": 3375,
+    "2026": 3919
   },
   "by_cell": {
     "planning/evaluation": 2959,
-    "agentic-vr/method": 1763,
-    "perception/method": 1404,
-    "agentic-vr/theory": 1295,
+    "agentic-vr/method": 2055,
+    "agentic-vr/theory": 1513,
+    "perception/method": 1405,
     "navigation/method": 727,
     "generative/method": 637,
-    "agentic-vr/application": 353,
-    "social/method": 351,
-    "agentic-vr/systems": 188,
-    "dialogue/method": 139,
-    "agentic-vr/evaluation": 81,
-    "agentic-vr/survey": 50,
-    "agentic-vr/development": 38,
-    "agentic-vr/experiment": 34
+    "agentic-vr/application": 392,
+    "social/method": 353,
+    "agentic-vr/systems": 219,
+    "dialogue/method": 140,
+    "agentic-vr/evaluation": 95,
+    "agentic-vr/survey": 54,
+    "agentic-vr/development": 47,
+    "agentic-vr/experiment": 38
   },
   "emerging_themes_12m": [
     {
-      "keyword": "presence",
-      "papers": 340
-    },
-    {
-      "keyword": "immersion",
-      "papers": 290
-    },
-    {
       "keyword": "spatial",
-      "papers": 620
+      "papers": 674
     },
     {
       "keyword": "embodied",
-      "papers": 651
+      "papers": 692
     },
     {
       "keyword": "simulation",
-      "papers": 744
+      "papers": 845
+    },
+    {
+      "keyword": "presence",
+      "papers": 435
     },
     {
       "keyword": "computing",
-      "papers": 190
+      "papers": 220
     },
     {
       "keyword": "agent",
-      "papers": 1783
+      "papers": 1959
+    },
+    {
+      "keyword": "immersion",
+      "papers": 364
     },
     {
       "keyword": "augmented",
-      "papers": 549
+      "papers": 627
     },
     {
       "keyword": "mixed",
-      "papers": 266
+      "papers": 309
     },
     {
       "keyword": "training",
-      "papers": 764
+      "papers": 858
     }
   ],
   "momentum": [
     {
       "id": "agentic-vr",
       "name": "Agentic Vr",
-      "total": 3802,
-      "recent": 1602,
-      "prior": 1137,
-      "growth_pct": 40.9,
-      "recent_share": 0.421,
-      "papers_per_month": 133.5,
-      "score": 83.0
+      "total": 4413,
+      "recent": 1988,
+      "prior": 1249,
+      "growth_pct": 59.2,
+      "recent_share": 0.45,
+      "papers_per_month": 165.7,
+      "score": 104.2
     },
     {
       "id": "generative",
@@ -138,17 +138,6 @@
       "score": 61.2
     },
     {
-      "id": "perception",
-      "name": "Perception",
-      "total": 1404,
-      "recent": 519,
-      "prior": 456,
-      "growth_pct": 13.8,
-      "recent_share": 0.37,
-      "papers_per_month": 43.2,
-      "score": 50.8
-    },
-    {
       "id": "planning",
       "name": "Planning",
       "total": 2959,
@@ -158,6 +147,17 @@
       "recent_share": 0.369,
       "papers_per_month": 90.9,
       "score": 50.8
+    },
+    {
+      "id": "perception",
+      "name": "Perception",
+      "total": 1405,
+      "recent": 519,
+      "prior": 456,
+      "growth_pct": 13.8,
+      "recent_share": 0.369,
+      "papers_per_month": 43.2,
+      "score": 50.7
     },
     {
       "id": "navigation",
@@ -173,37 +173,37 @@
     {
       "id": "dialogue",
       "name": "Dialogue",
-      "total": 139,
+      "total": 140,
       "recent": 45,
       "prior": 42,
       "growth_pct": 7.1,
-      "recent_share": 0.324,
+      "recent_share": 0.321,
       "papers_per_month": 3.8,
-      "score": 39.5
+      "score": 39.2
     },
     {
       "id": "social",
       "name": "Social",
-      "total": 351,
+      "total": 353,
       "recent": 92,
       "prior": 121,
       "growth_pct": -24.0,
-      "recent_share": 0.262,
+      "recent_share": 0.261,
       "papers_per_month": 7.7,
-      "score": 2.2
+      "score": 2.1
     }
   ],
   "category_trajectory": {
     "agentic-vr": {
       "2013": 1,
-      "2023": 208,
-      "2024": 925,
-      "2025": 1178,
-      "2026": 1490
+      "2023": 226,
+      "2024": 1028,
+      "2025": 1290,
+      "2026": 1866
     },
     "dialogue": {
       "2021": 2,
-      "2022": 6,
+      "2022": 7,
       "2023": 9,
       "2024": 38,
       "2025": 45,
@@ -244,7 +244,7 @@
       "2019": 4,
       "2020": 3,
       "2021": 10,
-      "2022": 58,
+      "2022": 59,
       "2023": 121,
       "2024": 241,
       "2025": 478,
@@ -262,9 +262,9 @@
       "2026": 998
     },
     "social": {
-      "2021": 5,
+      "2021": 6,
       "2022": 21,
-      "2023": 39,
+      "2023": 40,
       "2024": 74,
       "2025": 128,
       "2026": 84
@@ -272,211 +272,211 @@
   },
   "keyword_bursts": [
     {
-      "keyword": "presence",
-      "recent": 340,
-      "total": 691,
-      "burst_score": 1.28,
-      "recent_share": 0.0883
-    },
-    {
-      "keyword": "immersion",
-      "recent": 290,
-      "total": 593,
-      "burst_score": 1.27,
-      "recent_share": 0.0753
-    },
-    {
       "keyword": "spatial",
-      "recent": 620,
-      "total": 1307,
-      "burst_score": 1.23,
-      "recent_share": 0.161
+      "recent": 674,
+      "total": 1394,
+      "burst_score": 1.21,
+      "recent_share": 0.1591
     },
     {
       "keyword": "embodied",
-      "recent": 651,
-      "total": 1432,
-      "burst_score": 1.18,
-      "recent_share": 0.169
+      "recent": 692,
+      "total": 1487,
+      "burst_score": 1.17,
+      "recent_share": 0.1633
     },
     {
       "keyword": "simulation",
-      "recent": 744,
-      "total": 1692,
-      "burst_score": 1.14,
-      "recent_share": 0.1932
+      "recent": 845,
+      "total": 1835,
+      "burst_score": 1.16,
+      "recent_share": 0.1994
+    },
+    {
+      "keyword": "presence",
+      "recent": 435,
+      "total": 939,
+      "burst_score": 1.16,
+      "recent_share": 0.1027
     },
     {
       "keyword": "computing",
-      "recent": 190,
-      "total": 441,
-      "burst_score": 1.12,
-      "recent_share": 0.0493
+      "recent": 220,
+      "total": 478,
+      "burst_score": 1.16,
+      "recent_share": 0.0519
     },
     {
       "keyword": "agent",
-      "recent": 1783,
-      "total": 4204,
-      "burst_score": 1.1,
-      "recent_share": 0.463
+      "recent": 1959,
+      "total": 4403,
+      "burst_score": 1.12,
+      "recent_share": 0.4624
+    },
+    {
+      "keyword": "immersion",
+      "recent": 364,
+      "total": 821,
+      "burst_score": 1.11,
+      "recent_share": 0.0859
     },
     {
       "keyword": "augmented",
-      "recent": 549,
-      "total": 1322,
-      "burst_score": 1.08,
-      "recent_share": 0.1426
+      "recent": 627,
+      "total": 1448,
+      "burst_score": 1.09,
+      "recent_share": 0.148
     },
     {
       "keyword": "mixed",
-      "recent": 266,
-      "total": 640,
-      "burst_score": 1.08,
-      "recent_share": 0.0691
+      "recent": 309,
+      "total": 710,
+      "burst_score": 1.09,
+      "recent_share": 0.0729
     },
     {
       "keyword": "training",
-      "recent": 764,
-      "total": 1878,
-      "burst_score": 1.06,
-      "recent_share": 0.1984
-    },
-    {
-      "keyword": "environment",
-      "recent": 1360,
-      "total": 3402,
-      "burst_score": 1.04,
-      "recent_share": 0.3532
+      "recent": 858,
+      "total": 2018,
+      "burst_score": 1.07,
+      "recent_share": 0.2025
     },
     {
       "keyword": "interaction",
-      "recent": 1136,
-      "total": 2903,
-      "burst_score": 1.02,
-      "recent_share": 0.295
+      "recent": 1353,
+      "total": 3202,
+      "burst_score": 1.06,
+      "recent_share": 0.3193
     },
     {
-      "keyword": "reality",
-      "recent": 1299,
-      "total": 3361,
-      "burst_score": 1.01,
-      "recent_share": 0.3373
+      "keyword": "environment",
+      "recent": 1526,
+      "total": 3692,
+      "burst_score": 1.04,
+      "recent_share": 0.3602
     },
     {
       "keyword": "virtual",
-      "recent": 1432,
-      "total": 3757,
-      "burst_score": 0.99,
-      "recent_share": 0.3719
+      "recent": 1745,
+      "total": 4282,
+      "burst_score": 1.02,
+      "recent_share": 0.4118
+    },
+    {
+      "keyword": "reality",
+      "recent": 1546,
+      "total": 3817,
+      "burst_score": 1.02,
+      "recent_share": 0.3649
     },
     {
       "keyword": "human",
-      "recent": 1142,
-      "total": 3303,
-      "burst_score": 0.9,
-      "recent_share": 0.2965
+      "recent": 1330,
+      "total": 3551,
+      "burst_score": 0.94,
+      "recent_share": 0.3139
     }
   ],
   "source_breakdown": {
-    "arxiv": 5687,
-    "doi": 3929,
-    "other": 403
+    "arxiv": 5717,
+    "doi": 4451,
+    "other": 466
   },
   "venues": [
     {
-      "name": "arXiv (Cornell University)",
-      "papers": 148
+      "name": "Zenodo (CERN European Organization for Nuclear Research)",
+      "papers": 182
     },
     {
-      "name": "Zenodo (CERN European Organization for Nuclear Research)",
-      "papers": 137
+      "name": "arXiv (Cornell University)",
+      "papers": 163
     },
     {
       "name": "Lecture notes in computer science",
-      "papers": 105
+      "papers": 115
     },
     {
       "name": "SSRN Electronic Journal",
-      "papers": 58
-    },
-    {
-      "name": "MED",
-      "papers": 43
-    },
-    {
-      "name": "Open MIND",
-      "papers": 41
+      "papers": 61
     },
     {
       "name": "Frontiers in Virtual Reality",
-      "papers": 41
+      "papers": 52
     },
     {
       "name": "Figshare",
-      "papers": 40
+      "papers": 51
+    },
+    {
+      "name": "MED",
+      "papers": 46
+    },
+    {
+      "name": "Open MIND",
+      "papers": 43
     },
     {
       "name": "Research Square",
-      "papers": 38
+      "papers": 43
     },
     {
       "name": "Communications in computer and information science",
-      "papers": 32
+      "papers": 39
     },
     {
       "name": "Virtual Reality",
-      "papers": 31
+      "papers": 38
     },
     {
       "name": "Scientific Reports",
-      "papers": 29
+      "papers": 33
+    },
+    {
+      "name": "IEEE Access",
+      "papers": 30
     },
     {
       "name": "IEEE Transactions on Visualization and Computer Graphics",
       "papers": 29
     },
     {
-      "name": "IEEE Access",
-      "papers": 27
-    },
-    {
       "name": "Lecture notes in networks and systems",
-      "papers": 26
+      "papers": 28
     }
   ],
   "gaps": {
     "thinnest_cells": [
       {
         "cell": "agentic-vr/experiment",
-        "papers": 34
-      },
-      {
-        "cell": "agentic-vr/development",
         "papers": 38
       },
       {
+        "cell": "agentic-vr/development",
+        "papers": 47
+      },
+      {
         "cell": "agentic-vr/survey",
-        "papers": 50
+        "papers": 54
       },
       {
         "cell": "agentic-vr/evaluation",
-        "papers": 81
+        "papers": 95
       },
       {
         "cell": "dialogue/method",
-        "papers": 139
+        "papers": 140
       },
       {
         "cell": "agentic-vr/systems",
-        "papers": 188
+        "papers": 219
       },
       {
         "cell": "social/method",
-        "papers": 351
+        "papers": 353
       },
       {
         "cell": "agentic-vr/application",
-        "papers": 353
+        "papers": 392
       },
       {
         "cell": "generative/method",
@@ -492,15 +492,15 @@
   "top_authors": [
     {
       "name": "Daniel Rosehill",
-      "papers": 10
+      "papers": 12
     },
     {
       "name": "Gemini 3.1 (Flash)",
-      "papers": 10
+      "papers": 12
     },
     {
       "name": "Chatterbox TTS",
-      "papers": 10
+      "papers": 12
     },
     {
       "name": "Regina Kaplan\u2010Rakowski",
@@ -508,6 +508,10 @@
     },
     {
       "name": "Catherine P\u00e9lachaud",
+      "papers": 8
+    },
+    {
+      "name": "A. Jacobs",
       "papers": 8
     },
     {
@@ -527,7 +531,7 @@
       "papers": 7
     },
     {
-      "name": "A. Jacobs",
+      "name": "Francesco Vona",
       "papers": 7
     },
     {
@@ -535,7 +539,7 @@
       "papers": 6
     },
     {
-      "name": "Francesco Vona",
+      "name": "Leon O. H. Kroczek",
       "papers": 6
     },
     {
@@ -544,10 +548,6 @@
     },
     {
       "name": "Jingjing Zhang",
-      "papers": 5
-    },
-    {
-      "name": "Delaram Javdani Rikhtehgar",
       "papers": 5
     }
   ]

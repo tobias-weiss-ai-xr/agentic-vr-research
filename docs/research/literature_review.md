@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-23  
-**Corpus:** 10,019 papers across 7 categories
+**Generated:** 2026-12-29  
+**Corpus:** 10,634 papers across 7 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,16 +11,16 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Agentic Vr | 3802 |
+| 1 | Agentic Vr | 4413 |
 | 2 | Planning | 2959 |
-| 3 | Perception | 1404 |
+| 3 | Perception | 1405 |
 | 4 | Navigation | 727 |
 | 5 | Generative | 637 |
-| 6 | Social | 351 |
-| 7 | Dialogue | 139 |
+| 6 | Social | 353 |
+| 7 | Dialogue | 140 |
 
 **Time span:** 1993–2026 (median year 2015)
-**Dominant aspects:** Method (5021), Evaluation (3040), Theory (1295)
+**Dominant aspects:** Method (5317), Evaluation (3054), Theory (1513)
 
 ---
 
@@ -28,13 +28,13 @@
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
-| Agentic Vr | 3802 | 1602 | 1137 | +41% | 42% | 133.5 |
+| Agentic Vr | 4413 | 1988 | 1249 | +59% | 45% | 165.7 |
 | Generative | 637 | 231 | 185 | +25% | 36% | 19.2 |
-| Perception | 1404 | 519 | 456 | +14% | 37% | 43.2 |
 | Planning | 2959 | 1091 | 958 | +14% | 37% | 90.9 |
+| Perception | 1405 | 519 | 456 | +14% | 37% | 43.2 |
 | Navigation | 727 | 271 | 241 | +12% | 37% | 22.6 |
-| Dialogue | 139 | 45 | 42 | +7% | 32% | 3.8 |
-| Social | 351 | 92 | 121 | -24% | 26% | 7.7 |
+| Dialogue | 140 | 45 | 42 | +7% | 32% | 3.8 |
+| Social | 353 | 92 | 121 | -24% | 26% | 7.7 |
 
 ---
 
@@ -42,14 +42,14 @@
 
 | Cell | Papers |
 |------|--------:|
-| `agentic-vr/experiment` | 34 |
-| `agentic-vr/development` | 38 |
-| `agentic-vr/survey` | 50 |
-| `agentic-vr/evaluation` | 81 |
-| `dialogue/method` | 139 |
-| `agentic-vr/systems` | 188 |
-| `social/method` | 351 |
-| `agentic-vr/application` | 353 |
+| `agentic-vr/experiment` | 38 |
+| `agentic-vr/development` | 47 |
+| `agentic-vr/survey` | 54 |
+| `agentic-vr/evaluation` | 95 |
+| `dialogue/method` | 140 |
+| `agentic-vr/systems` | 219 |
+| `social/method` | 353 |
+| `agentic-vr/application` | 392 |
 
 ---
 
@@ -58,7 +58,7 @@
 
 ### Agentic Vr (`agentic-vr`)
 
-**Corpus size:** 3802 papers
+**Corpus size:** 4413 papers
 
 **Recent papers:**
 
@@ -82,7 +82,7 @@
 
 ### Perception (`perception`)
 
-**Corpus size:** 1404 papers
+**Corpus size:** 1405 papers
 
 **Recent papers:**
 
@@ -118,7 +118,7 @@
 
 ### Social (`social`)
 
-**Corpus size:** 351 papers
+**Corpus size:** 353 papers
 
 **Recent papers:**
 
@@ -130,7 +130,7 @@
 
 ### Dialogue (`dialogue`)
 
-**Corpus size:** 139 papers
+**Corpus size:** 140 papers
 
 **Recent papers:**
 
