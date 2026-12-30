@@ -5,7 +5,7 @@
       "term": "Agentic Vr",
       "kind": "taxonomy",
       "seed": true,
-      "df": 4411,
+      "df": 4400,
       "match": {
         "type": "field",
         "field": "category",
@@ -17,7 +17,7 @@
         "agentic-vr/application",
         "agentic-vr/systems"
       ],
-      "papers": 4411
+      "papers": 4400
     },
     {
       "term": "Planning",
@@ -38,14 +38,14 @@
       "term": "framework",
       "kind": "curated",
       "seed": true,
-      "df": 2354,
+      "df": 2352,
       "match": {
         "type": "text",
         "forms": [
           "framework"
         ]
       },
-      "papers": 2354,
+      "papers": 2352,
       "top_cells": [
         "planning/evaluation",
         "agentic-vr/method",
@@ -57,7 +57,7 @@
       "term": "Perception",
       "kind": "taxonomy",
       "seed": true,
-      "df": 1405,
+      "df": 1404,
       "match": {
         "type": "field",
         "field": "category",
@@ -66,7 +66,7 @@
       "top_cells": [
         "perception/method"
       ],
-      "papers": 1405
+      "papers": 1404
     },
     {
       "term": "Navigation",
@@ -212,14 +212,14 @@
       "term": "experiment",
       "kind": "curated",
       "seed": true,
-      "df": 221,
+      "df": 219,
       "match": {
         "type": "text",
         "forms": [
           "experiment"
         ]
       },
-      "papers": 221,
+      "papers": 219,
       "top_cells": [
         "agentic-vr/method",
         "agentic-vr/theory",

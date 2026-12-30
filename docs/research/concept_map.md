@@ -1,15 +1,15 @@
 # Concept Map — Knowledge Graph of the Corpus
 
-**Generated:** 29 concepts, 167 relationships from 10632 papers. Edges = co-occurrence (shared papers).
+**Generated:** 29 concepts, 167 relationships from 10620 papers. Edges = co-occurrence (shared papers).
 
 ## Top concepts
 
 | Concept | Kind | Papers |
 |----------|------|--------|
-| Agentic Vr | taxonomy | 4411 |
+| Agentic Vr | taxonomy | 4400 |
 | Planning | taxonomy | 2959 |
-| framework | curated | 2354 |
-| Perception | taxonomy | 1405 |
+| framework | curated | 2352 |
+| Perception | taxonomy | 1404 |
 | Navigation | taxonomy | 727 |
 | Generative | taxonomy | 637 |
 | benchmark | curated | 523 |
@@ -18,7 +18,7 @@
 | survey | curated | 292 |
 | qualitative | curated | 286 |
 | quantitative | curated | 232 |
-| experiment | curated | 221 |
+| experiment | curated | 219 |
 | systematic review | curated | 165 |
 | case study | curated | 146 |
 | Dialogue | taxonomy | 140 |
@@ -40,10 +40,10 @@
 
 ### Agentic Vr
 
-- framework — 1026 shared paper(s)
+- framework — 1024 shared paper(s)
 - qualitative — 269 shared paper(s)
-- experiment — 205 shared paper(s)
 - quantitative — 203 shared paper(s)
+- experiment — 203 shared paper(s)
 - dataset — 178 shared paper(s)
 - survey — 164 shared paper(s)
 - systematic review — 147 shared paper(s)
@@ -62,7 +62,7 @@
 
 ### framework
 
-- Agentic Vr — 1026 shared paper(s)
+- Agentic Vr — 1024 shared paper(s)
 - Planning — 633 shared paper(s)
 - Perception — 334 shared paper(s)
 - Navigation — 142 shared paper(s)
@@ -172,8 +172,8 @@
 
 ### experiment
 
-- Agentic Vr — 205 shared paper(s)
-- framework — 44 shared paper(s)
+- Agentic Vr — 203 shared paper(s)
+- framework — 43 shared paper(s)
 - quantitative — 16 shared paper(s)
 - survey — 15 shared paper(s)
 - qualitative — 14 shared paper(s)
