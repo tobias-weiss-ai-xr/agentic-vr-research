@@ -3,7 +3,7 @@
   {
    "id": "agentic-vr",
    "name": "Agentic Vr",
-   "count": 4413,
+   "count": 4411,
    "trajectory": {
     "2013": 1,
     "2023": 226,
@@ -14,13 +14,13 @@
    "momentum": {
     "id": "agentic-vr",
     "name": "Agentic Vr",
-    "total": 4413,
+    "total": 4411,
     "recent": 1988,
     "prior": 1249,
     "growth_pct": 59.2,
-    "recent_share": 0.45,
+    "recent_share": 0.451,
     "papers_per_month": 165.7,
-    "score": 104.2
+    "score": 104.3
    }
   },
   {
@@ -192,7 +192,7 @@
   {
    "id": "application",
    "name": "Application",
-   "count": 392
+   "count": 391
   },
   {
    "id": "development",
@@ -227,7 +227,7 @@
   {
    "id": "theory",
    "name": "Theory",
-   "count": 1513
+   "count": 1512
   }
  ],
  "timeline": [
@@ -33984,11 +33984,6 @@
   [
    "2026-01",
    "agentic-vr",
-   "application"
-  ],
-  [
-   "2026-01",
-   "agentic-vr",
    "development"
   ],
   [
@@ -34665,11 +34660,6 @@
    "2026-01",
    "agentic-vr",
    "systems"
-  ],
-  [
-   "2026-01",
-   "agentic-vr",
-   "theory"
   ],
   [
    "2026-01",
@@ -52305,6 +52295,16 @@
    "2026-10",
    "agentic-vr",
    "theory"
+  ],
+  [
+   "2026-10",
+   "agentic-vr",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "agentic-vr",
+   "application"
   ],
   [
    "2026-11",
@@ -53487,7 +53487,7 @@
    "keyword": "computing",
    "recent": 220,
    "total": 478,
-   "burst_score": 1.16,
+   "burst_score": 1.15,
    "recent_share": 0.0519
   },
   {

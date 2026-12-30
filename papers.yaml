@@ -243417,7 +243417,7 @@ papers:
   venue: ''
 - title: 'XR-based bullying prevention interventions among K-12 students: a scoping
     review of design, theory, and outcomes.'
-  date: 2026-01
+  date: 2026-10
   url: https://doi.org/10.3389/fpsyt.2026.1978530
   category: agentic-vr
   subcategory: theory
@@ -262883,7 +262883,7 @@ papers:
   venue: Medical Science Educator
 - title: 'From text to touch: choosing how artificial intelligence communicates empathy
     in healthcare.'
-  date: 2026-01
+  date: 2026-11
   url: https://doi.org/10.3389/fpsyg.2026.2010347
   category: agentic-vr
   subcategory: application
@@ -265655,7 +265655,7 @@ papers:
     application demands. Experimental results on a real testbed demonstrate that our
     solution significantly outperforms existing static placement approaches in both
     latency reduction and resource utilization, enabling new classes of latency-critical
-    applications in $5 \mathrm{G} / 6 \mathrm{G}$ networks.
+    applications in 5 G / 6 G networks.
   venue: ''
 - title: Mobility-Aware AR Computation Tasks Offloading Based on Offline RL over Terahertz
     System
@@ -270299,7 +270299,7 @@ papers:
     are absent.} We present a VR rowing exergame with haptic oar devices that synchronize
     boat motion and provide physical resistance, requiring players to coordinate on
     both individual and joint tasks. To investigate the role of co-presence, we conducted
-    a within-subjects study with 15 groups (\((N=30)\)) across three settings (Co-located
+    a within-subjects study with 15 groups ((N=30)) across three settings (Co-located
     without cues, Co-located with video cues, and remote) differing in physical proximity
     and availability of social cues. Quantitative results showed comparable performance
     and exertion across conditions, suggesting collaboration remained robust despite
@@ -273008,17 +273008,6 @@ papers:
     and immersion quality of these tours, ultimately delivering an unparalleled experience
     for potential buyers.
   venue: ''
-- title: 'XR-based bullying prevention interventions among K–12 students: a scoping
-    review of design, theory, and outcomes'
-  date: ''
-  url: https://europepmc.org/article/pmc/pmc13681256
-  category: agentic-vr
-  subcategory: theory
-  authors:
-  - Li X
-  - Luo H
-  - Wang Z
-  venue: PMC
 - title: Thinking Through Mixed Realities
   date: 2026-09
   url: https://doi.org/10.1093/9780197788288.003.0006
@@ -273185,7 +273174,7 @@ papers:
     and whole-body controller for every method, vision-language-action fine-tuning
     has the highest nine-task mean, and agent-developed programs outperform every
     demo-driven reinforcement learning baseline on this mean and lead on bimanual
-    reaching. Cross-workspace stacking remains open, $π_{0.5}$ stays low on pick-box,
+    reaching. Cross-workspace stacking remains open, π_{0.5} stays low on pick-box,
     and multi-object transport is hard for imitation learning, demo-driven reinforcement
     learning and coding agents. All environments, human demonstrations, and evaluation
     traces are open-sourced at https://github.com/swirl-uk/BiGym2.
@@ -275858,7 +275847,7 @@ papers:
     rewards, no KL penalty, no entropy bonus, and no compaction-specific reward shaping.
     The headline result is +9.2% / +5.0% absolute pass-rate gains over the base model
     on SWE-bench Verified (39.6%) and SWE-PolyBench Verified (24.5%), with gains holding
-    across per-task inference budgets from $0.10 to $4.00. The paper''s most distinctive
+    across per-task inference budgets from 0.10 to 4.00. The paper''s most distinctive
     claim is that supervising *what the agent does after compaction* — not just when
     to compact or what to write in the summary — is the missing piece in prior work,
     and the online-correction data collection method is the mechanism that delivers
@@ -275936,7 +275925,7 @@ papers:
     learned under a 32K horizon may not transfer to 256K timing decisions; the paper
     could at least discuss this. - Concurrent work SWE-MeM (Gao et al., 2026) is cited
     in related work but never empirically compared, despite addressing the same problem
-    with RL. - The $0.10–$4.00 budget conclusions depend on a single vendor''s pricing
+    with RL. - The 0.10–4.00 budget conclusions depend on a single vendor''s pricing
     (Alibaba Cloud) and the 20%-of-input cached-token assumption; a sensitivity note
     would help. - The "AI Use Statement" discloses generative AI use for "trajectory
     correction for training" — given Major concern #1 about the judge, it would be
@@ -277547,17 +277536,17 @@ papers:
     drift when attempting to simulate analog physics. To circumvent these vulnerabilities,
     this research translates Mun Seok Lee''s Digital to Wave framework—specifically
     the 6-channel 5W1H contextual wave tensor and the Quantum Intelligence Spark (QIS)—into
-    a pure Python execution pipeline (qis_swarm_router.py) bound by the $1=1=1$ Axiom.
+    a pure Python execution pipeline (qis_swarm_router.py) bound by the 1=1=1 Axiom.
     Boundary-layer thermal noise and symmetry drift are mathematically neutralized
     at the ingress layer via the programmable Lens 09 Shannon Entropy Sentinel, which
-    physically prunes low-momentum strings ( $< 2.5$ bits/char) and chaotic phase
-    scattering ($> 5.2$ bits/char). To guarantee lock-free state fixity and zero-drift
-    verification under multi-agent swarm loads, the architecture implements an $\mathcal{O}(1)$
-    SHA-256 Least Recently Used (LRU) Cache Guard, anchoring high-probability analog
-    wave states directly to immutable cryptographic hashes without breaching an 18.69
-    MB active heap target. The resulting QIS intensity index mathematically dictates
+    physically prunes low-momentum strings ( < 2.5 bits/char) and chaotic phase scattering
+    (> 5.2 bits/char). To guarantee lock-free state fixity and zero-drift verification
+    under multi-agent swarm loads, the architecture implements an \mathcal{O}(1) SHA-256
+    Least Recently Used (LRU) Cache Guard, anchoring high-probability analog wave
+    states directly to immutable cryptographic hashes without breaching an 18.69 MB
+    active heap target. The resulting QIS intensity index mathematically dictates
     the deterministic routing switch, granting the swarm autonomous capacity to toggle
-    between $T=0.0$ (strict deterministic verification) and $T=0.7$ (controlled creative
+    between T=0.0 (strict deterministic verification) and T=0.7 (controlled creative
     exploration) based on the topological characteristics of the evaluated wave tensor.
     This foundational synthesis decouples intelligence from hardware stability, establishing
     a fully closed-loop, self-regulating cognitive infrastructure for decentralized
@@ -277589,14 +277578,14 @@ papers:
     the SovereignNexus deterministic edge baseline and the analog continuous wave
     mechanics of the Digital to Wave framework. To overcome von Neumann memory bottlenecks
     and thermal dissipation limits, the research maps 4D wave encoding (GPASC) to
-    zero-copy mmap virtual paging and $E_8$ lattice vector quantization, compressing
+    zero-copy mmap virtual paging and E_8 lattice vector quantization, compressing
     continuous high-dimensional vectors to discrete bounds within an 18.69 MB active
     heap. Furthermore, the system bridges 1.58-bit ternary neural weights with Octa-Directional
     phase orthogonalities, natively resolving multi-dimensional tensor contractions
     as physical superpositions while utilizing a Unary Gate Terminal Hold to prevent
     Symmetry Drift. Finally, the synthesis enforces epistemic hygiene by coupling
-    5W1H combinatorial wave interference with a $105^\circ\text{C}$ Metabolic Governor
-    and Active PLL phase synchronization, ensuring the physical thermodynamic realities
+    5W1H combinatorial wave interference with a 105^\circC Metabolic Governor and
+    Active PLL phase synchronization, ensuring the physical thermodynamic realities
     of NV center decoherence are mathematically governed by strict cryptographic Merkle
     verification. Architectural Synthesis of Deterministic State Gating for Wave Interface
     Cryptography and Non-Thermal Bio-Resonant Models This manuscript addresses critical
@@ -277610,12 +277599,12 @@ papers:
     implements Dual-Threshold Hysteresis Filtering to eliminate boundary toggling
     and a Unary Gate Terminal Hold buffer to enforce temporal persistence constraints.
     Additionally, the state machine aligns biometric escalation with discrete hardware
-    limits, translating the $75^\circ\text{C}$, $85^\circ\text{C}$, and $105^\circ\text{C}$
-    Metabolic Thermal Governor rules into escalating security responses: Complexity
-    Throttling, Batch Liquidity Pause, and Hard Landauer Lockdown. Shielded by Active
-    Phase-Locked Loop (PLL) environmental isolation, this upgrade guarantees a 0.00%
-    false-positive lockout rate, securing the biometric interface against both adversarial
-    duress and ambient decoherence.'
+    limits, translating the 75^\circC, 85^\circC, and 105^\circC Metabolic Thermal
+    Governor rules into escalating security responses: Complexity Throttling, Batch
+    Liquidity Pause, and Hard Landauer Lockdown. Shielded by Active Phase-Locked Loop
+    (PLL) environmental isolation, this upgrade guarantees a 0.00% false-positive
+    lockout rate, securing the biometric interface against both adversarial duress
+    and ambient decoherence.'
   venue: Zenodo (CERN European Organization for Nuclear Research)
 - title: 'HUMAN-COMPUTER INTERACTION IN INTELLIGENT SYSTEMS: DESIGN PRINCIPLES AND
     EMERGING TRENDS'
@@ -280155,9 +280144,9 @@ papers:
     optimal power flow (AC-OPF) algorithms under rapid renewable intermittency and
     sub-10 ms latency constraints; and (3) the cryogenic hardware bottleneck, wherein
     the extreme thermodynamic overhead and maintenance burden of millikelvin dilution
-    refrigeration ($0.015\text{ K}$) preclude the deployment of fault-tolerant quantum
-    processors at edge control nodes. Authored by Yoko Hasebe, this white paper establishes
-    the theoretical foundations and engineering architecture of Super RTO (Super Real-Time
+    refrigeration (0.015 K) preclude the deployment of fault-tolerant quantum processors
+    at edge control nodes. Authored by Yoko Hasebe, this white paper establishes the
+    theoretical foundations and engineering architecture of Super RTO (Super Real-Time
     Optimization) Version 2.0, reconciling autonomous AI inference with physical reality
     through a deterministic, four-layer defense-in-depth framework: 本ドキュメントは、厳格な学習禁止ライセンス(NLL-v1.0-2026)に基づいて発行されています。明示的な書面による相互承認なしに、商用または非商用の機械学習モデルまたは人工知能アルゴリズムによる本ドキュメントの取り込み、スクレイピング、トークン化、トレーニング、微調整、またはパラメータ更新を行うことは固く禁じられています。
     ====================================================================== STRICT
@@ -281943,7 +281932,7 @@ papers:
   - Huiyu Duan
   - Yixuan Gao
   abstract: Omnidirectional videos (ODVs) capture dynamic environments with a full
-    $360^\circ$ field of view, providing rich spatial context and temporal dynamics
+    360^\circ field of view, providing rich spatial context and temporal dynamics
     for applications such as virtual reality (VR), augmented reality (AR), and embodied
     intelligence. Recent multimodal large language models (MLLMs) have made great
     progress in spatial and temporal understanding, yet their ability to comprehend
@@ -282603,17 +282592,6 @@ papers:
     this review also outlines a conceptual foundation for the sustainable application
     of VR in sports science teaching and research.
   venue: ScholarWorks (Boise State University)
-- title: 'From text to touch: choosing how artificial intelligence communicates empathy
-    in healthcare'
-  date: ''
-  url: https://europepmc.org/article/pmc/pmc13809094
-  category: agentic-vr
-  subcategory: application
-  authors:
-  - Howcroft A
-  - Giannaccini M
-  - Blake H
-  venue: PMC
 - title: 'Project SIMPLE: Simplifying the integration of GAMA with Unity 3D'
   date: 2026-11
   url: https://hal.science/hal-05880301
@@ -282634,10 +282612,10 @@ papers:
     the initialization of a new project (GAMA + Unity) required significant knowledge
     of the underlying architecture and configuration, limiting the use of this software
     stack by projects and developers unfamiliar with it. This paper presents the design
-    and development of the \textit{SIMPLE Unity Plugin}, a reusable Unity package
-    intended to simplify the integration and the visualization of GAMA simulations
-    in Unity projects. The package aims at simplifying the current SIMPLE's integration
-    stack for a non-expert public allowing developers to automatically create ready-to-use
+    and development of the SIMPLE Unity Plugin, a reusable Unity package intended
+    to simplify the integration and the visualization of GAMA simulations in Unity
+    projects. The package aims at simplifying the current SIMPLE's integration stack
+    for a non-expert public allowing developers to automatically create ready-to-use
     Unity scene, handle connection between GAMA, Unity and the middleware, and simplify
     the visualization of GAMA simulation in the Unity Editor. The ease of use and
     the stability of the plugin was evaluated through multiple end-to-end tests, involving

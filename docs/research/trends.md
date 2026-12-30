@@ -1,7 +1,7 @@
 # Trends (12-Month View)
 
 **Generated:** 2026-12-30  
-**Window:** since 2025-12 — 4237 of 10634 papers
+**Window:** since 2025-12 — 4237 of 10632 papers
 
 ## 🔥 Keyword Bursts
 
@@ -28,11 +28,11 @@
 | Cell | Recent | Total | Recent Share |
 |------|--------|-------|--------------|
 | `agentic-vr/evaluation` | 57 | 95 | 60% |
-| `agentic-vr/theory` | 744 | 1513 | 49% |
+| `agentic-vr/theory` | 744 | 1512 | 49% |
 | `agentic-vr/development` | 21 | 47 | 45% |
 | `agentic-vr/method` | 881 | 2055 | 43% |
 | `agentic-vr/systems` | 93 | 219 | 42% |
-| `agentic-vr/application` | 164 | 392 | 42% |
+| `agentic-vr/application` | 164 | 391 | 42% |
 | `planning/evaluation` | 1091 | 2959 | 37% |
 | `navigation/method` | 271 | 727 | 37% |
 | `perception/method` | 519 | 1405 | 37% |

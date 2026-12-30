@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "total_papers": 10634,
+    "total_papers": 10632,
     "generated_date": "2026-12",
     "taxonomy": {
       "categories": 7,
@@ -15,7 +15,7 @@
     }
   },
   "by_category": {
-    "agentic-vr": 4413,
+    "agentic-vr": 4411,
     "dialogue": 140,
     "generative": 637,
     "navigation": 727,
@@ -24,14 +24,14 @@
     "social": 353
   },
   "by_subcategory": {
-    "application": 392,
+    "application": 391,
     "development": 47,
     "evaluation": 3054,
     "experiment": 38,
     "method": 5317,
     "survey": 54,
     "systems": 219,
-    "theory": 1513
+    "theory": 1512
   },
   "by_year": {
     "1993": 1,
@@ -59,11 +59,11 @@
   "by_cell": {
     "planning/evaluation": 2959,
     "agentic-vr/method": 2055,
-    "agentic-vr/theory": 1513,
+    "agentic-vr/theory": 1512,
     "perception/method": 1405,
     "navigation/method": 727,
     "generative/method": 637,
-    "agentic-vr/application": 392,
+    "agentic-vr/application": 391,
     "social/method": 353,
     "agentic-vr/systems": 219,
     "dialogue/method": 140,
@@ -118,13 +118,13 @@
     {
       "id": "agentic-vr",
       "name": "Agentic Vr",
-      "total": 4413,
+      "total": 4411,
       "recent": 1988,
       "prior": 1249,
       "growth_pct": 59.2,
-      "recent_share": 0.45,
+      "recent_share": 0.451,
       "papers_per_month": 165.7,
-      "score": 104.2
+      "score": 104.3
     },
     {
       "id": "generative",
@@ -303,7 +303,7 @@
       "keyword": "computing",
       "recent": 220,
       "total": 478,
-      "burst_score": 1.16,
+      "burst_score": 1.15,
       "recent_share": 0.0519
     },
     {
@@ -380,7 +380,7 @@
   "source_breakdown": {
     "arxiv": 5717,
     "doi": 4451,
-    "other": 466
+    "other": 464
   },
   "venues": [
     {
@@ -476,7 +476,7 @@
       },
       {
         "cell": "agentic-vr/application",
-        "papers": 392
+        "papers": 391
       },
       {
         "cell": "generative/method",
