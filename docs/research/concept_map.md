@@ -1,12 +1,12 @@
 # Concept Map — Knowledge Graph of the Corpus
 
-**Generated:** 29 concepts, 167 relationships from 10634 papers. Edges = co-occurrence (shared papers).
+**Generated:** 29 concepts, 167 relationships from 10632 papers. Edges = co-occurrence (shared papers).
 
 ## Top concepts
 
 | Concept | Kind | Papers |
 |----------|------|--------|
-| Agentic Vr | taxonomy | 4413 |
+| Agentic Vr | taxonomy | 4411 |
 | Planning | taxonomy | 2959 |
 | framework | curated | 2354 |
 | Perception | taxonomy | 1405 |

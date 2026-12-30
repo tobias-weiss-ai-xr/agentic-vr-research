@@ -5,7 +5,7 @@
 ## Top hubs (by PageRank)
 
 - **framework** — PR 0.2096, degree 25, df 2354
-- **Agentic Vr** — PR 0.1970, degree 19, df 4413
+- **Agentic Vr** — PR 0.1970, degree 19, df 4411
 - **Planning** — PR 0.0720, degree 11, df 2959
 - **benchmark** — PR 0.0514, degree 16, df 523
 - **qualitative** — PR 0.0509, degree 20, df 286
