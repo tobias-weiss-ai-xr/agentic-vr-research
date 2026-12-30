@@ -124,13 +124,14 @@ def render_paper_list(papers):
                 for p in sorted_papers:
                     date_display = p["date"].replace("-", "/")
                     title = p["title"]
-                    url = p["url"]
+                    url = p.get("url", "")
                     venue = p.get("venue", "")
 
                     entry = f"- [{date_display}] **{title}**"
                     if venue:
                         entry += f" *{venue}*"
-                    entry += f" [[paper]({url})]"
+                    if url:
+                        entry += f" [[paper]({url})]"
                     code_url = p.get("code_url", "")
                     if code_url:
                         entry += f" [[code]({code_url})]"
