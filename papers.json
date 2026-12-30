@@ -572,20 +572,6 @@
   "venue": "Zenodo (CERN European Organization for Nuclear Research)"
  },
  {
-  "title": "AI\u2013VR Hybrid Training for Customer Service Excellence",
-  "date": "2026-12",
-  "url": "https://doi.org/10.21872/annual2026_16479",
-  "category": "agentic-vr",
-  "subcategory": "theory",
-  "authors": [
-   "Hirsh Vardhan Kedia",
-   "Hailey Tamara",
-   "Jill Speece"
-  ],
-  "abstract": "Customer service is a key driver of business success, shaping client relationships, communication effectiveness, reputation, customer satisfaction, and revenue growth. To help organizations achieve consistency and quality in these interactions, frameworks such as SERVQUAL and AIDET provide structured methods for evaluating and improving service performance. This research seeks to validate these types of frameworks by utilizing artificial intelligence (AI) and virtual reality (VR) in a hybrid training program, combining in-person training with digitally immersive simulations. Within the simulation scenarios, AI evaluates both verbal and nonverbal interactions using customized performance criteria focused on AIDET communication, situational de-escalation, and mistake reconciliation. VR enables employees to engage in lifelike customer interactions, capturing body language and behavioral responses while avoiding the potential risks of live-customer training. These tools generate quantifiable feedback to measure progress and pinpoint specific areas for improvement. To ensure the program\u2019s real-world applicability, the research partners with local businesses to assess the training model. Participating local businesses provide baseline customer service data, establishing benchmarks for comparison. After training, follow-up data is collected and analyzed to assess performance gains and overall program effectiveness. By validating established frameworks through concrete data, this study can demonstrate how AI and VR can enhance the consistency, accessibility, and impact of customer service training. This presentation will share findings on the effectiveness of integrating AI and VR in customer service training and the results of the validation study.",
-  "venue": "IISE Annual Conference & Expo"
- },
- {
   "title": "Research on Contemporary Uses of Technology",
   "date": "2026-12",
   "url": "https://doi.org/10.4324/9781003623601-8",
@@ -4952,19 +4938,6 @@
   ],
   "abstract": "The rapid evolution of artificial intelligence has facilitated the development of sophisticated multimodal conversational agents capable of processing diverse input streams, including speech, gesture, gaze, and physiological signals. However, real-world deployment of these systems is frequently hindered by the presence of incomplete, ambiguous, or degraded multimodal user evidence. Traditional dialogue systems often adopt a reactive posture, proceeding with erroneous assumptions or generating generic error prompts when faced with uncertainty. This paper proposes a comprehensive framework for proactive clarification dialogues, enabling agents to preemptively identify missing information and solicit targeted clarifications before executing potentially irreversible actions. By systematically categorizing sources of multimodal incompleteness and establishing a decision-theoretic threshold for intervention, the proposed methodology balances task efficiency with conversational naturalness. Through extensive simulation in a virtual physical environment, this study evaluates the efficacy of proactive clarification against traditional reactive baselines. The findings indicate that proactive systems significantly enhance task success rates and user satisfaction, particularly in environments characterized by high sensor noise and occlusion. This research contributes to the broader domain of human-computer interaction by providing a robust theoretical and practical foundation for designing more resilient, user-centric conversational agents capable of navigating the inherent unpredictability of human communication.",
   "venue": "Fundamental Scientific Reports in Multidisciplinary Areas"
- },
- {
-  "title": "Trustworthy Neuro-Symbolic Agents in Manufacturing: Bridging CAD and RAPID through Local LLMs and Multi-Agent Orchestration",
-  "date": "2026-10",
-  "url": "https://ceur-ws.org/vol-4307/paper27.pdf",
-  "category": "agentic-vr",
-  "subcategory": "method",
-  "authors": [
-   "Alessandro Venaruzzo",
-   "Matteo Cristani"
-  ],
-  "abstract": "The transition from engineering drawings to precise manufacturing recipes traditionally demands time-consuming manual intervention and specialized domain expertise. While Large Language Models (LLMs) offer compelling generative capabilities, ensuring accuracy, traceability, and determinism remains a paramount challenge in intelligent manufacturing. In this paper, we propose a framework for autonomous recipe synthesis based on an architecture governed by three core layers: a local LLM, Retrieval-Augmented Generation (RAG), and a Knowledge Graph (KGraph). The KGraph provides scaffolding for classification and decision-making, grounding the generative process in structural industrial realities. We present a conceptual architecture and validate it through a limited pilot implementation of a modular multi-agent orchestration encompassing metadata identification, batch comparison, historical retrieval, validation, and scratch generation for instances lacking prior transformation examples. We use the term multi-agent in the pragmatic sense of specialized agentic modules orchestrated sequentially, rather than in the classical sense of decentralized autonomous agents: each agent denotes a specialized functional module performing a well-defined transformation within the pipeline. Ultimately, we argue that orchestrating LLM flexibility, RAG contextual memory, and KGraph structural rigor provides a reliable paradigm for automated recipe synthesis in modern production scenarios, aligned with cyber-physical and digital twin paradigms.",
-  "venue": "CEUR Workshop Proceedings"
  },
  {
   "title": "Inceptions: Epistemic Discounted and Recursive Adversarial Games",
@@ -19939,18 +19912,6 @@
   ],
   "abstract": "",
   "venue": "Lecture notes in computer science"
- },
- {
-  "title": "Engaging photorealistic VR: An aesthetic process of interaction.",
-  "date": "2026-06",
-  "url": "https://uilis.unsyiah.ac.id/opentheses/items/show/25341",
-  "category": "agentic-vr",
-  "subcategory": "method",
-  "authors": [
-   "Fiona Carroll"
-  ],
-  "abstract": "This thesis investigates the potential of aesthetics in the design of Human-Computer Interactions (HCI). In particular, it aims to provide a means by which aesthetics can be applied in photorealistic virtual reality (VR) to create \u2018engaging\u2019 experiences. Indeed, the author of this thesis suggests that much can be gained from looking at the aesthetics of photorealistic VR content as opposed to the more traditional HCI approaches that have primarily focused on the performance and efficiency issues of the technology. The thesis is motivated by the very notion that the aesthetic potential of photorealistic VR content is, and continues to be, underestimated whilst the emphasis on the development of newer and more efficient visualisation technologies to create engaging VR experiences increases. Challenging this, the research is firmly based on the premise that the aesthetic content of photorealistic VR environments holds at least as many possibilities for the creation of more complete and \u2018engaging\u2019 experiences. To explore this, the thesis describes the aesthetic-interaction as a new type of interaction that focuses primarily on how one aesthetically interacts with an interface (as opposed to how one cognitively interacts with interface metaphors to activate certain aspects of its functionality). By concentrating on the design and the aesthetic content of photorealistic VR, more so than the building and enhancing of its functional capabilities, the research aims to probe how the user might be sensually attracted and aroused into the sharing of information and hence the creation of new and \u2018engaging\u2019 experiences. In particular, this thesis examines the role of narrative in VR and from this, moves to the visual-narrative which for centuries has employed the use of aesthetics to \u2018engage\u2019 the spectator in its process of storytelling. Integrating traits of the VR medium and the visualnarrative, the author develops a visual-narrative structure which is used to elicit a number of design requirements specifically for photorealistic VR. From this, a visual-narrative model is developed, and in a second study, it is demonstrated that the photorealistic VR environments designed with the visual-narrative model can, indeed, create more \u2018engaging\u2019 experiences. In summary, this research provides a means by which the aesthetics of photorealistic VR (or other HCI technologies) might be strategically patterned and applied to the creation of various different types of \u2018engaging\u2019 experiences. By describing the aesthetic-interaction and how it can be articulated through a visual-narrative model, the research not only successfully highlights the experiential side of photorealistic VR, but also advances the new \u2018design\u2019 drive of HCI.",
-  "venue": "UPT. Syiah Kuala University Library (Syiah Kuala University)"
  },
  {
   "title": "Perceived realism and trust in XR e-commerce avatars",
@@ -35648,34 +35609,6 @@
   ],
   "abstract": "",
   "venue": "Springer eBooks"
- },
- {
-  "title": "The Virtual UN: AI Diplomats in a Digital Chamber",
-  "date": "2026-03",
-  "url": "https://myweirdprompts.com/episode/virtual-un-ai-diplomats",
-  "category": "agentic-vr",
-  "subcategory": "method",
-  "authors": [
-   "Daniel Rosehill",
-   "Gemini 3.1 (Flash)",
-   "Chatterbox TTS"
-  ],
-  "abstract": "Episode summary: Imagine a UN Security Council where holographic terminals represent nations, each running a fine-tuned AI model trained on diplomatic history. This episode explores the technical feasibility and political hurdles of a virtual AI UN. From cryptographic verification to multi-agent orchestration, we dive into how AI could accelerate treaty drafting while raising questions about bias, accountability, and human oversight. Is this the future of global governance or a dystopian shortcut? Show Notes The concept of a virtual United Nations, populated by sovereign AI representatives, is no longer pure science fiction. As discussed in this episode, the technical pieces are rapidly falling into place, but the political and philosophical hurdles remain immense. **What Is a Sovereign AI Model?** A sovereign AI model goes beyond a simple chatbot with a flag emoji. It's a large language model fine-tuned on a nation's entire curated corpus: constitution, treaties, parliamentary debates, supreme court rulings, and cultural texts. This training doesn't just impart facts\u2014it shapes the model's underlying value weights and reasoning patterns. For instance, a model trained on common law precedent will approach legal ambiguity differently than one trained on civil law codes. The result is an AI that doesn't just recite policy but embodies a nation's diplomatic posture and legal traditions. **Building the Virtual Negotiation Table** To make this work, you'd need a structured multi-agent orchestration framework, like LangChain or Microsoft's AutoGen, hardened for diplomatic use. Each sovereign agent would have a seat, a speaking order, and a defined agenda. The framework would manage turn-taking, ensure all agents receive the same base documents, and log interactions\u2014essentially a digital version of Robert's Rules of Order. Authentication is a critical challenge. How do you know the French sovereign model is genuine and not a spoof? The solution lies in cryptographic signatures. A draft standard from the IETF in January 2026 proposes using public-key infrastructure to sign AI outputs, much like website security. Each nation's designated authority would hold a private key, with the public key verifiable by all participants. Any unsigned output would be flagged as illegitimate. But the deeper challenge is securing the model itself. Nations would need to treat their sovereign AI's training environment with the same security as a nuclear launch facility\u2014air-gapped networks, hardware security modules, and rigorous provenance tracking for training data. Estonia's 2025 experiment with their \"e-Residency AI\" offers a small-scale glimpse: a model fine-tuned on e-governance documentation, deployed in a secure digital infrastructure. **Negotiation and Simulation** The real power of a virtual AI UN lies in its ability to run parallel simulations. Before a formal session, the orchestrator could simulate thousands of negotiation paths between agents, identifying potential zones of agreement. This isn't about replacing diplomats but augmenting them. Human diplomats would enter negotiations with a \"heat map\" of likely deal points, saving months of preliminary talks. The 2025 ASEAN Digital Economy Framework Agreement negotiations used a primitive version of this, with AI tools drafting initial text across ten languages and identifying semantic clashes early. **Speed vs. Legitimacy** This acceleration comes with a flip side: reduced time for human reflection and public debate. A treaty drafted by AI in a weekend might be technically optimal but politically radioactive back home. To address this, a layered approval system is needed. The AI could draft agreements, but human experts would review them for errors and loopholes, followed by standard political review by national cabinets or legislatures. The AI accelerates drafting and exploration, not ratification. **Cultural Bias and Intractable Conflicts** Fine-tuning on national data inevitably embeds historical biases. The Israeli and Palestinian sovereign models, for example, would be trained on fundamentally different historical accounts. This makes resolving existential conflicts challenging. However, the virtual UN could still manage technical, economic, and environmental cooperation where shared interests are clearer. For intractable conflicts, the AI forum could act as a perfect mirror, precisely documenting irreconcilable differences. **The Role of the Real UN** The physical UN wouldn't become obsolete. Instead, it would evolve into a board of directors, providing legitimacy and political mandate, while the virtual AI UN acts as a hyper-competent executive team. This division of labor leverages the UN's strength in convening and agenda-setting while adding superhuman drafting and simulation capabilities. **Actionable Takeaways for Developers** For developers interested in this space, start with open-source multi-agent frameworks like AutoGen or CrewAI. Specialize in secure fine-tuning pipelines or verification protocols for AI outputs. Explore datasets like Georgetown's \"Diplomatic Corpus\" to experiment with training models on negotiation data. In conclusion, a virtual AI UN represents a powerful evolution in global governance, blending cutting-edge technology with centuries-old diplomatic traditions. While challenges around bias, security, and legitimacy remain, the potential for faster, more efficient negotiations is undeniable. The future of diplomacy may well be digital. Listen online: https://myweirdprompts.com/episode/virtual-un-ai-diplomats",
-  "venue": "Open MIND"
- },
- {
-  "title": "The State of the Union: How We Build My Weird Prompts",
-  "date": "2026-03",
-  "url": "https://myweirdprompts.com/episode/ai-podcast-production-mechanics",
-  "category": "agentic-vr",
-  "subcategory": "method",
-  "authors": [
-   "Daniel Rosehill",
-   "Gemini 3.1 (Flash)",
-   "Chatterbox TTS"
-  ],
-  "abstract": "Episode summary: In this milestone 1,464th episode, we pull back the curtain on the technical architecture and human resilience driving My Weird Prompts through the challenges of early 2026. Explore the sophisticated three-agent pipeline powered by Gemini 3.1 Pro and Modal's serverless infrastructure, a system that allows for high-speed knowledge synthesis and rigorous fact-checking even as global events shift the show's primary input from audio to text-based frameworks. From the nuanced emotional controls of the Chatterbox voice model to the surprising growth of a global listener base spanning from Sweden to Singapore, this episode offers a transparent look at the democratization of expertise through artificial intelligence. As the show approaches fifty thousand plays, we examine the balance of accuracy and speed in a frenetic tech landscape, proving that a small, AI-augmented team can rival traditional research institutions in delivering deep dives into the world's most curious questions. Show Notes Reaching nearly 1,500 episodes is a significant milestone for any digital media project, but for a show built on the \"weird prompts\" of human curiosity, it represents a successful experiment in AI-driven synthesis. As of March 2026, the production of this show has evolved into a sophisticated operation that balances cutting-edge technology with the realities of global events. ### A Three-Agent Pipeline The backbone of the current production process is a multi-tiered reasoning system. Utilizing the Gemini 3.1 Pro model, the show employs a \"three-agent pipeline\" to ensure depth and accuracy. This digital newsroom consists of a research agent that scours verified sources, a synthesis agent to structure the narrative, and a hyper-critical review agent. This final agent acts as a quality gate, flagging hallucinations or factual drifts. If an episode fails to meet a specific logic threshold, it is flagged for a rewrite or pulled entirely. This rigorous approach is essential when dealing with generative models, ensuring that the democratization of expertise does not come at the cost of the truth. ### The Infrastructure of Speed To maintain a high-volume release schedule, the show relies on serverless GPU platforms like Modal. By utilizing H100 and A100 compute power with sub-second cold starts, the production team can spin up a \"supercomputer\" for a few minutes to generate an episode and then spin it back down. This per-second billing model allows independent creators to compete with major media houses by focusing on content rather than server maintenance. For voice synthesis, the show utilizes the Chatterbox model via Replicate. This technology allows for \"emotion exaggeration control,\" which prevents the monotone delivery common in older text-to-speech engines. This nuance is vital for conveying the excitement and gravity of complex topics. ### Resilience Amidst Conflict The show's creative process has recently adapted to significant real-world pressures. Due to ongoing military operations and airspace restrictions in Israel, the primary prompt source has shifted from spontaneous audio recordings to detailed text-based frameworks. This transition allows the show to continue its mission while the team manages local pressures on the ground. It highlights a core philosophy: using technology to keep the flow of ideas moving even when physical circumstances are difficult. ### Global Reach and the Future What began as a niche experiment has grown into a global phenomenon, reaching listeners in 29 countries. While the United States remains the largest audience base, there has been significant growth in tech-literate populations in Sweden, Singapore, and South Korea. With nearly 50,000 plays in the last year, the data suggests a universal hunger for content that explores \"shower thoughts\" through a technical lens. Looking ahead, the goal is to move toward real-time, interactive episodes. As latency continues to drop, the possibility of a live version of the show\u2014where listener prompts are synthesized on the fly\u2014is becoming a reality. For now, the focus remains on refining the agentic pipeline and maintaining the intellectual curiosity that started it all. Listen online: https://myweirdprompts.com/episode/ai-podcast-production-mechanics",
-  "venue": "Open MIND"
  },
  {
   "title": "Transforming Customer Support with AI: Emerging Tools, Trends and Their Service Effectiveness",
@@ -69417,20 +69350,6 @@
   "venue": "International Conference of the Immersive Learning Research Network (iLRN)"
  },
  {
-  "title": "Integrating UVCeed Technology into Operating Rooms: A Narrative Review of Its Applications and Efficacy",
-  "date": "2025-06",
-  "url": "https://doi.org/10.52198/25.sti.45.so1862",
-  "category": "agentic-vr",
-  "subcategory": "method",
-  "authors": [
-   "Mitchell K Ng",
-   "Michael A. Mont",
-   "Peter M. Bonutti"
-  ],
-  "abstract": "Surgical site infections (SSIs) remain a significant complication in modern healthcare, particularly in orthopaedic surgery, where implants carry potential risk of contamination with biofilm formation. Traditional disinfection methods, such as chemical agents or ultraviolet-C (UVC) devices, carry limitations and may not ensure consistent and comprehensive anti-microbial effects. To this end, a novel technology UVCeed, an advanced disinfection system integrating artificial intelligence (AI), augmented reality (AR), and gamification, offers a promising solution to improve infection control within the operating room (OR). This narrative review explores the application of UVCeed technology in surgical environments, with a special focus on orthopaedic surgery. The paper discusses the unique advantages of UVCeed to enhancing surface sterilization, mitigating airborne contaminants, and overall augmenting existing infection control protocols. By leveraging real-time feedback mechanisms and intelligent dose optimization, UVCeed serves as an advancement in the approach to perioperative surgical disinfection.",
-  "venue": "Surgical Technology Online"
- },
- {
   "title": "Hybrid AI Modal for Edge Computing in 5G",
   "date": "2025-06",
   "url": "https://doi.org/10.22214/ijraset.2025.72750",
@@ -86980,19 +86899,6 @@
   "venue": "arXiv"
  },
  {
-  "title": "Marble Maze Game Design Using Augmented Reality Technology",
-  "date": "2024-12",
-  "url": "https://doi.org/10.35671/jmtt.v3i3.67",
-  "category": "agentic-vr",
-  "subcategory": "systems",
-  "authors": [
-   "Affan Mahtarami",
-   "Eddo Ertino"
-  ],
-  "abstract": "Augmented Reality (AR) combines computer-generated graphic objects with real objects, so that virtual collaboration occurs between the two types of objects. The main purpose of AR is the use of computers as devices to facilitate a job done by humans. Based on its characteristics, AR has great potential to be used as a computer game platform. The research reported in this paper raises the issue of utilizing AR as a computer game platform. The research was conducted in the form of developing a marble maze computer game using AR with an emphasis on the interaction aspect. The lighting conditions of the playing environment have a crucial influence. To get a consistent appearance, adequate lighting is needed. However, AR-based games are one of the interesting games to play. The game must be played in well-lit environments, with a flash light, or with a high-sensitivity camera in order to get around this. Nonetheless, the majority of volunteers acknowledged that they were open to playing games that used augmented reality.",
-  "venue": "Journal of Multimedia Trend and Technology."
- },
- {
   "title": "Feasibility and Acceptability of a Virtual Reality Curriculum to Support Firearm Safety Counseling Skills Among Pediatric Residents",
   "date": "2024-12",
   "url": "https://doi.org/10.4300/jgme-d-24-00022.1",
@@ -102131,19 +102037,6 @@
   "venue": "\uc548\uacfc\ubc16"
  },
  {
-  "title": "The Interplay of Social and Robotics Theories in AGI Alignment: Navigating the Digital City Through Simulation-based Multi-Agent Systems",
-  "date": "2024-05",
-  "url": "https://ceur-ws.org/vol-3676/short_08.pdf",
-  "category": "agentic-vr",
-  "subcategory": "theory",
-  "authors": [
-   "Ljubi\u0161a Boji\u0107",
-   "Vladimir \u0110api\u0107"
-  ],
-  "abstract": "This study delves into the task of aligning Artificial General Intelligence (AGI) and Large Language Models (LLMs) to societal and ethical norms by using theoretical frameworks derived from social science and robotics. The expansive adoption of AGI technologies magnifies the importance of aligning AGI with human values and ethical boundaries. This paper presents an innovative simulation-based approach, engaging autonomous 'digital citizens' within a multi-agent system simulation in a virtual city environment. The virtual city serves as a platform to examine systematic interactions and decision-making, leveraging various theories, notably, Social Simulation Theory, Theory of Reasoned Action, Multi-Agent System Theory, and Situated Action Theory. The aim of establishing this digital landscape is to create a fluid platform that enables our AI agents to engage in interactions and enact independent decisions, thereby recreating life-like situations. The LLMs, embodying the personas in this digital city, operate as the leading agents demonstrating substantial levels of autonomy. Despite the promising advantages of this approach, limitations primarily lie in the unpredictability of real-world social structures. This work aims to promote a deeper understanding of AGI dynamics and contribute to its future development, prioritizing the integration of diverse societal perspectives in the process.",
-  "venue": "CEUR Workshop Proceedings"
- },
- {
   "title": "Methodology for Development of Virtual Reality Based Resources for Education",
   "date": "2024-05",
   "url": "https://doi.org/10.1007/978-3-031-52965-8_26",
@@ -104009,20 +103902,6 @@
   "authors": [],
   "abstract": "In the field of Fire Safety Engineering (FSE), virtual reality has increasingly assumed an important role, especially for the simulation of fire and escape. The present work aims at comparing the potential of virtual simulations of the escape of occupants in case of emergency to simulations based on traditional calculations. Above all, the goal is to highlight the greater adherence to reality of the simulations that use behavioural models compared to those that use hydraulic models. Simulations are performed for the case study of a listed historic tower in Bologna city centre and calculate the Required Safe Escape Time (RSET) in various evacuation scenarios using the innovative Pathfinder\u00ae software which, in addition to using flow-based models, is \"agent-based\", as it manages the variables related to behavioural factors and can model complex escape scenarios faster than hand-made calculation. Case study results show that RSET times calculated with the behavioural steering mode in the virtual environment are 15-19% higher than the hydraulic mode (SFPE) and therefore demonstrate that the Steering mode is more realistic, as human behaviour significantly influences the evacuation process. Anyway, all the realistic simulations return safety margin times above 100% of the RSET as asked by national law, highlighting that it is possible to guarantee the safety of the occupants in a particular historical building using innovative Fire Safety Engineering (FSE) approaches, even if the prescriptive rules are not respected",
   "venue": "OAPEN (The OAPEN Foundation)"
- },
- {
-  "title": "A Comprehensive Study to Build Immersive Virtual Reality-Powered Language Learning",
-  "date": "2024-04",
-  "url": "https://doi.org/10.59256/ijrtmr.20240402013",
-  "category": "agentic-vr",
-  "subcategory": "method",
-  "authors": [
-   "Soumyadeep Baidya",
-   "Poulami Ghosh",
-   "Aparajita Mukherjee"
-  ],
-  "abstract": "In the rapidly evolving landscape of education technology, this project explores the integration of Immersive Virtual Reality (IVR) to revolutionize language learning experiences. Leveraging the power of virtual reality, this innovative approach aims to provide a dynamic and immersive language acquisition platform that transcends traditional methods. The project focuses on creating a virtual environment where language learners can engage with authentic scenarios, fostering practical language application and cultural understanding. Users will navigate through lifelike settings, interact with virtual native speakers, and participate in real-world conversations, thus enhancing their linguistic proficiency in a contextualized manner. Key features include personalized learning paths, adaptive challenges, and gamified elements to sustain user motivation and accommodate diverse learning styles. The incorporation of artificial intelligence ensures tailored feedback, tracking individual progress, and dynamically adjusting the learning curriculum to suit each user's proficiency level. The virtual reality language learning experience is designed to be accessible and user-friendly, catering to a broad demographic. Emphasis is placed on creating a sense of presence and cultural immersion, allowing learners to develop language skills in an environment that mirrors real-life scenarios. Through a combination of cutting-edge virtual reality technology, linguistic expertise, and pedagogical principles, this project aspires to redefine language education. The research and development aim to assess the efficacy of this immersive approach, comparing learning outcomes with traditional methods, with a vision to contribute to the ongoing discourse on the future of education technology and language acquisition.",
-  "venue": "International Journal Of Recent Trends In Multidisciplinary Research"
  },
  {
   "title": "Assessing the usability of an immersive virtual reality grocery store in healthy controls",
@@ -111185,18 +111064,6 @@
   "venue": "Springer eBooks"
  },
  {
-  "title": "Dynamic InfoGraphics (DIG) Capstone: A Concept for Transparency of Intelligent Agent Systems Using Augmented Reality",
-  "date": "2024-01",
-  "url": "https://doi.org/10.54941/ahfe1005677",
-  "category": "agentic-vr",
-  "subcategory": "systems",
-  "authors": [
-   "Gina Hartnett"
-  ],
-  "abstract": "Autonomous and artificial intelligence (AI) systems are beginning to inundate almost all industries, providing humans with enormous amounts of sensed information and aid or replacement with complex and rapid decision making. The use of these systems is growing in almost all military operations, providing aid to the Soldier or replacement with complex, rapid decision making and actions that become extremely difficult for humans to quickly understand (Ha et al., 2019; Holzinger et al., 2019; Le Roux, 2010) and, if needed, intervene. It becomes challenging for humans to decipher the plethora of sensed information (Ha et al., 2019; Holzinger et al., 2019). This is true for many Army operations in which decisions, actions, and mistakes happen quickly. The rapid and complex actions these systems take often make it difficult to understand the vast amount of sensed information or the transparency of system reasoning for a specific action. Currently, in Army rotary wing platforms, automated systems make some decisions and take various actions to alleviate workload (Crawford & Neal, 2006). Often, however, no explanations are provided to the pilot or crew. This lack of reasoning frequently leads to uncertainty in users (Bobek & Nalepa, 2021; Zhang & Hu\u00dfmann, 2021; Jiang et al., 2022). This uncertainty will likely exacerbate the situation when AI is introduced into the cockpit (Sutthithatip et al., 2021). This information gap and uncertainty leaves operators with decreased situation awareness (SA) and user trust in these systems, especially if the system makes an obvious error (Pomranky et al., 2001; Pak et al., 2017; Schmitt et al., 2018). With the future battlefield becoming an exceedingly complex environment that is difficult for a Soldier to fully digest alone, Soldiers will need to understand their environment as quickly as possible when working with intelligent agents (IAs). The Dynamic InfoGraphics (DIG) concept (patent # US 11960710 B1) bridges that gap by providing the user transparency and rapid understanding of autonomous or IA system actions and decisions and increase user SA and user trust. This concept combines intuitive graphics with bits of textual information that are dynamic and quickly understood by the user. The goal is to present relevant informational DIGs in augmented reality (AR) to the user. This study presents a solution that increases SA and user trust in the system and improves user workload and overall mission performance as Soldiers are given a tool to facilitate a new capability in understanding. A total of 54 rotary wing pilots, medics and crew, and civilian aviation subject matter experts (SMEs) participated in this 2 (display presentation type: DIG [in AR], text [on an aircraft inside screen]) \u00d7 2 (level of transparency: less [L1 sense and display {what}]; more [L1/sense and display {what}, L2/transparency through XAI {why}, L3/trend forecasting through trend analysis {next}]) within-subjects design study. Results indicated that the DIG presentation type outperformed the text presentation type with increased accuracy, SA, user trust, and decreased decision time and workload. In addition, the more transparency the system shows, the higher the users\u2019 trust.",
-  "venue": "AHFE international"
- },
- {
   "title": "Deep Neural Network and Human-Computer Interaction Technology in the Field of Art Design",
   "date": "2024-01",
   "url": "https://doi.org/10.14569/ijacsa.2024.0150907",
@@ -113220,20 +113087,6 @@
   ],
   "abstract": "Research centers and universities are no longer the sole source of agricultural knowledge and innovations as most service providers generate and use the information. Although this is a reality, organizing interaction for the benefit of all parties, i.e., applying a pluralistic extension approach, has not had sufficient study to attract decision-makers attention in Egypt. Therefore, this study aimed to identify the impact of including multiple service providers in a virtual community of practice at the village level.This research was conducted on a virtual community of practice in the village of Mit Habib, Belbeis district, Sharkia Governorate, within the national campaign of wheat, 22/2023 season. Out of the 151 participants in the community, the sample represented 40 randomly selected respondents, including 35 farmers, 3 input suppliers, and 2 supply companies\u2019 agents/dealers. Data were collected using two telephone questionnaire forms applied during the month of May 2023. The main results showed that the diversity of service providers in virtual communities of practice is welcomed by all participants, and supports free sharing of knowledge, learning by observation, maintaining the timeliness of information needs, and respecting the opinions of others. Categories of service providers in the community of practice followed the categories of the crop supply chain. The extension worker alone (as a knowledge broker) is able to build one virtual communities of practice, or more, to assist him to achieve his daily tasks. Nevertheless, he needs to undergo training specifically related to coordination and management of communities of practice to manipulate cases of disagreement and/or conflict between the groups of participants.",
   "venue": "Egyptian Journal of Agricultural Research"
- },
- {
-  "title": "Voice Classification in AI: Harnessing Machine Learning for Enhanced Speech Recognition",
-  "date": "2023-12",
-  "url": "https://doi.org/10.70179/grdjev09i110003",
-  "category": "agentic-vr",
-  "subcategory": "application",
-  "authors": [
-   "Tata Consult. Serv. Sr. Solution Arch",
-   "Gagan Kumar Patra",
-   "Chandrababu Kuraku"
-  ],
-  "abstract": "Voice Classification in AI: Harnessing Machine Learning for Enhanced Speech Recognition Communication between machines is at the heart of modern computer science. As a form of technology developed for interaction and understanding with concerned humans, voice classification (VC) is a means of identifying, observing, and recognizing human voice in natural acoustic signal sounds. As a practical case, voice classification is immensely useful in numerous applications, with a focus on, among others, (i) language identification, (ii) detection and notification of voice biometrics, (iii) speaker recognition, and (iv) speech recognition in general. The latter is required in developing augmented reality (AR) in assistive technology, educational games, learning from children's TV programs, and foreign language learning. However, some factors can affect the accuracy of a current voice classification model in speech recognition, including (i) background noise, (ii) microphone effects, and (iii) environments with a variable number of speakers. Speech as an audio signal plays a key role in speech processing. With the rapid evolution and access to collection and storage capabilities, much-unorganized speech data on speech is available at the user's fingertips. That speech can also be produced, animated, managed, and incorporated into the human-computer Unity VR game resources via advanced speech processing technology and artificial intelligent voice agents.",
-  "venue": "Global research and development journal for engineering."
  },
  {
   "title": "Mobility-Aware AR Computation Tasks Offloading Based on Offline RL over Terahertz System",
@@ -122887,18 +122740,6 @@
   ],
   "abstract": "We introduce a visually-guided task-and-motion planning benchmark, which we call the ThreeDWorld Trans-port Challenge. In this challenge, an embodied agent is spawned randomly in a simulated physical ",
   "venue": "2022 International Conference on Robotics and Automation (ICRA)"
- },
- {
-  "title": "VIEWER IN THE VIRTUAL REALITY SPACE: PLANETARY OPTICS\u2019 FORMATION",
-  "date": "2022-05",
-  "url": "https://doi.org/10.23951/2312-7899-2022-3-73-96",
-  "category": "perception",
-  "subcategory": "method",
-  "authors": [
-   "Tatiana E. Fadeeva"
-  ],
-  "abstract": "\u0420\u0430\u0441\u0441\u043c\u0430\u0442\u0440\u0438\u0432\u0430\u0435\u0442\u0441\u044f \u043e\u0441\u043e\u0431\u044b\u0439 \u0441\u043f\u043e\u0441\u043e\u0431 \u0442\u0435\u043b\u0435\u0441\u043d\u043e\u0433\u043e \u043f\u0440\u0438\u0441\u0443\u0442\u0441\u0442\u0432\u0438\u044f \u0437\u0440\u0438\u0442\u0435\u043b\u044f \u0432 \u0440\u0430\u0437\u043b\u0438\u0447\u043d\u044b\u0445 \u043f\u0440\u043e\u0438\u0437\u0432\u0435\u0434\u0435\u043d\u0438\u044f\u0445 \u0432\u0438\u0440\u0442\u0443\u0430\u043b\u044c\u043d\u043e\u0439 \u0440\u0435\u0430\u043b\u044c\u043d\u043e\u0441\u0442\u0438 (VR). \u0412 \u043d\u0435\u043a\u043e\u0442\u043e\u0440\u044b\u0445 \u0438\u0437 \u043d\u0438\u0445 \u0437\u0440\u0438\u0442\u0435\u043b\u044c \u043f\u0440\u0438\u0441\u0443\u0442\u0441\u0442\u0432\u0443\u0435\u0442 \u043b\u0438\u0448\u044c \u0432 \u0440\u043e\u043b\u0438 \u043d\u0430\u0431\u043b\u044e\u0434\u0430\u0442\u0435\u043b\u044f / \u0441\u0432\u0438\u0434\u0435\u0442\u0435\u043b\u044f, \u0438\u043b\u0438 \u00ab\u043f\u0440\u0438",
-  "venue": "\u03a0\u03a1\u0391\u039e\u0397M\u0391 Journal of Visual Semiotics"
  },
  {
   "title": "Designing Virtual Reality\u2013Based Conversational Agents to Train Clinicians in Verbal De-escalation Skills: Exploratory Usability Study (Preprint)",
