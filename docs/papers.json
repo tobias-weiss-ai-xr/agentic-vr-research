@@ -165689,6 +165689,57 @@
       ],
       "abstract": "Cinematic Virtual Reality (CVR) combines immersive virtual environments with cinematic storytelling to create engaging user experiences. However, existing Virtual Reality (VR) and CVR frameworks often focus on isolated dimensions such as immersion, presence, interaction, or technical performance, resulting in limited support for comprehensive user experience (UX) design. This study aims to verify the proposed Cinematic Virtual Reality User Experience (CVRUX) Design Model, which integrates user, technology, design and content, and evaluation considerations within a unified framework. A mixed-methods approach was employed involving seven academic experts in Virtual Reality, User Experience, multimedia, and immersive media. Data were collected through questionnaires, written comments, and semi-structured interviews. Quantitative data were analysed using descriptive statistics, while qualitative data were analysed using thematic analysis. The findings revealed strong expert agreement regarding the relevance, completeness, and applicability of the proposed model. Experts particularly supported the inclusion of user-centred design, immersive storytelling, interaction, navigation, comfort management, cognitive load, and continuous evaluation. Several refinements were recommended to improve conceptual clarity and practical implementation. Overall, the findings confirm that the verified CVRUX model provides a comprehensive and user-centred framework for supporting the design and development of effective Cinematic Virtual Reality experiences.",
       "venue": "Journal of Human Development and Communication (JoHDeC)"
+    },
+    {
+      "title": "LLM driven AI avatars : a framework for emotionally adaptive interaction in virtual reality",
+      "date": "2025-06",
+      "url": "https://oulurepo.oulu.fi/handle/11111/24206",
+      "category": "agentic-vr",
+      "subcategory": "method",
+      "authors": [
+        "Mahdi Mehrpour Moghadam"
+      ],
+      "abstract": "Creating emotionally responsive AI in virtual reality (VR) remains a challenge, as modeling or replicating human emotional behavior is inherently complex. This thesis explores how large language model (LLM)-driven avatars, personalized using self-reported traits, can simulate emotionally adaptive interaction in immersive environments. A complete system was developed that generates custom 3D avatars with real-time lip synchronization, based on facial scans and personality data provided by users. Five participants contributed personal information to guide the avatar’s dialogue style through prompt engineering. Each interacted with their digital clone in VR, and their experiences were evaluated through structured questionnaires and open-ended feedback. The results revealed two key findings. First, immersion and embodiment significantly improved the feeling of emotional presence. Second, participants strongly prioritized the avatar’s ability to act like them in terms of language and tone. Interestingly, a gap was observed between the way participants described themselves and how they were perceived by the researcher, who already knew them. This raises questions about the accuracy of self-reported traits in AI modeling and whether third-party input could help improve personality alignment. These findings contribute to the design of emotionally aware AI agents for applications in therapy, education, and virtual communication. The study also emphasizes the importance of identity, consent, and perception when creating AI representations of real people.",
+      "venue": "University of Oulu Repository (University of Oulu)"
+    },
+    {
+      "title": "The Interplay of Social and Robotics Theories in AGI Alignment: Navigating the Digital City Through Simulation-based Multi-Agent Systems",
+      "date": "2024-05",
+      "url": "https://ceur-ws.org/Vol-3676/short_08.pdf",
+      "category": "agentic-vr",
+      "subcategory": "theory",
+      "authors": [
+        "Ljubiša Bojić",
+        "Vladimir Đapić"
+      ],
+      "abstract": "This study delves into the task of aligning Artificial General Intelligence (AGI) and Large Language Models (LLMs) to societal and ethical norms by using theoretical frameworks derived from social science and robotics. The expansive adoption of AGI technologies magnifies the importance of aligning AGI with human values and ethical boundaries. This paper presents an innovative simulation-based approach, engaging autonomous 'digital citizens' within a multi-agent system simulation in a virtual city environment. The virtual city serves as a platform to examine systematic interactions and decision-making, leveraging various theories, notably, Social Simulation Theory, Theory of Reasoned Action, Multi-Agent System Theory, and Situated Action Theory. The aim of establishing this digital landscape is to create a fluid platform that enables our AI agents to engage in interactions and enact independent decisions, thereby recreating life-like situations. The LLMs, embodying the personas in this digital city, operate as the leading agents demonstrating substantial levels of autonomy. Despite the promising advantages of this approach, limitations primarily lie in the unpredictability of real-world social structures. This work aims to promote a deeper understanding of AGI dynamics and contribute to its future development, prioritizing the integration of diverse societal perspectives in the process.",
+      "venue": "CEUR Workshop Proceedings"
+    },
+    {
+      "title": "AI–VR Hybrid Training for Customer Service Excellence",
+      "date": "2026-12",
+      "url": "https://doi.org/10.21872/annual2026_16479",
+      "category": "agentic-vr",
+      "subcategory": "theory",
+      "authors": [
+        "Hirsh Vardhan Kedia",
+        "Hailey Tamara",
+        "Jill Speece"
+      ],
+      "abstract": "Customer service is a key driver of business success, shaping client relationships, communication effectiveness, reputation, customer satisfaction, and revenue growth. To help organizations achieve consistency and quality in these interactions, frameworks such as SERVQUAL and AIDET provide structured methods for evaluating and improving service performance. This research seeks to validate these types of frameworks by utilizing artificial intelligence (AI) and virtual reality (VR) in a hybrid training program, combining in-person training with digitally immersive simulations. Within the simulation scenarios, AI evaluates both verbal and nonverbal interactions using customized performance criteria focused on AIDET communication, situational de-escalation, and mistake reconciliation. VR enables employees to engage in lifelike customer interactions, capturing body language and behavioral responses while avoiding the potential risks of live-customer training. These tools generate quantifiable feedback to measure progress and pinpoint specific areas for improvement. To ensure the program’s real-world applicability, the research partners with local businesses to assess the training model. Participating local businesses provide baseline customer service data, establishing benchmarks for comparison. After training, follow-up data is collected and analyzed to assess performance gains and overall program effectiveness. By validating established frameworks through concrete data, this study can demonstrate how AI and VR can enhance the consistency, accessibility, and impact of customer service training. This presentation will share findings on the effectiveness of integrating AI and VR in customer service training and the results of the validation study.",
+      "venue": "IISE Annual Conference & Expo"
+    },
+    {
+      "title": "Phoenix : a controlled LLM-driven virtual classroom for teacher training and reflective feedback",
+      "date": "2026-12",
+      "url": "https://oulurepo.oulu.fi/handle/11111/60773",
+      "category": "agentic-vr",
+      "subcategory": "method",
+      "authors": [
+        "Ibrahim Odetunde"
+      ],
+      "abstract": "Teachers often encounter stressful situations during lessons, including conflict between students or remarks that develop into mockery, and these moments are hard to practice safely and repeatedly. Virtual Reality (VR) simulation offers a safe environment to practice, but the virtual students of earlier systems either follow fixed scripts or depend on a human operator. Large Language Models (LLMs) can let virtual students answer a teacher's actual words, but a model that is free to improvise cannot guarantee that the intended situation arises, and its generated lines are hard to inspect. This thesis presents Phoenix, a controlled virtual reality classroom for teacher training and reflective feedback, in which LLM-driven students respond to the teacher's spoken input. The scenario follows a predefined structure, while an LLM-based agent, called the Director, determines which scenario event should occur after each teacher utterance. The backend validates each decision against the current scenario state and rejects actions that are not permitted, asking the Director to reconsider. Each session ends with a report that links the feedback to moments of the session, and every generation is traced with Langfuse and evaluated using a checklist-based Critic agent and Trulens. Following a constructive research approach, Phoenix was built as a research artefact and evaluated technically, to assess the functionality of the simulation and its readiness for subsequent evaluation with teachers. The focus of the evaluation was on the decisions of the Director, the quality of the generated text, and the delays in the flow of the conversation. The Director chose the intended response in all 204 decisions of the final development run and in all 87 decisions of held-out set, which was created independently of the development set. In five live development sessions, the checklist-based Critic agent assigned student dialogue an average score of 0.79, and the first student audio arrived on average 7.5 seconds after the teacher finished speaking, indicating a noticeable delay in conversation. The tracing gave visibility into behaviour that the manual tests do not cover. The evaluation shows how the system performs on the cases it was built for, but whether practicing with Phoenix helps teachers improve their classroom-management skills remains to be investigated through a user study.",
+      "venue": "University of Oulu Repository (University of Oulu)"
     }
   ]
 }
