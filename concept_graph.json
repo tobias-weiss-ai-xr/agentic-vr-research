@@ -4,7 +4,7 @@
       "id": 0,
       "term": "Agentic Vr",
       "kind": "taxonomy",
-      "df": 4400
+      "df": 4404
     },
     {
       "id": 1,
@@ -16,7 +16,7 @@
       "id": 2,
       "term": "framework",
       "kind": "curated",
-      "df": 2352
+      "df": 2353
     },
     {
       "id": 3,
@@ -179,7 +179,7 @@
     {
       "source": 0,
       "target": 2,
-      "weight": 1024
+      "weight": 1025
     },
     {
       "source": 0,
@@ -1015,6 +1015,6 @@
   "stats": {
     "concepts": 29,
     "edges": 167,
-    "papers": 10620
+    "papers": 10624
   }
 }
