@@ -11,7 +11,7 @@
       "empty_cells": 42
     },
     "analysis_window": {
-      "last_12m_start": "2025-12"
+      "last_12m_start": "2026-01"
     }
   },
   "by_category": {
@@ -75,43 +75,43 @@
   "emerging_themes_12m": [
     {
       "keyword": "spatial",
-      "papers": 674
-    },
-    {
-      "keyword": "embodied",
-      "papers": 692
-    },
-    {
-      "keyword": "simulation",
-      "papers": 845
+      "papers": 629
     },
     {
       "keyword": "presence",
-      "papers": 435
+      "papers": 414
     },
     {
       "keyword": "computing",
-      "papers": 220
+      "papers": 208
     },
     {
-      "keyword": "agent",
-      "papers": 1957
+      "keyword": "embodied",
+      "papers": 643
+    },
+    {
+      "keyword": "simulation",
+      "papers": 778
     },
     {
       "keyword": "immersion",
-      "papers": 364
+      "papers": 346
     },
     {
-      "keyword": "augmented",
-      "papers": 625
+      "keyword": "agent",
+      "papers": 1813
     },
     {
       "keyword": "mixed",
-      "papers": 309
+      "papers": 290
     },
     {
-      "keyword": "training",
-      "papers": 858
+      "keyword": "interaction",
+      "papers": 1273
+    },
+    {
+      "keyword": "augmented",
+      "papers": 575
     }
   ],
   "momentum": [
@@ -119,78 +119,78 @@
       "id": "agentic-vr",
       "name": "Agentic Vr",
       "total": 4404,
-      "recent": 1985,
-      "prior": 1248,
-      "growth_pct": 59.1,
-      "recent_share": 0.451,
-      "papers_per_month": 165.4,
-      "score": 104.2
+      "recent": 1863,
+      "prior": 1290,
+      "growth_pct": 44.4,
+      "recent_share": 0.423,
+      "papers_per_month": 155.2,
+      "score": 86.7
     },
     {
       "id": "generative",
       "name": "Generative",
       "total": 637,
-      "recent": 231,
-      "prior": 185,
-      "growth_pct": 24.9,
-      "recent_share": 0.363,
-      "papers_per_month": 19.2,
-      "score": 61.2
-    },
-    {
-      "id": "perception",
-      "name": "Perception",
-      "total": 1404,
-      "recent": 519,
-      "prior": 456,
-      "growth_pct": 13.8,
-      "recent_share": 0.37,
-      "papers_per_month": 43.2,
-      "score": 50.8
-    },
-    {
-      "id": "planning",
-      "name": "Planning",
-      "total": 2959,
-      "recent": 1091,
-      "prior": 958,
-      "growth_pct": 13.9,
-      "recent_share": 0.369,
-      "papers_per_month": 90.9,
-      "score": 50.8
+      "recent": 209,
+      "prior": 186,
+      "growth_pct": 12.4,
+      "recent_share": 0.328,
+      "papers_per_month": 17.4,
+      "score": 45.2
     },
     {
       "id": "navigation",
       "name": "Navigation",
       "total": 727,
-      "recent": 271,
-      "prior": 241,
-      "growth_pct": 12.4,
-      "recent_share": 0.373,
-      "papers_per_month": 22.6,
-      "score": 49.7
+      "recent": 249,
+      "prior": 248,
+      "growth_pct": 0.4,
+      "recent_share": 0.343,
+      "papers_per_month": 20.8,
+      "score": 34.7
+    },
+    {
+      "id": "planning",
+      "name": "Planning",
+      "total": 2959,
+      "recent": 998,
+      "prior": 1000,
+      "growth_pct": -0.2,
+      "recent_share": 0.337,
+      "papers_per_month": 83.2,
+      "score": 33.5
+    },
+    {
+      "id": "perception",
+      "name": "Perception",
+      "total": 1404,
+      "recent": 474,
+      "prior": 478,
+      "growth_pct": -0.8,
+      "recent_share": 0.338,
+      "papers_per_month": 39.5,
+      "score": 33.0
     },
     {
       "id": "dialogue",
       "name": "Dialogue",
       "total": 140,
-      "recent": 45,
-      "prior": 42,
-      "growth_pct": 7.1,
-      "recent_share": 0.321,
-      "papers_per_month": 3.8,
-      "score": 39.2
+      "recent": 39,
+      "prior": 45,
+      "growth_pct": -13.3,
+      "recent_share": 0.279,
+      "papers_per_month": 3.2,
+      "score": 14.6
     },
     {
       "id": "social",
       "name": "Social",
       "total": 353,
-      "recent": 92,
-      "prior": 121,
-      "growth_pct": -24.0,
-      "recent_share": 0.261,
-      "papers_per_month": 7.7,
-      "score": 2.1
+      "recent": 84,
+      "prior": 128,
+      "growth_pct": -34.4,
+      "recent_share": 0.238,
+      "papers_per_month": 7.0,
+      "score": -10.6
     }
   ],
   "category_trajectory": {
@@ -273,108 +273,108 @@
   "keyword_bursts": [
     {
       "keyword": "spatial",
-      "recent": 674,
+      "recent": 629,
       "total": 1394,
-      "burst_score": 1.21,
-      "recent_share": 0.1592
-    },
-    {
-      "keyword": "embodied",
-      "recent": 692,
-      "total": 1487,
-      "burst_score": 1.17,
-      "recent_share": 0.1634
-    },
-    {
-      "keyword": "simulation",
-      "recent": 845,
-      "total": 1835,
-      "burst_score": 1.16,
-      "recent_share": 0.1996
+      "burst_score": 1.22,
+      "recent_share": 0.1606
     },
     {
       "keyword": "presence",
-      "recent": 435,
+      "recent": 414,
       "total": 939,
-      "burst_score": 1.16,
-      "recent_share": 0.1027
+      "burst_score": 1.2,
+      "recent_share": 0.1057
     },
     {
       "keyword": "computing",
-      "recent": 220,
+      "recent": 208,
       "total": 478,
-      "burst_score": 1.15,
-      "recent_share": 0.052
+      "burst_score": 1.18,
+      "recent_share": 0.0531
     },
     {
-      "keyword": "agent",
-      "recent": 1957,
-      "total": 4399,
-      "burst_score": 1.12,
-      "recent_share": 0.4622
+      "keyword": "embodied",
+      "recent": 643,
+      "total": 1487,
+      "burst_score": 1.17,
+      "recent_share": 0.1642
+    },
+    {
+      "keyword": "simulation",
+      "recent": 778,
+      "total": 1835,
+      "burst_score": 1.15,
+      "recent_share": 0.1987
     },
     {
       "keyword": "immersion",
-      "recent": 364,
+      "recent": 346,
       "total": 821,
-      "burst_score": 1.11,
-      "recent_share": 0.086
+      "burst_score": 1.14,
+      "recent_share": 0.0884
     },
     {
-      "keyword": "augmented",
-      "recent": 625,
-      "total": 1442,
-      "burst_score": 1.09,
-      "recent_share": 0.1476
+      "keyword": "agent",
+      "recent": 1813,
+      "total": 4399,
+      "burst_score": 1.12,
+      "recent_share": 0.463
     },
     {
       "keyword": "mixed",
-      "recent": 309,
+      "recent": 290,
       "total": 710,
-      "burst_score": 1.09,
-      "recent_share": 0.073
-    },
-    {
-      "keyword": "training",
-      "recent": 858,
-      "total": 2018,
-      "burst_score": 1.07,
-      "recent_share": 0.2026
+      "burst_score": 1.11,
+      "recent_share": 0.0741
     },
     {
       "keyword": "interaction",
-      "recent": 1351,
+      "recent": 1273,
       "total": 3199,
+      "burst_score": 1.08,
+      "recent_share": 0.3251
+    },
+    {
+      "keyword": "augmented",
+      "recent": 575,
+      "total": 1442,
+      "burst_score": 1.08,
+      "recent_share": 0.1468
+    },
+    {
+      "keyword": "training",
+      "recent": 791,
+      "total": 2018,
       "burst_score": 1.06,
-      "recent_share": 0.3191
+      "recent_share": 0.202
     },
     {
       "keyword": "environment",
-      "recent": 1525,
+      "recent": 1421,
       "total": 3687,
-      "burst_score": 1.04,
-      "recent_share": 0.3602
+      "burst_score": 1.05,
+      "recent_share": 0.3629
     },
     {
       "keyword": "virtual",
-      "recent": 1744,
+      "recent": 1640,
       "total": 4279,
-      "burst_score": 1.02,
-      "recent_share": 0.4119
+      "burst_score": 1.04,
+      "recent_share": 0.4188
     },
     {
       "keyword": "reality",
-      "recent": 1545,
+      "recent": 1449,
       "total": 3811,
-      "burst_score": 1.02,
-      "recent_share": 0.3649
+      "burst_score": 1.03,
+      "recent_share": 0.37
     },
     {
       "keyword": "human",
-      "recent": 1328,
+      "recent": 1229,
       "total": 3547,
       "burst_score": 0.94,
-      "recent_share": 0.3137
+      "recent_share": 0.3138
     }
   ],
   "source_breakdown": {

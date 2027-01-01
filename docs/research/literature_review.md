@@ -1,6 +1,6 @@
 # Literature Review
 
-**Generated:** 2026-12-31  
+**Generated:** 2027-01-01  
 **Corpus:** 10,624 papers across 7 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
@@ -28,13 +28,13 @@
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
-| Agentic Vr | 4404 | 1985 | 1248 | +59% | 45% | 165.4 |
-| Generative | 637 | 231 | 185 | +25% | 36% | 19.2 |
-| Perception | 1404 | 519 | 456 | +14% | 37% | 43.2 |
-| Planning | 2959 | 1091 | 958 | +14% | 37% | 90.9 |
-| Navigation | 727 | 271 | 241 | +12% | 37% | 22.6 |
-| Dialogue | 140 | 45 | 42 | +7% | 32% | 3.8 |
-| Social | 353 | 92 | 121 | -24% | 26% | 7.7 |
+| Agentic Vr | 4404 | 1863 | 1290 | +44% | 42% | 155.2 |
+| Generative | 637 | 209 | 186 | +12% | 33% | 17.4 |
+| Navigation | 727 | 249 | 248 | +0% | 34% | 20.8 |
+| Planning | 2959 | 998 | 1000 | -0% | 34% | 83.2 |
+| Perception | 1404 | 474 | 478 | -1% | 34% | 39.5 |
+| Dialogue | 140 | 39 | 45 | -13% | 28% | 3.2 |
+| Social | 353 | 84 | 128 | -34% | 24% | 7.0 |
 
 ---
 
