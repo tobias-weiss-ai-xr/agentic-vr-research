@@ -284964,3 +284964,40 @@ papers:
     whether practicing with Phoenix helps teachers improve their classroom-management
     skills remains to be investigated through a user study.
   venue: University of Oulu Repository (University of Oulu)
+- title: Effect of Agents’ Ways of Paraphrasing Users’ Talk on Users’ Trust and Likeability
+    of Agent
+  date: 2025-03
+  url: https://doi.org/10.1007/978-981-96-3522-1_21
+  category: agentic-vr
+  subcategory: theory
+  authors:
+  - Keitaro Shintaki
+  - Hiroyuki Umemuro
+  - Mayu Koike
+  abstract: ''
+  venue: Lecture Notes in Computer Science
+- title: 'Exploring Context Awareness in Spatial Computing: Geometric, Semantic, and
+    Eye-Tracking Contexts'
+  date: 2026-01
+  url: https://doi.org/10.1109/thms.2026.3764257
+  category: agentic-vr
+  subcategory: method
+  authors:
+  - Zhuo Yang
+  - Yuxi Li
+  - Pengfei Liu
+  abstract: 'Spatial computing has reached an inflection point as diverse mixed reality
+    headsets and applications enter daily life. Context awareness enables systems
+    to understand not only where users are but also what objects mean to them and
+    what they intend to do next. This survey explores context awareness in spatial
+    computing through three fundamental dimensions: geometric understanding of physical
+    space, semantic interpretation of objects and environments, and gaze-based inference
+    of user intent. We systematically review how these dimensions enable platforms
+    to perceive surroundings, interpret meaning, and anticipate user actions. Existing
+    literature has addressed these aspects in isolation, yet a unified perspective
+    remains absent. To bridge this gap, we propose a classification framework organized
+    by applications and interaction paradigms, spanning individual experiences, collaborative
+    environments, and professional domains. The rapid development of embodied intelligence
+    systems and human-robot interactions will also be inspired by context awareness
+    in spatial computing.'
+  venue: IEEE Transactions on Human-Machine Systems

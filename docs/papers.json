@@ -165740,6 +165740,34 @@
       ],
       "abstract": "Teachers often encounter stressful situations during lessons, including conflict between students or remarks that develop into mockery, and these moments are hard to practice safely and repeatedly. Virtual Reality (VR) simulation offers a safe environment to practice, but the virtual students of earlier systems either follow fixed scripts or depend on a human operator. Large Language Models (LLMs) can let virtual students answer a teacher's actual words, but a model that is free to improvise cannot guarantee that the intended situation arises, and its generated lines are hard to inspect. This thesis presents Phoenix, a controlled virtual reality classroom for teacher training and reflective feedback, in which LLM-driven students respond to the teacher's spoken input. The scenario follows a predefined structure, while an LLM-based agent, called the Director, determines which scenario event should occur after each teacher utterance. The backend validates each decision against the current scenario state and rejects actions that are not permitted, asking the Director to reconsider. Each session ends with a report that links the feedback to moments of the session, and every generation is traced with Langfuse and evaluated using a checklist-based Critic agent and Trulens. Following a constructive research approach, Phoenix was built as a research artefact and evaluated technically, to assess the functionality of the simulation and its readiness for subsequent evaluation with teachers. The focus of the evaluation was on the decisions of the Director, the quality of the generated text, and the delays in the flow of the conversation. The Director chose the intended response in all 204 decisions of the final development run and in all 87 decisions of held-out set, which was created independently of the development set. In five live development sessions, the checklist-based Critic agent assigned student dialogue an average score of 0.79, and the first student audio arrived on average 7.5 seconds after the teacher finished speaking, indicating a noticeable delay in conversation. The tracing gave visibility into behaviour that the manual tests do not cover. The evaluation shows how the system performs on the cases it was built for, but whether practicing with Phoenix helps teachers improve their classroom-management skills remains to be investigated through a user study.",
       "venue": "University of Oulu Repository (University of Oulu)"
+    },
+    {
+      "title": "Effect of Agents’ Ways of Paraphrasing Users’ Talk on Users’ Trust and Likeability of Agent",
+      "date": "2025-03",
+      "url": "https://doi.org/10.1007/978-981-96-3522-1_21",
+      "category": "agentic-vr",
+      "subcategory": "theory",
+      "authors": [
+        "Keitaro Shintaki",
+        "Hiroyuki Umemuro",
+        "Mayu Koike"
+      ],
+      "abstract": "",
+      "venue": "Lecture Notes in Computer Science"
+    },
+    {
+      "title": "Exploring Context Awareness in Spatial Computing: Geometric, Semantic, and Eye-Tracking Contexts",
+      "date": "2026-01",
+      "url": "https://doi.org/10.1109/thms.2026.3764257",
+      "category": "agentic-vr",
+      "subcategory": "method",
+      "authors": [
+        "Zhuo Yang",
+        "Yuxi Li",
+        "Pengfei Liu"
+      ],
+      "abstract": "Spatial computing has reached an inflection point as diverse mixed reality headsets and applications enter daily life. Context awareness enables systems to understand not only where users are but also what objects mean to them and what they intend to do next. This survey explores context awareness in spatial computing through three fundamental dimensions: geometric understanding of physical space, semantic interpretation of objects and environments, and gaze-based inference of user intent. We systematically review how these dimensions enable platforms to perceive surroundings, interpret meaning, and anticipate user actions. Existing literature has addressed these aspects in isolation, yet a unified perspective remains absent. To bridge this gap, we propose a classification framework organized by applications and interaction paradigms, spanning individual experiences, collaborative environments, and professional domains. The rapid development of embodied intelligence systems and human-robot interactions will also be inspired by context awareness in spatial computing.",
+      "venue": "IEEE Transactions on Human-Machine Systems"
     }
   ]
 }

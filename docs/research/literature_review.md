@@ -1,7 +1,7 @@
 # Literature Review
 
 **Generated:** 2027-01-02  
-**Corpus:** 10,624 papers across 7 categories
+**Corpus:** 10,626 papers across 7 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,7 +11,7 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Agentic Vr | 4404 |
+| 1 | Agentic Vr | 4406 |
 | 2 | Planning | 2959 |
 | 3 | Perception | 1404 |
 | 4 | Navigation | 727 |
@@ -20,7 +20,7 @@
 | 7 | Dialogue | 140 |
 
 **Time span:** 1993–2026 (median year 2015)
-**Dominant aspects:** Method (5312), Evaluation (3054), Theory (1512)
+**Dominant aspects:** Method (5313), Evaluation (3054), Theory (1513)
 
 ---
 
@@ -28,7 +28,7 @@
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
-| Agentic Vr | 4404 | 1863 | 1290 | +44% | 42% | 155.2 |
+| Agentic Vr | 4406 | 1864 | 1291 | +44% | 42% | 155.3 |
 | Generative | 637 | 209 | 186 | +12% | 33% | 17.4 |
 | Navigation | 727 | 249 | 248 | +0% | 34% | 20.8 |
 | Planning | 2959 | 998 | 1000 | -0% | 34% | 83.2 |
@@ -58,7 +58,7 @@
 
 ### Agentic Vr (`agentic-vr`)
 
-**Corpus size:** 4404 papers
+**Corpus size:** 4406 papers
 
 **Recent papers:**
 
