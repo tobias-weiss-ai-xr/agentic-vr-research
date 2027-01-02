@@ -3,24 +3,24 @@
   {
    "id": "agentic-vr",
    "name": "Agentic Vr",
-   "count": 4406,
+   "count": 4405,
    "trajectory": {
     "2013": 1,
     "2023": 225,
     "2024": 1025,
     "2025": 1291,
-    "2026": 1864
+    "2026": 1863
    },
    "momentum": {
     "id": "agentic-vr",
     "name": "Agentic Vr",
-    "total": 4406,
-    "recent": 1864,
+    "total": 4405,
+    "recent": 1863,
     "prior": 1291,
-    "growth_pct": 44.4,
+    "growth_pct": 44.3,
     "recent_share": 0.423,
-    "papers_per_month": 155.3,
-    "score": 86.7
+    "papers_per_month": 155.2,
+    "score": 86.6
    }
   },
   {
@@ -227,7 +227,7 @@
   {
    "id": "theory",
    "name": "Theory",
-   "count": 1513
+   "count": 1512
   }
  ],
  "timeline": [
@@ -53355,11 +53355,6 @@
    "2026-12",
    "agentic-vr",
    "theory"
-  ],
-  [
-   "2026-12",
-   "agentic-vr",
-   "theory"
   ]
  ],
  "venues": [
@@ -53430,7 +53425,7 @@
    "recent": 630,
    "total": 1395,
    "burst_score": 1.23,
-   "recent_share": 0.1608
+   "recent_share": 0.1609
   },
   {
    "keyword": "presence",
@@ -53451,28 +53446,28 @@
    "recent": 644,
    "total": 1488,
    "burst_score": 1.17,
-   "recent_share": 0.1644
+   "recent_share": 0.1645
   },
   {
    "keyword": "simulation",
-   "recent": 778,
-   "total": 1835,
+   "recent": 777,
+   "total": 1834,
    "burst_score": 1.15,
-   "recent_share": 0.1986
+   "recent_share": 0.1984
   },
   {
    "keyword": "immersion",
    "recent": 346,
    "total": 821,
    "burst_score": 1.14,
-   "recent_share": 0.0883
+   "recent_share": 0.0884
   },
   {
    "keyword": "agent",
    "recent": 1813,
    "total": 4400,
    "burst_score": 1.12,
-   "recent_share": 0.4629
+   "recent_share": 0.463
   },
   {
    "keyword": "mixed",
@@ -53483,10 +53478,10 @@
   },
   {
    "keyword": "interaction",
-   "recent": 1274,
-   "total": 3200,
+   "recent": 1273,
+   "total": 3199,
    "burst_score": 1.08,
-   "recent_share": 0.3252
+   "recent_share": 0.3251
   },
   {
    "keyword": "augmented",
@@ -53497,38 +53492,38 @@
   },
   {
    "keyword": "training",
-   "recent": 791,
-   "total": 2018,
+   "recent": 790,
+   "total": 2017,
    "burst_score": 1.06,
-   "recent_share": 0.2019
+   "recent_share": 0.2017
   },
   {
    "keyword": "environment",
    "recent": 1422,
    "total": 3688,
    "burst_score": 1.05,
-   "recent_share": 0.363
+   "recent_share": 0.3631
   },
   {
    "keyword": "virtual",
-   "recent": 1640,
-   "total": 4279,
+   "recent": 1639,
+   "total": 4278,
    "burst_score": 1.04,
-   "recent_share": 0.4187
+   "recent_share": 0.4185
   },
   {
    "keyword": "reality",
-   "recent": 1450,
-   "total": 3812,
+   "recent": 1449,
+   "total": 3811,
    "burst_score": 1.03,
-   "recent_share": 0.3702
+   "recent_share": 0.37
   },
   {
    "keyword": "human",
    "recent": 1230,
    "total": 3548,
    "burst_score": 0.94,
-   "recent_share": 0.314
+   "recent_share": 0.3141
   }
  ]
 }
