@@ -1,18 +1,18 @@
 # Concept Graph Analysis
 
-**Generated:** 29 nodes, 167 edges, 1 components, 1 communities (modularity -1037.672). Edges = co-occurrence.
+**Generated:** 29 nodes, 167 edges, 1 components, 1 communities (modularity -1038.71). Edges = co-occurrence.
 
 ## Top hubs (by PageRank)
 
-- **framework** — PR 0.2095, degree 25, df 2353
-- **Agentic Vr** — PR 0.1970, degree 19, df 4404
+- **framework** — PR 0.2096, degree 25, df 2354
+- **Agentic Vr** — PR 0.1970, degree 19, df 4406
 - **Planning** — PR 0.0720, degree 11, df 2959
 - **benchmark** — PR 0.0514, degree 16, df 523
 - **qualitative** — PR 0.0509, degree 20, df 286
 - **dataset** — PR 0.0466, degree 18, df 405
 - **quantitative** — PR 0.0453, degree 21, df 232
 - **Perception** — PR 0.0399, degree 13, df 1404
-- **survey** — PR 0.0351, degree 17, df 292
+- **survey** — PR 0.0352, degree 17, df 293
 - **experiment** — PR 0.0288, degree 18, df 219
 - **systematic review** — PR 0.0288, degree 18, df 165
 - **literature review** — PR 0.0230, degree 14, df 133
